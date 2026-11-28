@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T15:28+00:00",
+ "maj": "2026-11-28T17:28+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -29,6 +29,62 @@
  },
  "articles": [
   {
+   "lien": "https://www.welovetennis.fr/atp/roddick-va-mettre-tout-le-monde-daccord-pourquoi-demandons-nous-a-zverev-et-alcaraz-de-jouer-la-derniere-semaine-de-novembre-cette-competition-nest-tout-simplement-plus-la-meme-elle",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-28T17:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Roddick-1-1024x515.jpg",
+   "titre": "Roddick va mettre tout le monde d’accord : « Pourquoi demandons-nous à Zverev et Alcaraz de jouer la dernière semaine de novembre ? Cette compétition n’est tout simplement plus la même. Elle n’a plus que le nom »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/laveu-dalcaraz-apres-avoir-envoye-lespagne-en-finale-ca-me-met-un-peu-mal-a-laise",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-28T16:37+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-presse-conf-2-1024x519.jpeg",
+   "titre": "L’aveu d’Alcaraz après avoir envoyé l’Espagne en finale : « Ça me met un peu mal à l’aise »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/11/spain-cruise-into-davis-cup-final-as-leon-smith-bids-farewell-after-17-years/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-11-28T16:12+00:00",
+   "image": null,
+   "vo": "Spain Cruise Into Davis Cup Final As Leon Smith Bids Farewell After 17 Years",
+   "titre": "L'Espagne se qualifie pour la finale de la Coupe Davis alors que Leon Smith fait ses adieux après 17 ans",
+   "titre_fr": "L'Espagne se qualifie pour la finale de la Coupe Davis alors que Leon Smith fait ses adieux après 17 ans",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/cameron-norrie-surclasse-par-le-nouveau-phenomene-du-circuit-il-a-une-facon-etrange-de-jouer-mais-elle-est-unique",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-28T16:07+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Jodar-victoire-1024x515.jpeg",
+   "titre": "Cameron Norrie, surclassé par le nouveau phénomène du circuit : « Il a une façon étrange de jouer, mais elle est unique »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp-wta/alexandra-eala-qui-pourrait-battre-le-record-de-roger-federer-et-rafael-nadal-cest-lune-des-raisons-pour-lesquelles-des-evenements-comme-celui-ci-sont-si-particuliers",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-28T15:46+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Eala-public--1024x546.jpeg",
+   "titre": "Alexandra Eala, qui pourrait battre le record de Roger Federer et Rafael Nadal : « C’est l’une des raisons pour lesquelles des événements comme celui-ci sont si particuliers",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-en-admiration-devant-le-nouveau-recital-de-carlos-alcaraz-si-vous-aimez-le-tennis-vous-ne-pouvez-quaimer-ce-quil-fait-sur-le-court",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-28T15:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/04/Stan-Wawrinka-e1675698588638-1024x527.jpeg",
+   "titre": "Stan Wawrinka, en admiration devant le nouveau récital de Carlos Alcaraz : « Si vous aimez le tennis, vous ne pouvez qu’aimer ce qu’il fait sur le court »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-alcaraz-send-spain-past-great-britain-into-davis-cup-final-against-italy-867936.html",
    "source": "Tennis Majors (EN)",
    "langue": "en",
@@ -49,19 +105,10 @@
    "blessure": false
   },
   {
-   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-en-admiration-devant-le-nouveau-recital-de-carlos-alcaraz-si-vous-aimez-le-tennis-vous-ne-pouvez-quaimer-ce-quil-fait-sur-le-court",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T14:42+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/04/Stan-Wawrinka-e1675698588638-1024x527.jpeg",
-   "titre": "Stan Wawrinka, en admiration devant le nouveau récital de Carlos Alcaraz : « Si vous aimez le tennis, vous ne pouvez qu’aimer ce qu’il fait sur le court »",
-   "blessure": false
-  },
-  {
    "lien": "https://www.welovetennis.fr/atp/plus-impressionnant-que-jamais-carlos-alcaraz-envoie-lespagne-en-finale",
    "source": "We Love Tennis",
    "langue": "fr",
-   "date": "2026-11-28T14:29+00:00",
+   "date": "2026-11-28T14:33+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-saladier-1024x530.jpeg",
    "titre": "Plus impressionnant que jamais, Carlos Alcaraz envoie l’Espagne en finale",
    "blessure": false
@@ -3752,57 +3799,6 @@
    "titre": "Daniil Medvedev se qualifie pour les demi-finales des Nitto ATP Finals en battant Tiafoe",
    "blessure": false,
    "titre_fr": "Daniil Medvedev se qualifie pour les demi-finales des Nitto ATP Finals en battant Tiafoe"
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/not-that-hungry-just-because-im-super-tired-medvedev-drained-but-still-fighting-in-turin-867513.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-20T22:04+00:00",
-   "image": null,
-   "vo": "“Not that hungry just because I’m super tired”: Medvedev, drained but still fighting in Turin",
-   "titre": "« Pas très affamé, juste parce que je suis super fatigué » : Medvedev, épuisé mais toujours combatif à Turin",
-   "blessure": false,
-   "titre_fr": "« Pas très affamé, juste parce que je suis super fatigué » : Medvedev, épuisé mais toujours combatif à Turin"
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/le-message-hilarant-de-daniil-medvedev-apres-sa-qualification-pour-les-demi-finales",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-20T21:51+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-Masters-1024x551.jpeg",
-   "titre": "Le message hilarant de Daniil Medvedev après sa qualification pour les demi-finales",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/medvedev-beats-tiafoe-to-complete-a-by-the-book-atp-finals-last-four-867503.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-20T21:16+00:00",
-   "image": null,
-   "vo": "Medvedev outclasses Tiafoe to complete a heavyweight ATP Finals last four",
-   "titre": "Medvedev domine Tiafoe pour compléter un carré d'as de poids lourds aux ATP Finals",
-   "blessure": false,
-   "titre_fr": "Medvedev domine Tiafoe pour compléter un carré d'as de poids lourds aux ATP Finals"
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Daniil-medvedev-rejoint-alexander-zverev-dans-le-dernier-carre-des-finales-atp-de-turin/1745003#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-20T21:09+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/medvedev-daniil-f-faugere-l-equipe/1500000002655310/0:0,2000:1333-828-552-75/775d6.jpg",
-   "titre": "Daniil Medvedev rejoint Alexander Zverev dans le dernier carré des Finales ATP de Turin",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/we-havent-seen-injuries-changing-gaudenzi-recalls-his-painkiller-years-867431.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-20T21:05+00:00",
-   "image": null,
-   "vo": "“We haven’t seen injuries changing”: Gaudenzi recalls his painkiller years",
-   "titre": "« Nous n'avons pas vu les blessures évoluer » : Gaudenzi se souvient de ses années sous anti-douleurs",
-   "titre_fr": "« Nous n'avons pas vu les blessures évoluer » : Gaudenzi se souvient de ses années sous anti-douleurs",
-   "blessure": true
   }
  ]
 }
