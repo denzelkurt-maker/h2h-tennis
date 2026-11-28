@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T13:47+00:00",
+ "maj": "2026-11-28T15:28+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -24,10 +24,66 @@
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 18 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 20 articles",
+  "Tennis Majors (EN)": "ok, 21 articles",
   "Ubitennis": "ok, 20 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-alcaraz-send-spain-past-great-britain-into-davis-cup-final-against-italy-867936.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-11-28T15:14+00:00",
+   "image": null,
+   "vo": "Jodar and Alcaraz send Spain past Great Britain into Davis Cup final against Italy",
+   "titre": "Jodar et Alcaraz permettent à l'Espagne de battre la Grande-Bretagne et d'accéder à la finale de la Coupe Davis contre l'Italie",
+   "titre_fr": "Jodar et Alcaraz permettent à l'Espagne de battre la Grande-Bretagne et d'accéder à la finale de la Coupe Davis contre l'Italie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/L-espagne-domine-nettement-la-grande-bretagne-et-rejoint-l-italie-en-finale-de-la-coupe-davis-carlos-alcaraz-facile-pour-son-retour/1746914#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-11-28T14:55+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "L'Espagne domine nettement la Grande-Bretagne et rejoint l'Italie en finale de la Coupe Davis, Carlos Alcaraz facile pour son retour",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-en-admiration-devant-le-nouveau-recital-de-carlos-alcaraz-si-vous-aimez-le-tennis-vous-ne-pouvez-quaimer-ce-quil-fait-sur-le-court",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-28T14:42+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/04/Stan-Wawrinka-e1675698588638-1024x527.jpeg",
+   "titre": "Stan Wawrinka, en admiration devant le nouveau récital de Carlos Alcaraz : « Si vous aimez le tennis, vous ne pouvez qu’aimer ce qu’il fait sur le court »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/plus-impressionnant-que-jamais-carlos-alcaraz-envoie-lespagne-en-finale",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-28T14:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-saladier-1024x530.jpeg",
+   "titre": "Plus impressionnant que jamais, Carlos Alcaraz envoie l’Espagne en finale",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rennae-stubbs-apres-sa-charge-contre-alexander-zverev-cetait-une-blague",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-28T14:06+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Masters-1024x520.jpeg",
+   "titre": "Rennae Stubbs après sa charge contre Alexander Zverev : « C’était une blague »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/sebastien-grosjean-nouveau-coach-du-numero-2-francais",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-28T13:54+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/06/Sebastien-Grosjean-RG-2023-1024x566.jpeg",
+   "titre": "Sebastien Grosjean nouveau coach du numéro 2 français",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/atp/november-28-1999-the-day-pete-sampras-won-the-atp-finals-for-the-fifth-time-310165.html",
    "source": "Tennis Majors (EN)",
@@ -53,7 +109,7 @@
    "source": "L'Équipe",
    "langue": "fr",
    "date": "2026-11-28T13:30+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/luca-van-assche-devant-ses-entraineurs-sebastien-grosjean-et-sebastien-villette-samedi-a-paris-p-lahalle-l-equipe/1500000002662105/118:60,1895:1244-828-552-75/34198.jpg",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/luca-van-assche-devant-ses-entraineurs-sebastien-villette-et-sebastien-grosjean-samedi-a-paris-p-lahalle-l-equipe/1500000002662115/0:0,2000:1333-828-552-75/29693.jpg",
    "titre": "Un nouvel entraîneur pour Luca Van Assche : Sébastien Grosjean rejoint le staff du numéro 2 français",
    "blessure": false
   },
@@ -154,6 +210,17 @@
    "date": "2026-11-28T08:22+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Sinner-2.jpeg",
    "titre": "Kyle Edmund, ex-14e mondial : « Si Jannik Sinner et Carlos Alcaraz avaient tous les deux été en pleine forme et qu’ils avaient affronté Alexander Zverev, je ne pense pas que ce dernier serait numéro 1 mondial. Mais encor",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/berdych-im-not-a-fan-of-this-format-after-czechias-loss-to-italy-867932.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-11-28T07:59+00:00",
+   "image": null,
+   "vo": "Berdych: ‘I’m not a fan of this format’ after Czechia’s loss to Italy",
+   "titre": "Berdych : « Je ne suis pas fan de ce format » après la défaite de la Tchéquie face à l'Italie",
+   "titre_fr": "Berdych : « Je ne suis pas fan de ce format » après la défaite de la Tchéquie face à l'Italie",
    "blessure": false
   },
   {
@@ -3736,71 +3803,6 @@
    "titre": "« Nous n'avons pas vu les blessures évoluer » : Gaudenzi se souvient de ses années sous anti-douleurs",
    "titre_fr": "« Nous n'avons pas vu les blessures évoluer » : Gaudenzi se souvient de ses années sous anti-douleurs",
    "blessure": true
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Jimmy-connors-annonce-souffrir-d-un-cancer-de-l-oreille/1744972#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-20T19:16+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/jimmy-connors-ici-a-l-us-open-en-2006-j-m-pochat-l-equipe/1500000002655249/0:0,2000:1333-828-552-75/34420.jpg",
-   "titre": "Jimmy Connors annonce souffrir d'un cancer de l'oreille",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Service-retour-variations-les-axes-de-progression-d-arthur-fils-pour-2027/1744879#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-20T18:50+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Fils, les axes de progression pour 2027",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/meme-a-moitie-boiteux-carlos-alcaraz-est-capable-de-battre-un-joueur-du-top-10-de-cette-maniere-il-na-pas-donne-50-de-lui-meme-souligne-jose-moron-choque",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-20T18:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-1024x552.jpeg",
-   "titre": "« Même à moitié boiteux, Carlos Alcaraz est capable de battre un joueur du Top 10 de cette manière. Il n’a pas donné 50 % de lui-même », souligne José Moron, choqué",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/masters-1000/tennis-rien-n-est-grave-dans-le-marbre-le-patron-de-l-atp-n-est-pas-ferme-a-un-retour-des-masters-1000-sur-une-semaine_AV-202611200851.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-20T18:27+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Ck0L4evao7ilkozKB3I-Vl6Isi8=/0x47:2032x1190/800x0/images/Andrea-Gaudenzi-le-president-de-l-ATP-le-20-novembre-2026-2387916.jpg",
-   "titre": "Tennis: \"Rien n'est gravé dans le marbre\", le patron de l'ATP n'est pas fermé à un retour des Masters 1000 sur une semaine",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/alexander-zverev-sur-jannik-sinner-et-carlos-alcaraz-devinez-quoi-cest-egalement-leur-volonte",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-20T18:18+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-1-1024x544.jpeg",
-   "titre": "Alexander Zverev sur Jannik Sinner et Carlos Alcaraz : « Devinez quoi ? C’est également leur volonté »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/binaghi-says-italy-aims-for-a-grass-court-tournament-in-june-2028-867473.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-20T17:55+00:00",
-   "image": null,
-   "vo": "Binaghi says Italy aims for a grass-court tournament in June 2028",
-   "titre": "Binaghi déclare que l'Italie vise un tournoi sur gazon en juin 2028",
-   "titre_fr": "Binaghi déclare que l'Italie vise un tournoi sur gazon en juin 2028",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Pourquoi-albano-olivetti-et-theo-arribage-qualifies-en-demies-des-finales-atp-jouent-ils-chacun-avec-deux-raquettes/1744944#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-20T17:50+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/albano-olivetti-a-gauche-et-theo-arribage-jeudi-a-turin-f-faugere-l-equipe/1500000002655186/0:0,800:533-828-552-75/b6f2a.jpg",
-   "titre": "Pourquoi Albano Olivetti et Théo Arribagé, qualifiés en demies des Finales ATP, jouent-ils chacun avec deux raquettes ?",
-   "blessure": false
   }
  ]
 }
