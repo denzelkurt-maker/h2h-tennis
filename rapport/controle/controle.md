@@ -1,6 +1,6 @@
 # Contrôle de l'appli
 
-- Date (UTC) : 2026-11-28T06:07:27.748Z
+- Date (UTC) : 2026-11-29T06:06:37.453Z
 - Version de l'appli : 0.11.0
 - État : **OK**
 
@@ -14,7 +14,7 @@
 ```json
 {
  "public": {
-  "duree_chargement_s": 2.382,
+  "duree_chargement_s": 3.408,
   "chiffres": {
    "version_appli": "0.11.0",
    "matchs": 358090,
@@ -86,10 +86,10 @@
   }
  },
  "complet": {
-  "duree_chargement_s": 2.172,
+  "duree_chargement_s": 3,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 358548,
+   "matchs": 358575,
    "joueurs": 11916,
    "tournois": 10535,
    "doublons": 0,
@@ -125,9 +125,9 @@
    },
    "depuis_juin": {
     "Challenger tableau": {
-     "matchs": 3919,
-     "score_complet": 3911,
-     "stats": 3630,
+     "matchs": 3930,
+     "score_complet": 3922,
+     "stats": 3643,
      "score_complet_pct": 99.8
     },
     "Challenger qualifications": {
@@ -137,8 +137,8 @@
      "score_complet_pct": 99.9
     },
     "ITF": {
-     "matchs": 10179,
-     "score_complet": 10147,
+     "matchs": 10195,
+     "score_complet": 10163,
      "stats": 4234,
      "score_complet_pct": 99.7
     },
