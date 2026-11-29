@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T19:37+00:00",
+ "maj": "2026-11-29T21:30+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -29,15 +29,53 @@
  },
  "articles": [
   {
+   "lien": "https://www.welovetennis.fr/atp/roger-federer-repond-a-djokovic-au-sujet-de-leur-relation-novak-ne-se-rend-pas-encore-compte",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T20:36+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/07/Federer-Djokovic-wimbledon-1024x523.jpeg",
+   "titre": "Roger Federer répond à Djokovic au sujet de leur relation : « Novak ne se rend pas encore compte »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/davis-cup-final-8-stays-in-bologna-in-2027-future-undecided-beyond-867980.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-11-29T19:56+00:00",
+   "image": null,
+   "vo": "Davis Cup Final 8 stays in Bologna in 2027, future undecided beyond",
+   "titre": "La phase finale à 8 de la Coupe Davis reste à Bologne en 2027, l'avenir est incertain au-delà",
+   "titre_fr": "La phase finale à 8 de la Coupe Davis reste à Bologne en 2027, l'avenir est incertain au-delà",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/coupe-davis/alcaraz-aligne-pour-le-double-decisif-lors-de-la-finale-entre-lespagne-et-litalie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T19:52+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-coupe-davis-saladier-1-1024x516.jpeg",
+   "titre": "Alcaraz aligné pour le double décisif lors de la finale entre l’Espagne et l’Italie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Vainqueur-de-flavio-cobolli-carlos-alcaraz-remet-l-espagne-et-l-italie-a-egalite-la-finale-de-la-coupe-davis-se-jouera-au-double-decisif/1747293#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-11-29T19:30+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Vainqueur de Flavio Cobolli, Carlos Alcaraz remet l'Espagne et l'Italie à égalité, la finale de la Coupe Davis se jouera au double décisif",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/others-news/davis-cup-news/alcaraz-beats-cobolli-to-send-davis-cup-final-to-deciding-doubles-867984.html",
    "source": "Tennis Majors (EN)",
    "langue": "en",
    "date": "2026-11-29T19:27+00:00",
    "image": null,
-   "vo": "Alcaraz beats Cobolli to send Davis Cup final to deciding doubles",
-   "titre": "Alcaraz bat Cobolli et renvoie la finale de la Coupe Davis au double décisif",
-   "titre_fr": "Alcaraz bat Cobolli et renvoie la finale de la Coupe Davis au double décisif",
-   "blessure": false
+   "vo": "Alcaraz beats Cobolli, then heads straight into deciding doubles in Davis Cup final",
+   "titre": "Alcaraz bat Cobolli, puis se dirige directement vers le double décisif de la finale de la Coupe Davis",
+   "blessure": false,
+   "titre_fr": "Alcaraz bat Cobolli, puis se dirige directement vers le double décisif de la finale de la Coupe Davis"
   },
   {
    "lien": "https://www.welovetennis.fr/coupe-davis/la-reponse-cinglante-dalcaraz-place-au-double-decisif-entre-lespagne-et-litalie",
@@ -63,7 +101,7 @@
    "langue": "fr",
    "date": "2026-11-29T17:36+00:00",
    "image": null,
-   "titre": "Coupe Davis : Musetti bat un Jodar au bout du rouleau pour donner l’avantage à l’Italie en finale, l’Espagne d’Alcaraz dos au mur",
+   "titre": "« Le meilleur match de ma carrière en Coupe Davis » : Musetti donne l’avantage à l’Italie en finale",
    "blessure": false
   },
   {
@@ -72,10 +110,10 @@
    "langue": "en",
    "date": "2026-11-29T17:30+00:00",
    "image": null,
-   "vo": "Musetti beats ailing Jodar to give Italy the lead in Davis Cup final",
-   "titre": "Musetti bat un Jodar affaibli et donne l'avantage à l'Italie en finale de la Coupe Davis",
-   "titre_fr": "Musetti bat un Jodar affaibli et donne l'avantage à l'Italie en finale de la Coupe Davis",
-   "blessure": false
+   "vo": "‘The best match of my Davis Cup career’: Musetti gives Italy the lead in final",
+   "titre": "« Le meilleur match de ma carrière en Coupe Davis » : Musetti donne l'avantage à l'Italie en finale",
+   "blessure": false,
+   "titre_fr": "« Le meilleur match de ma carrière en Coupe Davis » : Musetti donne l'avantage à l'Italie en finale"
   },
   {
    "lien": "https://www.welovetennis.fr/coupe-davis/musetti-renverse-jodar-la-pression-est-sur-alcaraz",
@@ -2670,6 +2708,15 @@
    "blessure": true
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Du-pessimisme-des-debuts-a-l-apotheose-de-turin-olivetti-arribage-l-histoire-d-un-double-qui-reve-de-coupe-davis-et-de-grands-chelems/1745456#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-11-23T11:58+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Arribagé-Olivetti, histoire d'un double qui rêve de sommets",
+   "blessure": false
+  },
+  {
    "lien": "https://www.lequipe.fr/Tennis/Actualites/Arthur-fils-nouveau-6e-mondial-au-classement-atp-alexander-zverev-creuse-son-avance-sur-jannik-sinner/1745562#at_medium=RSS_feeds",
    "source": "L'Équipe",
    "langue": "fr",
@@ -3038,15 +3085,6 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Capture-decran-2026-11-22-a-20.43.01.png",
    "titre": "Alexander Zverev à Carlos Alcaraz, qui l’a battu en finale : « Si tu prenais ta retraite demain, ce serait ok. Tu pourrais juste te détendre »",
    "blessure": true
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Du-pessimisme-des-debuts-a-l-apotheose-de-turin-olivetti-arribage-l-histoire-d-un-double-qui-reve-de-coupe-davis-et-de-grands-chelems/1745456#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-22T19:43+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Du pessimisme des débuts à l'apothéose de Turin : Olivetti-Arribagé, l'histoire d'un double qui rêve de Coupe Davis et de Grands Chelems",
-   "blessure": false
   },
   {
    "lien": "https://www.tennismajors.com/fr/atp/nitto-atp-finals-atp/alcaraz-ecarte-trois-balles-de-set-resiste-a-zverev-et-soffre-enfin-les-atp-finals-810860.html",
@@ -3746,46 +3784,6 @@
    "date": "2026-11-21T18:38+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2021/09/Kwon-USO-2020-1024x593.png",
    "titre": "Pas de Français mais deux anciens Top 100 en finale !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/la-boulette-du-speaker-apres-la-victoire-dalcaraz-contre-shelton-le-respect-pour-zverev-est-mort",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T18:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Zverev-pres-RG-2026-1024x540.jpeg",
-   "titre": "La boulette du speaker après la victoire d’Alcaraz contre Shelton : « Le respect pour Zverev est mort »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/11/ben-shelton-shuts-down-2026-season-with-mixed-feelings/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-11-21T18:14+00:00",
-   "image": null,
-   "vo": "Ben Shelton Shuts Down 2026 Season With Mixed Feelings",
-   "titre": "Ben Shelton termine la saison 2026 avec des sentiments mitigés",
-   "titre_fr": "Ben Shelton termine la saison 2026 avec des sentiments mitigés",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/murray-sur-alcaraz-tombeur-de-shelton-en-demi-finales-lui-seul-sait-ce-quil-ressent-sur-le-court-et-pour-moi-cetait-assez-clair",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T17:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
-   "titre": "Murray sur Alcaraz, tombeur de Shelton en demi-finales : « Lui seul sait ce qu’il ressent sur le court, et pour moi, c’était assez clair »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/its-a-mixed-review-shelton-sees-plenty-to-improve-after-the-best-season-of-his-career-867573.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-21T17:19+00:00",
-   "image": null,
-   "vo": "“It’s a mixed review”: Shelton sees plenty to improve after the best season of his career",
-   "titre": "« C'est un bilan mitigé » : Shelton voit de nombreux points à améliorer après la meilleure saison de sa carrière",
-   "titre_fr": "« C'est un bilan mitigé » : Shelton voit de nombreux points à améliorer après la meilleure saison de sa carrière",
    "blessure": false
   }
  ]
