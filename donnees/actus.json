@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T09:36+00:00",
+ "maj": "2026-11-29T11:33+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -40,12 +40,48 @@
    "blessure": false
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/la-preference-de-moise-kouame-entre-federer-nadal-et-djokovic-cest-mon-idole-j-toujours-ete-impressionne-par-sa-resilience",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T11:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-pres-1024x543.jpeg",
+   "titre": "La préférence de Moïse Kouame entre Federer, Nadal et Djokovic : « C’est mon idole. J toujours été impressionné par sa résilience »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jose-moron-sur-la-relation-entre-carlos-alcaraz-et-stan-wawrinka-je-ne-crois-pas-quil-y-ait-une-seule-personnalite-du-tennis-dhier-ou-daujourdhui-qui-ne-sen",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T10:59+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/wawrinka.rvisual-4-1024x534.jpg",
+   "titre": "José Moron sur la relation entre Carlos Alcaraz et Stan Wawrinka : « Je ne crois pas qu’il y ait une seule personnalité du tennis, d’hier ou d’aujourd’hui, qui ne s’entende pas avec Alcaraz »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-sur-son-potentiel-adversaire-en-finale-peu-importe-quil-ait-gagne-peu-de-matchs-ces-derniers-temps-il-reste-dans-le-top-10",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T10:25+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
+   "titre": "Carlos Alcaraz sur son potentiel adversaire en finale : « Peu importe qu’il ait gagné peu de matchs ces derniers temps, il reste dans le top 10 »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/29-novembre-1991-le-jour-ou-henri-leconte-a-surclasse-pete-sampras-coupe-davis-310291.html",
    "source": "Tennis Majors",
    "langue": "fr",
    "date": "2026-11-29T10:00+00:00",
    "image": null,
    "titre": "29 novembre 1991 : Le jour où Henri Leconte a surclassé Pete Sampras dans le match le plus fou du tennis français",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/juan-martin-del-potro-qui-ne-parle-de-novak-djokovic-parfois-je-preferais-affronter-roger-federer-ou-rafael-nadal-plutot-que-lui",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T09:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/12/Del-Potro-finale-US-Open-2018-1024x567.png",
+   "titre": "Juan Martin Del Potro, qui ne parle de Novak Djokovic : « Parfois, je préférais affronter Roger Federer ou Rafael Nadal plutôt que lui »",
    "blessure": false
   },
   {
@@ -3757,42 +3793,6 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-revers-1024x507.jpeg",
    "titre": "Alex Corretja prend la défense de Zverev : « C’est de l’arrogance que de dire qu’il ne mérite pas d’être numéro un mondial parce qu’un autre s’est blessé. C’est comme dire qu’un match est facile. Va le gagner toi-même »",
    "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/shelton-oppose-a-alcaraz-en-demi-finale-jadore-les-matchs-que-nous-disputons-car-cest-le-joueur-le-plus-spectaculaire-du-circuit-et-contre-lui-les-points-sont-vraiment-passion",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T09:54+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Shelton-2-1024x532.jpeg",
-   "titre": "Shelton, opposé à Alcaraz en demi-finale : « J’adore les matchs que nous disputons car c’est le joueur le plus spectaculaire du circuit et, contre lui, les points sont vraiment passionnants »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/darren-cahill-sur-la-blessure-de-sinner-son-ancien-protege-ca-a-ete-frustrant-ca-ne-fait-aucun-doute-un-probleme-mineur-en-apparence-qui-traine-depuis-si-longtemps",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T09:23+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Darren-Cahill-1024x553.jpeg",
-   "titre": "Darren Cahill sur la blessure de Sinner, son ancien protégé : « Ça a été frustrant, ça ne fait aucun doute. Un problème mineur en apparence qui traîne depuis si longtemps »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/wta-actualite/21-novembre-1999-davenport-met-fin-a-lere-hingis-307810.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-21T09:11+00:00",
-   "image": null,
-   "titre": "21 novembre 1999 : Davenport met fin à l’ère Hingis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.franceinfo.fr/sports/tennis/de-la-terre-battue-aux-bureaux-du-real-madrid-rafael-nadal-change-de-terrain_8293520.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
-   "source": "franceinfo",
-   "langue": "fr",
-   "date": "2026-11-21T08:59+00:00",
-   "image": "https://www.franceinfo.fr/pictures/BGZiGskNA6j_ZjMCe5cZnOwKack/0x0:2779x1563/432x243/filters:format(jpg)/2026/11/21/6b015c08a6321345725627.jpg",
-   "titre": "De la terre battue aux bureaux du Real Madrid : Rafael Nadal change de terrain",
-   "blessure": false
   }
  ]
 }
