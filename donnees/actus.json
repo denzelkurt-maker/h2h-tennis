@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T07:56+00:00",
+ "maj": "2026-11-29T09:36+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -47,6 +47,33 @@
    "image": null,
    "titre": "29 novembre 1991 : Le jour où Henri Leconte a surclassé Pete Sampras dans le match le plus fou du tennis français",
    "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/coupe-davis/alex-corretja-previent-litalie-avant-la-finale-contre-lespagne-a-lheure-actuelle-qui-peut-affronter-carlos-alcaraz-sans-avoir-limpression-quil-fait-ce-qu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T09:13+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Espagne-entree-1024x493.jpeg",
+   "titre": "Alex Corretja prévient l’Italie avant la finale contre l’Espagne : « À l’heure actuelle, qui peut affronter Carlos Alcaraz sans avoir l’impression qu’il fait ce qu’il veut sur le court ? »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-derriere-carlos-alcaraz-jannik-sinner-et-alexander-zverev-je-pense-sincerement-quil-sera-le-quatrieme-homme-en-2027",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T08:52+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/04/Mouratoglou-123-1024x535.jpg",
+   "titre": "Patrick Mouratoglou : « Derrière Carlos Alcaraz, Jannik Sinner et Alexander Zverev, je pense sincèrement qu’il sera le quatrième homme en 2027 »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/greg-rusedski-sur-la-blessure-de-jannik-sinner-novak-djokovic-cest-superman",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T08:25+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Novak-Djokovic-RG-1024x555.jpeg",
+   "titre": "Greg Rusedski sur la blessure de Jannik Sinner : « Novak Djokovic, c’est Superman »",
+   "blessure": true
   },
   {
    "lien": "https://www.welovetennis.fr/atp/arthur-fery-32e-mondial-apres-avoir-ete-balaye-par-carlos-alcaraz-cetait-un-moment-un-peu-particulier",
@@ -3765,35 +3792,6 @@
    "date": "2026-11-21T08:59+00:00",
    "image": "https://www.franceinfo.fr/pictures/BGZiGskNA6j_ZjMCe5cZnOwKack/0x0:2779x1563/432x243/filters:format(jpg)/2026/11/21/6b015c08a6321345725627.jpg",
    "titre": "De la terre battue aux bureaux du Real Madrid : Rafael Nadal change de terrain",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/mouratoglou-designe-le-plus-grand-joueur-en-indoor-il-y-a-un-joueur-qui-est-incontestablement-le-meilleur-de-tous-les-temps-en-salle-et-qui-se-trouve-etre-egalement-le-meilleur-en-exterieur",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T08:53+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Mouratoglou-1024x620.jpeg",
-   "titre": "Mouratoglou désigne le plus grand joueur en indoor : « Il y a un joueur qui est incontestablement le meilleur de tous les temps en salle et qui se trouve être également le meilleur en extérieur »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/nadal-sur-la-separation-entre-alcaraz-et-ferrero-la-realite-cest-que-carlos-a-continue-a-tres-bien-sen-sortir-sans-juan-carlos-et-que-juan-carlos-continuera-surement-a-tres-bie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T08:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Nadal-1024x552.jpg",
-   "titre": "Nadal sur la séparation entre Alcaraz et Ferrero : « La réalité, c’est que Carlos a continué à très bien s’en sortir sans Juan Carlos, et que Juan Carlos continuera sûrement à très bien s’en sortir sans Carlos »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/one-second-of-play-30-seconds-of-wait-its-impossible-mouratoglou-says-tennis-cannot-go-on-like-this-867408.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-21T07:53+00:00",
-   "image": null,
-   "vo": "“One second of play, 30 seconds of wait. It’s impossible”: Mouratoglou says tennis cannot go on like this",
-   "titre": "« Une seconde de jeu, 30 secondes d'attente. C'est impossible » : Mouratoglou affirme que le tennis ne peut pas continuer comme ça",
-   "titre_fr": "« Une seconde de jeu, 30 secondes d'attente. C'est impossible » : Mouratoglou affirme que le tennis ne peut pas continuer comme ça",
    "blessure": false
   }
  ]
