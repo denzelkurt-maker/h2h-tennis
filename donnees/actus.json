@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-28T23:24+00:00",
+ "maj": "2026-11-29T01:57+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 20 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/november-29-1991-frances-day-of-davis-cup-glory-310292.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-11-29T16:20+00:00",
+   "image": null,
+   "vo": "November 29, 1991: The day Leconte upset Sampras to take step towards France’s first Davis Cup title in half a century",
+   "titre": "29 novembre 1991 : le jour où Leconte a battu Sampras pour se rapprocher du premier titre de la Coupe Davis de la France en un demi-siècle",
+   "titre_fr": "29 novembre 1991 : le jour où Leconte a battu Sampras pour se rapprocher du premier titre de la Coupe Davis de la France en un demi-siècle",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/29-novembre-1991-le-jour-ou-henri-leconte-a-surclasse-pete-sampras-coupe-davis-310291.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-11-29T10:00+00:00",
+   "image": null,
+   "titre": "29 novembre 1991 : Le jour où Henri Leconte a surclassé Pete Sampras dans le match le plus fou du tennis français",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/coupe-davis/carlos-alcaraz-annonce-la-couleur-avant-la-finale-contre-litalie-cest-le-dernier-jour-de-la-saison-et-probablement-lun-des-plus-importants-de-ma-vie",
    "source": "We Love Tennis",
@@ -3775,26 +3795,6 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-conf-presse-1024x555.jpeg",
    "titre": "Alcaraz, avant de retrouver Shelton en demi-finale : « C’est l’un des défis les plus difficiles auxquels nous sommes confrontés actuellement dans le tennis »",
    "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/L-atp-adopte-une-position-attentiste-sur-la-situation-geopolitique-au-moyen-orient-selon-son-president-andrea-gaudenzi/1745032#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-20T23:16+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "L'ATP adopte une position « attentiste » sur la situation géopolitique au Moyen-Orient selon son président Andrea Gaudenzi",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/skys-the-limit-tiafoe-sets-his-sights-on-2027-after-his-atp-finals-exit-867530.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-20T23:06+00:00",
-   "image": null,
-   "vo": "“Sky’s the limit”: Tiafoe sets his sights on 2027 after his ATP Finals exit",
-   "titre": "« Le ciel est la limite » : Tiafoe vise 2027 après son élimination des ATP Finals",
-   "blessure": false,
-   "titre_fr": "« Le ciel est la limite » : Tiafoe vise 2027 après son élimination des ATP Finals"
   }
  ]
 }
