@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T11:33+00:00",
+ "maj": "2026-11-29T13:49+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 47 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 19 articles",
+  "We Love Tennis": "ok, 18 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
@@ -37,6 +37,51 @@
    "vo": "November 29, 1991: The day Leconte upset Sampras to take step towards France’s first Davis Cup title in half a century",
    "titre": "29 novembre 1991 : le jour où Leconte a battu Sampras pour se rapprocher du premier titre de la Coupe Davis de la France en un demi-siècle",
    "titre_fr": "29 novembre 1991 : le jour où Leconte a battu Sampras pour se rapprocher du premier titre de la Coupe Davis de la France en un demi-siècle",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/tennis-il-est-a-100-innocent-lucas-pouille-prend-la-defense-d-arthur-rinderknech-sous-la-menace-d-une-suspension-pour-dopage_AV-202611290264.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-11-29T13:08+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6SfQ7DU6xNmsoYYx_uIFkoGCIWM=/230x187:2038x1204/800x0/images/Le-Francais-Arthur-Rinderknech-lors-d-un-Master-1000-en-aout-2026-2333407.jpg",
+   "titre": "Tennis: \"Il est à 100% innocent\", Lucas Pouille prend la défense d'Arthur Rinderknech, sous la menace d'une suspension pour dopage",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-apres-lannonce-de-la-retraite-dune-legende-du-sport-jai-toujours-admire-ta-capacite-a-te-battre-et-a-surmonter-les-moments-les-plus-difficiles",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T12:42+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-emotion-hommage-RG-2025-1024x552.jpeg",
+   "titre": "Rafael Nadal, après l’annonce de la retraite d’une légende du sport : « J’ai toujours admiré ta capacité à te battre et à surmonter les moments les plus difficiles »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/coupe-davis/ladversaire-des-bleus-est-connu-pour-la-grande-premiere-de-gael-monfils-en-tant-que-capitaine",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T12:03+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Gael-Monfils-1024x447.jpeg",
+   "titre": "L’adversaire des Bleus est connu pour la grande première de Gaël Monfils en tant que capitaine",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jo-wilfried-tsonga-sur-la-domination-de-federer-nadal-et-djokovic-avec-la-maturite-gagner-ca-ne-devenait-pas-important-en-fait",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T11:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Tsonga-1024x507.jpeg",
+   "titre": "Jo-Wilfried Tsonga sur la domination de Federer, Nadal et Djokovic : « Avec la maturité, gagner, ça ne devenait pas important, en fait »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/L-equipe-de-france-de-gael-monfils-recevra-le-chili-au-premier-tour-de-la-coupe-davis-2027/1747155#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-11-29T11:42+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/gael-monfils-lors-du-rolex-paris-masters-en-novembre-p-lahalle-l-equipe/1500000002663036/0:0,800:533-828-552-75/e32cf.jpg",
+   "titre": "L'équipe de France de Gaël Monfils recevra le Chili au premier tour de la Coupe Davis 2027",
    "blessure": false
   },
   {
@@ -176,6 +221,15 @@
    "date": "2026-11-28T17:38+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Tsonga-Federer-wimbledon-2011-1024x552.jpg",
    "titre": "Tsonga : « Un jour, je discutais avec Federer dans les vestiaires, et je lui dis : ‘Dis moi, Roger, tu ne portes jamais rien, c’est toujours quelqu’un d’autre qui t’amènes ton sac. Il m’a regardé en prenant son air un pe",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/tsonga-un-jour-je-discutais-avec-federer-dans-les-vestiaires-et-je-lui-dis-dis-moi-roger-tu-ne-portes-jamais-rien-cest-toujours-quelquun-dautre-qui-tamenes-ton-sac-il-ma-rega",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-28T17:38+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Tsonga-Federer-wimbledon-2011-1024x552.jpg",
+   "titre": "Tsonga : « Un jour, je discutais avec Federer dans les vestiaires, et je lui dis : ‘Dis moi, Roger, tu ne portes jamais rien, c’est toujours quelqu’un d’autre qui t’amènes ton sac’. Il m’a regardé en prenant son air un p",
    "blessure": false
   },
   {
@@ -3739,60 +3793,6 @@
    "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-fils-s-est-arrete-en-poules-des-finales-atp-f-faugere-l-equipe/1500000002655792/21:12,1963:1307-828-552-75/cf64c.jpg",
    "titre": "Devant Richard Gasquet, au niveau de Gilles Simon et de Gaël Monfils : Arthur Fils sera 6e mondial lundi",
    "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/brad-gilbert-sur-alcaraz-tout-le-monde-ne-peut-pas-etre-comme-federer-et-se-contenter-de-jouer-avec-elegance-je-pense-que-le-style-de-carlos-est-physique-comme-celui-de-nadal",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T12:03+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-revers--1024x541.jpeg",
-   "titre": "Brad Gilbert sur Alcaraz : « Tout le monde ne peut pas être comme Federer et se contenter de jouer avec élégance. Je pense que le style de Carlos est physique, comme celui de Nadal »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/julien-benneteau-sur-arthur-fils-je-ne-pense-pas-quil-soit-encore-capable-daller-chercher-alcaraz-sinner-et-zverev-sur-une-saison-mais-il-doit-viser-une-demi-finale-de-grand-chelem",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T11:42+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Arthur-Fils-Turin-1024x555.jpeg",
-   "titre": "Julien Benneteau sur Arthur Fils : « Je ne pense pas qu’il soit encore capable d’aller chercher Alcaraz, Sinner et Zverev sur une saison, mais il doit viser une demi-finale de Grand Chelem »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.franceinfo.fr/sports/tennis/l-americain-jimmy-connors-ancien-numero-1-mondial-souffre-d-un-cancer-de-l-oreille_8293604.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
-   "source": "franceinfo",
-   "langue": "fr",
-   "date": "2026-11-21T11:10+00:00",
-   "image": "https://www.franceinfo.fr/pictures/DzQUkkawEfyyaTX76oXhyV6t6HU/0x0:3543x1992/432x243/filters:format(jpg)/2026/11/21/6b017af450a3f118113580.jpg",
-   "titre": "L'Américain Jimmy Connors, ancien numéro 1 mondial de tennis, souffre d'un cancer de l'oreille",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/juan-carlos-ferrero-ex-coach-dalcaraz-et-nouvel-entraineur-de-shelton-cest-une-situation-etrange-pour-moi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T11:05+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Ferrero-Alcaraz-1024x476.jpeg",
-   "titre": "Juan Carlos Ferrero, ex-coach d’Alcaraz et nouvel entraîneur de Shelton : « C’est une situation étrange pour moi »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/medvedev-avant-de-retrouver-zverev-en-demi-finale-aujourdhui-en-particulier-et-dans-ce-tournoi-je-ne-suis-pas-vraiment-motive-je-dois-dire-je-suis-epuise",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T10:54+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Daniil-Medvedev-conf-presse--1024x574.jpeg",
-   "titre": "Medvedev avant de retrouver Zverev en demi-finale : « Aujourd’hui en particulier, et dans ce tournoi, je ne suis pas vraiment motivé, je dois dire… Je suis épuisé ! »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alex-corretja-prend-la-defense-de-zverev-cest-de-larrogance-que-de-dire-quil-ne-merite-pas-detre-numero-un-mondial-parce-quun-autre-sest-blesse-cest-comme-dire-quun-match-est-faci",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T10:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-revers-1024x507.jpeg",
-   "titre": "Alex Corretja prend la défense de Zverev : « C’est de l’arrogance que de dire qu’il ne mérite pas d’être numéro un mondial parce qu’un autre s’est blessé. C’est comme dire qu’un match est facile. Va le gagner toi-même »",
-   "blessure": true
   }
  ]
 }
