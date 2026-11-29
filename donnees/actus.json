@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T15:26+00:00",
+ "maj": "2026-11-29T17:28+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -25,9 +25,27 @@
   "20 Minutes": "ok, 18 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 21 articles",
-  "Ubitennis": "ok, 20 articles"
+  "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/coupe-davis/musetti-renverse-jodar-la-pression-est-sur-alcaraz",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T17:26+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-revers-1024x522.jpeg",
+   "titre": "Musetti renverse Jodar, la pression est sur Alcaraz",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Daniil-medvedev-disputera-le-six-kings-slam-en-remplacement-de-jannik-sinner/1747222#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-11-29T16:42+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/daniil-medvedev-disputera-le-six-kings-slam-f-faugere-l-equipe/1500000002663235/0:0,1999:1333-828-552-75/9d49a.jpg",
+   "titre": "Daniil Medvedev disputera le Six Kings Slam en remplacement de Jannik Sinner",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/others-news/davis-cup-news/november-29-1991-frances-day-of-davis-cup-glory-310292.html",
    "source": "Tennis Majors (EN)",
@@ -40,12 +58,48 @@
    "blessure": false
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-interroge-sur-jannik-sinner-je-ne-souhaite-ca-a-personne-je-ne-lui-ai-pas-parle-au-telephone-je-lui-ai-envoye-un-sms",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T16:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Zverev-Sinner-filet-wim-1024x509.jpeg",
+   "titre": "Alexander Zverev, interrogé sur Jannik Sinner : « Je ne souhaite ça à personne. Je ne lui ai pas parlé au téléphone. Je lui ai envoyé un SMS »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/angelo-binaghi-patron-du-tennis-italien-previent-jannik-sinner-il-doit-repondre-a-une-convocation-afin-de-pouvoir-se-qualifier-pour-les-jeux-olympiques",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T15:51+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Sinner-italie-Coupe-Davis-2023-1024x550.jpeg",
+   "titre": "Angelo Binaghi (patron du tennis italien) prévient Jannik Sinner : « Il doit répondre à une convocation afin de pouvoir se qualifier pour les Jeux olympiques »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/benoit-maylin-se-lache-sur-la-coupe-davis-on-nous-vend-une-merde-jen-ai-rien-a-foutre-de-cette-competition",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T15:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Italie-Coupe-Davis-trophee-1024x543.jpeg",
+   "titre": "Benoît Maylin se lâche sur la Coupe Davis : « On nous vend une merde. J’en ai rien à foutre de cette compétition »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/un-nouveau-tournoi-sur-gazon-va-voir-le-jour",
    "source": "We Love Tennis",
    "langue": "fr",
    "date": "2026-11-29T14:55+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Ambiance-gazon-herbe-Wimbledon-courts-1024x683.jpg",
    "titre": "Un nouveau tournoi sur gazon va voir le jour",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-nouveau-tournoi-atp-sur-gazon-va-voir-le-jour",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T14:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Ambiance-gazon-herbe-Wimbledon-courts-1024x683.jpg",
+   "titre": "Un nouveau tournoi ATP sur gazon va voir le jour",
    "blessure": false
   },
   {
@@ -73,6 +127,17 @@
    "date": "2026-11-29T14:18+00:00",
    "image": "https://medias.lequipe.fr/img-photo-jpg/lucas-pouille-a-gauche-et-arthur-rinderknech-au-rolex-paris-masters-p-lahalle-l-equipe/1500000002663131/0:0,800:533-828-552-75/b305d.jpg",
    "titre": "Arthur Rinderknech est « à 100 % innocent », affirme son ancien entraîneur Lucas Pouille",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/croatia-v-germany-brazil-v-netherlands-france-v-chile-the-2027-davis-cup-qualifiers-draw-867967.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-11-29T14:15+00:00",
+   "image": null,
+   "vo": "Croatia v Germany, Brazil v Netherlands, France v Chile: the 2027 Davis Cup Qualifiers draw",
+   "titre": "Croatie - Allemagne, Brésil - Pays-Bas, France - Chili : le tirage au sort des qualifications pour la Coupe Davis 2027",
+   "titre_fr": "Croatie - Allemagne, Brésil - Pays-Bas, France - Chili : le tirage au sort des qualifications pour la Coupe Davis 2027",
    "blessure": false
   },
   {
@@ -3725,71 +3790,6 @@
    "date": "2026-11-21T15:47+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-poing-hargne-victoire-1024x573.jpeg",
    "titre": "Diminué ou pas, Carlos Alcaraz est en finale !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/breaking-news-alcaraz-turns-it-around-against-shelton-to-reach-a-second-straight-atp-finals-final-867557.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-21T15:43+00:00",
-   "image": null,
-   "vo": "BREAKING NEWS: Alcaraz turns it around against Shelton to reach a second straight ATP Finals final",
-   "titre": "FLASH INFO : Alcaraz renverse la situation face à Shelton et accède à sa deuxième finale consécutive des ATP Finals",
-   "titre_fr": "FLASH INFO : Alcaraz renverse la situation face à Shelton et accède à sa deuxième finale consécutive des ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/mats-wilander-sur-un-joueur-du-top-10-pour-devenir-plus-dangereux-il-doit-se-convaincre-quil-merite-son-classement",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T15:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/09/Wilander-USO-2023-1024x604.jpeg",
-   "titre": "Mats Wilander sur un joueur du top 10 : « Pour devenir plus dangereux, il doit se convaincre qu’il mérite son classement »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-sur-son-nouveau-poste-je-suis-conscient-de-la-responsabilite-je-vais-etre-la-pendant-de-nombreuses-annees",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T14:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Nadal-1024x552.jpg",
-   "titre": "Rafael Nadal sur son nouveau poste : « Je suis conscient de la responsabilité. Je vais être là pendant de nombreuses années »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/que-ca-doit-etre-complique-pour-alcaraz-de-gerer-mentalement-ce-match-sachant-quil-y-a-des-mouvements-ou-des-gestes-quil-ne-peut-ou-ne-doit-pas-faire-souligne-jose-moron",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T14:27+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-6386-1024x557.jpg",
-   "titre": "« Que ça doit être compliqué pour Alcaraz de gérer mentalement ce match, sachant qu’il y a des mouvements ou des gestes qu’il ne peut ou ne doit pas faire », souligne José Moron",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/-le-temps-soigne-les-plaies-juan-carlos-ferrero-nouvel-entraineur-de-ben-shelton-qui-affronte-carlos-alcaraz-l-ex-joueur-du-coach-espagnol-en-demies-des-finales-atp/1744975#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-21T14:23+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Ferrero : « Le temps soigne les plaies »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/andrea-gaudenzi-repond-aux-critiques-quand-je-suis-arrive-a-la-tete-de-latp-novak-djokovic-ma-fait-cette-demande",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T13:59+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Djokovic-Gaudenzi-ATP-Finals-Masters-Turin-coupe-trophee-numero-1-2023-1024x526.jpeg",
-   "titre": "Andrea Gaudenzi répond aux critiques : « Quand je suis arrivé à la tête de l’ATP, Novak Djokovic m’a fait cette demande »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.20minutes.fr/sport/4264664-20261121-espagne-rafael-nadal-integre-conseil-administration-real-madrid?at_medium=display&at_campaign=149",
-   "source": "20 Minutes",
-   "langue": "fr",
-   "date": "2026-11-21T13:55+00:00",
-   "image": "https://img.20mn.fr/9t29NxUHRvil2Lzx2fgS0yk/1200x768_credit-obligatoire-photo-de-lagencia-la-presse-shutterstock-13668661b-rafael-nadal-et-gabriel-escarrer-pdg-de-melia-hotels-presentent-leur-nouveau-projet-hotelier-au-restaurante-dos-cielos-a-madrid-en-espagne-le-15-decembre-2022-rafael-nadal-et-gabriel-escarrer-presentent-un-nouveau-projet-hotelier-madrid-espagne-15-decembre-2022-shutterstock-editorial-rafael-nadal-and-gabriel-escar-13668661b-2212151353",
-   "titre": "Espagne : Rafael Nadal intègre le conseil d’administration du Real Madrid",
    "blessure": false
   }
  ]
