@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T13:49+00:00",
+ "maj": "2026-11-29T15:26+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -37,6 +37,51 @@
    "vo": "November 29, 1991: The day Leconte upset Sampras to take step towards France’s first Davis Cup title in half a century",
    "titre": "29 novembre 1991 : le jour où Leconte a battu Sampras pour se rapprocher du premier titre de la Coupe Davis de la France en un demi-siècle",
    "titre_fr": "29 novembre 1991 : le jour où Leconte a battu Sampras pour se rapprocher du premier titre de la Coupe Davis de la France en un demi-siècle",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-nouveau-tournoi-sur-gazon-va-voir-le-jour",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T14:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Ambiance-gazon-herbe-Wimbledon-courts-1024x683.jpg",
+   "titre": "Un nouveau tournoi sur gazon va voir le jour",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/coupe-davis/coupe-davis-la-france-connait-son-adversaire-pour-le-premier-tour-de-l-edition-2027_AV-202611290301.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-11-29T14:45+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/aYvnqfwafdeEunfXg88A0yZHKpw=/0x103:2048x1255/800x0/images/Gael-Monfils-au-Rolex-Paris-Masters-le-3-novembre-2026-2377427.jpg",
+   "titre": "Coupe Davis: la France connaît son adversaire pour le premier tour de l'édition 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/sebastien-grosjean-sur-laffaire-de-dopage-impliquant-arthur-rinderknech-il-se-doit-de-connaitre-le-reglement",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T14:19+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Arthur-Rinderknech-tete-basse-1024x555.jpeg",
+   "titre": "Sebastien Grosjean sur l’affaire de dopage impliquant Arthur Rinderknech : « Il se doit de connaître le règlement »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Arthur-rinderknech-est-a-100-innocent-affirme-son-ancien-entraineur-lucas-pouille/1747182#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-11-29T14:18+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/lucas-pouille-a-gauche-et-arthur-rinderknech-au-rolex-paris-masters-p-lahalle-l-equipe/1500000002663131/0:0,800:533-828-552-75/b305d.jpg",
+   "titre": "Arthur Rinderknech est « à 100 % innocent », affirme son ancien entraîneur Lucas Pouille",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lleyton-hewitt-encore-traumatise-par-roger-federer-jai-perdu-tellement-de-matchs-importants-contre-lui",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T13:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/01/Hewitt-1024x591.jpeg",
+   "titre": "Lleyton Hewitt encore traumatisé par Roger Federer : « J’ai perdu tellement de matchs importants contre lui »",
    "blessure": false
   },
   {
@@ -3745,53 +3790,6 @@
    "date": "2026-11-21T13:55+00:00",
    "image": "https://img.20mn.fr/9t29NxUHRvil2Lzx2fgS0yk/1200x768_credit-obligatoire-photo-de-lagencia-la-presse-shutterstock-13668661b-rafael-nadal-et-gabriel-escarrer-pdg-de-melia-hotels-presentent-leur-nouveau-projet-hotelier-au-restaurante-dos-cielos-a-madrid-en-espagne-le-15-decembre-2022-rafael-nadal-et-gabriel-escarrer-presentent-un-nouveau-projet-hotelier-madrid-espagne-15-decembre-2022-shutterstock-editorial-rafael-nadal-and-gabriel-escar-13668661b-2212151353",
    "titre": "Espagne : Rafael Nadal intègre le conseil d’administration du Real Madrid",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/rafael-nadal_DN-201503030237.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-21T13:33+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Rog98immO12YbnUTXSdxdaCvPF8=/0x86:1200x761/800x0/images/-873019.jpg",
-   "titre": "Rafael Nadal",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/serve-is-important-try-to-get-your-chances-on-the-return-world-no-1-zverev-meets-his-bete-noire-medvedev-867539.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-21T13:26+00:00",
-   "image": null,
-   "vo": "“Serve is important…”: world No. 1 Zverev meets his bête noire, a weary but ambitious Medvedev",
-   "titre": "« Le service est important… » : le numéro 1 mondial Zverev rencontre son bête noire, un Medvedev fatigué mais ambitieux",
-   "titre_fr": "« Le service est important… » : le numéro 1 mondial Zverev rencontre son bête noire, un Medvedev fatigué mais ambitieux",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/elimine-arthur-fils-repart-avec-un-titre-special-de-turin-je-tiens-a-remercier-mes-parents-car-je-suppose-que-cest-grace-a-eux",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T13:18+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Fils-conf-presse--1024x536.jpeg",
-   "titre": "Éliminé, Arthur Fils repart avec un titre spécial de Turin : « Je tiens à remercier mes parents, car je suppose que c’est grâce à eux »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/paolo-cane-sur-jannik-sinner-absent-depuis-quatre-mois-je-pense-quil-a-peur-depuis-ce-qui-sest-passe-a-roland-garros",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T12:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-chaud-serviette-RG-2026-1024x521.jpeg",
-   "titre": "Paolo Cane sur Jannik Sinner, absent depuis quatre mois : « Je pense qu’il a peur depuis ce qui s’est passé à Roland-Garros »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Devant-richard-gasquet-au-niveau-de-gilles-simon-et-de-gael-monfils-arthur-fils-sera-6e-mondial-lundi/1745085#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-21T12:09+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-fils-s-est-arrete-en-poules-des-finales-atp-f-faugere-l-equipe/1500000002655792/21:12,1963:1307-828-552-75/cf64c.jpg",
-   "titre": "Devant Richard Gasquet, au niveau de Gilles Simon et de Gaël Monfils : Arthur Fils sera 6e mondial lundi",
    "blessure": false
   }
  ]
