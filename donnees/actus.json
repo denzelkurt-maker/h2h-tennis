@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T17:28+00:00",
+ "maj": "2026-11-29T19:37+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 47 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 18 articles",
+  "We Love Tennis": "ok, 17 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
@@ -29,12 +29,79 @@
  },
  "articles": [
   {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/alcaraz-beats-cobolli-to-send-davis-cup-final-to-deciding-doubles-867984.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-11-29T19:27+00:00",
+   "image": null,
+   "vo": "Alcaraz beats Cobolli to send Davis Cup final to deciding doubles",
+   "titre": "Alcaraz bat Cobolli et renvoie la finale de la Coupe Davis au double décisif",
+   "titre_fr": "Alcaraz bat Cobolli et renvoie la finale de la Coupe Davis au double décisif",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/coupe-davis/la-reponse-cinglante-dalcaraz-place-au-double-decisif-entre-lespagne-et-litalie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T19:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-poing-1024x512.jpeg",
+   "titre": "La réponse cinglante d’Alcaraz, place au double décisif entre l’Espagne et l’Italie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/coupe-davis/musetti-enterre-definitivement-la-hache-de-guerre-avec-berrettini-matteo-est-le-chef-dequipe-le-leader-du-vestiaire-nous-avons-affronte-de-nombreuses-epreuves-mais-nous-en-sommes-sorti",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T17:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-Berrettini-Coupe-Davis-Italie-1024x514.jpeg",
+   "titre": "Musetti enterre définitivement la hache de guerre avec Berrettini : « Matteo est le chef d’équipe, le leader du vestiaire. Nous avons affronté de nombreuses épreuves, mais nous en sommes sortis plus forts »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/coupe-davis-musetti-bat-un-jodar-au-bout-du-rouleau-pour-donner-lavantage-a-litalie-en-finale-lespagne-dalcaraz-dos-au-mur-811115.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-11-29T17:36+00:00",
+   "image": null,
+   "titre": "Coupe Davis : Musetti bat un Jodar au bout du rouleau pour donner l’avantage à l’Italie en finale, l’Espagne d’Alcaraz dos au mur",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/musetti-beats-ailing-jodar-to-give-italy-the-lead-in-davis-cup-final-867972.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-11-29T17:30+00:00",
+   "image": null,
+   "vo": "Musetti beats ailing Jodar to give Italy the lead in Davis Cup final",
+   "titre": "Musetti bat un Jodar affaibli et donne l'avantage à l'Italie en finale de la Coupe Davis",
+   "titre_fr": "Musetti bat un Jodar affaibli et donne l'avantage à l'Italie en finale de la Coupe Davis",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/coupe-davis/musetti-renverse-jodar-la-pression-est-sur-alcaraz",
    "source": "We Love Tennis",
    "langue": "fr",
    "date": "2026-11-29T17:26+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-revers-1024x522.jpeg",
    "titre": "Musetti renverse Jodar, la pression est sur Alcaraz",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Lorenzo-musetti-renverse-rafael-jodar-et-offre-le-premier-point-a-l-italie-en-finale-de-la-coupe-davis/1747241#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-11-29T17:25+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Lorenzo Musetti renverse Rafael Jodar et offre le premier point à l'Italie en finale de la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/france/lucas-pouille-sur-laffaire-arthur-rinderknech-je-sais-exactement-ce-qui-sest-passe",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T16:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/07/Pouille-coach-wim-2025-1024x513.jpeg",
+   "titre": "Lucas Pouille sur l’affaire Arthur Rinderknech : « Je sais exactement ce qui s’est passé »",
    "blessure": false
   },
   {
@@ -64,6 +131,15 @@
    "date": "2026-11-29T16:14+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Zverev-Sinner-filet-wim-1024x509.jpeg",
    "titre": "Alexander Zverev, interrogé sur Jannik Sinner : « Je ne souhaite ça à personne. Je ne lui ai pas parlé au téléphone. Je lui ai envoyé un SMS »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-interroge-sur-jannik-sinner-je-ne-lui-ai-pas-parle-au-telephone-je-lui-ai-envoye-un-sms",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T16:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Zverev-Sinner-filet-wim-1024x509.jpeg",
+   "titre": "Alexander Zverev, interrogé sur Jannik Sinner : « Je ne lui ai pas parlé au téléphone. Je lui ai envoyé un SMS »",
    "blessure": false
   },
   {
@@ -201,6 +277,15 @@
    "date": "2026-11-29T11:14+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-pres-1024x543.jpeg",
    "titre": "La préférence de Moïse Kouame entre Federer, Nadal et Djokovic : « C’est mon idole. J toujours été impressionné par sa résilience »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-preference-de-moise-kouame-entre-federer-nadal-et-djokovic-cest-mon-idole-jai-toujours-ete-impressionne-par-sa-resilience",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T11:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-pres-1024x543.jpeg",
+   "titre": "La préférence de Moïse Kouame entre Federer, Nadal et Djokovic : « C’est mon idole. J’ai toujours été impressionné par sa résilience »",
    "blessure": false
   },
   {
@@ -3701,95 +3786,6 @@
    "vo": "“It’s a mixed review”: Shelton sees plenty to improve after the best season of his career",
    "titre": "« C'est un bilan mitigé » : Shelton voit de nombreux points à améliorer après la meilleure saison de sa carrière",
    "titre_fr": "« C'est un bilan mitigé » : Shelton voit de nombreux points à améliorer après la meilleure saison de sa carrière",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/be-brave-how-sheltons-plan-worked-for-a-set-until-alcaraz-turned-up-the-heat-867582.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-21T17:12+00:00",
-   "image": null,
-   "vo": "“Be brave”: how Shelton’s plan worked for a set, until Alcaraz turned up the heat",
-   "titre": "« Sois courageux » : comment le plan de Shelton a fonctionné pendant un set, jusqu’à ce qu’Alcaraz monte en puissance",
-   "titre_fr": "« Sois courageux » : comment le plan de Shelton a fonctionné pendant un set, jusqu’à ce qu’Alcaraz monte en puissance",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/shelton-a-un-journaliste-apres-sa-defaite-contre-alcaraz-je-me-suis-dit-un-instant-tu-as-oublie-que-zverev-a-gagne-deux-tournois-du-grand-chelem-cette-annee",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T17:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Shelton-1024x555.jpeg",
-   "titre": "Shelton à un journaliste après sa défaite contre Alcaraz : « Je me suis dit un instant : ‘Tu as oublié que Zverev a gagné deux tournois du Grand Chelem cette année ?’ »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/i-feel-great-but-dont-have-to-push-myself-to-the-limit-alcaraz-passes-his-hamstring-test-but-is-learning-not-to-chase-every-ball-867575.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-21T16:40+00:00",
-   "image": null,
-   "vo": "“I feel great but don’t have to push myself to the limit”: Alcaraz passes his hamstring test, but is learning not to chase every ball",
-   "titre": "« Je me sens très bien, mais je n'ai pas besoin de me pousser jusqu'à mes limites » : Alcaraz passe son test des ischio-jambiers, mais apprend à ne pas courir après chaque balle",
-   "titre_fr": "« Je me sens très bien, mais je n'ai pas besoin de me pousser jusqu'à mes limites » : Alcaraz passe son test des ischio-jambiers, mais apprend à ne pas courir après chaque balle",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/justine-henin-apres-la-victoire-de-carlos-alcaraz-contre-ben-shelton-en-demi-finales-il-a-fait-preuve-dhumilite-en-acceptant-de-rentrer-dans-ce-combat",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T16:38+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Justine-Henin-1024x573.jpeg",
-   "titre": "Justine Henin, après la victoire de Carlos Alcaraz contre Ben Shelton en demi-finales : « Il a fait preuve d’humilité en acceptant de rentrer dans ce combat »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/carlos-alcaraz-apres-sa-victoire-en-demi-finales-contre-ben-shelton-jetais-un-peu-frustre",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T16:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Turin-1024x568.jpeg",
-   "titre": "Carlos Alcaraz, après sa victoire en demi-finales contre Ben Shelton : « J’étais un peu frustré »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/11/carlos-alcaraz-survives-shelton-scare-to-reach-atp-finals-title-match/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-11-21T16:14+00:00",
-   "image": null,
-   "vo": "Carlos Alcaraz Survives Shelton Scare To Reach ATP Finals Title Match",
-   "titre": "Carlos Alcaraz se sort d'un match difficile contre Shelton et accède à la finale du Masters ATP",
-   "titre_fr": "Carlos Alcaraz se sort d'un match difficile contre Shelton et accède à la finale du Masters ATP",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/alcaraz-rises-when-it-matters-turns-back-shelton-to-reach-a-second-straight-atp-finals-final-867561.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-21T15:50+00:00",
-   "image": null,
-   "vo": "“Great points, great games” – Alcaraz rises when it matters, turns back Shelton to reach a second straight ATP Finals final",
-   "titre": "« De superbes points, de superbes matchs » – Alcaraz se montre à la hauteur quand il le faut et bat Shelton pour accéder à sa deuxième finale consécutive des ATP Finals",
-   "titre_fr": "« De superbes points, de superbes matchs » – Alcaraz se montre à la hauteur quand il le faut et bat Shelton pour accéder à sa deuxième finale consécutive des ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Finales-atp-carlos-alcaraz-s-impose-au-tie-break-du-troisieme-set-contre-ben-shelton-et-retrouve-la-finale/1745123#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-21T15:47+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/carlos-alcaraz-a-battu-ben-shelton-f-faugere-l-equipe/1500000002655928/0:0,1999:1333-828-552-75/13bda.jpg",
-   "titre": "Finales ATP : Carlos Alcaraz s'impose au tie-break du troisième set contre Ben Shelton et retrouve la finale",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/diminue-ou-pas-carlos-alcaraz-est-en-finale",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T15:47+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-poing-hargne-victoire-1024x573.jpeg",
-   "titre": "Diminué ou pas, Carlos Alcaraz est en finale !",
    "blessure": false
   }
  ]
