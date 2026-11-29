@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T21:30+00:00",
+ "maj": "2026-11-29T23:27+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,73 @@
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.ubitennis.net/2026/11/italy-ousts-alcaraz-led-spain-in-thriller-to-retain-davis-cup-title/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-11-29T22:45+00:00",
+   "image": null,
+   "vo": "Italy Ousts Alcaraz-Led Spain In Thriller To Retain Davis Cup Title",
+   "titre": "L'Italie élimine l'Espagne menée par Alcaraz dans un match à suspense pour conserver son titre en Coupe Davis",
+   "titre_fr": "L'Italie élimine l'Espagne menée par Alcaraz dans un match à suspense pour conserver son titre en Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/coupe-davis-malgre-alcaraz-litalie-plus-forte-que-lespagne-gagne-son-quatrieme-titre-daffilee-811147.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-11-29T22:24+00:00",
+   "image": null,
+   "titre": "Coupe Davis : malgré Alcaraz, l’Italie, plus forte que l’Espagne, gagne son quatrième titre d’affilée",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.franceinfo.fr/sports/tennis/coupe-davis/l-italie-domine-l-espagne-de-carlos-alcaraz-et-remporte-la-coupe-davis-pour-la-quatrieme-annee-d-affilee_8306202.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
+   "source": "franceinfo",
+   "langue": "fr",
+   "date": "2026-11-29T22:19+00:00",
+   "image": "https://www.franceinfo.fr/pictures/qetWaxANwJoQK2WpicGCuHUC57E/0x0:6000x3375/432x243/filters:format(jpg)/2026/11/29/6b0ca12c458cf797404309.jpg",
+   "titre": "L'Italie domine l'Espagne de Carlos Alcaraz et remporte la Coupe Davis pour la quatrième année d'affilée",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/coupe-davis/imbattable-meme-sans-sinner-l-italie-remporte-son-quatrieme-sacre-de-suite-en-coupe-davis-face-a-l-espagne-d-alcaraz_AN-202611290447.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-11-29T22:10+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/FIogypWUOqcuXlrXWQ1gDXhinTg=/0x115:2048x1267/800x0/images/Lorenzo-Musetti-avec-l-Italie-en-finale-de-Coupe-Davis-29-novembre-2026-2392805.jpg",
+   "titre": "Imbattable même sans Sinner: l'Italie remporte son quatrième sacre de suite en Coupe Davis face à l'Espagne d'Alcaraz",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/coupe-davis/litalie-soffre-un-incroyable-quadruple-contre-lespagne-dalcaraz",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T21:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Italie-Coupe-Davis-victoire-1024x504.jpeg",
+   "titre": "L’Italie s’offre un incroyable quadruplé contre l’Espagne d’Alcaraz",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/A-domicile-lorenzo-musetti-et-andrea-vavassori-s-imposent-dans-le-double-decisif-et-offrent-a-l-italie-une-quatrieme-coupe-davis-consecutive/1747339#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-11-29T21:57+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "L'Italie s'impose face à l'Espagne de Carlos Alcaraz et remporte sa quatrième Coupe Davis d'affilée",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/breaking-news-italy-beat-spain-to-win-fourth-consecutive-davis-cup-title-868002.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-11-29T21:57+00:00",
+   "image": null,
+   "vo": "Despite Alcaraz, Italy too strong for Spain to win fourth straight Davis Cup",
+   "titre": "Malgré Alcaraz, l'Italie est trop forte pour que l'Espagne remporte sa quatrième Coupe Davis consécutive",
+   "titre_fr": "Malgré Alcaraz, l'Italie est trop forte pour que l'Espagne remporte sa quatrième Coupe Davis consécutive",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/roger-federer-repond-a-djokovic-au-sujet-de-leur-relation-novak-ne-se-rend-pas-encore-compte",
    "source": "We Love Tennis",
@@ -3719,71 +3786,6 @@
    "date": "2026-11-21T21:12+00:00",
    "image": "https://www.franceinfo.fr/pictures/oYIy0QKYm2f5eDEba15e35D1hBU/0x312:6000x3687/432x243/filters:format(jpg)/2026/11/21/6b01b5974c187765635604.jpg",
    "titre": "Alexander Zverev rejoint sans surprise Carlos Alcaraz en finale du Masters de Turin",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Les-bleues-sont-dos-au-mur-face-aux-australiennes-en-bjk-cup-mais-il-va-encore-se-passer-plein-de-choses-promet-alize-cornet/1745226#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-21T21:01+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Les Bleues sont dos au mur",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/gaudenzi-on-court-speed-it-is-the-balance-between-entertainment-and-injuries-867556.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-21T20:42+00:00",
-   "image": null,
-   "vo": "Gaudenzi on court speed: “It is the balance between entertainment and injuries”",
-   "titre": "Gaudenzi sur la vitesse du court : « C'est l'équilibre entre le spectacle et les blessures »",
-   "titre_fr": "Gaudenzi sur la vitesse du court : « C'est l'équilibre entre le spectacle et les blessures »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.franceinfo.fr/sports/tennis/masters/nouvel-exploit-des-francais-theo-arribage-et-albano-olivetti-qualifies-pour-la-finale-du-masters-de-turin_8294081.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
-   "source": "franceinfo",
-   "langue": "fr",
-   "date": "2026-11-21T19:38+00:00",
-   "image": "https://www.franceinfo.fr/pictures/dxZNteTeZ9gTlp5A_1jYpXa0VBQ/0x0:4096x2304/432x243/filters:format(jpg)/2026/11/21/6b01eacf5ec52945822229.jpg",
-   "titre": "Nouvel exploit des Français Théo Arribagé et Albano Olivetti qualifiés pour la finale du Masters de Turin",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Albano-olivetti-et-theo-arribage-se-qualifient-pour-la-finale-du-masters-de-double-a-turin-apres-leur-victoire-au-super-tie-break/1745191#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-21T19:16+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/theo-arribage-et-albano-olivetti-affronteront-la-paire-arevalo-pavic-dimanche-en-finale-f-faugere-l-/1500000002656115/0:0,2000:1333-828-552-75/73c31.jpg",
-   "titre": "Albano Olivetti et Théo Arribagé se qualifient pour la finale du Masters de double à Turin après leur victoire au super tie-break",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/carlos-alcaraz-apres-sa-qualification-en-finale-si-je-navais-pas-ce-probleme-a-la-jambe-je-ne-me-serais-peut-etre-pas-rendu-compte-dune-chose",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T19:02+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-conf-presse-1024x555.jpeg",
-   "titre": "Carlos Alcaraz, après sa qualification en finale : « Si je n’avais pas ce problème à la jambe, je ne me serais peut-être pas rendu compte d’une chose »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Rafael-jodar-et-joao-fonseca-declarent-logiquement-forfait-pour-le-masters-next-gen-moise-kouame-en-sera/1745179#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-21T18:42+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Rafael Jodar et Joao Fonseca déclarent logiquement forfait pour le Masters Next Gen, Moïse Kouame en sera",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/open-metz-grand-est/pas-de-francais-mais-deux-anciens-top-100-en-finale",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T18:38+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/09/Kwon-USO-2020-1024x593.png",
-   "titre": "Pas de Français mais deux anciens Top 100 en finale !",
    "blessure": false
   }
  ]
