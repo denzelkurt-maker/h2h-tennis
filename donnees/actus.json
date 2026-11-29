@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T05:38+00:00",
+ "maj": "2026-11-29T07:56+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 47 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 18 articles",
+  "We Love Tennis": "ok, 19 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
@@ -46,6 +46,24 @@
    "date": "2026-11-29T10:00+00:00",
    "image": null,
    "titre": "29 novembre 1991 : Le jour où Henri Leconte a surclassé Pete Sampras dans le match le plus fou du tennis français",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/arthur-fery-32e-mondial-apres-avoir-ete-balaye-par-carlos-alcaraz-cetait-un-moment-un-peu-particulier",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T07:52+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Arthur-Fery-sortie-1024x555.jpeg",
+   "titre": "Arthur Fery, 32e mondial, après avoir été balayé par Carlos Alcaraz : « C’était un moment un peu particulier »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-sans-pitie-avec-le-32e-mondial-il-a-surjoue-commis-beaucoup-derreurs-mais-je-pourrais-dire-que-cest-grace-a-moi-ma-presence",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-29T07:20+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Carlos-Alcaraz-presse-conf-1024x554.jpeg",
+   "titre": "Carlos Alcaraz sans pitié avec le 32e mondial : « Il a surjoué, commis beaucoup d’erreurs, mais je pourrais dire que c’est grâce à moi, ma présence »",
    "blessure": false
   },
   {
@@ -3776,24 +3794,6 @@
    "vo": "“One second of play, 30 seconds of wait. It’s impossible”: Mouratoglou says tennis cannot go on like this",
    "titre": "« Une seconde de jeu, 30 secondes d'attente. C'est impossible » : Mouratoglou affirme que le tennis ne peut pas continuer comme ça",
    "titre_fr": "« Une seconde de jeu, 30 secondes d'attente. C'est impossible » : Mouratoglou affirme que le tennis ne peut pas continuer comme ça",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/mats-wilander-tres-inquiet-pour-sinner-revenir-apres-une-blessure-aussi-longue-et-retrouver-immediatement-sa-domination-cest-impossible-ca-pourrait-prendre-environ-un-an",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T07:52+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/09/Wilander-USO-2023-1024x604.jpeg",
-   "titre": "Mats Wilander très inquiet pour Sinner : « Revenir après une blessure aussi longue et retrouver immédiatement sa domination, c’est impossible. Ça pourrait prendre environ un an »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/alcaraz-avant-de-retrouver-shelton-en-demi-finale-cest-lun-des-defis-les-plus-difficiles-auxquels-nous-sommes-confrontes-actuellement-dans-le-tennis",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T07:23+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-conf-presse-1024x555.jpeg",
-   "titre": "Alcaraz, avant de retrouver Shelton en demi-finale : « C’est l’un des défis les plus difficiles auxquels nous sommes confrontés actuellement dans le tennis »",
    "blessure": false
   }
  ]
