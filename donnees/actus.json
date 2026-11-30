@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T21:37+00:00",
+ "maj": "2026-11-30T23:39+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -23,7 +23,7 @@
   "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 18 articles",
-  "ESPN": "erreur : no element found: line 1, column 0",
+  "ESPN": "ok, 20 articles",
   "Tennis Majors (EN)": "ok, 21 articles",
   "Ubitennis": "ok, 19 articles"
  },
