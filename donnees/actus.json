@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-29T23:27+00:00",
+ "maj": "2026-11-30T02:05+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,7 +15,7 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "ok, 47 articles",
+  "L'Équipe": "ok, 48 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 17 articles",
@@ -28,6 +28,35 @@
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/30-novembre-2003-le-jour-ou-philippoussis-heroique-australie-coupe-davis-310478.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-11-30T09:00+00:00",
+   "image": null,
+   "titre": "30 novembre 2003 : le jour où Philippoussis, héroïque, a permis à l’Australie de soulever sa 28e Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/november-30-2003-injured-philippoussis-helps-australia-to-davis-cup-triumph-310464.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-11-30T04:11+00:00",
+   "image": null,
+   "vo": "November 30, 2003: The day Philippoussis fought through injury to help Australia triumph in Davis Cup",
+   "titre": "30 novembre 2003 : le jour où Philippoussis a lutté contre sa blessure pour aider l'Australie à remporter la Coupe Davis",
+   "titre_fr": "30 novembre 2003 : le jour où Philippoussis a lutté contre sa blessure pour aider l'Australie à remporter la Coupe Davis",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/L-italie-reine-sans-partage-de-la-coupe-davis-a-douche-les-espoirs-de-carlos-alcaraz-de-finir-l-annee-en-apotheose/1747368#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-11-29T23:00+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "L'Italie a douché les espoirs d'Alcaraz",
+   "blessure": false
+  },
   {
    "lien": "https://www.ubitennis.net/2026/11/italy-ousts-alcaraz-led-spain-in-thriller-to-retain-davis-cup-title/",
    "source": "Ubitennis",
@@ -3757,35 +3786,6 @@
    "date": "2026-11-21T21:16+00:00",
    "image": "https://medias.lequipe.fr/img-photo-jpg/alexander-zverev-disputera-dimanche-sa-troisieme-finale-au-masters-il-a-remporte-les-deux-premieres-en-2018-et-en-2021-f-faugere-l-equipe/1500000002656213/0:0,2000:1333-828-552-75/9d3ff.jpg",
    "titre": "Alexander Zverev domine Daniil Medvedev et défiera Carlos Alcaraz pour le titre des Finales ATP",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/la-finale-tant-attendue-entre-carlos-alcaraz-et-alexander-zverev-aura-bien-lieu",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T21:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-2-1024x561.jpeg",
-   "titre": "La finale tant attendue entre Carlos Alcaraz et Alexander Zverev aura bien lieu !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/breaking-news-zverev-beats-medvedev-to-set-up-an-atp-finals-final-against-alcaraz-867610.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-21T21:13+00:00",
-   "image": null,
-   "vo": "BREAKING NEWS: Zverev beats Medvedev to set up an ATP Finals final against Alcaraz",
-   "titre": "FLASH INFO : Zverev bat Medvedev et se qualifie pour la finale des ATP Finals contre Alcaraz",
-   "titre_fr": "FLASH INFO : Zverev bat Medvedev et se qualifie pour la finale des ATP Finals contre Alcaraz",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.franceinfo.fr/sports/tennis/masters/carlos-alcaraz-lache-un-set-mais-se-qualifie-pour-la-finale-du-masters-de-turin-apres-un-gros-combat-face-a-ben-shelton_8293823.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
-   "source": "franceinfo",
-   "langue": "fr",
-   "date": "2026-11-21T21:12+00:00",
-   "image": "https://www.franceinfo.fr/pictures/oYIy0QKYm2f5eDEba15e35D1hBU/0x312:6000x3687/432x243/filters:format(jpg)/2026/11/21/6b01b5974c187765635604.jpg",
-   "titre": "Alexander Zverev rejoint sans surprise Carlos Alcaraz en finale du Masters de Turin",
    "blessure": false
   }
  ]
