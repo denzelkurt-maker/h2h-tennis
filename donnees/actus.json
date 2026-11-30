@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T08:22+00:00",
+ "maj": "2026-11-30T10:04+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,16 +18,25 @@
   "L'Équipe": "ok, 48 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 17 articles",
+  "We Love Tennis": "ok, 18 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 18 articles",
-  "ESPN": "erreur : no element found: line 1, column 0",
+  "ESPN": "ok, 20 articles",
   "Tennis Majors (EN)": "ok, 21 articles",
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/rafael-jodar-apres-la-defaite-en-finale-de-lespagne-cest-different-de-ce-quon-ressent-sur-le-circuit",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T09:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Jodar-1024x488.jpeg",
+   "titre": "Rafael Jodar, après la défaite en finale de l’Espagne : « C’est différent de ce qu’on ressent sur le circuit »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/30-novembre-2003-le-jour-ou-philippoussis-heroique-australie-coupe-davis-310478.html",
    "source": "Tennis Majors",
@@ -35,6 +44,24 @@
    "date": "2026-11-30T09:00+00:00",
    "image": null,
    "titre": "30 novembre 2003 : le jour où Philippoussis, héroïque, a permis à l’Australie de soulever sa 28e Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/filippo-volandri-capitaine-italien-apres-son-nouveau-sacre-quil-soit-la-ou-non-jannik-sinner-fait-partie-de-lequipe-il-a-ete-en-contact-avec-moi-toute-la-semaine",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T08:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Sinner-Volandri-1024x487.jpeg",
+   "titre": "Filippo Volandri, capitaine italien, après son nouveau sacre : « Qu’il soit là ou non, Jannik Sinner fait partie de l’équipe. Il a été en contact avec moi toute la semaine »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-nouveau-heros-italien-jannik-sinner-et-carlos-alcaraz-sont-dun-tout-autre-niveau-mais-jai-un-objectif-pour-la-saison-prochaine",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T08:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-Italie-1024x510.jpeg",
+   "titre": "Lorenzo Musetti, nouveau héros italien : « Jannik Sinner et Carlos Alcaraz sont d’un tout autre niveau mais j’ai un objectif pour la saison prochaine »",
    "blessure": false
   },
   {
@@ -76,6 +103,16 @@
    "titre": "30 novembre 2003 : le jour où Philippoussis a lutté contre sa blessure pour aider l'Australie à remporter la Coupe Davis",
    "titre_fr": "30 novembre 2003 : le jour où Philippoussis a lutté contre sa blessure pour aider l'Australie à remporter la Coupe Davis",
    "blessure": true
+  },
+  {
+   "lien": "https://www.espn.com/tennis/story/_/id/50638016/alcaraz-bid-first-davis-cup-ends-loss-champions-italy",
+   "source": "ESPN",
+   "langue": "en",
+   "date": "2026-11-29T23:29+00:00",
+   "image": null,
+   "vo": "Alcaraz bid for first Davis Cup ends in doubles loss to champion Italy",
+   "titre": "Alcaraz bid for first Davis Cup ends in doubles loss to champion Italy",
+   "blessure": false
   },
   {
    "lien": "https://www.lequipe.fr/Tennis/Article/L-italie-reine-sans-partage-de-la-coupe-davis-a-douche-les-espoirs-de-carlos-alcaraz-de-finir-l-annee-en-apotheose/1747368#at_medium=RSS_feeds",
@@ -600,6 +637,16 @@
    "blessure": false
   },
   {
+   "lien": "https://www.espn.com/tennis/story/_/id/50621213/carlos-alcaraz-leads-spain-davis-cup-final-italy",
+   "source": "ESPN",
+   "langue": "en",
+   "date": "2026-11-28T17:10+00:00",
+   "image": null,
+   "vo": "Alcaraz, Spain through to Davis Cup final with 2-0 win over Britain",
+   "titre": "Alcaraz, Spain through to Davis Cup final with 2-0 win over Britain",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/laveu-dalcaraz-apres-avoir-envoye-lespagne-en-finale-ca-me-met-un-peu-mal-a-laise",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -857,6 +904,16 @@
    "date": "2026-11-28T06:03+00:00",
    "image": null,
    "titre": "28 novembre 1999 : le jour où Sampras a battu Agassi et remporté le Masters pour la 5e fois",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.espn.com/tennis/story/_/id/50618699/italy-advances-davis-cup-final-win-czech-republic",
+   "source": "ESPN",
+   "langue": "en",
+   "date": "2026-11-28T04:36+00:00",
+   "image": null,
+   "vo": "Italy advances to Davis Cup final with win over Czech Republic",
+   "titre": "Italy advances to Davis Cup final with win over Czech Republic",
    "blessure": false
   },
   {
@@ -3724,68 +3781,6 @@
    "date": "2026-11-22T06:02+00:00",
    "image": "https://img.20mn.fr/v06udG8gRzSI17gS0hcJjSk/1200x768_carlos-alcaraz-affronte-alexander-zverev-dimanche-en-finale-des-masters-photo-d-illustration",
    "titre": "Zverev-Alcaraz : Sur quelle chaîne TV et à quelle heure voir la finale des Masters ATP Finals ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50553968/zverev-tops-medvedev-sets-showdown-alcaraz-atp-finals-title",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-22T04:34+00:00",
-   "image": null,
-   "vo": "Zverev tops Medvedev, faces Alcaraz for ATP Finals trophy",
-   "titre": "Zverev bat Medvedev et affronte Alcaraz pour le trophée des ATP Finals",
-   "titre_fr": "Zverev bat Medvedev et affronte Alcaraz pour le trophée des ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/deserved-to-lose-medvedev-bows-to-a-zverev-who-wont-be-broken-867636.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-21T22:35+00:00",
-   "image": null,
-   "vo": "“Deserved to lose”: Medvedev bows to a Zverev who won’t be broken",
-   "titre": "« J’ai mérité de perdre » : Medvedev s’incline face à un Zverev inébranlable",
-   "titre_fr": "« J’ai mérité de perdre » : Medvedev s’incline face à un Zverev inébranlable",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/alexander-zverev-apres-avoir-rejoint-carlos-alcaraz-en-finale-on-a-fait-un-entrainement-avant-le-debut-du-tournoi-et-ca-a-dure-une-eternite",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-21T22:07+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-revers-1024x507.jpeg",
-   "titre": "Alexander Zverev, après avoir rejoint Carlos Alcaraz en finale : « On a fait un entraînement avant le début du tournoi, et ça a duré une éternité »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/he-just-became-more-consistent-medvedev-on-what-has-changed-in-zverev-867627.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-21T21:59+00:00",
-   "image": null,
-   "vo": "“He just became more consistent”: Medvedev on what has changed in Zverev",
-   "titre": "« Il est juste devenu plus régulier » : Medvedev sur ce qui a changé chez Zverev",
-   "titre_fr": "« Il est juste devenu plus régulier » : Medvedev sur ce qui a changé chez Zverev",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/11/alexander-zverev-sails-past-medvedev-to-set-alcaraz-showdown-at-nitto-atp-finals/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-11-21T21:50+00:00",
-   "image": null,
-   "vo": "Alexander Zverev Sails Past Medvedev To Set Alcaraz Showdown At Nitto ATP Finals",
-   "titre": "Alexander Zverev passe devant Medvedev et se qualifie pour l'affrontement contre Alcaraz aux Nitto ATP Finals",
-   "titre_fr": "Alexander Zverev passe devant Medvedev et se qualifie pour l'affrontement contre Alcaraz aux Nitto ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/-un-scenario-de-malade-avant-une-revanche-en-finale-du-double-albano-olivetti-et-theo-arribage-portes-par-un-destin-a-turin/1745249#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-21T21:40+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Olivetti et Arribagé en finale du double au bout d'un «scénario de malade»",
    "blessure": false
   }
  ]
