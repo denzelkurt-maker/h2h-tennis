@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T17:42+00:00",
+ "maj": "2026-11-30T19:47+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,24 @@
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/alcaraz-federer-borg-la-photo-iconique-aux-38-grands-chelems",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T18:33+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/09/Federer-Borg-Laver-Cup-1024x480.jpeg",
+   "titre": "Alcaraz, Federer, Borg, la photo iconique aux 38 Grands Chelems",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Les-propos-polemiques-du-president-de-la-federation-italienne-de-tennis-angelo-binaghi-le-tennis-du-reste-du-monde-ne-nous-interesse-pas-au-contraire-plus-il-va-mal-plus-nous-sommes-contents/1747564#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-11-30T17:51+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Le président de la Fédération italienne de tennis Angelo Binaghi : « Le tennis du reste du monde ne nous intéresse pas, au contraire, plus il va mal, plus nous sommes contents »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/moutet-associe-en-double-avec-bublik-avec-qui-il-avait-failli-se-battre-nous-navons-pas-besoin-detre-les-meilleurs-amis-du-monde-pour-jouer-ensemble-et-nous-respecter",
    "source": "We Love Tennis",
@@ -3758,26 +3776,6 @@
    "date": "2026-11-22T13:11+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-29-at-17.02.19-1024x548.jpeg",
    "titre": "Brad Gilbert pessimiste pour Jannik Sinner : « Je ne le vois pas capable de faire la même chose que Novak Djokovic. C’était un miracle »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/gaudenzi-open-to-joint-mens-and-womens-finals-tennis-should-be-all-combined-867555.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T13:11+00:00",
-   "image": null,
-   "vo": "Gaudenzi open to joint men’s and women’s Finals: “Tennis should be all combined”",
-   "titre": "Gaudenzi ouvert à l'idée de finales mixtes hommes-femmes : « Le tennis devrait être entièrement mixte »",
-   "titre_fr": "Gaudenzi ouvert à l'idée de finales mixtes hommes-femmes : « Le tennis devrait être entièrement mixte »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/nitto-atp-finals-atp/sinner-et-alcaraz-sont-la-reference-la-derniere-chance-de-zverev-de-battre-les-meilleurs-dans-son-annee-de-numero-un-810799.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-22T13:03+00:00",
-   "image": null,
-   "titre": "« [Sinner et Alcaraz] sont la référence » : la dernière chance de Zverev de battre les meilleurs dans son année de numéro un",
    "blessure": false
   }
  ]
