@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T05:54+00:00",
+ "maj": "2026-11-30T08:22+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -35,6 +35,35 @@
    "date": "2026-11-30T09:00+00:00",
    "image": null,
    "titre": "30 novembre 2003 : le jour où Philippoussis, héroïque, a permis à l’Australie de soulever sa 28e Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-reaction-de-jannik-sinner-apres-la-victoire-en-finale-de-litalie-contre-lespagne-de-carlos-alcaraz",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T07:40+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Sinner-323-1024x543.jpg",
+   "titre": "La réaction de Jannik Sinner après la victoire en finale de l’Italie contre l’Espagne de Carlos Alcaraz",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/limmense-deception-de-carlos-alcaraz-je-ne-vais-pas-mentir-ca-fait-vraiment-mal-on-etait-si-pres-du-but-et-en-meme-temps-si-loin",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T07:05+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
+   "titre": "L’immense déception de Carlos Alcaraz : « Je ne vais pas mentir, ça fait vraiment mal. On était si près du but et en même temps si loin »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/alcaraz-finds-davis-cup-in-the-same-place-almost-every-year-a-little-bit-weird-868035.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-11-30T06:02+00:00",
+   "image": null,
+   "vo": "Alcaraz finds Davis Cup in the same place almost every year ‘a little bit weird’",
+   "titre": "Alcaraz trouve « un peu bizarre » que la Coupe Davis se déroule presque chaque année au même endroit",
+   "titre_fr": "Alcaraz trouve « un peu bizarre » que la Coupe Davis se déroule presque chaque année au même endroit",
    "blessure": false
   },
   {
@@ -3757,35 +3786,6 @@
    "date": "2026-11-21T21:40+00:00",
    "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
    "titre": "Olivetti et Arribagé en finale du double au bout d'un «scénario de malade»",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/nitto-atp-finals-atp/imbreakable-zverev-soffre-une-finale-contre-alcaraz-aux-atp-finals-810767.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-21T21:26+00:00",
-   "image": null,
-   "titre": "Imbreakable, Zverev s’offre une finale contre Alcaraz aux ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/unbroken-all-week-zverev-turns-the-tables-on-medvedev-to-reach-a-third-atp-finals-final-867615.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-21T21:18+00:00",
-   "image": null,
-   "vo": "Unbroken all week, Zverev turns the tables on Medvedev to reach a third ATP Finals final",
-   "titre": "Sans avoir concédé un seul break de toute la semaine, Zverev renverse la situation face à Medvedev et accède à sa troisième finale des ATP Finals",
-   "titre_fr": "Sans avoir concédé un seul break de toute la semaine, Zverev renverse la situation face à Medvedev et accède à sa troisième finale des ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Alexander-zverev-domine-daniil-medvedev-et-defiera-carlos-alcaraz-pour-le-titre-des-finales-atp/1745237#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-21T21:16+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/alexander-zverev-disputera-dimanche-sa-troisieme-finale-au-masters-il-a-remporte-les-deux-premieres-en-2018-et-en-2021-f-faugere-l-equipe/1500000002656213/0:0,2000:1333-828-552-75/9d3ff.jpg",
-   "titre": "Alexander Zverev domine Daniil Medvedev et défiera Carlos Alcaraz pour le titre des Finales ATP",
    "blessure": false
   }
  ]
