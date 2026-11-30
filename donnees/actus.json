@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T15:45+00:00",
+ "maj": "2026-11-30T17:42+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 47 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 19 articles",
+  "We Love Tennis": "ok, 18 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
@@ -28,6 +28,51 @@
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/moutet-associe-en-double-avec-bublik-avec-qui-il-avait-failli-se-battre-nous-navons-pas-besoin-detre-les-meilleurs-amis-du-monde-pour-jouer-ensemble-et-nous-respecter",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T17:35+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Moutet-1024x512.jpeg",
+   "titre": "Moutet associé en double avec Bublik, avec qui il avait failli se battre : « Nous n’avons pas besoin d’être les meilleurs amis du monde pour jouer ensemble et nous respecter »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-murray-designe-le-goat-du-tennis-et-de-tous-les-sports-confondus",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T17:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Murray-1649-2-1024x584.jpg",
+   "titre": "Andy Murray désigne le GOAT du tennis et de tous les sports confondus",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/bublik-sinvite-dans-le-debat-sur-la-place-de-numero-1-mondial-de-zverev-oui-il-est-toujours-en-retard-tout-le-temps-et-partout-mais-quand-il-arrive-a-lentrainement-il-sentraine-pendant-t",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T17:02+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Bublik-1024x555.jpeg",
+   "titre": "Bublik s’invite dans le débat sur la place de numéro 1 mondial de Zverev : « Oui, il est toujours en retard, tout le temps et partout. Mais quand il arrive à l’entraînement, il s’entraîne pendant trois, voire quatre heur",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lleyton-hewitt-sur-le-joueur-le-plus-difficile-a-affronter-entre-federer-nadal-et-djokovic-si-je-devais-en-choisir-un-en-particulier-ce-serait-lui-cest-du-jamais-vu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T16:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2020/05/Hewitt-e1658069901116-1024x563.jpg",
+   "titre": "Lleyton Hewitt sur le joueur le plus difficile à affronter entre Federer, Nadal et Djokovic : « Si je devais en choisir un en particulier, ce serait lui. C’est du jamais vu »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-deteste-les-excuses-si-jai-perdu-ou-que-je-nai-pas-pu-disputer-un-tournoi-du-grand-chelem-a-cause-dune-blessure-au-bout-du-compte-le-resultat-est-que-jai-perdu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T15:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-conf-RG-2025-2-1024x568.jpeg",
+   "titre": "Rafael Nadal déteste les excuses : « Si j’ai perdu ou que je n’ai pas pu disputer un tournoi du Grand Chelem à cause d’une blessure, au bout du compte, le résultat est que j’ai perdu »",
+   "blessure": true
+  },
   {
    "lien": "https://www.welovetennis.fr/coupe-davis/berdych-dit-tout-haut-ce-que-tout-le-monde-pense-tout-bas-sur-litalie-il-a-ete-decide-que-la-competition-se-deroulerait-dans-un-seul-pays-que-ce-pays-serait-toujours-en-finale",
    "source": "We Love Tennis",
@@ -3733,51 +3778,6 @@
    "date": "2026-11-22T13:03+00:00",
    "image": null,
    "titre": "« [Sinner et Alcaraz] sont la référence » : la dernière chance de Zverev de battre les meilleurs dans son année de numéro un",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/nitto-atp-finals-atp/alcaraz-ou-lart-de-devenir-un-champion-capable-dexplorer-ses-ressources-dans-les-moindres-details-810791.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-22T12:51+00:00",
-   "image": null,
-   "titre": "Alcaraz, ou l’art de devenir un champion capable d’explorer ses ressources dans les moindres détails",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/marion-bartoli-sur-alexander-zverev-cest-un-debat-qui-mexaspere",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T12:40+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Bartoli-1024x511.jpeg",
-   "titre": "Marion Bartoli sur Alexander Zverev : « C’est un débat qui m’exaspère »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/ivan-ljubicic-sur-carlos-alcaraz-ces-dernieres-annees-il-donnait-parfois-limpression-de-ne-pas-etre-totalement-convaincu-de-ses-capacites-en-indoor-ni-de-savoir-vraiment-comment-jouer",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T12:05+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Ljubicic-1024x534.jpeg",
-   "titre": "Ivan Ljubicic sur Carlos Alcaraz : « Ces dernières années, il donnait parfois l’impression de ne pas être totalement convaincu de ses capacités en indoor, ni de savoir vraiment comment jouer »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/jim-courier-si-alexander-zverev-bat-alcaraz-dans-une-grande-finale-comme-celle-ci-alors-il-lui-sera-plus-facile-de-dire-si-carlos-avait-ete-en-finale-a-la-place-de-ben-shelton-a-lus-open-j",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T11:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-entree-veste-1024x521.jpeg",
-   "titre": "Jim Courier : « Si Alexander Zverev bat Alcaraz dans une grande finale comme celle-ci, alors il lui sera plus facile de dire : ‘Si Carlos avait été en finale à la place de Ben Shelton à l’US Open, je l’aurais battu lui a",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/ben-shelton-carlos-alcaraz-ma-tue-avec-ce-coup-quand-un-mec-aussi-doue-qui-fait-autant-de-choses-tres-bien-dans-le-jeu-sert-de-cette-facon-ca-te-rajoute-une-pression-enorme",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T11:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Shelton-1024x515.jpeg",
-   "titre": "Ben Shelton : « Carlos Alcaraz m’a tué avec ce coup. Quand un mec aussi doué, qui fait autant de choses très bien dans le jeu, sert de cette façon, ça te rajoute une pression énorme »",
    "blessure": false
   }
  ]
