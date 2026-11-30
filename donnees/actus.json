@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T11:43+00:00",
+ "maj": "2026-11-30T14:03+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,51 @@
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/litalie-encore-sacree-le-president-de-la-federation-se-lache-totalement-plus-le-tennis-mondial-va-mal-plus-nous-sommes-contents-car-nous-avons-plus-de-chances-de-devenir-numero-un",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T13:51+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Binaghi-1024x462.jpg",
+   "titre": "L’Italie encore sacrée, le président de la Fédération se lâche totalement : « Plus le tennis mondial va mal, plus nous sommes contents, car nous avons plus de chances de devenir numéro un »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-programme-de-carlos-alcaraz-jusqua-lopen-daustralie-devoile",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T13:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-revers--1024x541.jpeg",
+   "titre": "Le programme de Carlos Alcaraz jusqu’à l’Open d’Australie dévoilé",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/coupe-davis/feliciano-lopez-directeur-du-tournoi-lespagne-a-perdu-la-finale-mais-a-gagne-le-match-le-plus-important-ce-dimanche",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T12:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Feliciano-Lopez-1024x593.jpeg",
+   "titre": "Feliciano Lopez, directeur du tournoi : « L’Espagne a perdu la finale mais a gagné le match le plus important ce dimanche »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/david-ferrer-capitaine-espagnol-apres-la-defaite-en-finale-contre-litalie-je-nai-pas-besoin-de-donner-de-conseils",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T12:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Ferrer-1024x502.jpeg",
+   "titre": "David Ferrer, capitaine espagnol, après la défaite en finale contre l’Italie : « Je n’ai pas besoin de donner de conseils »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rick-macci-si-jannik-sinner-revient-en-pleine-forme-alors-cest-fini-pour-alexander-zverev-il-est-sans-aucun-doute-un-solide-numero-trois",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T11:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alexander-Zverev-1024x555.jpeg",
+   "titre": "Rick Macci : « Si Jannik Sinner revient en pleine forme, alors c’est fini pour Alexander Zverev. Il est sans aucun doute un solide numéro trois »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/coupe-davis/alcaraz-fait-passer-un-message-apres-la-defaite-en-finale-de-lespagne-contre-litalie-pour-etre-honnete-jouer-presque-chaque-annee-au-meme-endroit-ca-fait-un-peu-bizarre",
    "source": "We Love Tennis",
@@ -3734,57 +3779,6 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-1024x536.jpeg",
    "titre": "« Selon certaines rumeurs en Italie, Sinner envisagerait de se faire opérer et ne reviendrait pas avant, peut-être, le mois d’avril », déclare José Moron",
    "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/the-defeat-against-alcaraz-that-told-zverev-he-was-right-how-melbourne-launched-his-year-867658.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T09:59+00:00",
-   "image": null,
-   "vo": "The defeat against Alcaraz that told Zverev he was right: how Melbourne launched his year",
-   "titre": "La défaite contre Alcaraz qui a confirmé à Zverev qu'il avait raison : comment Melbourne a lancé son année",
-   "titre_fr": "La défaite contre Alcaraz qui a confirmé à Zverev qu'il avait raison : comment Melbourne a lancé son année",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-verdict-de-shelton-sur-son-annee-2026-le-bilan-de-ma-saison-est-mitige",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T09:53+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Shelton-1024x555.jpeg",
-   "titre": "Le verdict de Shelton sur son année 2026 : « Le bilan de ma saison est mitigé »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/they-are-the-benchmark-zverevs-last-chance-to-beat-the-best-in-his-year-as-no-1-867655.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T09:33+00:00",
-   "image": null,
-   "vo": "“[Sinner and Alcaraz] are the benchmark”: Zverev’s last chance to beat the best in his year as No. 1",
-   "titre": "« [Sinner et Alcaraz] sont la référence » : la dernière chance de Zverev de battre les meilleurs de son année en tant que numéro 1",
-   "titre_fr": "« [Sinner et Alcaraz] sont la référence » : la dernière chance de Zverev de battre les meilleurs de son année en tant que numéro 1",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-il-est-vrai-que-zverev-a-realise-une-excellente-saison-cette-annee-mais-il-nen-reste-pas-moins-que-alcaraz-et-sinner-ont-tous-deux-ete-blesses-pendant-une-partie-de-la-saiso",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T09:24+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Nadal-1024x552.jpg",
-   "titre": "Rafael Nadal : « Il est vrai que Zverev a réalisé une excellente saison cette année, mais il n’en reste pas moins que Alcaraz et Sinner ont tous deux été blessés pendant une partie de la saison »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/alcaraz-and-the-art-of-becoming-a-complete-champion-with-no-secrets-from-himself-867645.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T09:20+00:00",
-   "image": null,
-   "vo": "Alcaraz and the art of becoming a champion who explores his resources down to the last detail",
-   "titre": "Alcaraz et l'art de devenir un champion qui explore ses ressources dans les moindres détails",
-   "titre_fr": "Alcaraz et l'art de devenir un champion qui explore ses ressources dans les moindres détails",
-   "blessure": false
   }
  ]
 }
