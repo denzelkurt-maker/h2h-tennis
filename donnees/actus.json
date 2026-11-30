@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T10:04+00:00",
+ "maj": "2026-11-30T11:43+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,7 +15,7 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "ok, 48 articles",
+  "L'Équipe": "ok, 47 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 18 articles",
@@ -23,11 +23,56 @@
   "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 18 articles",
-  "ESPN": "ok, 20 articles",
+  "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 21 articles",
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/coupe-davis/alcaraz-fait-passer-un-message-apres-la-defaite-en-finale-de-lespagne-contre-litalie-pour-etre-honnete-jouer-presque-chaque-annee-au-meme-endroit-ca-fait-un-peu-bizarre",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T11:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-presse-conf-2-1024x519.jpeg",
+   "titre": "Alcaraz fait passer un message après la défaite en finale de l’Espagne contre l’Italie : « Pour être honnête, jouer presque chaque année au même endroit, ça fait un peu bizarre »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-jackpot-pour-daniil-medvedev-apres-le-forfait-de-jannik-sinner",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T10:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-Masters-1024x551.jpeg",
+   "titre": "Le jackpot pour Daniil Medvedev après le forfait de Jannik Sinner !",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/meme-si-cette-competition-na-plus-rien-a-voir-avec-celle-davant-il-faut-bien-avouer-que-musetti-a-ete-enorme-pour-faire-la-paix-avec-berrettini-et-faire-oublier-labsence",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T10:26+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-revers-1024x522.jpeg",
+   "titre": "« Même si cette compétition n’a plus rien à voir avec celle d’avant, il faut bien avouer que Musetti a été énorme, pour faire la paix avec Berrettini et faire oublier l’absence de Sinner », souligne Benoît Maylin",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Blockx-gea-atmane-jacquet-blinkova-jacquemot-qui-va-jouer-ce-week-end-a-grenoble-pour-les-titres-de-champion-de-france-par-equipes/1747426#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-11-30T09:57+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Blockx, Gea, Atmane, Jacquet, Blinkova, Jacquemot... Qui va jouer ce week-end à Grenoble pour les titres de champion de France par équipes ?",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/flavio-cobolli-apres-avoir-encore-ete-battu-par-carlos-alcaraz-je-pense-quil-est-lun-des-meilleurs-joueurs-de-lhistoire",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-11-30T09:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Cobolli-1024x491.jpeg",
+   "titre": "Flavio Cobolli, après avoir encore été battu par Carlos Alcaraz : « Je pense qu’il est l’un des meilleurs joueurs de l’histoire »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/rafael-jodar-apres-la-defaite-en-finale-de-lespagne-cest-different-de-ce-quon-ressent-sur-le-circuit",
    "source": "We Love Tennis",
@@ -50,7 +95,7 @@
    "lien": "https://www.welovetennis.fr/atp/filippo-volandri-capitaine-italien-apres-son-nouveau-sacre-quil-soit-la-ou-non-jannik-sinner-fait-partie-de-lequipe-il-a-ete-en-contact-avec-moi-toute-la-semaine",
    "source": "We Love Tennis",
    "langue": "fr",
-   "date": "2026-11-30T08:55+00:00",
+   "date": "2026-11-30T08:45+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Sinner-Volandri-1024x487.jpeg",
    "titre": "Filippo Volandri, capitaine italien, après son nouveau sacre : « Qu’il soit là ou non, Jannik Sinner fait partie de l’équipe. Il a été en contact avec moi toute la semaine »",
    "blessure": false
@@ -111,8 +156,9 @@
    "date": "2026-11-29T23:29+00:00",
    "image": null,
    "vo": "Alcaraz bid for first Davis Cup ends in doubles loss to champion Italy",
-   "titre": "Alcaraz bid for first Davis Cup ends in doubles loss to champion Italy",
-   "blessure": false
+   "titre": "La tentative d'Alcaraz de remporter sa première Coupe Davis se termine par une défaite en double face aux champions italiens",
+   "blessure": false,
+   "titre_fr": "La tentative d'Alcaraz de remporter sa première Coupe Davis se termine par une défaite en double face aux champions italiens"
   },
   {
    "lien": "https://www.lequipe.fr/Tennis/Article/L-italie-reine-sans-partage-de-la-coupe-davis-a-douche-les-espoirs-de-carlos-alcaraz-de-finir-l-annee-en-apotheose/1747368#at_medium=RSS_feeds",
@@ -643,8 +689,9 @@
    "date": "2026-11-28T17:10+00:00",
    "image": null,
    "vo": "Alcaraz, Spain through to Davis Cup final with 2-0 win over Britain",
-   "titre": "Alcaraz, Spain through to Davis Cup final with 2-0 win over Britain",
-   "blessure": false
+   "titre": "Alcaraz, l'Espagne en finale de la Coupe Davis grâce à une victoire 2-0 sur la Grande-Bretagne",
+   "blessure": false,
+   "titre_fr": "Alcaraz, l'Espagne en finale de la Coupe Davis grâce à une victoire 2-0 sur la Grande-Bretagne"
   },
   {
    "lien": "https://www.welovetennis.fr/atp/laveu-dalcaraz-apres-avoir-envoye-lespagne-en-finale-ca-me-met-un-peu-mal-a-laise",
@@ -913,8 +960,9 @@
    "date": "2026-11-28T04:36+00:00",
    "image": null,
    "vo": "Italy advances to Davis Cup final with win over Czech Republic",
-   "titre": "Italy advances to Davis Cup final with win over Czech Republic",
-   "blessure": false
+   "titre": "L'Italie se qualifie pour la finale de la Coupe Davis grâce à sa victoire sur la République tchèque",
+   "blessure": false,
+   "titre_fr": "L'Italie se qualifie pour la finale de la Coupe Davis grâce à sa victoire sur la République tchèque"
   },
   {
    "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/coupe-davis-musetti-et-vavassori-qualifient-litalie-pour-la-finale-apres-une-grande-frayeur-811056.html",
@@ -3736,51 +3784,6 @@
    "vo": "Alcaraz and the art of becoming a champion who explores his resources down to the last detail",
    "titre": "Alcaraz et l'art de devenir un champion qui explore ses ressources dans les moindres détails",
    "titre_fr": "Alcaraz et l'art de devenir un champion qui explore ses ressources dans les moindres détails",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/carlos-alcaraz-meme-quand-je-joue-ici-en-italie-contre-sinner-jai-limpression-que-tout-le-stade-nest-pas-contre-moi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T08:52+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
-   "titre": "Carlos Alcaraz : « Même quand je joue ici en Italie contre Sinner, j’ai l’impression que tout le stade n’est pas contre moi »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/open-metz-grand-est/le-tennis-en-vedette-a-metz",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T08:27+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/metz-1024x528.png",
-   "titre": "Le tennis en vedette à Metz !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/bryan-shelton-sur-son-fils-ben-au-debut-il-ne-sinteressait-pas-au-tennis-il-voyait-sa-soeur-partir-en-tournoi-et-les-finales-ont-souvent-lieu-le-lundi-honnetement-je-pense-quil-etai",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T07:53+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Shelton-2-1024x532.jpeg",
-   "titre": "Bryan Shelton sur son fils Ben : « Au début, il ne s’intéressait pas au tennis. Il voyait sa sœur partir en tournoi et les finales ont souvent lieu le lundi. Honnêtement, je pense qu’il était simplement jaloux qu’elle pu",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/medvedev-defait-par-un-zverev-imperial-en-demi-finale-ce-quil-fait-mieux-dans-son-jeu-cest-cet-element-il-a-egalement-gagne-en-regularite-il-a-cesse-de-perdre-des-matchs-quil",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T07:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-conf-presse-regard-1024x556.jpeg",
-   "titre": "Medvedev défait par un Zverev impérial en demi-finale : « Ce qu’il fait mieux dans son jeu c’est cet élément. Il a également gagné en régularité. Il a cessé de perdre des matchs qu’il n’aurait pas dû perdre »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.20minutes.fr/sport/tennis/4264726-20261122-zverev-alcaraz-chaine-tv-heure-voir-finale-masters-atp-finals?at_medium=display&at_campaign=149",
-   "source": "20 Minutes",
-   "langue": "fr",
-   "date": "2026-11-22T06:02+00:00",
-   "image": "https://img.20mn.fr/v06udG8gRzSI17gS0hcJjSk/1200x768_carlos-alcaraz-affronte-alexander-zverev-dimanche-en-finale-des-masters-photo-d-illustration",
-   "titre": "Zverev-Alcaraz : Sur quelle chaîne TV et à quelle heure voir la finale des Masters ATP Finals ?",
    "blessure": false
   }
  ]
