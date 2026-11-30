@@ -1,14 +1,14 @@
 {
- "date": "2026-11-29T06:06:37.453Z",
+ "date": "2026-11-30T06:26:29.898Z",
  "version_appli": "0.11.0",
  "passages": {
   "public": {
-   "duree_chargement_s": 3.408,
+   "duree_chargement_s": 4.25,
    "chiffres": {
     "version_appli": "0.11.0",
-    "matchs": 358090,
-    "joueurs": 11902,
-    "tournois": 10534,
+    "matchs": 358196,
+    "joueurs": 11905,
+    "tournois": 10540,
     "doublons": 0,
     "complements_dechiffres": false,
     "classement": {
@@ -42,20 +42,20 @@
     },
     "depuis_juin": {
      "Challenger tableau": {
-      "matchs": 3804,
-      "score_complet": 2103,
+      "matchs": 3823,
+      "score_complet": 2110,
       "stats": 0,
-      "score_complet_pct": 55.3
+      "score_complet_pct": 55.2
      },
      "Challenger qualifications": {
-      "matchs": 3061,
-      "score_complet": 1820,
+      "matchs": 3125,
+      "score_complet": 1851,
       "stats": 0,
-      "score_complet_pct": 59.5
+      "score_complet_pct": 59.2
      },
      "ITF": {
-      "matchs": 9963,
-      "score_complet": 5819,
+      "matchs": 9986,
+      "score_complet": 5829,
       "stats": 0,
       "score_complet_pct": 58.4
      },
@@ -75,12 +75,12 @@
    }
   },
   "complet": {
-   "duree_chargement_s": 3,
+   "duree_chargement_s": 3.773,
    "chiffres": {
     "version_appli": "0.11.0",
-    "matchs": 358575,
-    "joueurs": 11916,
-    "tournois": 10535,
+    "matchs": 358663,
+    "joueurs": 11919,
+    "tournois": 10541,
     "doublons": 0,
     "complements_dechiffres": true,
     "classement": {
@@ -114,20 +114,20 @@
     },
     "depuis_juin": {
      "Challenger tableau": {
-      "matchs": 3930,
-      "score_complet": 3922,
-      "stats": 3643,
+      "matchs": 3946,
+      "score_complet": 3940,
+      "stats": 3677,
       "score_complet_pct": 99.8
      },
      "Challenger qualifications": {
-      "matchs": 3139,
-      "score_complet": 3135,
-      "stats": 2667,
+      "matchs": 3203,
+      "score_complet": 3199,
+      "stats": 2714,
       "score_complet_pct": 99.9
      },
      "ITF": {
-      "matchs": 10195,
-      "score_complet": 10163,
+      "matchs": 10203,
+      "score_complet": 10171,
       "stats": 4234,
       "score_complet_pct": 99.7
      },
