@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T14:50+00:00",
+ "maj": "2026-12-01T18:38+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,105 @@
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-revele-lavantage-quil-avait-sur-federer-nadal-et-djokovic-je-pense-que-ca-ma-beaucoup-aide-meme-si-je-ne-me-compare-jamais-a-eux",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T18:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/wawrinka.rvisual-4-1024x534.jpg",
+   "titre": "Stan Wawrinka révèle l’avantage qu’il avait sur Federer, Nadal et Djokovic : « Je pense que ça m’a beaucoup aidé, même si je ne me compare jamais à eux »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Roger-federer-et-rafael-nadal-se-retrouvent-sur-un-court-pour-une-seance-d-entrainement/1747789#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-01T17:43+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/roger-federer-et-rafael-nadal-ont-joue-en-double-en-2022-a-la-laver-cup-p-lahalle-l-equipe/1500000002665097/0:0,2000:1333-828-552-75/05b41.jpg",
+   "titre": "Roger Federer et Rafael Nadal se retrouvent sur un court pour une séance d'entraînement",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Goran-ivanisevic-entraineur-d-arthur-fils-et-sebastien-villette-entraineur-de-luca-van-assche-nommes-par-l-atp-pour-etre-coach-de-l-annee/1747778#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-01T17:23+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/luca-van-assche-devant-ses-deux-entraineurs-sebastien-villette-et-sebastien-grosjean-p-lahalle-l-equipe/1500000002665067/78:148,1610:1170-828-552-75/e344c.jpg",
+   "titre": "Goran Ivanisevic, entraîneur d'Arthur Fils, et Sébastien Villette, entraîneur de Luca Van Assche, nommés par l'ATP pour l'élection du coach de l'année",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alexander-bublik-si-jannik-sinner-na-pas-supporte-la-chaleur-a-roland-garros-cest-son-probleme",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T17:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Bublik-1820-1024x556.jpg",
+   "titre": "Alexander Bublik : « Si Jannik Sinner n’a pas supporté la chaleur à Roland-Garros, c’est son problème »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/angelo-binaghi-patron-du-tennis-italien-je-pensais-comme-tout-le-monde-que-carlos-alcaraz-remporterait-sa-premiere-coupe-davis-mais-il-sen-remettra",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T16:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-saladier-1024x530.jpeg",
+   "titre": "Angelo Binaghi, patron du tennis italien : « Je pensais comme tout le monde que Carlos Alcaraz remporterait sa première Coupe Davis, mais il s’en remettra »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/ben-stiller-sur-les-debuts-dacteur-de-novak-djokovic-je-lui-ai-dit-quon-tournait-le-film-et-je-lui-ai-propose-sil-avait-un-peu-de-repos-entre-ses-matchs-de-venir-nous-rendre",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T16:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Djokovic-conf-1024x529.jpg",
+   "titre": "Ben Stiller sur les débuts d’acteur de Novak Djokovic : « Je lui ai dit qu’on tournait le film et je lui ai proposé, s’il avait un peu de repos entre ses matchs, de venir nous rendre visite »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/monfils-et-wawrinka-retraites-mais-en-concurrence-avec-alcaraz-pour-un-titre-honorifique",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T15:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/04/Monfils-Wawrinka-sourire-MC-2024-1024x535.jpg",
+   "titre": "Monfils et Wawrinka retraités mais en concurrence avec Alcaraz pour un titre honorifique",
+   "blessure": true
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/novak-djokovic_DN-201503030236.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-01T15:27+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5Kgaf5d8UB9gUvAUZje4yFfOSys=/9x0:1961x1098/800x0/images/-876052.jpg",
+   "titre": "Novak Djokovic",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/une-incroyable-histoire-comment-djokovic-s-est-retrouve-dans-le-film-mon-beau-pere-ma-belle-fille-et-moi-avec-ben-stiller-et-robert-de-niro_AV-202612010633.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-01T15:27+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/af3FE0KeoLHD8_ayGWxw0b9-_4w=/0x106:2048x1258/800x0/images/Le-tennisman-serbe-Novak-Djokovic-lors-de-son-premier-tour-a-Roland-Garros-24-mai-2026-2291448.jpg",
+   "titre": "\"Une incroyable histoire\", comment Djokovic s’est retrouvé dans le film \"Mon beau-père, ma belle-fille et moi\" avec Ben Stiller et Robert De Niro",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-si-je-vais-jouer-ce-tournoi-en-fin-dannee-pour-linstant-oui",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T15:26+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
+   "titre": "Carlos Alcaraz : « Si je vais jouer ce tournoi en fin d’année ? Pour l’instant, oui »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/adriano-panatta-lorenzo-musetti-a-joue-comme-un-phenomene-il-a-un-objectif-pour-2027",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T14:51+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-revers-1024x522.jpeg",
+   "titre": "Adriano Panatta : « Lorenzo Musetti a joué comme un phénomène. Il a un objectif pour 2027 »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/greg-rusedski-sur-jannik-sinner-je-nai-jamais-vu-un-joueur-aussi-fort-que-lui-dans-ce-domaine",
    "source": "We Love Tennis",
@@ -61,7 +160,7 @@
    "lien": "https://www.welovetennis.fr/atp/les-vacances-pas-comme-les-autres-de-tommy-paul-13e-mondial-mes-maldives-a-moi",
    "source": "We Love Tennis",
    "langue": "fr",
-   "date": "2026-12-01T13:29+00:00",
+   "date": "2026-12-01T13:22+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/TOMMY_PAUL-1024x574.jpg",
    "titre": "Les vacances pas comme les autres de Tommy Paul, 13e mondial : « Mes Maldives à moi »",
    "blessure": false
@@ -3673,107 +3772,6 @@
    "vo": "BREAKING NEWS: Alcaraz beats Zverev to win the ATP Finals for the first time",
    "titre": "FLASH INFO : Alcaraz bat Zverev et remporte les ATP Finals pour la première fois",
    "titre_fr": "FLASH INFO : Alcaraz bat Zverev et remporte les ATP Finals pour la première fois",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Albano-olivetti-et-theo-arribage-apres-leur-titre-aux-finales-atp-de-turin-c-est-un-truc-de-fou/1745445#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-22T18:49+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Albano Olivetti et Théo Arribagé après leur titre aux Finales ATP de Turin : « C'est un truc de fou »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Turin-milan-une-autre-ville-en-italie-une-decision-pour-le-lieu-des-finales-atp-2028-sera-prise-lors-de-la-premiere-moitie-de-2027/1745444#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-22T18:46+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/les-finales-atp-ont-lieu-a-turin-depuis-2021-f-faugere-l-equipe/1500000002656982/71:78,1848:1262-828-552-75/39d08.jpg",
-   "titre": "Turin ? Milan ? Une autre ville en Italie ? Une décision pour le lieu des Finales ATP 2028 sera prise lors de la « première moitié » de 2027",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/nitto-atp-finals-atp/arribage-et-olivetti-sacres-champions-en-double-aux-atp-finals-810853.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-22T18:44+00:00",
-   "image": null,
-   "titre": "Arribage et Olivetti sacrés champions en double aux ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/arribage-and-olivetti-crowned-doubles-champions-at-the-atp-finals-867695.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T18:39+00:00",
-   "image": null,
-   "vo": "Arribage and Olivetti crowned doubles champions at the ATP Finals",
-   "titre": "Arribage et Olivetti sacrés champions en double aux ATP Finals",
-   "titre_fr": "Arribage et Olivetti sacrés champions en double aux ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.franceinfo.fr/sports/tennis/masters/cinq-choses-a-savoir-sur-albano-olivetti-et-theo-arribage-improbables-et-irresistibles-vainqueurs-du-masters-de-turin_8295104.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
-   "source": "franceinfo",
-   "langue": "fr",
-   "date": "2026-11-22T18:25+00:00",
-   "image": "https://www.franceinfo.fr/pictures/3cNrs2wpfZWXz1T0ekkjzBYJqU0/0x0:5392x3033/432x243/filters:format(jpg)/2026/11/22/6b0333cae0f33909667765.jpg",
-   "titre": "Cinq choses à savoir sur Albano Olivetti et Théo Arribagé, improbables et irrésistibles vainqueurs du Masters de Turin",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/zverev-a-larbitre-lors-de-sa-finale-contre-alcaraz-jetais-pret-derriere-la-ligne-de-fond",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T18:21+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Capture-decran-2026-11-22-a-19.20.24.png",
-   "titre": "Zverev à l’arbitre lors de sa finale contre Alcaraz : « J’étais prêt derrière la ligne de fond ! »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.franceinfo.fr/sports/tennis/masters/les-surprenants-francais-albano-olivetti-et-theo-arribage-s-offrent-un-premier-sacre-au-masters-de-turin-des-leur-premiere-participation_8294963.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
-   "source": "franceinfo",
-   "langue": "fr",
-   "date": "2026-11-22T18:17+00:00",
-   "image": "https://www.franceinfo.fr/pictures/cKEIfvB9z5f65ryTshPgn9ysvxg/0x0:5392x3033/432x243/filters:format(jpg)/2026/11/22/6b0333536fc68874150402.jpg",
-   "titre": "Les surprenants français Albano Olivetti et Théo Arribagé s’offrent un premier sacre au Masters de Turin, dès leur première participation",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/nitto-atp-finals/22-novembre-2015-le-jour-ou-novak-djokovic-a-remporte-un-4eme-titre-consecutif-au-masters-atp-federer-516494.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-22T17:20+00:00",
-   "image": null,
-   "titre": "22 novembre 2015 : le jour où Novak Djokovic a remporté un 4ème titre consécutif au Masters",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Apres-quatre-matches-sans-avoir-perdu-le-moindre-set-alexander-zverev-s-attend-a-batailler-en-finale-face-a-carlos-alcaraz/1745270#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-22T17:20+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Zverev est fin prêt pour défier Alcaraz",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Combien-vont-toucher-albano-olivetti-et-theo-arribage-apres-leur-titre-surprise-aux-finales-atp/1745422#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-22T17:11+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Combien vont toucher Albano Olivetti et Théo Arribagé après leur titre surprise aux Finales ATP ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/open-metz-grand-est/grande-premiere-pour-le-champion-auteur-dune-semaine-parfaite",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T17:10+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Capture-decran-2026-11-22-a-18.08.11.png",
-   "titre": "Grande première pour le champion, auteur d’une semaine parfaite",
    "blessure": false
   }
  ]
