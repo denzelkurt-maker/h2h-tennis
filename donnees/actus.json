@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T11:05+00:00",
+ "maj": "2026-12-01T14:50+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,10 +15,10 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "ok, 47 articles",
+  "L'Équipe": "ok, 46 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 17 articles",
+  "We Love Tennis": "ok, 18 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
@@ -29,6 +29,24 @@
  },
  "articles": [
   {
+   "lien": "https://www.welovetennis.fr/atp/greg-rusedski-sur-jannik-sinner-je-nai-jamais-vu-un-joueur-aussi-fort-que-lui-dans-ce-domaine",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T14:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-1024x555.jpeg",
+   "titre": "Greg Rusedski sur Jannik Sinner : « Je n’ai jamais vu un joueur aussi fort que lui dans ce domaine »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/quand-roger-federer-et-rafael-nadal-se-sont-affrontes-a-lopen-daustralie-en-2017-nous-ne-savions-pas-que-ce-serait-la-derniere-finale-de-grand-chelem-a-laquelle-nous-assisterions",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T13:56+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/12/Federer-Nadal-OA-2017-1024x512.jpg",
+   "titre": "« Quand Roger Federer et Rafael Nadal se sont affrontés à l’Open d’Australie en 2017, nous ne savions pas que ce serait la dernière finale de Grand Chelem à laquelle nous assisterions entre les deux », rappelle José Moro",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-1-1991-the-day-guy-forget-beat-pete-sampras-to-secure-davis-cup-glory-for-france-310576.html",
    "source": "Tennis Majors (EN)",
    "langue": "en",
@@ -38,6 +56,51 @@
    "titre": "1er décembre 1991 : le jour où Forget a stupéfié Sampras pour offrir à la France son premier titre en Coupe Davis depuis 1932",
    "blessure": false,
    "titre_fr": "1er décembre 1991 : le jour où Forget a stupéfié Sampras pour offrir à la France son premier titre en Coupe Davis depuis 1932"
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/les-vacances-pas-comme-les-autres-de-tommy-paul-13e-mondial-mes-maldives-a-moi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T13:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/TOMMY_PAUL-1024x574.jpg",
+   "titre": "Les vacances pas comme les autres de Tommy Paul, 13e mondial : « Mes Maldives à moi »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-roddick-sur-un-ex-top-5-jimagine-ou-du-moins-jespere-que-son-equipe-est-aux-anges-face-a-ce-quil-a-montre-depuis-son-retour",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T12:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Roddick-1-1024x515.jpg",
+   "titre": "Andy Roddick sur un ex-top 5 : « J’imagine, ou du moins j’espère, que son équipe est aux anges face à ce qu’il a montré depuis son retour »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lukrainien-stakhovsky-repond-au-francais-mannarino-je-pense-que-tu-as-vraiment-merde-sur-ce-coup-la",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T12:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/08/Serhiy-Stakhovsky.jpeg",
+   "titre": "L’Ukrainien Stakhovsky répond au Français Mannarino : « Je pense que tu as vraiment merdé sur ce coup-là »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/moise-kouame-na-pas-froid-aux-yeux-dans-ce-domaine-je-veux-etre-aussi-bon-voir-meilleur-que-novak-djokovic",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T11:54+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-sourire-1024x513.jpeg",
+   "titre": "Moïse Kouame n’a pas froid aux yeux : « Dans ce domaine, je veux être aussi bon voir meilleur que Novak Djokovic »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/nadal-et-federer-face-a-face-sur-un-court-non-vous-ne-revez-pas",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T11:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/Capture-decran-2026-12-01-a-12.17.43.png",
+   "titre": "Nadal et Federer face à face sur un court, non vous ne rêvez pas !",
+   "blessure": false
   },
   {
    "lien": "https://www.welovetennis.fr/atp/tomas-berdych-est-remonte-il-a-ete-decide-que-la-competition-se-deroulerait-dans-un-seul-pays-et-que-ce-pays-serait-systematiquement-present-lors-de-la-phase-finale-un-point-cest-tout-c",
@@ -3711,69 +3774,6 @@
    "date": "2026-11-22T17:10+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Capture-decran-2026-11-22-a-18.08.11.png",
    "titre": "Grande première pour le champion, auteur d’une semaine parfaite",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/julien-varlet-carlos-alcaraz-est-encore-au-dessus-de-roger-federer-dans-ce-domaine",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T16:47+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-coup-droit-1-1024x544.jpeg",
-   "titre": "Julien Varlet : « Carlos Alcaraz est encore au-dessus de Roger Federer dans ce domaine »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.20minutes.fr/sport/tennis/4264809-20261122-finales-atp-exploit-francais-arribage-olivetti-vainqueurs-double-premiere-participation?at_medium=display&at_campaign=149",
-   "source": "20 Minutes",
-   "langue": "fr",
-   "date": "2026-11-22T16:29+00:00",
-   "image": "https://img.20mn.fr/fmq0Bx_fQImWsW7zqjoQySk/1200x768_les-francais-theo-arribage-et-albano-olivetti-posent-avec-le-trophee-apres-avoir-remporte-leur-dernier-match-de-double-contre-marcelo-arevalo-du-salvador-et-mate-pavic-de-croatie-lors-de-la-finale-de-l-atp-world-tour-a-turin-le-dimanche-22-novembre-2026-photo-ap-luca-bruno-mas123-26326578842856-2611221706",
-   "titre": "Finales ATP : Exploit des Français Arribagé et Olivetti, vainqueurs en double dès leur première participation",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/alexander-zverev_DN-202108310603.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-22T16:16+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Ro1b_ee7A8WZ2xsKr02jgkzHzCk=/0x40:768x472/800x0/images/Alexander-Zverev-oppose-a-Daniil-Medvedev-au-Masters-de-fin-de-saison-a-Turin-le-16-novembre-2021-1167815.jpg",
-   "titre": "Alexander Zverev",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/carlos-alcaraz_DN-202305240409.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-22T16:16+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/q0HhSAPh4WNCQyuuNy78EIUsorg=/0x159:2048x1311/800x0/images/Carlos-Alcaraz-a-Madrid-1628893.jpg",
-   "titre": "Carlos Alcaraz",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/-cette-blessure-m-aide-a-comprendre-que-je-n-ai-pas-besoin-de-courir-comme-un-fou-sur-toutes-les-balles-carlos-alcaraz-un-cameleon-qui-s-adapte-a-toutes-les-situations/1745241#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-22T16:10+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Alcaraz, un caméléon qui s'adapte à tout",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/les-francais-arribage-et-olivetti-sacres-on-setait-dit-avant-paris-quil-nous-fallait-un-gros-titre-cest-juste-incroyable",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T16:10+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Arribage-Olivetti-1024x555.jpeg",
-   "titre": "Les Français Arribagé et Olivetti sacrés : « On s’était dit avant Paris qu’il nous fallait un gros titre. C’est juste incroyable »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Premiere-participation-et-premier-sacre-pour-albano-olivetti-et-theo-arribage-aux-finales-atp-de-turin/1745398#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-22T15:47+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/albano-olivetti-a-g-et-theo-arribage-l-ont-emporte-ce-dimanche-f-faugere-l-equipe/1500000002656874/0:0,2000:1333-828-552-75/b066b.jpg",
-   "titre": "Première participation et premier sacre pour Albano Olivetti et Théo Arribagé aux Finales ATP de Turin",
    "blessure": false
   }
  ]
