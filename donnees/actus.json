@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T06:55+00:00",
+ "maj": "2026-12-01T11:05+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 47 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 18 articles",
+  "We Love Tennis": "ok, 17 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
@@ -40,12 +40,86 @@
    "titre_fr": "1er décembre 1991 : le jour où Forget a stupéfié Sampras pour offrir à la France son premier titre en Coupe Davis depuis 1932"
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/tomas-berdych-est-remonte-il-a-ete-decide-que-la-competition-se-deroulerait-dans-un-seul-pays-et-que-ce-pays-serait-systematiquement-present-lors-de-la-phase-finale-un-point-cest-tout-c",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T10:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/09/Berdych-10529-1024x510.jpg",
+   "titre": "Tomás Berdych est remonté : « Il a été décidé que la compétition se déroulerait dans un seul pays et que ce pays serait systématiquement présent lors de la phase finale, un point c’est tout. Ce n’est pas ça, la Coupe Dav",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/wta/potapova-menace-par-le-president-de-la-federation-autrichienne-cela-implique-egalement-de-ne-pas-participer-a-un-tournoi-a-saint-petersbourg-dans-un-pays-qui-mene-une-guerre-dont-il-est-clairemen",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T10:12+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Potapova-1065-1024x498.jpg",
+   "titre": "Potapova menacée par le président de la fédération Autrichienne : « Cela implique également de ne pas participer à un tournoi à Saint-Pétersbourg, dans un pays qui mène une guerre dont il est clairement l’agresseur »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/anastasia-potapova-faces-bjk-cup-and-olympic-uncertainty-after-austria-demands-meeting/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-01T10:05+00:00",
+   "image": null,
+   "vo": "Anastasia Potapova Faces BJK Cup And Olympic Uncertainty After Austria Demands Meeting",
+   "titre": "Anastasia Potapova confrontée à des incertitudes concernant la Billie Jean King Cup et les Jeux olympiques après la demande de réunion de l’Autriche",
+   "titre_fr": "Anastasia Potapova confrontée à des incertitudes concernant la Billie Jean King Cup et les Jeux olympiques après la demande de réunion de l’Autriche",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/david-ferrer-en-remet-une-couche-concernant-le-format-de-la-coupe-davis-je-considere-que-ce-format-de-competition-ne-rend-pas-justice-aux-grands-joueurs",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T09:43+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Ferrer-1024x502.jpeg",
+   "titre": "David Ferrer en remet une couche concernant le format de la Coupe Davis : « Je considère que ce format de compétition ne rend pas justice aux grands joueurs »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/nishikori-parle-pour-une-des-premieres-fois-depuis-sa-retraite-je-pense-que-je-suis-arrive-jusque-la-en-faisant-peser-un-poids-non-negligeable-sur-les-personnes-qui-mentouraient",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T09:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/03/Nishikori-24-e1690560305302-1024x586.jpg",
+   "titre": "Nishikori parle pour une des premières fois depuis sa retraite : « Je pense que je suis arrivé jusque-là en faisant peser un poids non négligeable sur les personnes qui m’entouraient »",
+   "blessure": true
+  },
+  {
    "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/1er-decembre-1996-le-jour-ou-anaud-boetsch-a-sauve-trois-balles-de-match-avant-de-faire-gagner-la-coupe-davis-a-la-france-518236.html",
    "source": "Tennis Majors",
    "langue": "fr",
    "date": "2026-12-01T09:00+00:00",
    "image": null,
    "titre": "1er décembre 1996 : le jour où Arnaud Boetsch a sauvé trois balles de match avant de faire gagner la Coupe Davis à la France",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/dolgopolov-repond-a-mannarino-qui-defend-sa-participation-a-une-exhibition-en-russie-imaginez-tenir-de-tels-propos-le-jour-meme-ou-une-nouvelle-enquete-revele-que-plus-de-35-000-enfants-ukrainien",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T08:10+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/03/Dolgopolov-2016-1024x474.jpg",
+   "titre": "Dolgopolov répond à Mannarino, qui défend sa participation à une exhibition en Russie : « Imaginez tenir de tels propos le jour même où une nouvelle enquête révèle que plus de 35 000 enfants ukrainiens auraient été enlev",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jose-moron-defend-granollers-cible-des-critiques-apres-la-finale-de-la-coupe-davis-il-a-joue-dans-des-endroits-que-vous-ne-sauriez-meme-pas-situer-sur-une-carte-et-a-defendu-lespagne-lor",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T07:39+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Granollers-Coupe-Davis-espagne-1024x509.jpeg",
+   "titre": "José Morón défend Granollers, cible des critiques après la finale de la Coupe Davis : « Il a joué dans des endroits que vous ne sauriez même pas situer sur une carte et a défendu l’Espagne lorsque presque personne ne vou",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/les-propos-honteux-de-carmen-llera-ecrivaine-espagnole-en-direct-a-la-radio-je-deteste-alcaraz-il-me-repugne-physiquement",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-01T07:10+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Espagne-1024x533.jpeg",
+   "titre": "Les propos honteux de Carmen Llera, écrivaine espagnole, en direct à la radio : « Je déteste Alcaraz, il me répugne physiquement »",
    "blessure": false
   },
   {
@@ -3700,82 +3774,6 @@
    "date": "2026-11-22T15:47+00:00",
    "image": "https://medias.lequipe.fr/img-photo-jpg/albano-olivetti-a-g-et-theo-arribage-l-ont-emporte-ce-dimanche-f-faugere-l-equipe/1500000002656874/0:0,2000:1333-828-552-75/b066b.jpg",
    "titre": "Première participation et premier sacre pour Albano Olivetti et Théo Arribagé aux Finales ATP de Turin",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-face-a-un-enorme-dilemme-ces-jours-sont-cruciaux-pour-sa-decision-qui-pourrait-changer-sa-carriere",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T15:47+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Sinner-323-1024x543.jpg",
-   "titre": "Jannik Sinner face à un énorme dilemme : « Ces jours sont cruciaux pour sa décision qui pourrait changer sa carrière »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/atp/une-performance-historique-les-francais-theo-arribage-et-albano-olivetti-remportent-le-masters-atp-en-double_AV-202611220313.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-22T15:46+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/74inbBNvNPWBquXIT_cT8OZF3iI=/0x0:2032x1143/800x0/images/Theo-Arribage-et-Albano-Olivetti-lors-du-Masters-ATP-a-Turin-le-22-novembre-2026-2388514.jpg",
-   "titre": "Une performance historique: les Français Théo Arribagé et Albano Olivetti remportent le Masters ATP en double",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Jannik-sinner-hesiterait-a-s-engager-dans-un-processus-avec-intervention-chirurgicale-sur-son-genou-droit/1745384#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-22T15:06+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/jannik-sinner-celebre-il-y-a-quelques-jours-sur-le-court-des-finales-atp-ici-aux-cotes-de-l-ex-n09-mondiale-andrea-petkovic-et-du-boss-de-l-atp-andrea-gaudenzi-f-faugere-l-equipe/1500000002656836/293:268,1655:1176-828-552-75/c181d.jpg",
-   "titre": "Jannik Sinner hésiterait à s'engager dans un processus avec intervention chirurgicale sur son genou droit",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/si-alexander-zverev-bat-carlos-alcaraz-et-termine-sa-saison-2026-sur-un-troisieme-titre-au-masters-il-va-fermer-beaucoup-de-bouches",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T14:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Masters-1024x520.jpeg",
-   "titre": "« Si Alexander Zverev bat Carlos Alcaraz et termine sa saison 2026 sur un troisième titre au Masters, il va fermer beaucoup de bouches »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/boris-becker-jai-ete-surpris-par-carlos-alcaraz-quelque-chose-a-change-cette-annee",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T14:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Boris-Becker-1-1024x568.jpeg",
-   "titre": "Boris Becker : « J’ai été surpris par Carlos Alcaraz. Quelque chose a changé cette année »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/november-22-2015-the-day-novak-djokovic-won-a-record-fourth-straight-masters-title-in-london-516429.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T13:45+00:00",
-   "image": null,
-   "vo": "November 22, 2015: The day Novak Djokovic won a record fourth straight ATP World Tour Finals in London",
-   "titre": "22 novembre 2015 : le jour où Novak Djokovic a remporté un quatrième ATP World Tour Finals consécutif à Londres, un record",
-   "titre_fr": "22 novembre 2015 : le jour où Novak Djokovic a remporté un quatrième ATP World Tour Finals consécutif à Londres, un record",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/sinner-could-face-knee-surgery-with-three-options-on-the-table-report-867672.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T13:41+00:00",
-   "image": null,
-   "vo": "Sinner could face knee surgery, with three options on the table (report)",
-   "titre": "Sinner pourrait devoir subir une opération du genou, avec trois options possibles (article)",
-   "titre_fr": "Sinner pourrait devoir subir une opération du genou, avec trois options possibles (article)",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/alexander-zverev-avant-de-retrouver-carlos-alcaraz-ma-defaite-contre-lui-en-australie-na-pas-change-ma-saison-mais-ma-prouve-une-chose",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T13:32+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Alcaraz-Zverev-1024x513.jpeg",
-   "titre": "Alexander Zverev, avant de retrouver Carlos Alcaraz : « Ma défaite contre lui en Australie n’a pas changé ma saison mais m’a prouvé une chose »",
    "blessure": false
   }
  ]
