@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T23:39+00:00",
+ "maj": "2026-12-01T02:55+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,25 @@
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-1-1991-the-day-guy-forget-beat-pete-sampras-to-secure-davis-cup-glory-for-france-310576.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-01T13:40+00:00",
+   "image": null,
+   "vo": "December 1, 1991: The day Forget stunned Sampras to give France its first Davis Cup title since 1932",
+   "titre": "December 1, 1991: The day Forget stunned Sampras to give France its first Davis Cup title since 1932",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/1er-decembre-1996-le-jour-ou-anaud-boetsch-a-sauve-trois-balles-de-match-avant-de-faire-gagner-la-coupe-davis-a-la-france-518236.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-01T09:00+00:00",
+   "image": null,
+   "titre": "1er décembre 1996 : le jour où Arnaud Boetsch a sauvé trois balles de match avant de faire gagner la Coupe Davis à la France",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/alcaraz-federer-borg-la-photo-iconique-aux-38-grands-chelems",
    "source": "We Love Tennis",
@@ -3756,26 +3775,6 @@
    "date": "2026-11-22T13:32+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Alcaraz-Zverev-1024x513.jpeg",
    "titre": "Alexander Zverev, avant de retrouver Carlos Alcaraz : « Ma défaite contre lui en Australie n’a pas changé ma saison mais m’a prouvé une chose »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/atp-finals-history-records-most-titles-866948.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T13:20+00:00",
-   "image": null,
-   "vo": "ATP Finals history and records: who has won the most titles?",
-   "titre": "Historique et records des ATP Finals : qui a remporté le plus de titres ?",
-   "titre_fr": "Historique et records des ATP Finals : qui a remporté le plus de titres ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/brad-gilbert-pessimiste-pour-jannik-sinner-je-ne-le-vois-pas-capable-de-faire-la-meme-chose-que-novak-djokovic-cetait-un-miracle",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T13:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-29-at-17.02.19-1024x548.jpeg",
-   "titre": "Brad Gilbert pessimiste pour Jannik Sinner : « Je ne le vois pas capable de faire la même chose que Novak Djokovic. C’était un miracle »",
    "blessure": false
   }
  ]
