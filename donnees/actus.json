@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T02:55+00:00",
+ "maj": "2026-12-01T06:55+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -23,7 +23,7 @@
   "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 18 articles",
-  "ESPN": "ok, 20 articles",
+  "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 21 articles",
   "Ubitennis": "ok, 19 articles"
  },
@@ -35,8 +35,9 @@
    "date": "2026-12-01T13:40+00:00",
    "image": null,
    "vo": "December 1, 1991: The day Forget stunned Sampras to give France its first Davis Cup title since 1932",
-   "titre": "December 1, 1991: The day Forget stunned Sampras to give France its first Davis Cup title since 1932",
-   "blessure": false
+   "titre": "1er décembre 1991 : le jour où Forget a stupéfié Sampras pour offrir à la France son premier titre en Coupe Davis depuis 1932",
+   "blessure": false,
+   "titre_fr": "1er décembre 1991 : le jour où Forget a stupéfié Sampras pour offrir à la France son premier titre en Coupe Davis depuis 1932"
   },
   {
    "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/1er-decembre-1996-le-jour-ou-anaud-boetsch-a-sauve-trois-balles-de-match-avant-de-faire-gagner-la-coupe-davis-a-la-france-518236.html",
