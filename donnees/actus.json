@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T06:50+00:00",
+ "maj": "2026-12-02T11:01+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,12 +18,12 @@
   "L'Équipe": "ok, 45 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 18 articles",
+  "We Love Tennis": "ok, 17 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 18 articles",
-  "ESPN": "erreur : no element found: line 1, column 0",
+  "ESPN": "ok, 20 articles",
   "Tennis Majors (EN)": "ok, 21 articles",
   "Ubitennis": "ok, 19 articles"
  },
@@ -46,6 +46,69 @@
    "vo": "December 2, 2001: The day Nicolas Escude won France its ninth Davis Cup title",
    "titre": "2 décembre 2001 : le jour où Nicolas Escudé a offert à la France son neuvième titre en Coupe Davis",
    "titre_fr": "2 décembre 2001 : le jour où Nicolas Escudé a offert à la France son neuvième titre en Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/actu/ivan-lendl-a-un-ancien-top-10-je-ne-te-promets-pas-que-tu-gagneras-un-grand-chelem-en-jouant-de-maniere-agressive-je-te-promets-que-tu-ne-le-gagneras-pas-en-jouant-de-maniere-passive",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T10:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/06/Ivan-Lendl-1024x488.jpeg",
+   "titre": "Ivan Lendl à un ancien top 10 : « Je ne te promets pas que tu gagneras un Grand Chelem en jouant de manière agressive. Je te promets que tu ne le gagneras pas en jouant de manière passive »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-raconte-lun-de-ses-plus-grands-regrets-lui-qui-a-manque-loccasion-de-rencontrer-son-idole-jai-dit-a-ma-femme-que-je-ne-pouvais-pas-venir-car-javais-entrainement-lapr",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T09:38+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
+   "titre": "Novak Djokovic raconte l’un de ses plus grands regrets, lui qui a manqué l’occasion de rencontrer son idole : « J’ai dit à ma femme que je ne pouvais pas venir car j’avais entraînement l’après-midi. Au bout de dix minute",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/john-isner-tres-inquiet-pour-sinner-il-pourrait-etre-eloigne-des-courts-pendants-pres-dune-annee-entiere",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T09:21+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Isner-face-RG-2021-e1680354560116-1024x499.jpeg",
+   "titre": "John Isner très inquiet pour Sinner : « Il pourrait être éloigné des courts pendants près d’une année entière »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/une-des-pepites-du-circuit-deja-vraiment-dans-le-dur-je-me-suis-dit-mec-il-faut-que-je-trouve-une-psychologue-il-faut-que-je-mette-de-lordre-dans-ma-vie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T08:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Fonseca-emotions.png",
+   "titre": "Une des pépites du circuit déjà vraiment dans le dur : « Je me suis dit : Mec, il faut que je trouve une psychologue, il faut que je mette de l’ordre dans ma vie »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/benoit-maylin-revele-son-entraineur-de-lannee-au-depart-tout-le-monde-rigole-en-le-voyant-dans-le-box-mais-il-a-tout-cree",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T08:19+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Jodar-pere-coach-1024x533.jpeg",
+   "titre": "Benoît Maylin révèle son entraineur de l’année : « Au départ, tout le monde rigole en le voyant dans le box, mais il a tout créé »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-devoile-le-gros-changement-sur-le-circuit-cela-a-completement-change-apres-le-covid-on-nen-tire-plus-rien",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T07:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/STAN_WAWRINKA-8-1024x581.jpg",
+   "titre": "Stan Wawrinka dévoile le gros changement sur le circuit : « Cela a complètement changé après le Covid…On n’en tire plus rien »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/toni-nadal-sur-le-nouvel-entraineur-de-ruud-casper-a-un-peu-perdu-en-intensite-dans-son-jeu-avec-ferrer-il-va-la-retrouver-car-si-david-avait-une-qualite-cetait-bien-lintensite-sur-chaque",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T07:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Toni-Nadal-RG-2025-1024x523.jpg",
+   "titre": "Toni Nadal sur le nouvel entraineur de Ruud : « Casper a un peu perdu en intensité dans son jeu ; avec Ferrer, il va la retrouver, car si David avait une qualité, c’était bien l’intensité sur chaque balle »",
    "blessure": false
   },
   {
@@ -3710,73 +3773,6 @@
    "titre": "ATP Finals, Grand Chelem en carrière, Ferrero : tout ce que vous avez toujours voulu savoir sur Carlos Alcaraz (mais que vous n’avez jamais eu le temps de découvrir) – mis à jour après les ATP Finals 2026",
    "titre_fr": "ATP Finals, Grand Chelem en carrière, Ferrero : tout ce que vous avez toujours voulu savoir sur Carlos Alcaraz (mais que vous n’avez jamais eu le temps de découvrir) – mis à jour après les ATP Finals 2026",
    "blessure": false
-  },
-  {
-   "lien": "https://www.franceinfo.fr/sports/tennis/masters/carlos-alcaraz-eteint-le-n-1-mondial-alexander-zverev-pour-decrocher-le-premier-masters-de-sa-carriere_8295140.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
-   "source": "franceinfo",
-   "langue": "fr",
-   "date": "2026-11-22T19:45+00:00",
-   "image": "https://www.franceinfo.fr/pictures/gk_DV2dJ3IXq61GiSjkB3ITTpew/0x0:8256x4644/432x243/filters:format(jpg)/2026/11/22/6b0336d012849709988245.jpg",
-   "titre": "Carlos Alcaraz éteint le n°1 mondial Alexander Zverev pour décrocher le premier Masters de sa carrière",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/11/head-heart-and-balls-carlos-alcaraz-follows-grandpas-advice-to-win-first-atp-finals-title/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-11-22T19:45+00:00",
-   "image": null,
-   "vo": "Head, Heart And Balls: Carlos Alcaraz Follows Grandpa’s Advice To Win First ATP Finals Title",
-   "titre": "Tête, cœur et couilles : Carlos Alcaraz suit les conseils de son grand-père pour remporter son premier titre aux ATP Finals",
-   "titre_fr": "Tête, cœur et couilles : Carlos Alcaraz suit les conseils de son grand-père pour remporter son premier titre aux ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/alexander-zverev-a-carlos-alcaraz-qui-la-battu-en-finale-si-tu-prenais-ta-retraite-demain-ce-serait-ok-tu-pourrais-juste-te-detendre",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T19:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Capture-decran-2026-11-22-a-20.43.01.png",
-   "titre": "Alexander Zverev à Carlos Alcaraz, qui l’a battu en finale : « Si tu prenais ta retraite demain, ce serait ok. Tu pourrais juste te détendre »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/nitto-atp-finals-atp/alcaraz-ecarte-trois-balles-de-set-resiste-a-zverev-et-soffre-enfin-les-atp-finals-810860.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-22T19:37+00:00",
-   "image": null,
-   "titre": "« Vraiment fier » : Alcaraz écarte trois balles de set, résiste à Zverev et s’offre enfin les ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.20minutes.fr/sport/tennis/4264817-20261122-finales-atp-carlos-alcaraz-vient-bout-alexander-zverev-offre-premier-masters?at_medium=display&at_campaign=149",
-   "source": "20 Minutes",
-   "langue": "fr",
-   "date": "2026-11-22T19:34+00:00",
-   "image": "https://img.20mn.fr/ZxEnSQwJQaK_8gYVI7od0yk/1200x768_l-espagnol-carlos-alcaraz-fait-la-fete-apres-avoir-remporte-son-dernier-match-contre-l-allemand-alexander-zverev-lors-de-la-finale-de-l-atp-world-tour-a-turin-le-dimanche-22-novembre-2026-photo-ap-luca-bruno-mas190-26326696480194-2611222022",
-   "titre": "Finales ATP : Carlos Alcaraz vient à bout d’Alexander Zverev et s’offre son premier Masters",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/video-masters-atp-double-sacres-arribage-et-olivetti-racontent-leur-celebration_VN-202611220406.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-22T19:34+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/iP-g70L6ssSpdGy1DTskNGP_jco=/0x0:1280x720/800x0/images/Masters-ATP-Double-Sacres-Arribage-et-Olivetti-racontent-leur-celebration-2388576.jpg",
-   "titre": "Masters ATP Double : Sacrés, Arribagé et Olivetti racontent leur célébration",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/alcaraz-saves-three-set-points-holds-off-zverev-and-finally-conquers-the-atp-finals-867708.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T19:25+00:00",
-   "image": null,
-   "vo": "“Truly proud”: Alcaraz saves three set points, holds off Zverev and finally conquers the ATP Finals",
-   "titre": "« Vraiment fier » : Alcaraz sauve trois balles de set, résiste à Zverev et remporte finalement les ATP Finals",
-   "blessure": false,
-   "titre_fr": "« Vraiment fier » : Alcaraz sauve trois balles de set, résiste à Zverev et remporte finalement les ATP Finals"
   }
  ]
 }
