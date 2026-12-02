@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T18:35+00:00",
+ "maj": "2026-12-02T20:46+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -20,7 +20,7 @@
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 15 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
-  "RMC Sport": "ok, 25 articles",
+  "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 18 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
@@ -28,6 +28,15 @@
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/brad-gilbert-je-pense-que-zverev-pourra-facilement-conserver-sa-premiere-place-mondiale-et-qualcaraz-ne-le-rattrapera-pas-avant-cette-date",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T18:35+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-coupe-trophee-numero-1-1-1024x546.jpeg",
+   "titre": "Brad Gilbert : « Je pense que Zverev pourra facilement conserver sa première place mondiale et qu’Alcaraz ne le rattrapera pas avant cette date »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/rafael-nadal-si-lun-des-mes-deux-fils-veut-devenir-joueur-de-tennis-professionnel-bien-sur-je-suis-peut-etre-la-personne-la-mieux-placee-pour-lecouter-ou-laider",
    "source": "We Love Tennis",
@@ -3747,17 +3756,6 @@
    "date": "2026-11-22T23:31+00:00",
    "image": "https://medias.lequipe.fr/img-photo-jpg/pedro-martinez-lors-du-tournoi-de-wimbledon-en-2025-p-lahalle-l-equipe/1500000002657152/0:0,2000:1333-828-552-75/147ef.jpg",
    "titre": "« Je n'avais pas le temps de revenir » : le périple en voiture de 850 km de Pedro Martinez entre Metz et Bologne pour la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50563835/carlos-alcaraz-wins-season-ending-atp-finals",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-22T22:45+00:00",
-   "image": null,
-   "vo": "Alcaraz adds ATP Finals trophy to career Grand Slam",
-   "titre": "Alcaraz ajoute le trophée des ATP Finals à son Grand Chelem en carrière",
-   "titre_fr": "Alcaraz ajoute le trophée des ATP Finals à son Grand Chelem en carrière",
    "blessure": false
   }
  ]
