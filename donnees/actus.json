@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T14:59+00:00",
+ "maj": "2026-12-02T18:35+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,9 +18,9 @@
   "L'Équipe": "ok, 45 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 16 articles",
+  "We Love Tennis": "ok, 15 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
-  "RMC Sport": "ok, 26 articles",
+  "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 18 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
@@ -28,6 +28,69 @@
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-si-lun-des-mes-deux-fils-veut-devenir-joueur-de-tennis-professionnel-bien-sur-je-suis-peut-etre-la-personne-la-mieux-placee-pour-lecouter-ou-laider",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T17:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-sortie-hommage-court-fils-Junior-1024x561.jpeg",
+   "titre": "Rafael Nadal : « Si l’un des mes deux fils veut devenir joueur de tennis professionnel, bien sûr, je suis peut-être la personne la mieux placée pour l’écouter ou l’aider »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-le-probleme-des-joueurs-actuels-roger-federer-ma-beaucoup-aide-a-ce-sujet-je-me-disais-toujours-un-joueur-du-meme-age-que-moi-va-peut-etre-disputer-plus-de-tournois-et-se",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T17:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Wawrinka-Lyon-1024x553.jpg",
+   "titre": "Stan Wawrinka sur le problème des joueurs actuels : « Roger Federer m’a beaucoup aidé à ce sujet. Je me disais toujours : ‘Un joueur du même âge que moi va peut-être disputer plus de tournois, et sera mieux classé, mais ",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Jodar-fery-blockx-gea-kouame-nos-revelations-atp-en-2026/1747914#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-02T16:47+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/rafael-jodar-alexander-blockx-arthur-fery-arthur-gea-et-moise-kouame-de-gauche-a-droite-l-equipe/1500000002665524/0:0,1000:667-828-552-75/8ba84.jpg",
+   "titre": "Jodar, Fery, Blockx, Gea, Kouame : nos révélations ATP en 2026",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/frederic-verdier-tranche-entre-zverev-sinner-et-alcaraz-je-me-moque-de-la-regularite-pour-moi-le-joueur-de-lannee-cest-celui-qui-arrive-a-memballer-et-la-dessus-il-ny-a-aucun-debat",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T16:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Alcaraz-ceremonie--1024x512.jpeg",
+   "titre": "Frédéric Verdier tranche entre Zverev, Sinner et Alcaraz : « Je me moque de la régularité, pour moi le joueur de l’année, c’est celui qui arrive à m’emballer, et là-dessus, il n’y a aucun débat »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/toni-nadal-oncle-et-coach-historique-de-rafa-on-peut-sexprimer-plus-librement-en-public-quand-on-est-de-gauche-que-quand-on-se-positionne-a-droite",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T15:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/05/Toni-Nadal-1024x555.jpeg",
+   "titre": "Toni Nadal, oncle et coach historique de Rafa : « On peut s’exprimer plus librement en public quand on est de gauche que quand on se positionne à droite »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/uts-news/humbert-remplace-darderi-a-uts-goteborg-et-affrontera-tsitsipas-en-quarts-de-finale-811251.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-02T15:02+00:00",
+   "image": null,
+   "titre": "Humbert remplace Darderi à UTS Göteborg et affrontera Tsitsipas en quarts de finale",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/dans-mon-pays-on-mappelle-le-mini-carlos-alcaraz-ce-qui-me-plait-en-partie-mais-me-derange-aussi-un-peu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T14:53+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Turin-1024x568.jpeg",
+   "titre": "« Dans mon pays, on m’appelle le mini Carlos Alcaraz, ce qui me plaît en partie, mais me dérange aussi un peu »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/une-legende-du-cinema-sur-djokovic-apres-ses-debuts-dacteur-il-est-tres-intelligent-tres-eloquent-et-parle-un-anglais-parfait-mieux-que-moi",
    "source": "We Love Tennis",
@@ -3696,79 +3759,6 @@
    "titre": "Alcaraz ajoute le trophée des ATP Finals à son Grand Chelem en carrière",
    "titre_fr": "Alcaraz ajoute le trophée des ATP Finals à son Grand Chelem en carrière",
    "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Numero-1-mondial-vainqueur-de-deux-titres-du-grand-chelem-le-paradoxe-alexander-zverev-qui-coince-devant-sinner-ou-alcaraz/1745499#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-22T22:42+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/alexander-zverev-lors-de-sa-defaite-dimanche-a-turin-face-a-carlos-alcaraz-l-bruno-ap/1500000002657113/0:0,2000:1333-828-552-75/db257.jpg",
-   "titre": "Numéro 1 mondial, vainqueur de deux titres du Grand Chelem, le paradoxe Alexander Zverev qui coince devant Sinner ou Alcaraz",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/it-comes-once-every-two-months-zverev-explains-his-ankle-says-the-davis-cup-is-not-in-danger-867755.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T22:41+00:00",
-   "image": null,
-   "vo": "“It comes once every two months”: Zverev explains his ankle, says the Davis Cup is not in danger",
-   "titre": "« Ça arrive une fois tous les deux mois » : Zverev explique sa blessure à la cheville et affirme que sa participation à la Coupe Davis n'est pas compromise",
-   "titre_fr": "« Ça arrive une fois tous les deux mois » : Zverev explique sa blessure à la cheville et affirme que sa participation à la Coupe Davis n'est pas compromise",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/he-earned-his-luck-a-bit-more-than-i-did-zverev-on-alcarazs-return-and-a-final-without-his-biggest-weapon-867754.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T22:31+00:00",
-   "image": null,
-   "vo": "“He earned his luck a bit more than I did”: Zverev on Alcaraz’s return and a final without his biggest weapon",
-   "titre": "« Il a eu un peu plus de chance que moi » : Zverev à propos du retour d'Alcaraz et d'une finale sans son atout le plus important",
-   "titre_fr": "« Il a eu un peu plus de chance que moi » : Zverev à propos du retour d'Alcaraz et d'une finale sans son atout le plus important",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Un-jeu-irresistible-et-une-victoire-lors-des-finales-atp-malgre-quelques-pepins-physiques-carlos-alcaraz-le-surdoue-tout-terrain-qui-roulerait-meme-sur-l-eau/1745488#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-22T22:04+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Alcaraz, le surdoué tout terrain qui roulerait même sur l'eau",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/right-now-the-ranking-says-its-sasha-alcaraz-wont-call-himself-the-best-player-in-the-world-but-says-every-top-player-sees-himself-as-no-1-867747.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T21:22+00:00",
-   "image": null,
-   "vo": "“Right now the ranking says it’s Sasha”: Alcaraz won’t call himself the best player in the world, but says every top player sees himself as No. 1",
-   "titre": "« À l'heure actuelle, le classement indique que c'est Sasha » : Alcaraz ne se considère pas comme le meilleur joueur du monde, mais affirme que tous les meilleurs joueurs se voient comme le numéro 1",
-   "titre_fr": "« À l'heure actuelle, le classement indique que c'est Sasha » : Alcaraz ne se considère pas comme le meilleur joueur du monde, mais affirme que tous les meilleurs joueurs se voient comme le numéro 1",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/blind-trust-in-every-member-of-my-team-a-year-after-ferrero-alcaraz-answers-the-doubters-867744.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T21:07+00:00",
-   "image": null,
-   "vo": "“Blind trust in every member of my team”: a year after Ferrero, Alcaraz answers the doubters",
-   "titre": "« Une confiance aveugle en chaque membre de mon équipe » : un an après Ferrero, Alcaraz répond aux sceptiques",
-   "titre_fr": "« Une confiance aveugle en chaque membre de mon équipe » : un an après Ferrero, Alcaraz répond aux sceptiques",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/withdrawing-had-not-been-considered-alcaraz-heads-to-the-davis-cup-a-year-after-his-hamstring-kept-him-out-867739.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T20:54+00:00",
-   "image": null,
-   "vo": "“Withdrawing had not been considered”: Alcaraz heads to the Davis Cup, a year after his hamstring kept him out",
-   "titre": "« Le retrait n’a pas été envisagé » : Alcaraz se rend à la Coupe Davis, un an après que sa blessure aux ischio-jambiers l’en ait empêché",
-   "titre_fr": "« Le retrait n’a pas été envisagé » : Alcaraz se rend à la Coupe Davis, un an après que sa blessure aux ischio-jambiers l’en ait empêché",
-   "blessure": true
   }
  ]
 }
