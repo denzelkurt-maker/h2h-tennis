@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T00:17+00:00",
+ "maj": "2026-12-02T03:01+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -20,7 +20,7 @@
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 18 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
-  "RMC Sport": "ok, 25 articles",
+  "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 18 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/2-decembre-2001-le-jour-ou-nicolas-escude-a-offert-a-la-france-sa-9e-coupe-davis-310665.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-02T14:00+00:00",
+   "image": null,
+   "titre": "2 décembre 2001 : Le jour où Nicolas Escudé a offert à la France sa 9e Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-2-2001-the-day-escude-stunned-australia-to-secure-frances-9th-davis-cup-310685.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-02T11:30+00:00",
+   "image": null,
+   "vo": "December 2, 2001: The day Nicolas Escude won France its ninth Davis Cup title",
+   "titre": "2 décembre 2001 : le jour où Nicolas Escudé a offert à la France son neuvième titre en Coupe Davis",
+   "titre_fr": "2 décembre 2001 : le jour où Nicolas Escudé a offert à la France son neuvième titre en Coupe Davis",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/atp/2026-atp-awards-jodar-and-fery-up-for-breakthrough-monfils-and-wawrinka-for-sportsmanship-three-fathers-among-coach-of-the-year-nominees-868091.html",
    "source": "Tennis Majors (EN)",
@@ -3757,24 +3777,6 @@
    "titre": "« Vraiment fier » : Alcaraz sauve trois balles de set, résiste à Zverev et remporte finalement les ATP Finals",
    "blessure": false,
    "titre_fr": "« Vraiment fier » : Alcaraz sauve trois balles de set, résiste à Zverev et remporte finalement les ATP Finals"
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/atp/direct-masters-atp-suivez-la-finale-entre-alexander-zverev-et-carlos-alcaraz-en-live_LN-202611220326.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-22T19:24+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/yCWjwa7DppHsLpPeottnRIJXPso=/0x0:2048x1152/800x0/images/Carlos-Alcaraz-lors-du-Masters-ATP-de-Turin-le-22-novembre-2026-2388575.jpg",
-   "titre": "Masters ATP: Alcaraz remporte son premier Tournoi des Maîtres à 23 ans",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Carlos-alcaraz-s-offre-un-premier-titre-aux-finales-atp-de-turin-en-dominant-alexander-zverev/1745452#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-22T19:20+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Carlos Alcaraz s'offre un premier titre aux Finales ATP de Turin en dominant Alexander Zverev",
-   "blessure": false
   }
  ]
 }
