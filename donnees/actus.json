@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-02T11:01+00:00",
+ "maj": "2026-12-02T14:59+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,16 +18,25 @@
   "L'Équipe": "ok, 45 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 17 articles",
+  "We Love Tennis": "ok, 16 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
-  "RMC Sport": "ok, 25 articles",
+  "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 18 articles",
-  "ESPN": "ok, 20 articles",
+  "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 21 articles",
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/une-legende-du-cinema-sur-djokovic-apres-ses-debuts-dacteur-il-est-tres-intelligent-tres-eloquent-et-parle-un-anglais-parfait-mieux-que-moi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T14:26+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Novak-Djokovic-1024x467.jpeg",
+   "titre": "Une légende du cinéma sur Djokovic après ses débuts d’acteur : « Il est très intelligent, très éloquent et parle un anglais parfait, mieux que moi »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/2-decembre-2001-le-jour-ou-nicolas-escude-a-offert-a-la-france-sa-9e-coupe-davis-310665.html",
    "source": "Tennis Majors",
@@ -35,6 +44,71 @@
    "date": "2026-12-02T14:00+00:00",
    "image": null,
    "titre": "2 décembre 2001 : Le jour où Nicolas Escudé a offert à la France sa 9e Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-joueur-du-top-20-surveille-de-pres-par-del-potro-parfois-apres-une-defaite-il-menvoie-un-message-tu-ne-peux-pas-perdre-ce-match-il-me-pousse-a-mameliorer",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T13:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/03/Del-Potro-1-1024x538.jpeg",
+   "titre": "Un joueur du Top 20 surveillé de près par Del Potro : « Parfois, après une défaite, il m’envoie un message : ‘Tu ne peux pas perdre ce match’. Il me pousse à m’améliorer »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-coup-de-gueule-de-corretja-apres-la-defaite-de-lespagne-dalcaraz-on-peut-donner-son-avis-mais-de-la-a-les-critiquer-ou-les-rabaisser-cela-ne-me-semble-pas-tres-juste",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T13:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
+   "titre": "Le coup de gueule de Corretja après la défaite de l’Espagne d’Alcaraz : « On peut donner son avis mais de là à les critiquer ou les rabaisser, cela ne me semble pas très juste »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/nouvelle-inquietude-pour-jannik-sinner-ils-font-preuve-doptimisme-en-parlant-de-trois-mois-de-convalescence-je-pense-quil-faudrait-plutot-compter-entre-quatre-et-six-mois",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T12:54+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-29-at-17.02.19-1024x548.jpeg",
+   "titre": "Nouvelle inquiétude pour Jannik Sinner : « Ils font preuve d’optimisme en parlant de trois mois de convalescence. Je pense qu’il faudrait plutôt compter entre quatre et six mois »",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/le-coup-de-gueule-de-toni-nadal-qui-pense-qu-il-est-plus-facile-d-exprimer-son-opinion-quand-on-est-de-gauche-que-quand-on-est-de-droite_AV-202612020510.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-02T12:51+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/66uBCMlWxJ2WIv-19Rg8TjCO4zw=/0x127:2048x1279/800x0/images/Toni-Nadal-a-Roland-Garros-le-25-mai-2025-2178905.jpg",
+   "titre": "Le coup de gueule de Toni Nadal, qui pense qu'\"il est plus facile d'exprimer son opinion quand on est de gauche que quand on est de droite\"",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alexander-bublik-si-carlos-alcaraz-a-lobjectif-de-depasser-roger-federer-rafael-nadal-et-novak-djokovic-au-nombre-de-titres-du-grand-chelem-il-y-parviendra-je-nen-doute-pas",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T12:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Alexander-Bublik-1024x555.jpeg",
+   "titre": "Alexander Bublik : « Si Carlos Alcaraz a l’objectif de dépasser Roger Federer, Rafael Nadal et Novak Djokovic au nombre de titres du Grand Chelem, il y parviendra. Je n’en doute pas »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-le-nouveau-coach-de-jannik-sinner-cest-un-entraineur-extraordinaire-il-la-prouve-non-seulement-avec-moi-mais-aussi-avant-moi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T11:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/STAN_WAWRINKA-8-1024x581.jpg",
+   "titre": "Stan Wawrinka sur le nouveau coach de Jannik Sinner : « C’est un entraîneur extraordinaire. Il l’a prouvé non seulement avec moi, mais aussi avant moi »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/we-should-do-it-again-soon-nadal-and-federer-back-on-court-together-at-the-rafa-nadal-academy-868118.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-02T11:51+00:00",
+   "image": null,
+   "vo": "“We should do it again soon”: Nadal and Federer back on court together at the Rafa Nadal Academy",
+   "titre": "« Nous devrions le refaire bientôt » : Nadal et Federer de nouveau ensemble sur le court à la Rafa Nadal Academy",
+   "titre_fr": "« Nous devrions le refaire bientôt » : Nadal et Federer de nouveau ensemble sur le court à la Rafa Nadal Academy",
    "blessure": false
   },
   {
@@ -50,6 +124,15 @@
   },
   {
    "lien": "https://www.welovetennis.fr/actu/ivan-lendl-a-un-ancien-top-10-je-ne-te-promets-pas-que-tu-gagneras-un-grand-chelem-en-jouant-de-maniere-agressive-je-te-promets-que-tu-ne-le-gagneras-pas-en-jouant-de-maniere-passive",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-02T10:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/06/Ivan-Lendl-1024x488.jpeg",
+   "titre": "Ivan Lendl à un ancien top 10 : « Je ne te promets pas que tu gagneras un Grand Chelem en jouant de manière agressive. Je te promets que tu ne le gagneras pas en jouant de manière passive »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/ivan-lendl-a-un-ancien-top-10-je-ne-te-promets-pas-que-tu-gagneras-un-grand-chelem-en-jouant-de-maniere-agressive-je-te-promets-que-tu-ne-le-gagneras-pas-en-jouant-de-maniere-passive",
    "source": "We Love Tennis",
    "langue": "fr",
    "date": "2026-12-02T10:50+00:00",
@@ -91,6 +174,17 @@
    "date": "2026-12-02T08:19+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Jodar-pere-coach-1024x533.jpeg",
    "titre": "Benoît Maylin révèle son entraineur de l’année : « Au départ, tout le monde rigole en le voyant dans le box, mais il a tout créé »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/uts-news/humbert-replaces-darderi-at-uts-gothenburg-and-will-face-tsitsipas-in-the-quarterfinals-868104.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-02T08:13+00:00",
+   "image": null,
+   "vo": "Humbert replaces Darderi at UTS Gothenburg and will face Tsitsipas in the quarterfinals",
+   "titre": "Humbert remplace Darderi à l'UTS de Göteborg et affrontera Tsitsipas en quarts de finale",
+   "titre_fr": "Humbert remplace Darderi à l'UTS de Göteborg et affrontera Tsitsipas en quarts de finale",
    "blessure": false
   },
   {
@@ -3675,104 +3769,6 @@
    "titre": "« Le retrait n’a pas été envisagé » : Alcaraz se rend à la Coupe Davis, un an après que sa blessure aux ischio-jambiers l’en ait empêché",
    "titre_fr": "« Le retrait n’a pas été envisagé » : Alcaraz se rend à la Coupe Davis, un an après que sa blessure aux ischio-jambiers l’en ait empêché",
    "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/nitto-atp-finals-atp/qui-a-remporte-les-quatre-tournois-du-grand-chelem-et-les-atp-finals-agassi-federer-djokovic-et-desormais-alcaraz-810883.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-22T20:32+00:00",
-   "image": null,
-   "titre": "Qui a remporté les quatre tournois du Grand Chelem et les ATP Finals ? Agassi, Federer, Djokovic et désormais Alcaraz",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/justine-henin-sur-carlos-alcaraz-qui-fait-deja-mieux-que-rafael-nadal-ils-ne-sont-pas-nombreux-a-avoir-remporte-les-quatre-tournois-du-grand-chelem-et-le-masters",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T20:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Justine-Henin-1024x573.jpeg",
-   "titre": "Justine Henin sur Carlos Alcaraz, qui fait déjà mieux que Rafael Nadal : « Ils ne sont pas nombreux à avoir remporté les quatre tournois du Grand Chelem et le Masters »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/alexander-zverev-qui-est-il-vraiment-tennis-majors-79971.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-22T20:15+00:00",
-   "image": null,
-   "titre": "N°1 mondial, Roland-Garros, US Open, ATP Finals : tout ce que vous avez toujours voulu savoir sur Alexander Zverev (sans prendre le temps de chercher) – mis à jour après les ATP Finals 2026",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/us-open-olympics-german-atp-finals-everything-you-always-wanted-to-know-about-alexander-zverev-but-never-had-time-to-find-out-updated-after-chengdu-open-win-711982.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T20:15+00:00",
-   "image": null,
-   "vo": "World No. 1, Roland-Garros, US Open: Everything you always wanted to know about Alexander Zverev (but never had time to find out) – updated after the 2026 ATP Finals",
-   "titre": "Numéro 1 mondial, Roland-Garros, US Open : tout ce que vous avez toujours voulu savoir sur Alexander Zverev (mais que vous n'avez jamais eu le temps de découvrir) – mis à jour après les ATP Finals 2026",
-   "titre_fr": "Numéro 1 mondial, Roland-Garros, US Open : tout ce que vous avez toujours voulu savoir sur Alexander Zverev (mais que vous n'avez jamais eu le temps de découvrir) – mis à jour après les ATP Finals 2026",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/carlos-alcaraz-a-alexander-zverev-apres-lavoir-battu-en-finale-personne-ne-merite-plus-ce-classement-que-toi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T20:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Turin-1024x568.jpeg",
-   "titre": "Carlos Alcaraz à Alexander Zverev après l’avoir battu en finale : « Personne ne mérite plus ce classement que toi »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/fils-up-to-no-6-alcaraz-350-points-off-sinner-a-tighter-year-end-top-20-867727.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T20:12+00:00",
-   "image": null,
-   "vo": "Fils up to No. 6, Alcaraz 350 points off Sinner: a tighter year-end top 20",
-   "titre": "Fils jusqu’au n° 6, Alcaraz à 350 points de Sinner : un top 20 de fin d’année plus serré",
-   "titre_fr": "Fils jusqu’au n° 6, Alcaraz à 350 points de Sinner : un top 20 de fin d’année plus serré",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/who-has-won-all-four-grand-slams-and-the-atp-finals-agassi-federer-djokovic-and-now-alcaraz-867724.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T20:08+00:00",
-   "image": null,
-   "vo": "Who has won all four Grand Slams and the ATP Finals? Agassi, Federer, Djokovic and now Alcaraz",
-   "titre": "Qui a remporté les quatre tournois du Grand Chelem et le Masters ? Agassi, Federer, Djokovic et maintenant Alcaraz",
-   "titre_fr": "Qui a remporté les quatre tournois du Grand Chelem et le Masters ? Agassi, Federer, Djokovic et maintenant Alcaraz",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Un-trophee-de-plus-dans-sa-collection-avec-sa-victoire-lors-des-finales-atp-carlos-alcaraz-rentre-dans-le-club-des-sept-trois-quarts/1745462#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-22T20:06+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/andre-agassi-roger-federer-carlos-alcaraz-et-novak-djokovic-de-gauche-a-droite-f-faugere-p-lahalle-m-canoniero-l-equipe-picture-alliance-presse-sports/1500000002657039/0:0,1806:1204-828-552-75/9b2de.jpg",
-   "titre": "Un trophée de plus à son palmarès : avec sa victoire lors des Finales ATP, où se situe Carlos Alcaraz parmi les plus grands collectionneurs ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/real-madrid-golf-juan-carlos-ferrero-14-questions-que-vous-vous-posez-sur-carlos-alcaraz-garfia-299979.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-22T20:00+00:00",
-   "image": null,
-   "titre": "ATP Finals, Grand Chelem, Ferrero : tout ce que vous avez toujours voulu savoir sur Carlos Alcaraz (sans prendre le temps de chercher) – mis à jour après la Coupe Davis 2026",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/real-madrid-golf-juan-carlos-ferrero-10-questions-you-might-have-about-carlos-alcaraz-299821.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T20:00+00:00",
-   "image": null,
-   "vo": "ATP Finals, Career Grand Slam, Ferrero: Everything you always wanted to know about Carlos Alcaraz (but never had time to find out) – updated after the 2026 ATP Finals",
-   "titre": "ATP Finals, Grand Chelem en carrière, Ferrero : tout ce que vous avez toujours voulu savoir sur Carlos Alcaraz (mais que vous n’avez jamais eu le temps de découvrir) – mis à jour après les ATP Finals 2026",
-   "titre_fr": "ATP Finals, Grand Chelem en carrière, Ferrero : tout ce que vous avez toujours voulu savoir sur Carlos Alcaraz (mais que vous n’avez jamais eu le temps de découvrir) – mis à jour après les ATP Finals 2026",
-   "blessure": false
   }
  ]
 }
