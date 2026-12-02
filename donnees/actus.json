@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T20:50+00:00",
+ "maj": "2026-12-02T00:17+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -20,7 +20,7 @@
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 18 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
-  "RMC Sport": "ok, 26 articles",
+  "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 18 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
@@ -28,6 +28,28 @@
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/atp/2026-atp-awards-jodar-and-fery-up-for-breakthrough-monfils-and-wawrinka-for-sportsmanship-three-fathers-among-coach-of-the-year-nominees-868091.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-01T23:24+00:00",
+   "image": null,
+   "vo": "2026 ATP Awards: Jodar and Fery up for Breakthrough, Monfils and Wawrinka for Sportsmanship, three fathers among Coach of the Year nominees",
+   "titre": "ATP Awards 2026 : Jodar et Fery en lice pour le prix de la révélation, Monfils et Wawrinka pour le prix de l’esprit sportif, trois pères parmi les nominés pour le prix de l’entraîneur de l’année",
+   "titre_fr": "ATP Awards 2026 : Jodar et Fery en lice pour le prix de la révélation, Monfils et Wawrinka pour le prix de l’esprit sportif, trois pères parmi les nominés pour le prix de l’entraîneur de l’année",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/australian-open-news/looking-forward-to-returning-for-ao-2028-sinner-will-miss-the-2027-australian-open-868088.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-01T23:22+00:00",
+   "image": null,
+   "vo": "“Looking forward to returning for AO 2028”: Sinner will miss the 2027 Australian Open",
+   "titre": "« J’ai hâte de revenir pour l’Open d’Australie 2028 » : Sinner manquera l’Open d’Australie 2027",
+   "titre_fr": "« J’ai hâte de revenir pour l’Open d’Australie 2028 » : Sinner manquera l’Open d’Australie 2027",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-revele-lavantage-quil-avait-sur-federer-nadal-et-djokovic-je-pense-que-ca-ma-beaucoup-aide-meme-si-je-ne-me-compare-jamais-a-eux",
    "source": "We Love Tennis",
@@ -3655,7 +3677,7 @@
    "langue": "fr",
    "date": "2026-11-22T20:00+00:00",
    "image": null,
-   "titre": "ATP Finals, Grand Chelem, Ferrero : tout ce que vous avez toujours voulu savoir sur Carlos Alcaraz (sans prendre le temps de chercher) – mis à jour après les ATP Finals 2026",
+   "titre": "ATP Finals, Grand Chelem, Ferrero : tout ce que vous avez toujours voulu savoir sur Carlos Alcaraz (sans prendre le temps de chercher) – mis à jour après la Coupe Davis 2026",
    "blessure": false
   },
   {
@@ -3752,26 +3774,6 @@
    "date": "2026-11-22T19:20+00:00",
    "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
    "titre": "Carlos Alcaraz s'offre un premier titre aux Finales ATP de Turin en dominant Alexander Zverev",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/alcaraz-domine-zverev-cest-qui-le-patron",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-22T19:18+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-public-1-1024x510.jpeg",
-   "titre": "Alcaraz domine Zverev, c’est qui le patron ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/breaking-news-alcaraz-beats-zverev-to-win-the-atp-finals-for-the-first-time-867706.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-22T19:18+00:00",
-   "image": null,
-   "vo": "BREAKING NEWS: Alcaraz beats Zverev to win the ATP Finals for the first time",
-   "titre": "FLASH INFO : Alcaraz bat Zverev et remporte les ATP Finals pour la première fois",
-   "titre_fr": "FLASH INFO : Alcaraz bat Zverev et remporte les ATP Finals pour la première fois",
    "blessure": false
   }
  ]
