@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T15:04+00:00",
+ "maj": "2026-12-03T18:38+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -20,14 +20,59 @@
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 11 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
-  "RMC Sport": "ok, 26 articles",
+  "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
-  "20 Minutes": "ok, 17 articles",
-  "ESPN": "erreur : no element found: line 1, column 0",
+  "20 Minutes": "ok, 16 articles",
+  "ESPN": "ok, 20 articles",
   "Tennis Majors (EN)": "ok, 21 articles",
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/nicolas-escude-quand-jentends-certains-dire-quil-faut-passer-les-grands-chelems-en-trois-sets-ca-me-fait-bondir-arretez-de-raconter-nimporte-quoi-cest-lessence-meme-de-notre-sport",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-03T18:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Escude-1024x603.jpeg",
+   "titre": "Nicolas Escudé : « Quand j’entends certains dire qu’il faut passer les Grands Chelems en trois sets, ça me fait bondir. Arrêtez de raconter n’importe quoi. C’est l’essence même de notre sport »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/paolo-bertolucci-previent-jannik-sinner-il-ne-doit-absolument-pas-faire-cela",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-03T17:43+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
+   "titre": "Paolo Bertolucci prévient Jannik Sinner : « Il ne doit absolument pas faire cela »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/toni-nadal-sans-langue-de-bois-sur-la-coupe-davis-le-niveau-etait-vraiment-bas-sans-vouloir-denigrer-certains-joueurs-les-grandes-competitions-ont-toujours-tire-leur-prestige-non-seulement-de-la",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-03T16:47+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-saladier-1024x530.jpeg",
+   "titre": "Toni Nadal sans langue de bois sur la Coupe Davis : « Le niveau était vraiment bas. Sans vouloir dénigrer certains joueurs, les grandes compétitions ont toujours tiré leur prestige non seulement de la tradition et de la ",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/laveu-de-rafael-nadal-sur-sa-carriere-cest-elle-qui-ma-cause-tous-les-problemes-physiques",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-03T15:36+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Nadal-serviette-1024x553.jpeg",
+   "titre": "L’aveu de Rafael Nadal sur sa carrière : « C’est elle qui m’a causé tous les problèmes physiques »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp-wta/ann-li-31e-mondiale-en-extase-devant-roger-federer-cest-lune-des-rares-personnes-capables-de-me-faire-vraiment-perdre-la-tete-il-est-tellement-beau-a-mes-yeux-cest-un-dieu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-03T15:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Federer-639-2-2-1024x601.jpg",
+   "titre": "Ann Li (31e mondiale) en extase devant Roger Federer : « C’est l’une des rares personnes capables de me faire vraiment perdre la tête. Il est tellement beau. À mes yeux, c’est un dieu »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-lombre-de-roger-federer-je-nai-jamais-ete-quelquun-qui-avait-besoin-quon-dise-de-moi-il-est-tellement-bon-regardez-ce-jeune-joueur-il-a-lair-incroyable",
    "source": "We Love Tennis",
@@ -100,6 +145,15 @@
    "date": "2026-12-03T10:55+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-1024x536.jpeg",
    "titre": "Steve Johnson : « Si Jannik Sinner est absent jusqu’à Wimbledon, on va assister à des tirages au sort passionnants durant l’été 2027. Ce serait un scénario croustillant »",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-03T10:43+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
+   "titre": "Gaël Monfils",
    "blessure": false
   },
   {
@@ -3327,15 +3381,6 @@
    "blessure": false
   },
   {
-   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-24T08:23+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
-   "titre": "Gaël Monfils",
-   "blessure": false
-  },
-  {
    "lien": "https://rmcsport.bfmtv.com/tennis/coupe-davis/coupe-davis-la-paire-arribage-olivetti-va-obliger-monfils-a-prendre-sa-premiere-grosse-decision_AV-202611240349.html",
    "source": "RMC Sport",
    "langue": "fr",
@@ -3707,55 +3752,6 @@
    "date": "2026-11-23T11:58+00:00",
    "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
    "titre": "Arribagé-Olivetti, histoire d'un double qui rêve de sommets",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Arthur-fils-nouveau-6e-mondial-au-classement-atp-alexander-zverev-creuse-son-avance-sur-jannik-sinner/1745562#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-23T11:51+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-fils-atteint-son-meilleur-classement-f-faugere-l-equipe/1500000002657561/95:27,1925:1247-828-552-75/c64f5.jpg",
-   "titre": "Arthur Fils nouveau 6e mondial au classement ATP, Alexander Zverev creuse son avance sur Jannik Sinner",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/alex-corretja-apres-le-sacre-dalcaraz-quand-rafael-nadal-remportait-tous-ces-titres-ca-semblait-normal-alors-que-ca-ne-lest-pas-cest-la-meme-chose-aujourdhui-avec",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T11:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Carlos-Alcaraz-trophee-1024x555.jpeg",
-   "titre": "Alex Corretja, après le sacre d’Alcaraz : « Quand Rafael Nadal remportait tous ces titres, ça semblait normal, alors que ça ne l’est pas. C’est la même chose aujourd’hui avec Carlos »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50572011/zverev-earns-final-no-1-atp-ranking-loss-alcaraz",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-23T11:25+00:00",
-   "image": null,
-   "vo": "Consistent Zverev earns final No. 1 ATP ranking despite loss to Alcaraz",
-   "titre": "Zverev, grâce à sa régularité, atteint la finale du classement ATP n° 1 malgré sa défaite face à Alcaraz",
-   "titre_fr": "Zverev, grâce à sa régularité, atteint la finale du classement ATP n° 1 malgré sa défaite face à Alcaraz",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/this-trophy-gives-value-to-everything-that-has-happened-this-year-alcaraz-from-four-and-a-half-months-out-to-the-so-desired-atp-finals-crown-867787.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-23T11:04+00:00",
-   "image": null,
-   "vo": "“This trophy gives value to everything that has happened this year”: Alcaraz, from four and a half months out to the so desired ATP Finals crown",
-   "titre": "« Ce trophée donne de la valeur à tout ce qui s’est passé cette année » : Alcaraz, de quatre mois et demi d’absence à la couronne tant convoitée des ATP Finals",
-   "titre_fr": "« Ce trophée donne de la valeur à tout ce qui s’est passé cette année » : Alcaraz, de quatre mois et demi d’absence à la couronne tant convoitée des ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/actu/meilleur-classement-pour-arthur-fils-deja-au-niveau-de-gael-monfils-et-juste-derriere-jo-wilfried-tsonga",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T10:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Arthur-Fils-1-1024x562.jpeg",
-   "titre": "Meilleur classement pour Arthur Fils, déjà au niveau de Gaël Monfils et juste derrière Jo-Wilfried Tsonga",
    "blessure": false
   }
  ]
