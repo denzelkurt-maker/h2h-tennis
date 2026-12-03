@@ -1,11 +1,11 @@
 {
  "actus.json": {
-  "octets": 234341,
-  "empreinte": "f965353c50c6"
+  "octets": 233096,
+  "empreinte": "4fb5344a679a"
  },
  "cito-2026.json": {
-  "octets": 576946,
-  "empreinte": "233a9c567ace"
+  "octets": 583458,
+  "empreinte": "c427361e6f4f"
  },
  "classement.json": {
   "octets": 135361,
@@ -80,24 +80,24 @@
   "empreinte": "d74b2dd4f441"
  },
  "double-2026-11.json": {
-  "octets": 29558,
-  "empreinte": "5950850e20c8"
+  "octets": 30916,
+  "empreinte": "5c8b5c4d18a3"
  },
  "joueurs-historique.json": {
   "octets": 621241,
   "empreinte": "7a514f692aa9"
  },
  "joueurs-recents.json": {
-  "octets": 47463,
-  "empreinte": "0ff9fb8d0d3a"
+  "octets": 47589,
+  "empreinte": "c8c1d868c560"
  },
  "photos.json": {
-  "octets": 523994,
-  "empreinte": "59f4b62bbb7b"
+  "octets": 524022,
+  "empreinte": "2b905dd60813"
  },
  "programme.json": {
   "octets": 32837,
-  "empreinte": "73db5684b4f0"
+  "empreinte": "006dda9ccbf9"
  },
  "simple-2011.json": {
   "octets": 492691,
