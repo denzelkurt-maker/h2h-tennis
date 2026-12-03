@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-01T02:56+00:00",
+ "maj": "2026-12-03T11:10+00:00",
  "source": "ESPN (API publique)",
  "note": "matchs de simple ATP à venir sur 3 jours et tournois ATP des 5 prochaines semaines ; heures en UTC ; Challenger et ITF non couverts",
  "colonnes_tournois": [
@@ -29,6 +29,13 @@
   [
    "970-2027",
    "Brisbane International presented by ANZ",
+   "2027-01-01",
+   "2027-01-12",
+   null
+  ],
+  [
+   "925-2027",
+   "ASB Classic",
    "2027-01-02",
    "2027-01-11",
    null
@@ -2729,7 +2736,7 @@
  "challenger_maj": "2026-12-03T07:07+00:00",
  "challenger_source": "Wikipédia (CC BY-SA 4.0), pages « AAAA ATP Challenger Tour »",
  "sonde_classement": {
-  "date": "2026-12-03T07:07+00:00",
+  "date": "2026-12-03T11:10+00:00",
   "essais": [
    {
     "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/rankings",

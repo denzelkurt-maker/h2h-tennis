@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T07:07+00:00",
+ "maj": "2026-12-03T11:10+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,11 +18,11 @@
   "L'Équipe": "ok, 46 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 15 articles",
+  "We Love Tennis": "ok, 13 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
-  "20 Minutes": "ok, 18 articles",
+  "20 Minutes": "ok, 17 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 21 articles",
   "Ubitennis": "ok, 19 articles"
@@ -46,6 +46,51 @@
    "date": "2026-12-03T11:30+00:00",
    "image": null,
    "titre": "3 décembre 2000 : le jour où Kuerten est devenu le premier joueur sud-américain à terminer l’année numéro 1 mondial",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/steve-johnson-si-jannik-sinner-est-absent-jusqua-wimbledon-on-va-assister-a-des-tirages-au-sort-passionnants-durant-lete-2027-ce-serait-un-scenario-croustillant",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-03T10:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-1024x536.jpeg",
+   "titre": "Steve Johnson : « Si Jannik Sinner est absent jusqu’à Wimbledon, on va assister à des tirages au sort passionnants durant l’été 2027. Ce serait un scénario croustillant »",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-03T10:43+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
+   "titre": "Gaël Monfils",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alex-corretja-je-trouve-scandaleux-quil-ne-figure-pas-parmi-les-meilleurs-entraineurs-de-lannee",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-03T09:59+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Jodar-pere-coach-1024x533.jpeg",
+   "titre": "Alex Corretja : « Je trouve scandaleux qu’il ne figure pas parmi les meilleurs entraîneurs de l’année ! »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jose-luis-clerc-sur-alexander-zverev-ca-menerve-que-beaucoup-de-gens-et-de-medias-sen-prennent-a-lui-parce-quil-na-pas-battu-sinner-et-alcaraz-jannik-etait-pre",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-03T08:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-1-1024x544.jpeg",
+   "titre": "José Luis Clerc sur Alexander Zverev : « Ça m’énerve que beaucoup de gens et de médias s’en prennent à lui parce qu’il n’a pas battu Sinner et Alcaraz. Jannik était présent à Roland-Garros et Carlos à l’US Open »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/dominic-thiem-le-simple-fait-de-voir-roger-federer-rafael-nadal-ou-novak-djokovic-dans-les-vestiaires-ou-a-lentree-du-court-avant-meme-que-le-match-ait-commence-vous-ressentiez-quelque",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-03T07:52+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/01/Thiem-OA-2024-1024x552.jpeg",
+   "titre": "Dominic Thiem : « Le simple fait de voir Roger Federer, Rafael Nadal ou Novak Djokovic dans les vestiaires ou à l’entrée du court, avant même que le match ait commencé, vous ressentiez quelque chose de spécial »",
    "blessure": false
   },
   {
@@ -3255,15 +3300,6 @@
    "blessure": false
   },
   {
-   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-24T08:23+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
-   "titre": "Gaël Monfils",
-   "blessure": false
-  },
-  {
    "lien": "https://rmcsport.bfmtv.com/tennis/coupe-davis/coupe-davis-la-paire-arribage-olivetti-va-obliger-monfils-a-prendre-sa-premiere-grosse-decision_AV-202611240349.html",
    "source": "RMC Sport",
    "langue": "fr",
@@ -3720,42 +3756,6 @@
    "date": "2026-11-23T09:28+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Alcaraz-ceremonie--1024x512.jpeg",
    "titre": "Le bilan embarrassant du numéro 1 mondial, Alexander Zverev, face à Carlos Alcaraz et Jannik Sinner depuis deux ans",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/atp/un-jackpot-incroyable-combien-ont-gagne-theo-arribage-et-albano-olivetti-apres-leur-titre-au-masters-atp_AV-202611230376.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-23T09:10+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/VksgWO3Zm8un0mBxAcwpc2z_P8s=/0x0:2048x1152/800x0/images/Theo-Arribage-en-noir-et-Albano-Olivetti-aux-ATP-Finals-le-17-novembre-2026-2387574.jpg",
-   "titre": "Un jackpot incroyable: combien ont gagné Théo Arribagé et Albano Olivetti après leur titre au Masters ATP?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.franceinfo.fr/sports/tennis/le-difficile-role-de-parent-quand-on-a-un-enfant-champion-a-la-maison_8295698.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
-   "source": "franceinfo",
-   "langue": "fr",
-   "date": "2026-11-23T09:08+00:00",
-   "image": "https://www.franceinfo.fr/pictures/6120mdsL6ooMvi5yq1iR7Vvo4YY/20x0:468x797/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/11/23/6b040271dc1a4172167818.jpg",
-   "titre": "Le difficile rôle de parent quand on a un enfant champion à la maison",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/marion-bartoli-apres-la-victoire-de-carlos-alcaraz-contre-alexander-zverev-si-vous-etes-fan-de-tennis-cest-impossible-de-ne-pas-laimer-moi-je-suis-en-admiration-totale",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T08:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Bartoli-1024x511.jpeg",
-   "titre": "Marion Bartoli, après la victoire de Carlos Alcaraz contre Alexander Zverev : « Si vous êtes fan de tennis, c’est impossible de ne pas l’aimer. Moi, je suis en admiration totale »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/la-reaction-de-nadal-apres-le-sacre-dalcaraz-au-masters-un-tournoi-quil-na-lui-meme-jamais-remporte",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T08:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/05/Nadal-Alcaraz-mad-2022-1024x465.jpeg",
-   "titre": "La réaction de Nadal après le sacre d’Alcaraz au Masters, un tournoi qu’il n’a lui-même jamais remporté",
    "blessure": false
   }
  ]
