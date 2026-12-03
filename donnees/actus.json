@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T00:38+00:00",
+ "maj": "2026-12-03T01:50+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 19 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-3-1995-the-day-pete-sampras-found-his-clay-feet-and-won-the-davis-cup-518630.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-03T13:13+00:00",
+   "image": null,
+   "vo": "December 3, 1995: The day Pete Sampras found his feet on clay and won the Davis Cup",
+   "titre": "3 décembre 1995 : le jour où Pete Sampras a trouvé ses marques sur terre battue et remporté la Coupe Davis",
+   "titre_fr": "3 décembre 1995 : le jour où Pete Sampras a trouvé ses marques sur terre battue et remporté la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp-actualite/nitto-atp-finals/3-decembre-2000-jour-ou-kuerten-a-remporte-le-master-pour-terminer-numero-1-310783.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-03T11:30+00:00",
+   "image": null,
+   "titre": "3 décembre 2000 : le jour où Kuerten est devenu le premier joueur sud-américain à terminer l’année numéro 1 mondial",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/brad-gilbert-je-pense-que-zverev-pourra-facilement-conserver-sa-premiere-place-mondiale-et-qualcaraz-ne-le-rattrapera-pas-avant-cette-date",
    "source": "We Love Tennis",
@@ -3738,24 +3758,6 @@
    "vo": "“Those little moments help me a lot”: Alcaraz explains why he sang and danced at changeovers in the ATP Finals final",
    "titre": "« Ces petits moments m'aident beaucoup » : Alcaraz explique pourquoi il a chanté et dansé lors des changements de côté en finale des ATP Finals",
    "titre_fr": "« Ces petits moments m'aident beaucoup » : Alcaraz explique pourquoi il a chanté et dansé lors des changements de côté en finale des ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/carlos-alcaraz-apres-sa-victoire-contre-alexander-zverev-quand-je-me-suis-allonge-sur-le-court-pour-celebrer-je-me-suis-dit-honnetement-sil-vous-plait-faites-quil-n",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T07:16+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-celebration--1024x512.jpeg",
-   "titre": "Carlos Alcaraz, après sa victoire contre Alexander Zverev : « Quand je me suis allongé sur le court pour célébrer, je me suis dit honnêtement : ‘s’il vous plaît, faites qu’il n’y ait pas une annonce tardive et que ma bal",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/-je-n-avais-pas-le-temps-de-revenir-le-periple-en-voiture-de-850-km-de-pedro-martinez-entre-metz-et-bologne-pour-la-coupe-davis/1745516#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-22T23:31+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/pedro-martinez-lors-du-tournoi-de-wimbledon-en-2025-p-lahalle-l-equipe/1500000002657152/0:0,2000:1333-828-552-75/147ef.jpg",
-   "titre": "« Je n'avais pas le temps de revenir » : le périple en voiture de 850 km de Pedro Martinez entre Metz et Bologne pour la Coupe Davis",
    "blessure": false
   }
  ]
