@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T03:17+00:00",
+ "maj": "2026-12-03T07:07+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,7 +15,7 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "ok, 45 articles",
+  "L'Équipe": "ok, 46 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 15 articles",
@@ -46,6 +46,24 @@
    "date": "2026-12-03T11:30+00:00",
    "image": null,
    "titre": "3 décembre 2000 : le jour où Kuerten est devenu le premier joueur sud-américain à terminer l’année numéro 1 mondial",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Auger-aliassime-ruud-rublev-muller-mpetshi-perricard-nos-deceptions-atp-en-2026/1748027#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-03T04:58+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/andrey-rublev-casper-ruud-felix-auger-aliassime-alexandre-mueller-et-giovanni-mpetschi-perricard-de-gauche-a-droite-ont-decu-en-2026-l-equipe/1500000002665936/0:0,1500:1000-828-552-75/ef5a0.jpg",
+   "titre": "Auger-Aliassime, Ruud, Rublev, Müller, Mpetshi Perricard : nos déceptions ATP en 2026",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Respire/Va-savoir/Actualites/Comment-survivre-au-dry-december-le-mois-presque-sans-tennis/1747985#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-03T04:40+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/en-attendant-la-reprise-et-melbourne-j-prevost-l-equipe/1500000002665829/0:0,1500:1000-828-552-75/c859d.jpg",
+   "titre": "Comment survivre au « dry december », le mois (presque) sans tennis ?",
    "blessure": false
   },
   {
@@ -3738,26 +3756,6 @@
    "date": "2026-11-23T08:22+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2022/05/Nadal-Alcaraz-mad-2022-1024x465.jpeg",
    "titre": "La réaction de Nadal après le sacre d’Alcaraz au Masters, un tournoi qu’il n’a lui-même jamais remporté",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/alexander-zverev-apres-sa-defaite-en-finale-contre-carlos-alcaraz-jai-en-quelque-sorte-joue-sans-ma-plus-grande-arme-car-javais-tres-mal-a-la-cheville",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T07:48+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Alcaraz--1024x512.jpeg",
-   "titre": "Alexander Zverev, après sa défaite en finale contre Carlos Alcaraz : « J’ai en quelque sorte joué sans ma plus grande arme car j’avais très mal à la cheville »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/those-little-moments-help-me-a-lot-alcaraz-explains-why-he-sang-and-danced-at-changeovers-in-the-atp-finals-final-867783.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-23T07:35+00:00",
-   "image": null,
-   "vo": "“Those little moments help me a lot”: Alcaraz explains why he sang and danced at changeovers in the ATP Finals final",
-   "titre": "« Ces petits moments m'aident beaucoup » : Alcaraz explique pourquoi il a chanté et dansé lors des changements de côté en finale des ATP Finals",
-   "titre_fr": "« Ces petits moments m'aident beaucoup » : Alcaraz explique pourquoi il a chanté et dansé lors des changements de côté en finale des ATP Finals",
    "blessure": false
   }
  ]
