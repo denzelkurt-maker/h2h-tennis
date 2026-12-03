@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-03T11:10+00:00",
+ "maj": "2026-12-03T15:04+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,28 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "ok, 46 articles",
+  "L'Équipe": "ok, 45 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 13 articles",
+  "We Love Tennis": "ok, 11 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 26 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 17 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 21 articles",
-  "Ubitennis": "ok, 19 articles"
+  "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-lombre-de-roger-federer-je-nai-jamais-ete-quelquun-qui-avait-besoin-quon-dise-de-moi-il-est-tellement-bon-regardez-ce-jeune-joueur-il-a-lair-incroyable",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-03T13:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/02/Federer-Wawrinka-double-IW-2014-1024x568.jpg",
+   "titre": "Stan Wawrinka sur l’ombre de Roger Federer : « Je n’ai jamais été quelqu’un qui avait besoin qu’on dise de moi : ‘Il est tellement bon. Regardez ce jeune joueur, il a l’air incroyable’. »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-3-1995-the-day-pete-sampras-found-his-clay-feet-and-won-the-davis-cup-518630.html",
    "source": "Tennis Majors (EN)",
@@ -37,6 +46,42 @@
    "vo": "December 3, 1995: The day Pete Sampras found his feet on clay and won the Davis Cup",
    "titre": "3 décembre 1995 : le jour où Pete Sampras a trouvé ses marques sur terre battue et remporté la Coupe Davis",
    "titre_fr": "3 décembre 1995 : le jour où Pete Sampras a trouvé ses marques sur terre battue et remporté la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jo-wilfried-tsonga-sur-le-grand-espoir-du-tennis-francais-meme-a-11-ans-on-voyait-deja-quil-avait-quelque-chose-de-different-il-se-comportait-comme-un-vrai-pro",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-03T12:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Tsonga-1024x507.jpeg",
+   "titre": "Jo-Wilfried Tsonga sur le grand espoir du tennis français : « Même à 11 ans, on voyait déjà qu’il avait quelque chose de différent. Il se comportait comme un vrai pro »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/toni-nadal-a-lexception-notable-de-sinner-et-alcaraz-il-nest-pas-rare-de-voir-des-joueurs-actuels-du-top-10-battus-par-des-adversaires-dun-calibre-nettement-inferieur",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-03T12:26+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Toni-Nadal-RG-2025-1024x523.jpg",
+   "titre": "Toni Nadal : « À l’exception notable de Sinner et Alcaraz, il n’est pas rare de voir des joueurs actuels du top 10 battus par des adversaires d’un calibre nettement inférieur. Murray, Del Potro, Ferrer ou Wawrinka subiss",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Respire/Va-savoir/Actualites/Comment-survivre-au-dry-december-le-mois-presque-sans-tennis/1747985#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-03T12:05+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Comment survivre au «dry December» ?",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alexander-bublik-a-mon-avis-carlos-alcaraz-a-la-taille-ideale",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-03T11:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Alcaraz-sourire-titre-ciel-1024x508.jpeg",
+   "titre": "Alexander Bublik : « À mon avis, Carlos Alcaraz a la taille idéale »",
    "blessure": false
   },
   {
@@ -55,15 +100,6 @@
    "date": "2026-12-03T10:55+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-1024x536.jpeg",
    "titre": "Steve Johnson : « Si Jannik Sinner est absent jusqu’à Wimbledon, on va assister à des tirages au sort passionnants durant l’été 2027. Ce serait un scénario croustillant »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-03T10:43+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
-   "titre": "Gaël Monfils",
    "blessure": false
   },
   {
@@ -100,15 +136,6 @@
    "date": "2026-12-03T04:58+00:00",
    "image": "https://medias.lequipe.fr/img-photo-jpg/andrey-rublev-casper-ruud-felix-auger-aliassime-alexandre-mueller-et-giovanni-mpetschi-perricard-de-gauche-a-droite-ont-decu-en-2026-l-equipe/1500000002665936/0:0,1500:1000-828-552-75/ef5a0.jpg",
    "titre": "Auger-Aliassime, Ruud, Rublev, Müller, Mpetshi Perricard : nos déceptions ATP en 2026",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Respire/Va-savoir/Actualites/Comment-survivre-au-dry-december-le-mois-presque-sans-tennis/1747985#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-03T04:40+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/en-attendant-la-reprise-et-melbourne-j-prevost-l-equipe/1500000002665829/0:0,1500:1000-828-552-75/c859d.jpg",
-   "titre": "Comment survivre au « dry december », le mois (presque) sans tennis ?",
    "blessure": false
   },
   {
@@ -3300,6 +3327,15 @@
    "blessure": false
   },
   {
+   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-11-24T08:23+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
+   "titre": "Gaël Monfils",
+   "blessure": false
+  },
+  {
    "lien": "https://rmcsport.bfmtv.com/tennis/coupe-davis/coupe-davis-la-paire-arribage-olivetti-va-obliger-monfils-a-prendre-sa-premiere-grosse-decision_AV-202611240349.html",
    "source": "RMC Sport",
    "langue": "fr",
@@ -3720,42 +3756,6 @@
    "date": "2026-11-23T10:50+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Arthur-Fils-1-1024x562.jpeg",
    "titre": "Meilleur classement pour Arthur Fils, déjà au niveau de Gaël Monfils et juste derrière Jo-Wilfried Tsonga",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/lattitude-dalcaraz-lors-des-changements-de-cote-fait-parler-si-en-tant-quadversaire-je-me-retrouve-face-a-un-gars-comme-carlos-et-que-je-le-vois-danser-pendant-les-pauses-au-rythme-de-la-m",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T10:25+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Capture-decran-2026-11-23-a-11.24.36-1024x555.png",
-   "titre": "L’attitude d’Alcaraz lors des changements de côté fait parler : « Si en tant qu’adversaire, je me retrouve face à un gars comme Carlos, et que je le vois danser pendant les pauses au rythme de la musique, je commence à t",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/murray-apres-la-victoire-dalcaraz-contre-zverev-quand-carlos-est-entre-sur-le-court-je-lobservais-et-je-me-suis-dit-une-chose",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T09:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
-   "titre": "Murray, après la victoire d’Alcaraz contre Zverev : « Quand Carlos est entré sur le court, je l’observais et je me suis dit une chose »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Medias/Actualites/Combien-bein-sports-va-payer-pour-les-droits-tv-du-tennis-atp-de-2028-a-2031/1745538#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-23T09:32+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/futur-diffuseur-du-tennis-atp-a-partir-de-2028-bein-sports-reglera-moins-de-10-millions-d-euros-pour-ses-quatre-ans-de-contrat-f-faugere-l-equipe/1500000002657425/0:0,2000:1333-828-552-75/26569.jpg",
-   "titre": "Combien beIN Sports va payer pour les droits TV du tennis ATP de 2028 à 2031",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/le-bilan-embarrassant-du-numero-1-mondial-alexander-zverev-face-a-carlos-alcaraz-et-jannik-sinner-depuis-deux-ans",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T09:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Alcaraz-ceremonie--1024x512.jpeg",
-   "titre": "Le bilan embarrassant du numéro 1 mondial, Alexander Zverev, face à Carlos Alcaraz et Jannik Sinner depuis deux ans",
    "blessure": false
   }
  ]
