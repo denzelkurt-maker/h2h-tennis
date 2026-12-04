@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T15:44+00:00",
+ "maj": "2026-12-04T17:39+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 45 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 12 articles",
+  "We Love Tennis": "ok, 13 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -28,6 +28,24 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/toni-nadal-je-discutais-avec-roger-federer-lautre-jour-lorsquil-est-venu-a-lacademie-et-il-ma-fait-part-dune-reflexion-il-ma-dit-que-tout-au-long-de-sa-carriere-il-avait-toujours-ch",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-04T17:07+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Toni-Nadal-RG-2025-1024x523.jpg",
+   "titre": "Toni Nadal : « Je discutais avec Roger Federer l’autre jour lorsqu’il est venu à l’académie. Et il m’a fait part d’une réflexion. Il m’a dit que tout au long de sa carrière, il avait toujours cherché à s’améliorer »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rick-macci-previent-federer-nadal-et-djokovic-sil-ne-se-blesse-pas-il-deviendra-le-plus-grand-joueur-de-tous-les-temps-car-nous-navons-jamais-rien-vu-de-tel",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-04T16:37+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/02/Federer-Nadal-Djokovic.jpeg",
+   "titre": "Rick Macci prévient Federer, Nadal et Djokovic : « S’il ne se blesse pas, il deviendra le plus grand joueur de tous les temps, car nous n’avons jamais rien vu de tel »",
+   "blessure": true
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/murray-sur-federer-nadal-et-djokovic-cetait-sans-doute-le-meilleur-sur-le-plan-tactique-il-etait-extraordinaire-pour-sadapter-en-cours-de-match",
    "source": "We Love Tennis",
@@ -3736,24 +3754,6 @@
    "date": "2026-11-23T15:56+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Ferrer-capitaine-Espagne-1024x560.jpeg",
    "titre": "David Ferrer sur le nouveau phénomène du circuit : « Nous savions qu’il finirait par atteindre ce niveau, mais qu’il y soit parvenu en seulement un an est tout simplement incroyable »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/video-tennis-s-ils-sont-meilleurs-il-faut-les-prendre-moscato-tranche-pour-la-coupe-davis_VN-202611230641.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-23T15:52+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/dRnukFdKPT1ksA0WQAuG7ou4cQI=/0x0:1280x720/800x0/images/Tennis-S-ils-sont-meilleurs-il-faut-les-prendre-Moscato-tranche-pour-la-Coupe-Davis-2389024.jpg",
-   "titre": "Tennis : S'ils sont meilleurs \"il faut les prendre\" Moscato tranche pour la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/video-tennis-c-est-peut-etre-le-plus-gros-defi-de-ma-carriere-qui-m-attend-pouille-annonce-son-retour-a-la-competition-pour-2027_VN-202611230632.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-23T15:42+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/r7SEYBrd3N2bDIFWNaWDieoi-n0=/0x0:1280x720/800x0/images/Tennis-C-est-peut-etre-le-plus-gros-defi-de-ma-carriere-qui-m-attend-Pouille-annonce-son-retour-a-la-competition-pour-2027-2389020.jpg",
-   "titre": "Tennis : \"C'est peut-être le plus gros défi de ma carrière qui m'attend\", Pouille annonce son retour à la compétition pour 2027",
    "blessure": false
   }
  ]
