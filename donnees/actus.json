@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T08:09+00:00",
+ "maj": "2026-12-04T09:51+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -35,6 +35,24 @@
    "date": "2026-12-04T10:25+00:00",
    "image": null,
    "titre": "4 décembre 1985 : Le jour où Zivojinovic mangeait un sandwich pendant que McEnroe palabrait",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/taylor-fritz-defend-indirectement-carlos-alcaraz-les-gens-ne-comprennent-pas",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-04T09:25+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Fritz-presse-conf--1024x535.jpeg",
+   "titre": "Taylor Fritz défend indirectement Carlos Alcaraz : « Les gens ne comprennent pas »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/toni-nadal-jai-dit-quelques-fois-a-rafael-au-sujet-de-federer-il-y-a-des-moments-ou-cest-impossible-de-jouer-contre-lui-mais-tu-dois-etre-la-parce-que-cest-difficile-pour-lui-de-mainten",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-04T08:26+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/05/Toni-Nadal-1024x555.jpeg",
+   "titre": "Toni Nadal : « J’ai dit quelques fois à Rafael au sujet de Federer : ‘Il y a des moments où c’est impossible de jouer contre lui, mais tu dois être là parce que c’est difficile pour lui de maintenir tout le temps ce nive",
    "blessure": false
   },
   {
@@ -3736,24 +3754,6 @@
    "date": "2026-11-23T12:44+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-29-at-17.02.19-1024x548.jpeg",
    "titre": "La décision majeure de Jannik Sinner pose question : « Il aura peut-être le regret d’avoir attendu trop longtemps pour éviter quelque chose qui, au bout du compte, était inévitable »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Faillites-individuelles-absence-de-revolte-face-a-l-australie-les-bleues-n-ont-pas-repondu-a-l-attente-de-la-capitaine-alize-cornet-malgre-tout-comprehensive-il-va-vraiment-falloir-que-je-les-aide/1745472#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-23T12:30+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Piétinées, les Bleues si loin d'une splendeur passée",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-opte-pour-loperation-et-peut-oublier-lopen-daustralie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T12:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
-   "titre": "Jannik Sinner opte pour l’opération et peut oublier l’Open d’Australie !",
    "blessure": false
   }
  ]
