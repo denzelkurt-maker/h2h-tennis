@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T00:25+00:00",
+ "maj": "2026-12-04T02:55+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/4-decembre-1985-le-jour-ou-zivojinovic-mangeait-un-sandwich-pendant-que-mcenroe-palabrait-310777.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-04T10:25+00:00",
+   "image": null,
+   "titre": "4 décembre 1985 : Le jour où Zivojinovic mangeait un sandwich pendant que McEnroe palabrait",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/australian-open-news/december-4-1985-zivojinovics-snack-break-enrages-mcenroe-311091.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-04T08:00+00:00",
+   "image": null,
+   "vo": "December 4, 1985: The day John McEnroe was enraged by Zivojinovic’s sandwich break",
+   "titre": "4 décembre 1985 : le jour où John McEnroe s'est mis en colère à cause de la pause sandwich de Zivojinovic",
+   "titre_fr": "4 décembre 1985 : le jour où John McEnroe s'est mis en colère à cause de la pause sandwich de Zivojinovic",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/nicolas-escude-quand-jentends-certains-dire-quil-faut-passer-les-grands-chelems-en-trois-sets-ca-me-fait-bondir-arretez-de-raconter-nimporte-quoi-cest-lessence-meme-de-notre-sport",
    "source": "We Love Tennis",
@@ -3734,24 +3754,6 @@
    "date": "2026-11-23T11:59+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-sourire-presse-conf-1024x556.jpeg",
    "titre": "Carlos Alcaraz sur son attitude lors des changements de côté : « Je pense que le fait de danser et de chanter un peu m’aide beaucoup à me détendre »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Jannik-sinner-pourrait-se-faire-operer-du-genou-droit-des-ce-mardi-selon-des-medias-italiens/1745566#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-23T11:58+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/jannik-sinner-lors-de-la-finale-de-wimbledon-a-reau-l-equipe/1500000002657568/236:123,1769:1145-828-552-75/6b411.jpg",
-   "titre": "Selon des médias italiens, Jannik Sinner va se faire opérer du genou droit dès ce mardi et être absent plusieurs mois",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Du-pessimisme-des-debuts-a-l-apotheose-de-turin-olivetti-arribage-l-histoire-d-un-double-qui-reve-de-coupe-davis-et-de-grands-chelems/1745456#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-23T11:58+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Arribagé-Olivetti, histoire d'un double qui rêve de sommets",
    "blessure": false
   }
  ]
