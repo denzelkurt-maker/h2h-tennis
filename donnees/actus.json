@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T09:51+00:00",
+ "maj": "2026-12-04T11:41+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -29,12 +29,39 @@
  },
  "articles": [
   {
+   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-je-jouais-a-ce-niveau-depuis-dix-ans-mais-cela-navait-jamais-suffi-pour-remporter-un-titre-du-grand-chelem-il-y-avait-toujours-quelque-chose-qui-nallait-pas",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-04T11:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Zverev-victoire-banc-RG-2026-1-1024x542.jpeg",
+   "titre": "Alexander Zverev : « Je jouais à ce niveau depuis dix ans, mais cela n’avait jamais suffi pour remporter un titre du Grand Chelem. Il y avait toujours quelque chose qui n’allait pas »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-murray-sur-le-big-4-avec-roger-federer-rafael-nadal-et-novak-djokovic-je-suis-tout-a-fait-conscient-de-ma-place-dans-la-hierarchie-mais-il-y-a-eu-une-periode-au-milieu-de-ma-carriere-ou-l",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-04T10:52+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Murray-regard--1024x512.jpeg",
+   "titre": "Andy Murray sur le Big 4 avec Roger Federer, Rafael Nadal et Novak Djokovic : « Je suis tout à fait conscient de ma place dans la hiérarchie, mais il y a eu une période, au milieu de ma carrière, où la plupart des tourno",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/fr/open-australie-actualite/4-decembre-1985-le-jour-ou-zivojinovic-mangeait-un-sandwich-pendant-que-mcenroe-palabrait-310777.html",
    "source": "Tennis Majors",
    "langue": "fr",
    "date": "2026-12-04T10:25+00:00",
    "image": null,
    "titre": "4 décembre 1985 : Le jour où Zivojinovic mangeait un sandwich pendant que McEnroe palabrait",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/dix-jours-apres-son-operation-jannik-sinner-donne-des-nouvelles",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-04T09:54+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Sinner-323-1024x543.jpg",
+   "titre": "Dix jours après son opération, Jannik Sinner donne des nouvelles",
    "blessure": false
   },
   {
@@ -3727,33 +3754,6 @@
    "date": "2026-11-23T13:35+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-conf-1024x533.jpeg",
    "titre": "Carlos Alcaraz n’en a pas fini avec 2026 : « Cette compétition est tout aussi importante que le Masters pour moi »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/alexander-zverev-si-on-mavait-dit-en-debut-de-saison-que-je-perdrai-la-finale-du-masters-contre-carlos-alcaraz-apres-une-saison-pareille-jaurais-signe",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T13:08+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-presse-conf-1024x579.jpeg",
-   "titre": "Alexander Zverev : « Si on m’avait dit en début de saison que je perdrai la finale du Masters contre Carlos Alcaraz après une saison pareille, j’aurais signé »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/atp/tennis-sinner-en-passe-de-se-faire-operer-en-finlande-vers-une-absence-de-plusieurs-mois_AV-202611230528.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-23T13:01+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/TdUih5Nz52grFs32wb8XABF0cjQ=/0x49:2048x1201/800x0/images/Jannick-Sinner-assiste-au-match-Juventus-AC-Milan-1-1-Serie-A-le-6-septembre-2026-2354502.jpg",
-   "titre": "Tennis: Sinner en passe de se faire opérer en Finlande, vers une absence de plusieurs mois?",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-decision-majeure-de-jannik-sinner-pose-question-il-aura-peut-etre-le-regret-davoir-attendu-trop-longtemps-pour-eviter-quelque-chose-qui-au-bout-du-compte-etait-inevitable",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T12:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-29-at-17.02.19-1024x548.jpeg",
-   "titre": "La décision majeure de Jannik Sinner pose question : « Il aura peut-être le regret d’avoir attendu trop longtemps pour éviter quelque chose qui, au bout du compte, était inévitable »",
    "blessure": false
   }
  ]
