@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T05:48+00:00",
+ "maj": "2026-12-04T08:09+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -23,9 +23,9 @@
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 16 articles",
-  "ESPN": "ok, 20 articles",
+  "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 21 articles",
-  "Ubitennis": "erreur : téléchargement impossible : https://www.ubitennis.net/feed/ (<urlopen error timed out>)"
+  "Ubitennis": "ok, 18 articles"
  },
  "articles": [
   {
@@ -46,6 +46,15 @@
    "vo": "December 4, 1985: The day John McEnroe was enraged by Zivojinovic’s sandwich break",
    "titre": "4 décembre 1985 : le jour où John McEnroe s'est mis en colère à cause de la pause sandwich de Zivojinovic",
    "titre_fr": "4 décembre 1985 : le jour où John McEnroe s'est mis en colère à cause de la pause sandwich de Zivojinovic",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/john-isner-sur-le-petit-frere-de-carlos-alcaraz-le-dernier-vainqueur-de-wimbledon-chez-les-juniors-ma-dit-quil-allait-poser-probleme",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-04T07:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Isner-face-RG-2021-e1680354560116-1024x499.jpeg",
+   "titre": "John Isner sur le petit frère de Carlos Alcaraz : « Le dernier vainqueur de Wimbledon chez les juniors m’a dit qu’il allait poser problème »",
    "blessure": false
   },
   {
@@ -3745,15 +3754,6 @@
    "date": "2026-11-23T12:12+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
    "titre": "Jannik Sinner opte pour l’opération et peut oublier l’Open d’Australie !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/atp-finals/carlos-alcaraz-sur-son-attitude-lors-des-changements-de-cote-je-pense-que-le-fait-de-danser-et-de-chanter-un-peu-maide-beaucoup-a-me-detendre",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T11:59+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-sourire-presse-conf-1024x556.jpeg",
-   "titre": "Carlos Alcaraz sur son attitude lors des changements de côté : « Je pense que le fait de danser et de chanter un peu m’aide beaucoup à me détendre »",
    "blessure": false
   }
  ]
