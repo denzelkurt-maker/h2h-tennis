@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T19:50+00:00",
+ "maj": "2026-12-04T21:33+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -24,15 +24,26 @@
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 16 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 21 articles",
+  "Tennis Majors (EN)": "ok, 20 articles",
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
   {
+   "lien": "https://www.tennismajors.com/atp/machac-ends-7-5-year-partnership-with-coach-daniel-vacek-hires-tillstrom-as-head-coach-868137.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-04T21:01+00:00",
+   "image": null,
+   "vo": "Machac ends 7.5-year partnership with coach Daniel Vacek, hires Tillstrom as head coach",
+   "titre": "Machac met fin à son partenariat de 7 ans et demi avec son entraîneur Daniel Vacek et engage Tillstrom comme entraîneur principal",
+   "titre_fr": "Machac met fin à son partenariat de 7 ans et demi avec son entraîneur Daniel Vacek et engage Tillstrom comme entraîneur principal",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/fabrice-santoro-sur-federer-nadal-et-djokovic-certains-pensent-que-sil-ny-avait-eu-quun-des-trois-il-aurait-gagne-35-grands-chelems-et-moi-je-nen-suis-pas-si-sur-je-pense-que-cest-la",
    "source": "We Love Tennis",
    "langue": "fr",
-   "date": "2026-12-04T18:15+00:00",
+   "date": "2026-12-04T18:45+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2022/09/Federer-Nadal-Djokovic-Murray-Laver-Cup-1024x539.jpeg",
    "titre": "Fabrice Santoro sur Federer, Nadal et Djokovic : « Certains pensent que s’il n’y avait eu qu’un des trois, il aurait gagné 35 Grands Chelems, et moi je n’en suis pas si sûr. Je pense que c’est la rivalité entre les trois",
    "blessure": false
@@ -390,6 +401,17 @@
    "date": "2026-12-02T17:28+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Wawrinka-Lyon-1024x553.jpg",
    "titre": "Stan Wawrinka sur le problème des joueurs actuels : « Roger Federer m’a beaucoup aidé à ce sujet. Je me disais toujours : ‘Un joueur du même âge que moi va peut-être disputer plus de tournois, et sera mieux classé, mais ",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/cobolli-parts-ways-with-two-members-of-his-team-before-2027-his-father-stefano-stays-on-as-coach-868134.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-02T17:12+00:00",
+   "image": null,
+   "vo": "Cobolli parts ways with two members of his team before 2027, his father Stefano stays on as coach",
+   "titre": "Cobolli se sépare de deux membres de son équipe avant 2027, son père Stefano reste entraîneur",
+   "titre_fr": "Cobolli se sépare de deux membres de son équipe avant 2027, son père Stefano reste entraîneur",
    "blessure": false
   },
   {
@@ -3736,24 +3758,6 @@
    "vo": "“I would have signed it”: Zverev proud of his fight and of his season despite the Turin final",
    "titre": "« Je l'aurais signé » : Zverev est fier de son combat et de sa saison malgré la finale de Turin",
    "titre_fr": "« Je l'aurais signé » : Zverev est fier de son combat et de sa saison malgré la finale de Turin",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/matteo-berrettini-sur-la-tres-mauvaise-nouvelle-au-sujet-de-sinner-jai-envie-de-lui-dire-quil-a-tout-le-temps-devant-lui-quil-est-jeune-et-je-suis-certain-quil-reviendra-en",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T16:37+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Sinner-decu-wim-1024x510.jpeg",
-   "titre": "Matteo Berrettini sur la très mauvaise nouvelle au sujet de Sinner : « J’ai envie de lui dire qu’il a tout le temps devant lui, qu’il est jeune, et je suis certain qu’il reviendra en étant le Jannik que nous connaissons ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rennae-stubbs-sur-la-vengeance-dalcaraz-je-parie-que-carlos-na-pas-oublie-ce-que-zverev-lui-a-dit-ce-jour-la-je-trouvais-cela-inutile",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T16:19+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Alcaraz--1024x512.jpeg",
-   "titre": "Rennae Stubbs sur la vengeance d’Alcaraz : « Je parie que Carlos n’a pas oublié ce que Zverev lui a dit ce jour-là. Je trouvais cela inutile »",
    "blessure": false
   }
  ]
