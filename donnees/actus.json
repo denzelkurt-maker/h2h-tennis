@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T17:39+00:00",
+ "maj": "2026-12-04T19:50+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 45 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 13 articles",
+  "We Love Tennis": "ok, 12 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -28,6 +28,15 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/fabrice-santoro-sur-federer-nadal-et-djokovic-certains-pensent-que-sil-ny-avait-eu-quun-des-trois-il-aurait-gagne-35-grands-chelems-et-moi-je-nen-suis-pas-si-sur-je-pense-que-cest-la",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-04T18:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/09/Federer-Nadal-Djokovic-Murray-Laver-Cup-1024x539.jpeg",
+   "titre": "Fabrice Santoro sur Federer, Nadal et Djokovic : « Certains pensent que s’il n’y avait eu qu’un des trois, il aurait gagné 35 Grands Chelems, et moi je n’en suis pas si sûr. Je pense que c’est la rivalité entre les trois",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/toni-nadal-je-discutais-avec-roger-federer-lautre-jour-lorsquil-est-venu-a-lacademie-et-il-ma-fait-part-dune-reflexion-il-ma-dit-que-tout-au-long-de-sa-carriere-il-avait-toujours-ch",
    "source": "We Love Tennis",
@@ -3745,15 +3754,6 @@
    "date": "2026-11-23T16:19+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Alcaraz--1024x512.jpeg",
    "titre": "Rennae Stubbs sur la vengeance d’Alcaraz : « Je parie que Carlos n’a pas oublié ce que Zverev lui a dit ce jour-là. Je trouvais cela inutile »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/david-ferrer-sur-le-nouveau-phenomene-du-circuit-nous-savions-quil-finirait-par-atteindre-ce-niveau-mais-quil-y-soit-parvenu-en-seulement-un-an-est-tout-simplement-incroyable",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T15:56+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Ferrer-capitaine-Espagne-1024x560.jpeg",
-   "titre": "David Ferrer sur le nouveau phénomène du circuit : « Nous savions qu’il finirait par atteindre ce niveau, mais qu’il y soit parvenu en seulement un an est tout simplement incroyable »",
    "blessure": false
   }
  ]
