@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T13:56+00:00",
+ "maj": "2026-12-04T15:44+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,42 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/murray-sur-federer-nadal-et-djokovic-cetait-sans-doute-le-meilleur-sur-le-plan-tactique-il-etait-extraordinaire-pour-sadapter-en-cours-de-match",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-04T15:40+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Federer-Nadal-Djokovic-Murray-hommage-RG-2025-1024x555.jpeg",
+   "titre": "Murray sur Federer, Nadal et Djokovic : « C’était sans doute le meilleur sur le plan tactique. Il était extraordinaire pour s’adapter en cours de match »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-alcaraz-peut-en-cacher-un-autre-imaginez-simplement-carlos-cinq-ans-plus-jeune-mais-avec-exactement-la-meme-technique",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-04T15:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-revers-2-1024x515.jpeg",
+   "titre": "Un Alcaraz peut en cacher un autre : « Imaginez simplement Carlos cinq ans plus jeune, mais avec exactement la même technique »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-nouveau-look-improbable-de-daniil-medvedev",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-04T14:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-1-1024x551.jpeg",
+   "titre": "Le nouveau look improbable de Daniil Medvedev",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Alexander-bublik-encense-carlos-alcaraz-s-il-veut-depasser-le-big-three-il-le-fera/1748443#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-04T14:25+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/alexander-bublik-ne-cache-pas-son-admiration-pour-carlos-alcaraz-f-faugere-l-equipe/1500000002667937/157:217,1831:1332-828-552-75/5fb46.jpg",
+   "titre": "Alexander Bublik encense Carlos Alcaraz : « S'il veut dépasser le Big Three, il le fera »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/wta/anastasia-potapova-28e-pousse-lindecence-jusquau-bout-au-fond-de-moi-je-suis-toujours-russe-toute-personne-sensee-comprend-pourquoi-jai-du-changer-de-nationalite-sportive-pour-fac",
    "source": "We Love Tennis",
@@ -3718,42 +3754,6 @@
    "date": "2026-11-23T15:42+00:00",
    "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/r7SEYBrd3N2bDIFWNaWDieoi-n0=/0x0:1280x720/800x0/images/Tennis-C-est-peut-etre-le-plus-gros-defi-de-ma-carriere-qui-m-attend-Pouille-annonce-son-retour-a-la-competition-pour-2027-2389020.jpg",
    "titre": "Tennis : \"C'est peut-être le plus gros défi de ma carrière qui m'attend\", Pouille annonce son retour à la compétition pour 2027",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/tim-henman-sur-alexander-zverev-battu-par-carlos-alcaraz-en-finale-cest-la-question-que-jaimerais-lui-poser-pour-essayer-de-comprendre",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T15:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Alcaraz-ceremonie--1024x512.jpeg",
-   "titre": "Tim Henman sur Alexander Zverev, battu par Carlos Alcaraz en finale : « C’est la question que j’aimerais lui poser pour essayer de comprendre »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alcaraz-va-devenir-le-plus-grand-joueur-de-lhistoire-du-tennis-a-son-age-il-est-plus-complet-que-federer-nadal-et-djokovic",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T14:56+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-coupe-trophee-Masters-1024x513.jpeg",
-   "titre": "« Alcaraz va devenir le plus grand joueur de l’histoire du tennis. À son âge, il est plus complet que Federer, Nadal et Djokovic »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Lucas-pouille-explique-pourquoi-il-a-decide-de-revenir-sur-le-circuit-atp-en-2027-peut-etre-le-plus-gros-defi-de-ma-carriere/1745604#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-23T14:42+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/lucas-pouille-au-rolex-paris-masters-cette-annee-p-lahalle-l-equipe/1500000002657709/116:46,1946:1266-828-552-75/1b8d7.jpg",
-   "titre": "Lucas Pouille explique pourquoi il a décidé de revenir sur le circuit ATP en 2027 : « Peut-être le plus gros défi de ma carrière »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.franceinfo.fr/sports/tennis/oui-je-reviens-en-2027-a-la-competition-annonce-le-joueur-de-tennis-francais-lucas-pouille-ancien-membre-du-top-10-mondial_8295863.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
-   "source": "franceinfo",
-   "langue": "fr",
-   "date": "2026-11-23T14:30+00:00",
-   "image": "https://www.franceinfo.fr/pictures/IDU6OBomFI-wRGNKFcNq-ljy530/0x0:2107x1185/432x243/filters:format(jpg)/2026/11/23/6b042e460ae67505261200.jpg",
-   "titre": "\"Oui, je reviens en 2027 à la compétition\", annonce le joueur de tennis français Lucas Pouille, ancien membre du top 10 mondial",
    "blessure": false
   }
  ]
