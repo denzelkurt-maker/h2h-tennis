@@ -1,6 +1,6 @@
 # Contrôle de l'appli
 
-- Date (UTC) : 2026-12-04T06:10:40.419Z
+- Date (UTC) : 2026-12-05T06:08:47.721Z
 - Version de l'appli : 0.11.0
 - État : **OK**
 
@@ -14,12 +14,12 @@
 ```json
 {
  "public": {
-  "duree_chargement_s": 3.538,
+  "duree_chargement_s": 3.132,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 358554,
-   "joueurs": 11935,
-   "tournois": 10554,
+   "matchs": 358687,
+   "joueurs": 11939,
+   "tournois": 10555,
    "doublons": 0,
    "complements_dechiffres": false,
    "classement": {
@@ -53,8 +53,8 @@
    },
    "depuis_juin": {
     "Challenger tableau": {
-     "matchs": 3933,
-     "score_complet": 2171,
+     "matchs": 3953,
+     "score_complet": 2183,
      "stats": 0,
      "score_complet_pct": 55.2
     },
@@ -65,10 +65,10 @@
      "score_complet_pct": 59.3
     },
     "ITF": {
-     "matchs": 10198,
-     "score_complet": 5944,
+     "matchs": 10311,
+     "score_complet": 6006,
      "stats": 0,
-     "score_complet_pct": 58.3
+     "score_complet_pct": 58.2
     },
     "ATP qualifications": {
      "matchs": 746,
@@ -86,12 +86,12 @@
   }
  },
  "complet": {
-  "duree_chargement_s": 3.015,
+  "duree_chargement_s": 2.6,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 359174,
-   "joueurs": 11956,
-   "tournois": 10556,
+   "matchs": 359239,
+   "joueurs": 11960,
+   "tournois": 10557,
    "doublons": 0,
    "complements_dechiffres": true,
    "classement": {
@@ -125,20 +125,20 @@
    },
    "depuis_juin": {
     "Challenger tableau": {
-     "matchs": 4082,
-     "score_complet": 4076,
-     "stats": 3800,
+     "matchs": 4094,
+     "score_complet": 4088,
+     "stats": 3811,
      "score_complet_pct": 99.9
     },
     "Challenger qualifications": {
-     "matchs": 3240,
-     "score_complet": 3235,
-     "stats": 2760,
+     "matchs": 3260,
+     "score_complet": 3255,
+     "stats": 2779,
      "score_complet_pct": 99.8
     },
     "ITF": {
-     "matchs": 10541,
-     "score_complet": 10509,
+     "matchs": 10574,
+     "score_complet": 10542,
      "stats": 4234,
      "score_complet_pct": 99.7
     },
