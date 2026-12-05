@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T13:52+00:00",
+ "maj": "2026-12-05T15:27+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,24 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/andrey-rublev-sur-une-fameuse-soiree-arrosee-avec-daniil-medvedev-cest-la-chose-la-plus-degoutante-quon-puisse-boire",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T14:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/12/Russie-coupe-davis-rublev-medvedev-karatsev-khachanov-donskoy-1024x683.jpeg",
+   "titre": "Andrey Rublev sur une fameuse soirée arrosée avec Daniil Medvedev : « C’est la chose la plus dégoûtante qu’on puisse boire »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/francisco-cerundolo-qui-sest-entraine-pendant-plusieurs-jours-avec-novak-djokovic-il-ne-ma-pas-vraiment-donne-de-conseils-et-cela-pour-une-raison",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T14:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/06/Cerundolo-RG-2024-1024x544.jpeg",
+   "titre": "Francisco Cerundolo, qui s’est entraîné pendant plusieurs jours avec Novak Djokovic : « Il ne m’a pas vraiment donné de conseils, et cela pour une raison »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/toni-nadal-sur-le-joueur-capable-de-rivaliser-avec-alcaraz-et-sinner-je-pense-quil-a-ses-chances-de-remporter-roland-garros",
    "source": "We Love Tennis",
@@ -3730,26 +3748,6 @@
    "date": "2026-11-24T09:22+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2024/11/Italie-Coupe-Davis-Berrettini-Sinner-Musetti-Volandri-1024x537.jpeg",
    "titre": "Le magnifique message de Musetti envers Sinner : « Jannik est la force motrice du tennis italien, et pour moi, il est une grande source d’inspiration »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/11/jannik-sinner-must-not-rush-comeback-from-surgery-warns-berrettini/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-11-24T09:11+00:00",
-   "image": null,
-   "vo": "Jannik Sinner Must Not Rush Comeback From Surgery, Warns Berrettini",
-   "titre": "Jannik Sinner ne doit pas se précipiter pour revenir après son opération, prévient Berrettini",
-   "titre_fr": "Jannik Sinner ne doit pas se précipiter pour revenir après son opération, prévient Berrettini",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Seulement-deux-trophees-sur-le-circuit-atp-cette-saison-alexander-zverev-est-devenu-le-numero-1-mondial-terminant-l-annee-avec-le-moins-de-titres/1745743#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-24T08:45+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/alexander-zverev-aux-finales-atp-f-faugere-l-equipe/1500000002658199/0:0,1998:1332-828-552-75/25a5c.jpg",
-   "titre": "Seulement deux trophées sur le circuit ATP cette saison : Alexander Zverev est devenu le numéro 1 mondial terminant l'année avec le moins de titres",
    "blessure": false
   }
  ]
