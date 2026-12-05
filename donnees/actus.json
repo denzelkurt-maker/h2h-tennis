@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T15:27+00:00",
+ "maj": "2026-12-05T17:29+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 45 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 14 articles",
+  "We Love Tennis": "ok, 15 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -28,6 +28,33 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-ancien-7e-mondial-recadre-vivement-carlos-alcaraz-il-a-la-memoire-courte",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T17:23+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-conf-presse-1-1024x528.jpeg",
+   "titre": "Un ancien 7e mondial recadre vivement Carlos Alcaraz : « Il a la mémoire courte »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jo-wilfried-tsonga-je-nai-jamais-vu-roger-federer-rafael-nadal-et-novak-djokovic-cramper-pendant-un-match",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T16:41+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Tsonga-Djokovic-Australie-2008-1024x421.jpg",
+   "titre": "Jo-Wilfried Tsonga : « Je n’ai jamais vu Roger Federer, Rafael Nadal et Novak Djokovic cramper pendant un match »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-classe-de-thiago-tirante-apres-la-plus-belle-victoire-de-sa-carriere-contre-novak-djokovic-jai-decide-de-ne-pas-celebrer-par-respect-pour-lui-pour-sa-carriere-et-pour-tout-ce-quil-a",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T15:30+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
+   "titre": "La classe de Thiago Tirante après la plus belle victoire de sa carrière contre Novak Djokovic : « J’ai décidé de ne pas célébrer par respect pour lui, pour sa carrière et pour tout ce qu’il accomplit »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/andrey-rublev-sur-une-fameuse-soiree-arrosee-avec-daniil-medvedev-cest-la-chose-la-plus-degoutante-quon-puisse-boire",
    "source": "We Love Tennis",
@@ -3721,33 +3748,6 @@
    "date": "2026-11-24T10:06+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Roddick-1-1024x515.jpg",
    "titre": "Roddick impressionné par le retour d’Alcaraz : « Il possède une capacité de réaction et une qualité de main comparables à celles de Federer lorsqu’il retournait mes services »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/toni-nadal-explique-avoir-tout-fait-pour-que-rafa-remporte-le-masters-jai-parfois-proteste-aupres-de-latp-et-je-leur-ai-dit-quils-pourraient-parfois-changer-la-surface",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T09:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2020/11/Nadal-Masters-coup-droit-1024x765.jpeg",
-   "titre": "Toni Nadal explique avoir tout fait pour que Rafa remporte le Masters : « J’ai parfois protesté auprès de l’ATP et je leur ai dit qu’ils pourraient parfois changer la surface, organiser ce tournoi sur terre battue »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/toni-nadal-sur-le-seul-grand-titre-qui-manque-a-rafa-jai-parfois-proteste-aupres-de-latp-et-je-leur-ai-dit-quils-pourraient-changer-la-surface-organiser-ce-tournoi-sur",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T09:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/01/Nadal-Brisbane-service-1024x532.jpeg",
-   "titre": "Toni Nadal sur le seul grand titre qui manque à Rafa : « J’ai parfois protesté auprès de l’ATP et je leur ai dit qu’ils pourraient changer la surface, organiser ce tournoi sur terre battue »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-magnifique-message-de-musetti-envers-sinner-jannik-est-la-force-motrice-du-tennis-italien-et-pour-moi-il-est-une-grande-source-dinspiration",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T09:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/11/Italie-Coupe-Davis-Berrettini-Sinner-Musetti-Volandri-1024x537.jpeg",
-   "titre": "Le magnifique message de Musetti envers Sinner : « Jannik est la force motrice du tennis italien, et pour moi, il est une grande source d’inspiration »",
    "blessure": false
   }
  ]
