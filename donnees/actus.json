@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T09:35+00:00",
+ "maj": "2026-12-05T11:35+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 45 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 12 articles",
+  "We Love Tennis": "ok, 13 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -35,6 +35,62 @@
    "date": "2026-12-05T12:06+00:00",
    "image": null,
    "titre": "5 décembre 1988 : le jour où Boris Becker a remporté son premier Masters",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/sorana-cirstea-announces-u-turn-on-tennis-retirement/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-05T11:26+00:00",
+   "image": null,
+   "vo": "Sorana Cirstea Announces U-Turn On Tennis Retirement",
+   "titre": "Sorana Cirstea annonce son revirement de décision concernant sa retraite du tennis",
+   "titre_fr": "Sorana Cirstea annonce son revirement de décision concernant sa retraite du tennis",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/murray-sur-sa-rivalite-avec-federer-nadal-et-djokovic-a-certains-moments-de-ma-carriere-etre-3e-ou-4e-mondial-me-paraissait-insignifiant-atteindre-la-finale-de-lopen-daustralie-pour-la-cinq",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T11:12+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/01/Murray-conf-OA-2024-1024x560.jpeg",
+   "titre": "Murray sur sa rivalité avec Federer, Nadal et Djokovic : « À certains moments de ma carrière, être 3e ou 4e mondial me paraissait insignifiant. Atteindre la finale de l’Open d’Australie pour la cinquième fois pouvait me ",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/sinner-craque-completement-et-narrive-plus-a-se-retenir",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T10:51+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-1024x536.jpeg",
+   "titre": "Sinner craque complétement et n’arrive plus à se retenir !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/A-36-ans-sorana-cirstea-renonce-a-prendre-sa-retraite/1748610#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-05T10:39+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/sorana-cirstea-sera-toujours-sur-le-circuit-wta-en-2027-a-martin-l-equipe/1500000002668576/0:0,2000:1333-828-552-75/cea43.jpg",
+   "titre": "À 36 ans, Sorana Cirstea renonce à prendre sa retraite",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/francisco-cerundolo-sur-son-premier-affrontement-face-a-rafael-nadal-il-sautait-et-courait-volontairement-pour-que-je-le-voie-il-marchait-juste-derriere-moi-a-me-respirer-dans-la-nuque",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T10:06+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/06/Cerundolo-wim-1024x468.jpeg",
+   "titre": "Francisco Cerundolo sur son premier affrontement face à Rafael Nadal : « Il sautait et courait volontairement pour que je le voie. Il marchait juste derrière moi, à me respirer dans la nuque »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-legende-bertolucci-defend-sinner-face-aux-critiques-il-a-encore-dix-ans-de-carriere-il-est-absurde-pour-lui-de-precipiter-les-choses",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T09:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-sourire-trophee-wim-1024x539.jpeg",
+   "titre": "La légende Bertolucci défend Sinner face aux critiques : « Il a encore dix ans de carrière. Il est absurde pour lui de précipiter les choses »",
    "blessure": false
   },
   {
@@ -3695,70 +3751,6 @@
    "titre": "« J'avais la bouche grande ouverte, horrifié » : Patten abandonne Heliovaara pour faire équipe avec Skupski",
    "titre_fr": "« J'avais la bouche grande ouverte, horrifié » : Patten abandonne Heliovaara pour faire équipe avec Skupski",
    "blessure": true
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/11/report-jannik-sinner-to-have-knee-surgery-and-will-miss-australian-open/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-11-23T20:54+00:00",
-   "image": null,
-   "vo": "REPORT: Jannik Sinner To Have Knee Surgery And Will Miss Australian Open",
-   "titre": "ARTICLE : Jannik Sinner va subir une opération du genou et manquera l’Open d’Australie",
-   "titre_fr": "ARTICLE : Jannik Sinner va subir une opération du genou et manquera l’Open d’Australie",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/berrettini-called-up-davidovich-fokina-and-shapovalov-out-the-davis-cup-final-8-squads-867814.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-23T20:52+00:00",
-   "image": null,
-   "vo": "Berrettini called up, Davidovich Fokina and Shapovalov out: the Davis Cup Final 8 squads",
-   "titre": "Berrettini appelé, Davidovich Fokina et Shapovalov écartés : les équipes des 8 finalistes de la Coupe Davis",
-   "titre_fr": "Berrettini appelé, Davidovich Fokina et Shapovalov écartés : les équipes des 8 finalistes de la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/alexander-zverev-olga-sharypova-violences-conjugales-accusations-denegations-abus-atp-503795.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-23T20:40+00:00",
-   "image": null,
-   "titre": "Accusations de violence conjugale envers Zverev : les 22 dates-clés",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/alexander-zverev-ex-girl-friend-olga-sharypova-domestic-abuse-violence-accusations-dates-503798.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-23T20:40+00:00",
-   "image": null,
-   "vo": "Domestic abuse allegations against Alexander Zverev: Key dates – updated in November 2026",
-   "titre": "Allégations de violences conjugales à l'encontre d'Alexander Zverev : dates clés – mise à jour en novembre 2026",
-   "titre_fr": "Allégations de violences conjugales à l'encontre d'Alexander Zverev : dates clés – mise à jour en novembre 2026",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/zverev-faces-civil-lawsuit-from-former-partner-brenda-patea-over-his-lequipe-interview-867813.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-23T20:20+00:00",
-   "image": null,
-   "vo": "Zverev faces civil lawsuit from former partner Brenda Patea over his L’Équipe interview",
-   "titre": "Zverev fait l'objet d'une plainte civile déposée par son ancienne compagne Brenda Patea à la suite de son entretien avec L’Équipe",
-   "titre_fr": "Zverev fait l'objet d'une plainte civile déposée par son ancienne compagne Brenda Patea à la suite de son entretien avec L’Équipe",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/sinner-to-undergo-knee-surgery-in-finland-on-tuesday-set-to-miss-the-australian-open-report-867806.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-23T19:00+00:00",
-   "image": null,
-   "vo": "Sinner undergoes “minor surgery” on his iliotibial band, no timeline given for his return",
-   "titre": "Sinner subit une « opération mineure » de son fascia lata, aucune date n’est donnée pour son retour",
-   "blessure": true,
-   "titre_fr": "Sinner subit une « opération mineure » de son fascia lata, aucune date n’est donnée pour son retour"
   }
  ]
 }
