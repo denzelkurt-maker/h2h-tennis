@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T02:17+00:00",
+ "maj": "2026-12-05T03:42+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -23,7 +23,7 @@
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 16 articles",
-  "ESPN": "ok, 20 articles",
+  "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 20 articles",
   "Ubitennis": "ok, 18 articles"
  },
@@ -44,8 +44,9 @@
    "date": "2026-12-05T07:13+00:00",
    "image": null,
    "vo": "December 5, 1982: The day Chris Evert won the Australian Open to complete the career Grand Slam",
-   "titre": "December 5, 1982: The day Chris Evert won the Australian Open to complete the career Grand Slam",
-   "blessure": false
+   "titre": "5 décembre 1982 : le jour où Chris Evert a remporté l'Open d'Australie pour réaliser le Grand Chelem de sa carrière",
+   "blessure": false,
+   "titre_fr": "5 décembre 1982 : le jour où Chris Evert a remporté l'Open d'Australie pour réaliser le Grand Chelem de sa carrière"
   },
   {
    "lien": "https://www.tennismajors.com/atp/machac-ends-7-5-year-partnership-with-coach-daniel-vacek-hires-tillstrom-as-head-coach-868137.html",
