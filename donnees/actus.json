@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T17:29+00:00",
+ "maj": "2026-12-05T19:39+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 45 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 15 articles",
+  "We Love Tennis": "ok, 14 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -28,6 +28,15 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/rublev-tranche-entre-federer-nadal-et-djokovic-cest-ladversaire-le-plus-redoutable-de-tous-cest-comme-sil-ne-faisait-rien-dextraordinaire-et-pourtant-il-parvient-toujours-a-re",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T18:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/09/Rublev-chaise--1024x512.jpeg",
+   "titre": "Rublev tranche entre Federer, Nadal et Djokovic : « C’est l’adversaire le plus redoutable de tous. C’est comme s’il ne faisait rien d’extraordinaire, et pourtant, il parvient toujours à réaliser quelque chose d’incroyabl",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/un-ancien-7e-mondial-recadre-vivement-carlos-alcaraz-il-a-la-memoire-courte",
    "source": "We Love Tennis",
@@ -3739,15 +3748,6 @@
    "vo": "Steve Flink – Carlos Alcaraz Rules in Turin and Ends 2026 in Style",
    "titre": "Steve Flink – Carlos Alcaraz règne à Turin et termine 2026 en beauté",
    "titre_fr": "Steve Flink – Carlos Alcaraz règne à Turin et termine 2026 en beauté",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/roddick-impressionne-par-le-retour-dalcaraz-il-possede-une-capacite-de-reaction-et-une-qualite-de-main-comparables-a-celles-de-federer-lorsquil-retournait-mes-services",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T10:06+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Roddick-1-1024x515.jpg",
-   "titre": "Roddick impressionné par le retour d’Alcaraz : « Il possède une capacité de réaction et une qualité de main comparables à celles de Federer lorsqu’il retournait mes services »",
    "blessure": false
   }
  ]
