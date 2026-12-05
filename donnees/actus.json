@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T07:57+00:00",
+ "maj": "2026-12-05T09:35+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -38,12 +38,30 @@
    "blessure": false
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/un-top-50-sexprime-sur-le-dopage-et-laffaire-rinderknech-ils-frappent-a-votre-porte-a-limproviste-a-5-ou-6-heures-du-matin-vous-devez-uriner-dans-un-flacon-en-respectant-une-certaine",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T08:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Rinderknech-Djokovic-1024x555.jpeg",
+   "titre": "Un Top 50 s’exprime sur le dopage et l’affaire Rinderknech : « Ils frappent à votre porte à l’improviste à 5 ou 6 heures du matin. Vous devez uriner dans un flacon en respectant une certaine quantité… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/toni-nadal-sur-la-nouvelle-generation-il-manque-aux-jeunes-daujourdhui-cet-etat-desprit-qui-consiste-a-toujours-vouloir-progresser-je-disais-constamment-a-rafa-qu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T08:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/05/Toni-Nadal-1024x555.jpeg",
+   "titre": "Toni Nadal sur la nouvelle génération : « Il manque aux jeunes d’aujourd’hui cet état d’esprit qui consiste à toujours vouloir progresser. Je disais constamment à Rafa qu’il fallait apporter de nouvelles choses à son jeu",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/roger-federer-sur-le-temps-quil-lui-a-fallu-pour-etre-reconnu-dans-son-pays-en-suisse-je-plaisantais-en-disant-quil-avait-fallu-que-je-gagne-trois-fois-wimbledon-pour-que-l",
    "source": "We Love Tennis",
    "langue": "fr",
    "date": "2026-12-05T07:18+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Federer-Roger-1024x599.jpeg",
-   "titre": "Roger Federer sur le temps qu’il lui a fallu pour être reconnu dans son pays : « En Suisse, je plaisantais en disant qu’il avait fallu que je gagne trois fois Wimbledon pour que les gens me disent : “Bon, tu es plutôt bo",
+   "titre": "Roger Federer sur le temps qu’il lui a fallu pour être reconnu dans son pays : « En Suisse, je plaisantais en disant qu’il avait fallu que je gagne trois fois Wimbledon pour que les gens me disent : ‘Tu es plutôt bon’ »",
    "blessure": false
   },
   {
@@ -3741,24 +3759,6 @@
    "titre": "Sinner subit une « opération mineure » de son fascia lata, aucune date n’est donnée pour son retour",
    "blessure": true,
    "titre_fr": "Sinner subit une « opération mineure » de son fascia lata, aucune date n’est donnée pour son retour"
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alcaraz-la-classe-incarnee-je-nai-pas-du-tout-limpression-detre-le-meilleur-joueur-du-monde-en-ce-moment-le-numero-1-cest-zverev-il-faut-quon-en-prenne-conscience",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T18:38+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Alcaraz-Zverev-1024x513.jpeg",
-   "titre": "Alcaraz, la classe incarnée : « Je n’ai pas du tout l’impression d’être le meilleur joueur du monde en ce moment. Le numéro 1, c’est Zverev. Il faut qu’on en prenne conscience »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rick-macci-senflamme-sur-carlos-alcaraz-nous-navons-jamais-vu-un-joueur-dote-dun-tel-talent",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T18:18+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-revers--1024x541.jpeg",
-   "titre": "Rick Macci s’enflamme sur Carlos Alcaraz : « Nous n’avons jamais vu un joueur doté d’un tel talent »",
-   "blessure": false
   }
  ]
 }
