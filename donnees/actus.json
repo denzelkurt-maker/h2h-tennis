@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T21:29+00:00",
+ "maj": "2026-12-05T23:25+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -29,10 +29,19 @@
  },
  "articles": [
   {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Boulogne-sur-mer-conserve-son-titre-de-champion-de-france-face-a-clermont-boulogne-billancourt-sacre-chez-les-femmes/1748742#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-05T21:31+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/hugo-gaston-et-le-tcb-ont-decroche-un-deuxieme-titre-consecutif-p-lahalle-l-equipe/1500000002669064/0:0,2000:1333-828-552-75/6655e.jpg",
+   "titre": "Boulogne-sur-Mer conserve son titre de champion de France face à Clermont, Boulogne-Billancourt sacré chez les femmes",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/rublev-tranche-entre-federer-nadal-et-djokovic-cest-ladversaire-le-plus-redoutable-de-tous-cest-comme-sil-ne-faisait-rien-dextraordinaire-et-pourtant-il-parvient-toujours-a-re",
    "source": "We Love Tennis",
    "langue": "fr",
-   "date": "2026-12-05T18:17+00:00",
+   "date": "2026-12-05T18:45+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2024/09/Rublev-chaise--1024x512.jpeg",
    "titre": "Rublev tranche entre Federer, Nadal et Djokovic : « C’est l’adversaire le plus redoutable de tous. C’est comme s’il ne faisait rien d’extraordinaire, et pourtant, il parvient toujours à réaliser quelque chose d’incroyabl",
    "blessure": false
@@ -3738,17 +3747,6 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Alex-1024x546.jpg",
    "titre": "Alex Corretja : « Alcaraz est au meilleur moment de sa carrière. Il a surmonté ses blessures et a appris à canaliser sa combativité pour mieux gérer ses efforts »",
    "blessure": true
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/11/steve-flink-carlos-alcaraz-rules-in-turin-and-ends-2026-in-style/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-11-24T10:23+00:00",
-   "image": null,
-   "vo": "Steve Flink – Carlos Alcaraz Rules in Turin and Ends 2026 in Style",
-   "titre": "Steve Flink – Carlos Alcaraz règne à Turin et termine 2026 en beauté",
-   "titre_fr": "Steve Flink – Carlos Alcaraz règne à Turin et termine 2026 en beauté",
-   "blessure": false
   }
  ]
 }
