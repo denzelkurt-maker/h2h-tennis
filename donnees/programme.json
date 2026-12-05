@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T23:37+00:00",
+ "maj": "2026-12-05T02:17+00:00",
  "source": "ESPN (API publique)",
  "note": "matchs de simple ATP à venir sur 3 jours et tournois ATP des 5 prochaines semaines ; heures en UTC ; Challenger et ITF non couverts",
  "colonnes_tournois": [
@@ -26,6 +26,13 @@
   "rang"
  ],
  "tournois": [
+  [
+   "865-2026",
+   "Next Gen ATP Finals presented by PIF",
+   "2026-12-08",
+   "2026-12-14",
+   null
+  ],
   [
    "925-2027",
    "ASB Classic",
@@ -2491,7 +2498,7 @@
   ],
   [
    "2026-12-14",
-   "Blumenau Challenger",
+   "Blumenau Open",
    "Blumenau",
    "Brazil",
    "Clay",
@@ -2644,6 +2651,15 @@
   ],
   [
    "2027-01-25",
+   "Empire Trnava Open",
+   "Trnava",
+   "Slovakia",
+   "Hard",
+   1,
+   50
+  ],
+  [
+   "2027-01-25",
    "Oeiras Indoors",
    "Oeiras",
    "Portugal",
@@ -2668,15 +2684,6 @@
    "Hard",
    0,
    75
-  ],
-  [
-   "2027-01-25",
-   "Trnava Challenger",
-   "Trnava",
-   "Slovakia",
-   "Hard",
-   1,
-   50
   ],
   [
    "2027-01-25",
@@ -2733,10 +2740,10 @@
   "salle",
   "categorie"
  ],
- "challenger_maj": "2026-12-04T05:48+00:00",
+ "challenger_maj": "2026-12-05T02:18+00:00",
  "challenger_source": "Wikipédia (CC BY-SA 4.0), pages « AAAA ATP Challenger Tour »",
  "sonde_classement": {
-  "date": "2026-12-04T23:37+00:00",
+  "date": "2026-12-05T02:17+00:00",
   "essais": [
    {
     "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/rankings",

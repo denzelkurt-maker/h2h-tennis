@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T23:37+00:00",
+ "maj": "2026-12-05T02:17+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -23,11 +23,30 @@
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 16 articles",
-  "ESPN": "erreur : no element found: line 1, column 0",
+  "ESPN": "ok, 20 articles",
   "Tennis Majors (EN)": "ok, 20 articles",
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/atp-actualite/masters-atp/5-decembre-1988-jour-ou-becker-remporte-son-premier-masters-311219.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-05T12:06+00:00",
+   "image": null,
+   "titre": "5 décembre 1988 : le jour où Boris Becker a remporté son premier Masters",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/australian-open-news/december-5-1982-the-day-chris-evert-won-the-australian-open-to-complete-the-career-grand-slam-519198.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-05T07:13+00:00",
+   "image": null,
+   "vo": "December 5, 1982: The day Chris Evert won the Australian Open to complete the career Grand Slam",
+   "titre": "December 5, 1982: The day Chris Evert won the Australian Open to complete the career Grand Slam",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/atp/machac-ends-7-5-year-partnership-with-coach-daniel-vacek-hires-tillstrom-as-head-coach-868137.html",
    "source": "Tennis Majors (EN)",
@@ -3738,26 +3757,6 @@
    "date": "2026-11-23T18:09+00:00",
    "image": "https://medias.lequipe.fr/img-photo-jpg/jannik-sinner-durant-wimbledon-a-reau-l-equipe/1500000002657897/111:63,1888:1248-828-552-75/d47c4.jpg",
    "titre": "Quel sera le classement de Jannik Sinner s'il manque les trois premiers mois de 2027 ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lucas-pouille-apres-lannonce-de-son-grand-retour-jaimerais-beaucoup-etre-a-roland-garros",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-23T17:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Pouille-wim-2024-Lucas-1024x534.jpeg",
-   "titre": "Lucas Pouille, après l’annonce de son grand retour : « J’aimerais beaucoup être à Roland-Garros »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/i-would-have-signed-it-zverev-proud-of-his-fight-and-of-his-season-despite-the-turin-final-867756.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-23T17:23+00:00",
-   "image": null,
-   "vo": "“I would have signed it”: Zverev proud of his fight and of his season despite the Turin final",
-   "titre": "« Je l'aurais signé » : Zverev est fier de son combat et de sa saison malgré la finale de Turin",
-   "titre_fr": "« Je l'aurais signé » : Zverev est fier de son combat et de sa saison malgré la finale de Turin",
    "blessure": false
   }
  ]
