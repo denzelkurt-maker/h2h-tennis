@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T05:38+00:00",
+ "maj": "2026-12-05T07:57+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -35,6 +35,15 @@
    "date": "2026-12-05T12:06+00:00",
    "image": null,
    "titre": "5 décembre 1988 : le jour où Boris Becker a remporté son premier Masters",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/roger-federer-sur-le-temps-quil-lui-a-fallu-pour-etre-reconnu-dans-son-pays-en-suisse-je-plaisantais-en-disant-quil-avait-fallu-que-je-gagne-trois-fois-wimbledon-pour-que-l",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T07:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Federer-Roger-1024x599.jpeg",
+   "titre": "Roger Federer sur le temps qu’il lui a fallu pour être reconnu dans son pays : « En Suisse, je plaisantais en disant qu’il avait fallu que je gagne trois fois Wimbledon pour que les gens me disent : “Bon, tu es plutôt bo",
    "blessure": false
   },
   {
@@ -3749,15 +3758,6 @@
    "date": "2026-11-23T18:18+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-revers--1024x541.jpeg",
    "titre": "Rick Macci s’enflamme sur Carlos Alcaraz : « Nous n’avons jamais vu un joueur doté d’un tel talent »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Quel-sera-le-classement-de-jannik-sinner-s-il-manque-les-trois-premiers-mois-de-2027/1745672#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-23T18:09+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/jannik-sinner-durant-wimbledon-a-reau-l-equipe/1500000002657897/111:63,1888:1248-828-552-75/d47c4.jpg",
-   "titre": "Quel sera le classement de Jannik Sinner s'il manque les trois premiers mois de 2027 ?",
    "blessure": false
   }
  ]
