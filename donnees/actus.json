@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T11:35+00:00",
+ "maj": "2026-12-05T13:52+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -16,9 +16,9 @@
  ],
  "flux": {
   "L'Équipe": "ok, 45 articles",
-  "Tennis Majors": "ok, 21 articles",
+  "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 13 articles",
+  "We Love Tennis": "ok, 14 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -29,12 +29,68 @@
  },
  "articles": [
   {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/masters-atp/5-decembre-1988-jour-ou-becker-remporte-son-premier-masters-311219.html",
+   "lien": "https://www.welovetennis.fr/atp/toni-nadal-sur-le-joueur-capable-de-rivaliser-avec-alcaraz-et-sinner-je-pense-quil-a-ses-chances-de-remporter-roland-garros",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T13:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/05/Toni-Nadal-1024x555.jpeg",
+   "titre": "Toni Nadal sur le joueur capable de rivaliser avec Alcaraz et Sinner : « Je pense qu’il a ses chances de remporter Roland-Garros »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/australian-open-news/australian-open-2027-dates-draw-tickets-and-opening-week-schedule-868098.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-05T13:44+00:00",
+   "image": null,
+   "vo": "Australian Open 2027: dates, draw, tickets and Opening Week schedule",
+   "titre": "Open d'Australie 2027 : dates, tirage au sort, billets et programme de la semaine d'ouverture",
+   "titre_fr": "Open d'Australie 2027 : dates, tirage au sort, billets et programme de la semaine d'ouverture",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/roger-federer-avant-daffronter-une-pepite-du-circuit-dans-un-match-exhibition-cest-sans-aucun-doute-lun-des-joueurs-les-plus-passionnants-du-circuit",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T12:43+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/08/Federer-regard-1024x555.jpeg",
+   "titre": "Roger Federer avant d’affronter une pépite du circuit dans un match exhibition : « C’est sans aucun doute l’un des joueurs les plus passionnants du circuit »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/wta/la-dictature-des-joueuses-de-tennis-dans-le-classement-des-sportives-les-mieux-payees-de-lannee",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T12:13+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Coco-Gauff-1024x523.jpeg",
+   "titre": "La dictature des joueuses de tennis dans le classement des sportives les mieux payées de l’année",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp/machac-met-fin-a-sept-ans-et-demi-de-collaboration-avec-daniel-vacek-et-engage-tillstrom-comme-entraineur-principal-811273.html",
    "source": "Tennis Majors",
    "langue": "fr",
-   "date": "2026-12-05T12:06+00:00",
+   "date": "2026-12-05T11:53+00:00",
    "image": null,
-   "titre": "5 décembre 1988 : le jour où Boris Becker a remporté son premier Masters",
+   "titre": "Machac met fin à sept ans et demi de collaboration avec Daniel Vacek et engage Tillstrom comme entraîneur principal",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp/cobolli-se-separe-de-deux-membres-de-son-equipe-avant-2027-son-pere-stefano-reste-son-entraineur-811275.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-05T11:52+00:00",
+   "image": null,
+   "titre": "Cobolli se sépare de deux membres de son équipe avant 2027, son père Stefano reste son entraîneur",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-ancien-16e-mondial-sonne-le-glas-pour-novak-djokovic-il-lui-est-de-plus-en-plus-difficile-de-maintenir-un-niveau-de-performance-de-premier-plan-de-maniere-constante-pendant-deux-semaines-par-an",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-05T11:40+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1-1024x544.jpeg",
+   "titre": "Un ancien 16e mondial sonne le glas pour Novak Djokovic : « Il lui est de plus en plus difficile de maintenir un niveau de performance de premier plan de manière constante pendant deux semaines par an. C’est pourquoi je ",
    "blessure": false
   },
   {
@@ -55,6 +111,15 @@
    "date": "2026-12-05T11:12+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2024/01/Murray-conf-OA-2024-1024x560.jpeg",
    "titre": "Murray sur sa rivalité avec Federer, Nadal et Djokovic : « À certains moments de ma carrière, être 3e ou 4e mondial me paraissait insignifiant. Atteindre la finale de l’Open d’Australie pour la cinquième fois pouvait me ",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp-actualite/masters-atp/5-decembre-1988-jour-ou-becker-remporte-son-premier-masters-311219.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-05T11:00+00:00",
+   "image": null,
+   "titre": "5 décembre 1988 : le jour où Boris Becker a remporté son premier Masters",
    "blessure": false
   },
   {
@@ -623,6 +688,15 @@
    "date": "2026-12-02T12:17+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Alexander-Bublik-1024x555.jpeg",
    "titre": "Alexander Bublik : « Si Carlos Alcaraz a l’objectif de dépasser Roger Federer, Rafael Nadal et Novak Djokovic au nombre de titres du Grand Chelem, il y parviendra. Je n’en doute pas »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp/il-faudra-remettre-ca-bientot-nadal-et-federer-de-nouveau-reunis-sur-un-court-a-la-rafa-nadal-academy-811256.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-02T12:00+00:00",
+   "image": null,
+   "titre": "« Il faudra remettre ça bientôt » : Nadal et Federer de nouveau réunis sur un court à la Rafa Nadal Academy",
    "blessure": false
   },
   {
@@ -3677,80 +3751,6 @@
    "image": "https://medias.lequipe.fr/img-photo-jpg/alexander-zverev-aux-finales-atp-f-faugere-l-equipe/1500000002658199/0:0,1998:1332-828-552-75/25a5c.jpg",
    "titre": "Seulement deux trophées sur le circuit ATP cette saison : Alexander Zverev est devenu le numéro 1 mondial terminant l'année avec le moins de titres",
    "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/coupe-davis/coupe-davis-la-paire-arribage-olivetti-va-obliger-monfils-a-prendre-sa-premiere-grosse-decision_AV-202611240349.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-24T08:23+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/74inbBNvNPWBquXIT_cT8OZF3iI=/0x0:2032x1143/800x0/images/Theo-Arribage-et-Albano-Olivetti-lors-du-Masters-ATP-a-Turin-le-22-novembre-2026-2388514.jpg",
-   "titre": "Coupe Davis: la paire Arribagé-Olivetti va obliger Monfils à prendre sa première grosse décision",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-ancien-top-10-ne-comprend-pas-les-critiques-a-propos-de-zverev-numero-un-mondial-tu-joues-le-gars-qui-est-en-face-de-toi-zverev-se-pointe-semaine-apres-semaine-et-joue-tous-les-tournois-il",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T08:21+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/05/Isner-service-Madrid-2021-1024x683.jpeg",
-   "titre": "Un ancien Top 10 ne comprend pas les critiques à propos de Zverev numéro un mondial : « Tu joues le gars qui est en face de toi… Zverev se pointe semaine après semaine et joue tous les tournois. Il est d’une durabilité r",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/john-isner-repond-aux-critiques-sur-zverev-et-il-a-tout-dit-sinner-figurait-dans-le-tableau-de-roland-garros-et-alcaraz-dans-celui-de-lus-open-et-il-a-remporte-les-deux-tournois",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T08:21+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-numero-1-trophee-coupe-1024x515.jpeg",
-   "titre": "John Isner répond aux critiques sur Zverev, et il a tout dit : « Sinner figurait dans le tableau de Roland-Garros et Alcaraz dans celui de l’US Open. Et il a remporté les deux tournois »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-presse-espagnol-salue-lengagement-dalcaraz-hier-il-gagne-cinq-milions-et-aujourdhui-il-est-deja-engage-a-100-avec-lequipe-de-coupe-davis",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T07:51+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-celebration--1024x512.jpeg",
-   "titre": "La presse Espagnol salue l’engagement d’Alcaraz : « Hier il gagne cinq milions et aujourd’hui il est déjà engagé à 100% avec l’équipe de Coupe Davis »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-presse-espagnole-salue-lengagement-dalcaraz-hier-il-gagne-cinq-millions-et-aujourdhui-il-est-deja-engage-a-100-avec-lequipe-de-coupe-davis",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T07:51+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-celebration--1024x512.jpeg",
-   "titre": "La presse espagnole salue l’engagement d’Alcaraz : « Hier il gagne cinq millions et aujourd’hui il est déjà engagé à 100% avec l’équipe de Coupe Davis »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-docteur-reconnu-previent-sinner-apres-5-mois-de-traitements-sans-resultat-operer-la-bandelette-ilio-tibiale-est-le-bon-choix-cest-une-intervention-rapide-avec-mobilisation-immediate",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T07:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
-   "titre": "Un docteur reconnu prévient Sinner : « Après 5 mois de traitements sans résultat, opérer la bandelette ilio-tibiale est le bon choix. C’est une intervention rapide avec mobilisation immédiate, mais… »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/A-peine-les-finales-atp-terminees-a-turin-que-la-coupe-davis-rappelle-deja-ses-cadors-a-bologne/1745674#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-24T06:35+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "À peine les Finales ATP terminées à Turin que la Coupe Davis rappelle déjà ses cadors à Bologne",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50577214/henry-patten-neal-skupski-harri-heliovaara",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-23T23:46+00:00",
-   "image": null,
-   "vo": "'My mouth was open in horror': Patten drops Heliovaara to team up with Skupski",
-   "titre": "« J'avais la bouche grande ouverte, horrifié » : Patten abandonne Heliovaara pour faire équipe avec Skupski",
-   "titre_fr": "« J'avais la bouche grande ouverte, horrifié » : Patten abandonne Heliovaara pour faire équipe avec Skupski",
-   "blessure": true
   }
  ]
 }
