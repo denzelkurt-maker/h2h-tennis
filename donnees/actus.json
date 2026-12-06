@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T09:34+00:00",
+ "maj": "2026-12-06T11:32+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 45 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 14 articles",
+  "We Love Tennis": "ok, 13 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -28,6 +28,42 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-apercu-pour-la-premiere-fois-en-bequilles",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T11:12+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-RG-1024x528.jpeg",
+   "titre": "Jannik Sinner aperçu pour la première fois en béquilles",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Apres-plus-de-huit-mois-loin-du-circuit-arthur-cazaux-reprend-avec-succes-la-competition-en-qualifications-du-challenger-de-copenhague/1748821#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-06T10:39+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Après plus de huit mois loin du circuit, Arthur Cazaux reprend avec succès la compétition en qualifications du Challenger de Copenhague",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rick-macci-est-categorique-je-nai-absolument-aucun-doute-sur-le-fait-quil-redeviendra-numero-un-mondial",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T10:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/12/Rick.jpg",
+   "titre": "Rick Macci est catégorique : « Je n’ai absolument aucun doute sur le fait qu’il redeviendra numéro un mondial »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/djokovic-revele-ladversaire-le-plus-sous-cote-de-sa-carriere-je-pense-que-les-gens-oublient-tres-souvent-quil-a-accompli-davantage-que-90-des-joueurs-dans-lhistoire-du-tennis",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T09:47+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Djokovic-conf-1024x529.jpg",
+   "titre": "Djokovic révèle l’adversaire le plus sous-côté de sa carrière : « Je pense que les gens oublient très souvent qu’il a accompli davantage que 90 % des joueurs dans l’histoire du tennis »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/fr/open-australie-actualite/6-decembre-1984-jour-sukova-empeche-navratilova-reussir-grand-chelem-311302.html",
    "source": "Tennis Majors",
@@ -47,12 +83,30 @@
    "blessure": false
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-aurait-il-trouve-lamour",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T09:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Masters-1024x513.jpeg",
+   "titre": "Carlos Alcaraz aurait-il trouvé l’amour ?",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/rafael-nadal-devoile-son-mont-rushmore-du-tennis-et-ne-soublie-pas-rod-laver-roger-federer-novak-djokovic-et-moi-meme",
    "source": "We Love Tennis",
    "langue": "fr",
    "date": "2026-12-06T08:52+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Federer-Nadal-Djokovic-Murray-hommage-RG-2025-1024x555.jpeg",
    "titre": "Rafael Nadal dévoile son « Mont Rushmore » du tennis et ne s’oublie pas : « Rod Laver, Roger Federer, Novak Djokovic et moi même… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-devoile-son-mont-rushmore-du-tennis-et-ne-soublie-pas",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T08:52+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Nadal-1024x552.jpg",
+   "titre": "Rafael Nadal dévoile son « Mont Rushmore » du tennis et ne s’oublie pas…",
    "blessure": false
   },
   {
@@ -3690,60 +3744,6 @@
    "date": "2026-11-24T13:44+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-public-1-1024x510.jpeg",
    "titre": "Carlos Alcaraz persiste et signe : « Je ne joue pas pour entrer dans l’histoire, je ne joue pas pour battre des records, je joue juste pour une seule chose… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp-wta/brad-gilbert-connait-deja-les-deux-vainqueurs-de-lopen-daustralie-2027-je-mise-sur-eux",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T13:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Alcaraz-Melbourne-Open-Australie-2025-court-ambiance-1024x545.jpeg",
-   "titre": "Brad Gilbert connaît déjà les deux vainqueurs de l’Open d’Australie 2027 : « Je mise sur eux »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Operation-reussie-pour-jannik-sinner-au-genou-droit-une-absence-de-trois-mois-annoncee/1745786#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-24T13:12+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/jannik-sinner-a-ete-opere-du-genou-droit-ce-mardi-a-reau-l-equipe/1500000002658491/0:0,1998:1332-828-552-75/49319.jpg",
-   "titre": "Opération réussie pour Jannik Sinner au genou droit, une absence de trois mois annoncée",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/tennis-jannik-sinner-opere-du-genou-plusieurs-mois-d-absence-a-venir_AD-202611240592.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-24T13:07+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/TdUih5Nz52grFs32wb8XABF0cjQ=/0x49:2048x1201/800x0/images/Jannick-Sinner-assiste-au-match-Juventus-AC-Milan-1-1-Serie-A-le-6-septembre-2026-2354502.jpg",
-   "titre": "Tennis: Jannik Sinner opéré du genou, plusieurs mois d’absence à venir",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/24-novembre-1996-le-jour-ou-pete-sampras-a-remporte-son-3e-masters-309304.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-24T13:00+00:00",
-   "image": null,
-   "titre": "24 novembre 1996 : le jour où Sampras a dominé Becker dans un des plus grands matchs de l’histoire",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Video/Coupe-davis-espagne-rafael-jodar-avant-la-phase-finale-de-la-coupe-davis-ici-tout-ne-depend-pas-de-soi/20246227#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-24T12:47+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Jodar : «Ici, tout ne dépend pas que de soi»",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/cobolli-accuse-le-coup-apres-la-tres-mauvaise-nouvelle-concernant-sinner-nous-ne-connaissons-pas-les-details-il-serait-donc-inutile-que-jen-parle-cest-en-tout-cas-un-coup-dur-p",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T12:40+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
-   "titre": "Cobolli accuse le coup après la très mauvaise nouvelle concernant Sinner : « Nous ne connaissons pas les détails, il serait donc inutile que j’en parle. C’est en tout cas un coup dur pour le tennis italien »",
    "blessure": false
   }
  ]
