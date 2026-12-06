@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T11:32+00:00",
+ "maj": "2026-12-06T13:47+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,42 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/grosse-inquietude-pour-fonseca-apres-son-exhibition-avec-federer",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T13:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Fonseca-conf-RG-2025-2-1024x573.jpeg",
+   "titre": "Grosse inquiétude pour Fonseca après son exhibition avec Federer",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/karen-khachanov-mene-7-0-dans-les-confrontations-contre-carlos-alcaraz-cest-un-peu-frustrant-de-ne-pas-encore-avoir-reussi-a-le-battre-mais-il-y-a-une-chose-qui-prouve-que-jen-suis-ca",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T13:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Khachanov-1024x555.jpeg",
+   "titre": "Karen Khachanov, mené 7–0 dans les confrontations contre Carlos Alcaraz : « C’est un peu frustrant de ne pas encore avoir réussi à le battre, mais il y a une chose qui prouve que j’en suis capable »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/federer-pas-respecte-ce-nest-pas-vraiment-la-meilleure-facon-de-traiter-quelquun-comme-roger",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T12:33+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Federer-wim-1024x473.jpeg",
+   "titre": "Federer pas respecté ? « Ce n’est pas vraiment la meilleure façon de traiter quelqu’un comme Roger »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-murray-sur-novak-djokovic-il-faisait-pratiquement-tout-un-peu-mieux-que-moi-mais-il-y-a-un-domaine-dans-lequel-jetais-superieur",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T11:37+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Murray-Djokovic-wim-2013-1024x526.jpg",
+   "titre": "Andy Murray sur Novak Djokovic : « Il faisait pratiquement tout un peu mieux que moi. Mais il y a un domaine dans lequel j’étais supérieur »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/jannik-sinner-apercu-pour-la-premiere-fois-en-bequilles",
    "source": "We Love Tennis",
@@ -3708,42 +3744,6 @@
    "date": "2026-11-24T14:15+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-revers-1024x507.jpeg",
    "titre": "Greg Rusedski rappelle à l’ordre Zverev, encore battu par Alcaraz : « Il a toujours ce petit défaut, et cela lui coûte très cher »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.franceinfo.fr/sports/tennis/atp/jannik-sinner-a-ete-opere-du-genou-droit-et-devrait-manquer-plusieurs-mois-de-competition_8297760.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
-   "source": "franceinfo",
-   "langue": "fr",
-   "date": "2026-11-24T14:14+00:00",
-   "image": "https://www.franceinfo.fr/pictures/egF1093hYVcgwNIC3rxE2gWSs-I/0x140:3615x2173/432x243/filters:format(jpg)/2026/10/03/6ac0c7f8843c0500153058.jpg",
-   "titre": "Jannik Sinner a été opéré du genou droit et devrait manquer plusieurs mois de compétition",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Video/Coupe-davis-espagne-nous-sommes-favoris-sans-aucun-doute-david-ferrer-avant-le-quart-de-finale-de-coupe-davis-entre-l-espagne-et-l-autriche/20246232#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-24T14:11+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Ferrer : «Nous sommes favoris sans aucun doute»",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Absent-depuis-juillet-jannik-sinner-s-envole-vers-la-finlande-pour-regler-le-plus-grand-defi-medical-de-sa-carriere/1745664#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-24T13:58+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Sinner face au plus grand défi médical de sa carrière",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-persiste-et-signe-je-ne-joue-pas-pour-entrer-dans-lhistoire-je-ne-joue-pas-pour-battre-des-records-je-joue-juste-pour-une-seule-chose",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T13:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-public-1-1024x510.jpeg",
-   "titre": "Carlos Alcaraz persiste et signe : « Je ne joue pas pour entrer dans l’histoire, je ne joue pas pour battre des records, je joue juste pour une seule chose… »",
    "blessure": false
   }
  ]
