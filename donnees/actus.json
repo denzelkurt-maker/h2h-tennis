@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T07:56+00:00",
+ "maj": "2026-12-06T09:34+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -35,6 +35,33 @@
    "date": "2026-12-06T09:35+00:00",
    "image": null,
    "titre": "6 décembre 1984 : Le jour où Sukova a empêché Navratilova de réussir le Grand Chelem",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/actu/carlos-alcaraz-aurait-il-trouve-lamour",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T09:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
+   "titre": "Carlos Alcaraz aurait-il trouvé l’amour ?",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-devoile-son-mont-rushmore-du-tennis-et-ne-soublie-pas-rod-laver-roger-federer-novak-djokovic-et-moi-meme",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T08:52+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Federer-Nadal-Djokovic-Murray-hommage-RG-2025-1024x555.jpeg",
+   "titre": "Rafael Nadal dévoile son « Mont Rushmore » du tennis et ne s’oublie pas : « Rod Laver, Roger Federer, Novak Djokovic et moi même… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/bublik-rend-hommage-a-zverev-a-roland-garros-jannik-etait-present-tandis-qua-lus-open-cetait-carlos-il-ny-a-absolument-rien-a-lui-reprocher-lun-de",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T08:10+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Bublik-RG-2025-2-1024x534.jpeg",
+   "titre": "Bublik rend hommage à Zverev : « À Roland-Garros, Jannik était présent, tandis qu’à l’US Open, c’était Carlos. Il n’y a absolument rien à lui reprocher. L’un des deux était bel et bien présent à chaque fois, mais ils n’o",
    "blessure": false
   },
   {
@@ -3717,35 +3744,6 @@
    "date": "2026-11-24T12:40+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
    "titre": "Cobolli accuse le coup après la très mauvaise nouvelle concernant Sinner : « Nous ne connaissons pas les détails, il serait donc inutile que j’en parle. C’est en tout cas un coup dur pour le tennis italien »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-blessure-de-jannik-sinner-a-ete-totalement-sous-estimee-quand-on-en-arrive-a-prendre-une-decision-pareille-en-novembre-apres-quatre-mois-cest-une-defaite-pour-tous-du-joueur-a-l",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T12:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-conf-presse-RG-2026-1024x556.jpeg",
-   "titre": "« La blessure de Jannik Sinner a été totalement sous-estimée. Quand on en arrive à prendre une décision pareille en novembre après quatre mois, c’est une défaite pour tous : du joueur à l’équipe, aux médecins », estime D",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/les-tensions-entre-musetti-et-berrettini-semblent-se-confirmer",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T11:52+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/11/Italie-Coupe-Davis-Berrettini-Sinner-Musetti-Volandri-1024x537.jpeg",
-   "titre": "Les tensions entre Musetti et Berrettini semblent se confirmer",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/november-24-1996-pete-sampras-won-his-3rd-masters-cup-309311.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-24T11:37+00:00",
-   "image": null,
-   "vo": "November 24, 1996: The day Sampras won his third ATP Finals crown after an epic battle with Becker",
-   "titre": "24 novemre 1996 : le jour où Sampras a remporté son troisième titre aux ATP Finals après une bataille épique contre Becker",
-   "titre_fr": "24 novemre 1996 : le jour où Sampras a remporté son troisième titre aux ATP Finals après une bataille épique contre Becker",
    "blessure": false
   }
  ]
