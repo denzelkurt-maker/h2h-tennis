@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T23:25+00:00",
+ "maj": "2026-12-06T01:57+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/6-decembre-1984-jour-sukova-empeche-navratilova-reussir-grand-chelem-311302.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-06T09:35+00:00",
+   "image": null,
+   "titre": "6 décembre 1984 : Le jour où Sukova a empêché Navratilova de réussir le Grand Chelem",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/australian-open-news/december-6-1984-the-day-when-sukova-prevented-navratilova-from-completing-the-calendar-year-grand-slam-311300.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-06T04:54+00:00",
+   "image": null,
+   "vo": "December 6, 1984: The day Sukova prevented Navratilova from completing the calendar-year Grand Slam",
+   "titre": "6 décembre 1984 : le jour où Suková a empêché Navrátilová de remporter le Grand Chelem de l'année civile",
+   "titre_fr": "6 décembre 1984 : le jour où Suková a empêché Navrátilová de remporter le Grand Chelem de l'année civile",
+   "blessure": false
+  },
   {
    "lien": "https://www.lequipe.fr/Tennis/Actualites/Boulogne-sur-mer-conserve-son-titre-de-champion-de-france-face-a-clermont-boulogne-billancourt-sacre-chez-les-femmes/1748742#at_medium=RSS_feeds",
    "source": "L'Équipe",
@@ -3728,24 +3748,6 @@
    "vo": "REPORT: Jannik Sinner Undergoes ‘Successful’ Knee Surgery In Finland",
    "titre": "RAPPORT : Jannik Sinner subit une opération du genou « réussie » en Finlande",
    "titre_fr": "RAPPORT : Jannik Sinner subit une opération du genou « réussie » en Finlande",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-duree-dabsence-de-jannik-sinner-devoilee-apres-son-operation-reussie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T11:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Sinner-323-1024x543.jpg",
-   "titre": "La durée d’absence de Jannik Sinner dévoilée après son opération réussie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alex-corretja-alcaraz-est-au-meilleur-moment-de-sa-carriere-il-a-surmonte-ses-blessures-et-a-appris-a-canaliser-sa-combativite-pour-mieux-gerer-ses-efforts",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T10:40+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Alex-1024x546.jpg",
-   "titre": "Alex Corretja : « Alcaraz est au meilleur moment de sa carrière. Il a surmonté ses blessures et a appris à canaliser sa combativité pour mieux gérer ses efforts »",
    "blessure": true
   }
  ]
