@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T15:28+00:00",
+ "maj": "2026-12-06T17:28+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,16 +18,76 @@
   "L'Équipe": "ok, 45 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 13 articles",
+  "We Love Tennis": "ok, 14 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 16 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 20 articles",
+  "Tennis Majors (EN)": "ok, 19 articles",
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.ubitennis.net/2026/12/report-nick-kyrgios-accused-of-drunken-tirade-physical-altercation-at-charity-event/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-06T17:06+00:00",
+   "image": null,
+   "vo": "REPORT: Nick Kyrgios Accused Of Drunken Tirade, Physical Altercation At Charity Event",
+   "titre": "RÉVÉLATION : Nick Kyrgios accusé d'avoir proféré des insultes en état d'ébriété et d'avoir été impliqué dans une altercation physique lors d'un événement caritatif",
+   "titre_fr": "RÉVÉLATION : Nick Kyrgios accusé d'avoir proféré des insultes en état d'ébriété et d'avoir été impliqué dans une altercation physique lors d'un événement caritatif",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/ivan-ljubicic-ancien-coach-de-roger-federer-quand-jai-commence-a-travailler-avec-lui-mentalement-cetait-difficile-contre-rafa-nadal-parce-quil-avait-perdu-beaucoup-de-matchs-mais-apres",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T16:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/09/Federer-team-équipe-coach-Ljubicic-Luthi-1024x543.jpg",
+   "titre": "Ivan Ljubicic, ancien coach de Roger Federer : « Quand j’ai commencé à travailler avec lui, mentalement c’était difficile contre Rafa Nadal, parce qu’il avait perdu beaucoup de matchs. Mais après, quand il a trouvé la cl",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/julien-benneteau-previent-tout-le-monde-dans-les-deux-trois-ans-carlos-alcaraz-peut-faire-quelque-chose-que-personne-na-jamais-fait",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T16:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-coupe-trophee-Masters-1024x513.jpeg",
+   "titre": "Julien Benneteau prévient tout le monde : « Dans les deux-trois ans, Carlos Alcaraz peut faire quelque chose que personne n’a jamais fait »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/emerson-jones-sweeny-basavareddy-the-first-six-australian-open-2027-wildcards-868132.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-06T16:03+00:00",
+   "image": null,
+   "vo": "Emerson Jones, Sweeny, Basavareddy: the first six Australian Open 2027 wildcards",
+   "titre": "Emerson Jones, Sweeny, Basavareddy : les six premières wild-cards de l'Open d'Australie 2027",
+   "titre_fr": "Emerson Jones, Sweeny, Basavareddy : les six premières wild-cards de l'Open d'Australie 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/there-would-be-no-coming-back-wawrinka-rules-out-a-return-from-retirement-868135.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-06T15:53+00:00",
+   "image": null,
+   "vo": "“There would be no coming back”: Wawrinka rules out a return from retirement",
+   "titre": "« Il n’y aurait pas de retour » : Wawrinka exclut un retour après sa retraite",
+   "titre_fr": "« Il n’y aurait pas de retour » : Wawrinka exclut un retour après sa retraite",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/cerundolo-apres-setre-entraine-avec-djokovic-novak-est-ultra-professionnel-il-entre-sur-le-court-se-transforme-en-tueur-puis-il-en-ressort-et-redevient-lui-meme",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T15:30+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Djokovic-RG-2026-1024x543.jpeg",
+   "titre": "Cerundolo, après s’être entraîné avec Djokovic : « Novak est ultra-professionnel. Il entre sur le court, se transforme en tueur, puis il en ressort et redevient lui-même »",
+   "blessure": false
+  },
   {
    "lien": "https://www.ubitennis.net/2026/12/time-and-less-pressure-roger-federers-advice-for-fonseca/",
    "source": "Ubitennis",
@@ -643,6 +703,17 @@
    "date": "2026-12-03T16:47+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-saladier-1024x530.jpeg",
    "titre": "Toni Nadal sans langue de bois sur la Coupe Davis : « Le niveau était vraiment bas. Sans vouloir dénigrer certains joueurs, les grandes compétitions ont toujours tiré leur prestige non seulement de la tradition et de la ",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/dimitrov-the-first-big-name-of-the-open-occitanie-2027-in-montpellier-868133.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-03T15:54+00:00",
+   "image": null,
+   "vo": "Dimitrov, the first big name of the Open Occitanie 2027 in Montpellier",
+   "titre": "Dimitrov, le premier grand nom de l’Open Occitanie 2027 à Montpellier",
+   "titre_fr": "Dimitrov, le premier grand nom de l’Open Occitanie 2027 à Montpellier",
    "blessure": false
   },
   {
@@ -3684,69 +3755,6 @@
    "titre": "Sinner renonce au traitement de son genou droit pour le faire réparer chirurgicalement",
    "titre_fr": "Sinner renonce au traitement de son genou droit pour le faire réparer chirurgicalement",
    "blessure": true
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Apres-avoir-tout-mis-en-oeuvre-pour-se-soigner-sans-recourir-a-la-chirurgie-jannik-sinner-confirme-avoir-ete-opere-du-genou-droit/1745871#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-24T17:40+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/jannik-sinner-a-ete-opere-du-genou-droit-a-reau-l-equipe/1500000002658751/0:0,2000:1333-828-552-75/d5d97.jpg",
-   "titre": "Après avoir « tout mis en oeuvre pour se soigner sans recourir à la chirurgie », Jannik Sinner confirme avoir été opéré du genou droit",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/sinner-opere-de-la-bandelette-ilio-tibiale-une-intervention-mineure-dit-il-sans-donner-de-date-de-retour-810945.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-24T17:27+00:00",
-   "image": null,
-   "titre": "Sinner opéré de la bandelette ilio-tibiale, une « intervention mineure » dit-il sans donner de date de retour",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/les-explications-de-jannik-sinner-apres-son-intervention-chirurgicale-au-genou-avec-mon-equipe-nous-avons-tout-mis-en-oeuvre-pour-soigner-ma-blessure-sans-recourir-a-une-operation-apres-des-prog",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T17:13+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Sinner-discours-1024x524.jpeg",
-   "titre": "Les explications de Jannik Sinner après son intervention chirurgicale au genou : « Avec mon équipe, nous avons tout mis en œuvre pour soigner ma blessure sans recourir à une opération. Après des progrès très encourageant",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/les-explications-de-jannik-sinner-apres-son-intervention-chirurgicale-avec-mon-equipe-nous-avons-tout-mis-en-oeuvre-pour-soigner-ma-blessure-sans-recourir-a-une-operation-apres-des-progres-tres",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T17:13+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Sinner-discours-1024x524.jpeg",
-   "titre": "Les explications de Jannik Sinner après son intervention chirurgicale : « Avec mon équipe, nous avons tout mis en œuvre pour soigner ma blessure sans recourir à une opération. Après des progrès très encourageants au débu",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Qualifs-a-roland-garros-essai-au-psg-reve-olympique-en-bobsleigh-et-agent-de-joueurs-les-mille-vies-de-laurent-rizzo-vice-champion-de-monde-avec-l-equipe-de-france-senior-de-tennis/1745626#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-24T16:49+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Roland-Garros, PSG et bobsleigh : les mille vies de Laurent Rizzo",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-premiere-photo-de-sinner-apres-son-operation-devoilee",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T16:47+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Jannik-Sinner-chute-1024x555.jpeg",
-   "titre": "La première photo de Sinner après son opération dévoilée",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/toni-nadal-sur-carlos-alcaraz-en-battant-alexander-zverev-surtout-en-labsence-de-jannik-sinner-il-a-prouve-une-chose",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T16:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/09/Sinner-Alcaraz-1024x555.jpeg",
-   "titre": "Toni Nadal sur Carlos Alcaraz : « En battant Alexander Zverev, surtout en l’absence de Jannik Sinner, il a prouvé une chose »",
-   "blessure": false
   }
  ]
 }
