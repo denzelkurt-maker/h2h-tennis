@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T05:43+00:00",
+ "maj": "2026-12-06T07:56+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -25,7 +25,7 @@
   "20 Minutes": "ok, 16 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 20 articles",
-  "Ubitennis": "erreur : téléchargement impossible : https://www.ubitennis.net/feed/ (<urlopen error timed out>)"
+  "Ubitennis": "ok, 18 articles"
  },
  "articles": [
   {
@@ -35,6 +35,15 @@
    "date": "2026-12-06T09:35+00:00",
    "image": null,
    "titre": "6 décembre 1984 : Le jour où Sukova a empêché Navratilova de réussir le Grand Chelem",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/medvedev-tranche-entre-lui-meme-et-zverev-a-100-zverev-sasha-a-remporte-plus-de-tournois-du-grand-chelem-et-possede-une-medaille-dor-olympique-il-a-termine-lannee-a-la-premie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T07:51+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Medvedev-1024x535.jpeg",
+   "titre": "Medvedev tranche entre lui même et Zverev : « À 100 %, Zverev. Sasha a remporté plus de tournois du Grand Chelem et possède une médaille d’or olympique. Il a terminé l’année à la première place mondiale… »",
    "blessure": false
   },
   {
@@ -3738,17 +3747,6 @@
    "titre": "24 novemre 1996 : le jour où Sampras a remporté son troisième titre aux ATP Finals après une bataille épique contre Becker",
    "titre_fr": "24 novemre 1996 : le jour où Sampras a remporté son troisième titre aux ATP Finals après une bataille épique contre Becker",
    "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/11/report-jannik-sinner-undergoes-successful-knee-surgery-in-finland/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-11-24T11:34+00:00",
-   "image": null,
-   "vo": "REPORT: Jannik Sinner Undergoes ‘Successful’ Knee Surgery In Finland",
-   "titre": "RAPPORT : Jannik Sinner subit une opération du genou « réussie » en Finlande",
-   "titre_fr": "RAPPORT : Jannik Sinner subit une opération du genou « réussie » en Finlande",
-   "blessure": true
   }
  ]
 }
