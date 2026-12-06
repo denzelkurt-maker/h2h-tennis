@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T17:28+00:00",
+ "maj": "2026-12-06T19:37+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,10 +15,10 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "ok, 45 articles",
+  "L'Équipe": "ok, 44 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 14 articles",
+  "We Love Tennis": "ok, 15 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -28,6 +28,33 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-constat-limpide-de-federer-sur-le-tennis-actuel-lorsque-je-participais-a-un-tournoi-junior-ou-que-je-gagnais-un-titre-en-debut-de-carriere-mes-amis-ne-savaient-meme-pas-si-javais-gagne-aujo",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T18:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Federer-1-1024x539.jpeg",
+   "titre": "Le constat limpide de Federer sur le tennis actuel : « Lorsque je participais à un tournoi junior ou que je gagnais un titre en début de carrière, mes amis ne savaient même pas si j’avais gagné. Aujourd’hui, on peut suiv",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/pat-cash-temoigne-apres-le-nouveau-derapage-de-kyrgios-il-a-gache-ce-moment-pour-bon-nombre-de-joueurs-alors-que-nous-etions-tous-la-dans-la-bonne-humeur-pour-collecter-des-fonds-au-profit-dune",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T18:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Kyrgios-fatigue-banc-OA-2025-1024x517.jpeg",
+   "titre": "Pat Cash témoigne après le nouveau dérapage de Kyrgios : « il a gâché ce moment pour bon nombre de joueurs alors que nous étions tous là dans la bonne humeur pour collecter des fonds au profit d’une association caritativ",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/kohlschreiber-ex-16e-mondial-sur-la-place-de-numero-1-mondial-de-zverev-le-fait-que-sinner-et-alcaraz-aient-manque-une-grande-partie-de-la-saison-a-evidemment-joue-en-sa-faveur-mais-dune-part",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-06T17:53+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Kohlschreiber-RG-2021-e1655804821282-1024x525.jpeg",
+   "titre": "Kohlschreiber (ex-16e mondial) sur la place de numéro 1 mondial de Zverev : « Le fait que Sinner et Alcaraz aient manqué une grande partie de la saison a évidemment joué en sa faveur. Mais d’une part, on ne peut pas le l",
+   "blessure": false
+  },
   {
    "lien": "https://www.ubitennis.net/2026/12/report-nick-kyrgios-accused-of-drunken-tirade-physical-altercation-at-charity-event/",
    "source": "Ubitennis",
@@ -3726,35 +3753,6 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-conf-presse-1024x555.jpeg",
    "titre": "Carlos Alcaraz sur deux personnes déterminantes de sa saison : « Ils ont tous deux fait un travail formidable, et je suis vraiment fier de eux »",
    "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-joueur-du-top-10-mondial-se-separe-de-sa-celebre-petite-amie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T18:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Trinity-Rodamn-copine-petite-amie-Shelton-1024x529.jpeg",
-   "titre": "Un joueur du top 10 mondial se sépare de sa célèbre petite amie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/andy-roddick-est-ce-que-je-crois-qualexander-zverev-est-meilleur-que-jannik-sinner-et-carlos-alcaraz-non-je-ne-le-crois-pas-il-ne-la-jamais-ete-et-alors",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T17:51+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-trophee-coupe-numero-1-1024x541.jpeg",
-   "titre": "Andy Roddick : « Est-ce que je crois qu’Alexander Zverev est meilleur que Jannik Sinner et Carlos Alcaraz ? Non, je ne le crois pas. Il ne l’a jamais été. Et alors ? »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50584090/sinner-undergoes-minor-surgery-troublesome-right-knee",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-24T17:48+00:00",
-   "image": null,
-   "vo": "Sinner abandons treatment on right knee to have it surgically repaired",
-   "titre": "Sinner renonce au traitement de son genou droit pour le faire réparer chirurgicalement",
-   "titre_fr": "Sinner renonce au traitement de son genou droit pour le faire réparer chirurgicalement",
-   "blessure": true
   }
  ]
 }
