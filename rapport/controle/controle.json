@@ -1,14 +1,14 @@
 {
- "date": "2026-12-05T06:08:47.721Z",
+ "date": "2026-12-06T06:06:15.114Z",
  "version_appli": "0.11.0",
  "passages": {
   "public": {
-   "duree_chargement_s": 3.132,
+   "duree_chargement_s": 2.742,
    "chiffres": {
     "version_appli": "0.11.0",
-    "matchs": 358687,
-    "joueurs": 11939,
-    "tournois": 10555,
+    "matchs": 358804,
+    "joueurs": 11942,
+    "tournois": 10556,
     "doublons": 0,
     "complements_dechiffres": false,
     "classement": {
@@ -33,7 +33,7 @@
       ]
      ]
     },
-    "photos": 1192,
+    "photos": 1193,
     "joueurs_avec_poids": 781,
     "sinner": {
      "nom": "Jannik Sinner",
@@ -42,20 +42,20 @@
     },
     "depuis_juin": {
      "Challenger tableau": {
-      "matchs": 3953,
-      "score_complet": 2183,
+      "matchs": 3979,
+      "score_complet": 2196,
       "stats": 0,
       "score_complet_pct": 55.2
      },
      "Challenger qualifications": {
-      "matchs": 3161,
-      "score_complet": 1874,
+      "matchs": 3188,
+      "score_complet": 1894,
       "stats": 0,
-      "score_complet_pct": 59.3
+      "score_complet_pct": 59.4
      },
      "ITF": {
-      "matchs": 10311,
-      "score_complet": 6006,
+      "matchs": 10375,
+      "score_complet": 6037,
       "stats": 0,
       "score_complet_pct": 58.2
      },
@@ -75,10 +75,10 @@
    }
   },
   "complet": {
-   "duree_chargement_s": 2.6,
+   "duree_chargement_s": 2.478,
    "chiffres": {
     "version_appli": "0.11.0",
-    "matchs": 359239,
+    "matchs": 359288,
     "joueurs": 11960,
     "tournois": 10557,
     "doublons": 0,
@@ -105,7 +105,7 @@
       ]
      ]
     },
-    "photos": 1192,
+    "photos": 1193,
     "joueurs_avec_poids": 781,
     "sinner": {
      "nom": "Jannik Sinner",
@@ -114,20 +114,20 @@
     },
     "depuis_juin": {
      "Challenger tableau": {
-      "matchs": 4094,
-      "score_complet": 4088,
-      "stats": 3811,
+      "matchs": 4109,
+      "score_complet": 4103,
+      "stats": 3824,
       "score_complet_pct": 99.9
      },
      "Challenger qualifications": {
-      "matchs": 3260,
-      "score_complet": 3255,
-      "stats": 2779,
+      "matchs": 3267,
+      "score_complet": 3262,
+      "stats": 2783,
       "score_complet_pct": 99.8
      },
      "ITF": {
-      "matchs": 10574,
-      "score_complet": 10542,
+      "matchs": 10601,
+      "score_complet": 10569,
       "stats": 4234,
       "score_complet_pct": 99.7
      },
