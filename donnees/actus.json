@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T05:53+00:00",
+ "maj": "2026-12-07T08:23+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 44 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 15 articles",
+  "We Love Tennis": "ok, 14 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -46,6 +46,24 @@
    "vo": "December 7, 1987: The day Lendl won the Masters Grand Prix for the fifth time",
    "titre": "7 décembre 1987 : le jour où Lendl a remporté le Masters Grand Prix pour la cinquième fois",
    "titre_fr": "7 décembre 1987 : le jour où Lendl a remporté le Masters Grand Prix pour la cinquième fois",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/sergiy-stakhovsky-sen-mele-pat-cash-ou-kyrgios-je-pense-quil-ny-a-meme-pas-a-se-demander-auquel-des-deux-je-vais-faire-confiance",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T07:53+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/08/Serhiy-Stakhovsky.jpeg",
+   "titre": "Sergiy Stakhovsky s’en mêle : « Pat Cash ou Kyrgios ? Je pense qu’il n’y a même pas à se demander auquel des deux je vais faire confiance »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/kyrgios-repond-violemment-a-son-ami-du-pat-cash-tout-crache-qui-cherche-a-attirer-lattention-a-une-epoque-ou-tout-prend-des-proportions-demesurees-decevant",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T07:07+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Kyrgios-banc-OA-2025-1024x538.jpeg",
+   "titre": "Kyrgios répond violemment à son « ami » : « Du Pat Cash tout craché, qui cherche à attirer l’attention à une époque où tout prend des proportions démesurées. Décevant »",
    "blessure": false
   },
   {
@@ -3734,26 +3752,6 @@
    "vo": "Lehecka and Machac send Czechia past Canada into Davis Cup semi-finals",
    "titre": "Lehecka et Machac permettent à la Tchéquie de battre le Canada et d'accéder aux demi-finales de la Coupe Davis",
    "titre_fr": "Lehecka et Machac permettent à la Tchéquie de battre le Canada et d'accéder aux demi-finales de la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50585560/lehecka-czechs-beat-canada-reach-davis-cup-semifinals",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-24T21:01+00:00",
-   "image": null,
-   "vo": "Lehecka, Czechs beat Canada, reach Davis Cup semifinals",
-   "titre": "Lehecka : les Tchèques battent le Canada et accèdent aux demi-finales de la Coupe Davis",
-   "titre_fr": "Lehecka : les Tchèques battent le Canada et accèdent aux demi-finales de la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/La-tchequie-domine-le-canada-et-file-en-demi-finales-de-la-coupe-davis/1745924#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-24T20:22+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "La Tchéquie domine le Canada et file en demi-finales de la Coupe Davis",
    "blessure": false
   }
  ]
