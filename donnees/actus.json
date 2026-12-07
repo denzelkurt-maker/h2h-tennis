@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T17:41+00:00",
+ "maj": "2026-12-07T20:17+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,16 +18,34 @@
   "L'Équipe": "ok, 44 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 13 articles",
+  "We Love Tennis": "ok, 14 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 16 articles",
-  "ESPN": "erreur : no element found: line 1, column 0",
+  "ESPN": "ok, 20 articles",
   "Tennis Majors (EN)": "ok, 19 articles",
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Accuse-de-misogynie-par-pat-cash-nick-kyrgios-donne-sa-version-des-faits/1749191#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-07T19:52+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/encore-une-polemique-touchant-nick-kyrgios-p-lahalle-l-equipe/1500000002670728/0:0,2000:1333-828-552-75/5de3c.jpg",
+   "titre": "Accusé de misogynie par Pat Cash, Nick Kyrgios donne sa version des faits",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/nelson-monfort-sur-rafael-nadal-il-est-rarissime-quun-tel-champion-te-pose-ce-genre-de-questions-cest-certainement-le-sportif-le-plus-attachant-que-jaie-jamais-rencontre",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T18:12+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-conf-RG-2025-2-1024x568.jpeg",
+   "titre": "Nelson Monfort sur Rafael Nadal : « Il est rarissime qu’un tel champion te pose ce genre de questions. C’est certainement le sportif le plus attachant que j’aie jamais rencontré »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/fr/wta-actualite/7-decembre-1985-le-jour-ou-martina-navratilova-a-battu-sa-plus-grande-rivale-en-finale-de-lopen-daustralie-311291.html",
    "source": "Tennis Majors",
@@ -35,6 +53,15 @@
    "date": "2026-12-07T18:02+00:00",
    "image": null,
    "titre": "7 décembre 1985 : Le jour où Martina Navratilova a battu sa plus grande rivale en finale de l’Open d’Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/francisco-cerundolo-quand-jai-battu-carlos-alcaraz-il-y-a-sept-ans-je-savais-quil-allait-devenir-exceptionnel",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T17:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/06/Cerundolo-RG-2024-1024x544.jpeg",
+   "titre": "Francisco Cerundolo : « Quand j’ai battu Carlos Alcaraz il y a sept ans, je savais qu’il allait devenir exceptionnel »",
    "blessure": false
   },
   {
@@ -230,6 +257,16 @@
    "date": "2026-12-07T07:07+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Kyrgios-banc-OA-2025-1024x538.jpeg",
    "titre": "Kyrgios répond violemment à son « ami » : « Du Pat Cash tout craché, qui cherche à attirer l’attention à une époque où tout prend des proportions démesurées. Décevant »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.espn.com/tennis/story/_/id/50711409/tennis-news-nick-kyrgios-claps-back-abuse-claim",
+   "source": "ESPN",
+   "langue": "en",
+   "date": "2026-12-07T05:06+00:00",
+   "image": null,
+   "vo": "Australian tennis player Nick Kyrgios claps back at 'misogynistic abuse' claim",
+   "titre": "Australian tennis player Nick Kyrgios claps back at 'misogynistic abuse' claim",
    "blessure": false
   },
   {
@@ -3712,44 +3749,6 @@
    "date": "2026-11-25T12:05+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2022/11/Jimmy-Connors--1024x482.jpg",
    "titre": "Jimmy Connors prévient Jannik Sinner après son opération : « Il va être absent pendant près d’un an et lors cette période, tous les autres vont avancer »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.20minutes.fr/sport/tennis/4265632-20261125-antidopage-confirme-enqueter-rinderknech-soupconne-avoir-refuse-controle?at_medium=display&at_campaign=149",
-   "source": "20 Minutes",
-   "langue": "fr",
-   "date": "2026-11-25T11:59+00:00",
-   "image": "https://img.20mn.fr/yane_GhuQX6r7OhGARu69ik/1200x768_dossier-le-francais-arthur-rinderknech-reagit-lors-de-son-match-des-8es-de-finale-contre-l-americain-ben-shelton-au-tournoi-de-tennis-paris-masters-a-nanterre-pres-de-paris-en-france-le-5-novembre-2026-ap-photo-emma-da-silva-dossier-nbp103-26329399748578-photo-d-archive-2611251209",
-   "titre": "L’antidopage confirme enquêter sur Rinderknech, soupçonné d’avoir « refusé un contrôle »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/november-25-1999-the-day-agassi-received-the-atp-tour-trophy-for-finishing-the-year-as-world-no-1-309533.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-25T11:50+00:00",
-   "image": null,
-   "vo": "November 25, 1999: The day Agassi was crowned year-end world No 1, two years after dropping out of the top 100",
-   "titre": "25 novembre 1999 : le jour où Agassi a été sacré numéro 1 mondial à la fin de l'année, deux ans après avoir quitté le top 100",
-   "titre_fr": "25 novembre 1999 : le jour où Agassi a été sacré numéro 1 mondial à la fin de l'année, deux ans après avoir quitté le top 100",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/litia-tape-du-poing-sur-la-table-apres-les-revelations-sur-rinderknech-nous-mettons-tout-en-oeuvre-pour-preserver-la-confidentialite-de-ces-affaires-et-nous-regrettons-que-les-details-aient-ain",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T11:36+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Arthur-Rinderknech-1024x555.jpeg",
-   "titre": "L’ITIA tape du poing sur la table après les révélations sur Rinderknech : « Nous mettons tout en oeuvre pour préserver la confidentialité de ces affaires, et nous regrettons que les détails aient ainsi été rendus publics",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.franceinfo.fr/sports/tennis/je-suis-convaincu-que-je-serai-innocente-arthur-rinderknech-rejette-les-accusations-de-refus-de-se-soumettre-a-un-controle-antidopage_8298981.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
-   "source": "franceinfo",
-   "langue": "fr",
-   "date": "2026-11-25T11:12+00:00",
-   "image": "https://www.franceinfo.fr/pictures/62rPx4wd9ZPcGkbwUpnuAAi--w8/0x198:6192x3681/432x243/filters:format(jpg)/2026/11/25/6b06a43b25302256645691.jpg",
-   "titre": "Arthur Rinderknech accusé d'avoir refusé un contrôle antidopage, le tennisman français se dit \"convaincu\" d'être \"innocenté\"",
    "blessure": false
   }
  ]
