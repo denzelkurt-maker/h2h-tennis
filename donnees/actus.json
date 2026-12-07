@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T08:23+00:00",
+ "maj": "2026-12-07T09:57+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -47,6 +47,35 @@
    "titre": "7 décembre 1987 : le jour où Lendl a remporté le Masters Grand Prix pour la cinquième fois",
    "titre_fr": "7 décembre 1987 : le jour où Lendl a remporté le Masters Grand Prix pour la cinquième fois",
    "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/wta/potapova-essaie-de-sauver-les-meubles-cela-ne-change-en-rien-limportance-que-jaccorde-a-la-possibilite-de-representer-ce-pays-sur-la-scene-internationale",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T09:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Potapova-1065-1024x498.jpg",
+   "titre": "Potapova essaie de sauver les meubles : « Cela ne change en rien l’importance que j’accorde à la possibilité de représenter ce pays sur la scène internationale »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/nick-kyrgios-slams-pat-cash-as-he-rejects-claims-of-verbally-abusing-woman-whilst-drunk/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-07T09:38+00:00",
+   "image": null,
+   "vo": "Nick Kyrgios Slams Pat Cash As He Rejects Claims Of Verbally Abusing Woman Whilst Drunk",
+   "titre": "Nick Kyrgios critique Pat Cash, qui nie avoir proféré des insultes verbales à l'encontre d'une femme alors qu'il était ivre",
+   "titre_fr": "Nick Kyrgios critique Pat Cash, qui nie avoir proféré des insultes verbales à l'encontre d'une femme alors qu'il était ivre",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/ladversaire-de-carlos-alcaraz-pour-lexhibition-au-bresil-forfait",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T08:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Fonseca-defaite-RG-2026-1024x501.jpeg",
+   "titre": "L’adversaire de Carlos Alcaraz pour l’exhibition au Brésil forfait !",
+   "blessure": true
   },
   {
    "lien": "https://www.welovetennis.fr/atp/sergiy-stakhovsky-sen-mele-pat-cash-ou-kyrgios-je-pense-quil-ny-a-meme-pas-a-se-demander-auquel-des-deux-je-vais-faire-confiance",
@@ -3723,35 +3752,6 @@
    "date": "2026-11-25T07:08+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Rinderknech-1288-1024x584.jpg",
    "titre": "Rinderknech défie l’agence antidopage et risque très gros !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/-convaincu-d-etre-innocente-arthur-rinderknech-conteste-avoir-refuse-de-se-soumettre-a-un-controle-antidopage/1745963#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-24T23:50+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-rinderknech-a-la-plenitude-arena-le-5-novembre-lors-du-rolex-paris-masters-p-lahalle-l-equipe/1500000002659035/0:0,2000:1333-828-552-75/fee61.jpg",
-   "titre": "« Convaincu » d'être innocenté, Arthur Rinderknech « conteste » avoir refusé de se soumettre à un contrôle antidopage",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Arthur-rinderknech-bientot-suspendu-pour-un-refus-de-controle-antidopage/1745952#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-24T23:01+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-rinderknech-a-la-plenitude-arena-le-5-novembre-lors-du-rolex-paris-masters-p-lahalle-l-equipe/1500000002658961/0:0,2000:1333-828-552-75/d5473.jpg",
-   "titre": "Arthur Rinderknech bientôt suspendu pour un refus de contrôle antidopage ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/lehecka-and-machac-send-czechia-past-canada-into-davis-cup-semi-finals-867843.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-24T21:59+00:00",
-   "image": null,
-   "vo": "Lehecka and Machac send Czechia past Canada into Davis Cup semi-finals",
-   "titre": "Lehecka et Machac permettent à la Tchéquie de battre le Canada et d'accéder aux demi-finales de la Coupe Davis",
-   "titre_fr": "Lehecka et Machac permettent à la Tchéquie de battre le Canada et d'accéder aux demi-finales de la Coupe Davis",
    "blessure": false
   }
  ]
