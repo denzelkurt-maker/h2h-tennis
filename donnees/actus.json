@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T23:26+00:00",
+ "maj": "2026-12-07T02:02+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/wta-actualite/7-decembre-1985-le-jour-ou-martina-navratilova-a-battu-sa-plus-grande-rivale-en-finale-de-lopen-daustralie-311291.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-07T18:02+00:00",
+   "image": null,
+   "titre": "7 décembre 1985 : Le jour où Martina Navratilova a battu sa plus grande rivale en finale de l’Open d’Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/december-7-1987-the-day-ivan-lendl-won-the-masters-cup-for-the-fifth-time-519586.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-07T10:30+00:00",
+   "image": null,
+   "vo": "December 7, 1987: The day Lendl won the Masters Grand Prix for the fifth time",
+   "titre": "7 décembre 1987 : le jour où Lendl a remporté le Masters Grand Prix pour la cinquième fois",
+   "titre_fr": "7 décembre 1987 : le jour où Lendl a remporté le Masters Grand Prix pour la cinquième fois",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/le-constat-limpide-de-federer-sur-le-tennis-actuel-lorsque-je-participais-a-un-tournoi-junior-ou-que-je-gagnais-un-titre-en-debut-de-carriere-mes-amis-ne-savaient-meme-pas-si-javais-gagne-aujo",
    "source": "We Love Tennis",
@@ -3734,24 +3754,6 @@
    "date": "2026-11-24T20:22+00:00",
    "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
    "titre": "La Tchéquie domine le Canada et file en demi-finales de la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/atp/tennis-theo-arribage-vainqueur-du-double-au-masters-doit-encore-payer-ses-raquettes_AV-202611240891.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-24T18:59+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/O3B5M_lzmKyI6WF9A3plnGaJ7_E=/0x68:2048x1220/800x0/images/Theo-Arribage-lors-du-Masters-ATP-de-Turin-le-22-novembre-2026-2389881.jpg",
-   "titre": "Tennis: Théo Arribagé, vainqueur du double au Masters, doit encore payer ses raquettes",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-sur-deux-personnes-determinantes-de-sa-saison-ils-ont-tous-deux-fait-un-travail-formidable-et-je-suis-vraiment-fier-de-eux",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-24T18:57+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-conf-presse-1024x555.jpeg",
-   "titre": "Carlos Alcaraz sur deux personnes déterminantes de sa saison : « Ils ont tous deux fait un travail formidable, et je suis vraiment fier de eux »",
    "blessure": false
   }
  ]
