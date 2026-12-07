@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T20:17+00:00",
+ "maj": "2026-12-07T21:39+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -23,11 +23,22 @@
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 16 articles",
-  "ESPN": "ok, 20 articles",
+  "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 19 articles",
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.ubitennis.net/2026/12/three-things-learned-from-the-2026-atp-season/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-07T20:14+00:00",
+   "image": null,
+   "vo": "Three Things Learned From The 2026 ATP Season",
+   "titre": "Trois enseignements tirés de la saison 2026 de l’ATP",
+   "titre_fr": "Trois enseignements tirés de la saison 2026 de l’ATP",
+   "blessure": false
+  },
   {
    "lien": "https://www.lequipe.fr/Tennis/Actualites/Accuse-de-misogynie-par-pat-cash-nick-kyrgios-donne-sa-version-des-faits/1749191#at_medium=RSS_feeds",
    "source": "L'Équipe",
@@ -266,8 +277,9 @@
    "date": "2026-12-07T05:06+00:00",
    "image": null,
    "vo": "Australian tennis player Nick Kyrgios claps back at 'misogynistic abuse' claim",
-   "titre": "Australian tennis player Nick Kyrgios claps back at 'misogynistic abuse' claim",
-   "blessure": false
+   "titre": "Le joueur de tennis australien Nick Kyrgios réplique aux accusations de « comportement misogyne »",
+   "blessure": false,
+   "titre_fr": "Le joueur de tennis australien Nick Kyrgios réplique aux accusations de « comportement misogyne »"
   },
   {
    "lien": "https://www.welovetennis.fr/atp/le-constat-limpide-de-federer-sur-le-tennis-actuel-lorsque-je-participais-a-un-tournoi-junior-ou-que-je-gagnais-un-titre-en-debut-de-carriere-mes-amis-ne-savaient-meme-pas-si-javais-gagne-aujo",
@@ -3740,15 +3752,6 @@
    "vo": "Rinderknech charged with refusing to give doping sample",
    "titre": "Rinderknech accusé d'avoir refusé de fournir un échantillon de contrôle antidopage",
    "titre_fr": "Rinderknech accusé d'avoir refusé de fournir un échantillon de contrôle antidopage",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jimmy-connors-previent-jannik-sinner-apres-son-operation-il-va-etre-absent-pendant-pres-dun-an-et-lors-cette-periode-tous-les-autres-vont-avancer",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T12:05+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/11/Jimmy-Connors--1024x482.jpg",
-   "titre": "Jimmy Connors prévient Jannik Sinner après son opération : « Il va être absent pendant près d’un an et lors cette période, tous les autres vont avancer »",
    "blessure": false
   }
  ]
