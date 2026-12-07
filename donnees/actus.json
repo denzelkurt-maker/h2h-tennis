@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T09:57+00:00",
+ "maj": "2026-12-07T11:41+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 44 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 14 articles",
+  "We Love Tennis": "ok, 15 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -38,6 +38,24 @@
    "blessure": false
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/roger-federer-inquiet-pour-un-jeune-talent-du-circuit-il-ne-faut-pas-oublier-que-les-joueurs-ont-besoin-de-travailler-dans-le-calme",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T11:25+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Federer-wim-1024x473.jpeg",
+   "titre": "Roger Federer inquiet pour un jeune talent du circuit : « Il ne faut pas oublier que les joueurs ont besoin de travailler dans le calme »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/paige-lorenze-compagne-de-tommy-paul-sil-mavait-envoye-un-message-prive-jaurais-tout-de-suite-compris-ses-intentions-cest-lus-open-il-vient-pour-la",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T10:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Tommy-Paul-Queens-petite-amie-cherie-2024-1024x541.jpeg",
+   "titre": "Paige Lorenze, compagne de Tommy Paul : « S’il m’avait envoyé un message privé, j’aurais tout de suite compris ses intentions. C’est l’US Open, il vient pour la semaine, il veut coucher avec moi, puis il va passer au tou",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/december-7-1987-the-day-ivan-lendl-won-the-masters-cup-for-the-fifth-time-519586.html",
    "source": "Tennis Majors (EN)",
    "langue": "en",
@@ -46,6 +64,15 @@
    "vo": "December 7, 1987: The day Lendl won the Masters Grand Prix for the fifth time",
    "titre": "7 décembre 1987 : le jour où Lendl a remporté le Masters Grand Prix pour la cinquième fois",
    "titre_fr": "7 décembre 1987 : le jour où Lendl a remporté le Masters Grand Prix pour la cinquième fois",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/karen-khachanov-devoile-le-secret-dalcaraz-le-secret-de-carlos-alcaraz-reside-dans-son-instinct-et-dans-une-combinaison-de-plusieurs-facteurs-de-plus-il-nabordait-pas-la-fin-de-saiso",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T10:12+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Khachanov-1024x555.jpeg",
+   "titre": "Karen Khachanov dévoile le secret d’Alcaraz : « Le secret de Carlos Alcaraz réside dans son instinct et dans une combinaison de plusieurs facteurs…De plus, il n’abordait pas la fin de saison avec la même fatigue que les ",
    "blessure": false
   },
   {
@@ -3725,33 +3752,6 @@
    "date": "2026-11-25T07:31+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Rinderknech-pres--1024x545.jpeg",
    "titre": "Rinderknech sort du silence dans son affaire de dopage : « Je suis convaincu que, lorsque cette affaire sera présentée devant le tribunal indépendant, je serai innocenté de cette accusation »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/25-novembre-1999-le-jour-ou-agassi-sest-assure-de-terminer-lannee-numero-un-mondial-309522.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-25T07:30+00:00",
-   "image": null,
-   "titre": "25 novembre 1999 : Le jour où Agassi s’est assuré de terminer l’année numéro un mondial, deux ans après être sorti du Top 100",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.20minutes.fr/sport/tennis/4265556-20261125-arthur-rinderknech-nie-avoir-refuse-controle-antidopage-jure-innocente?at_medium=display&at_campaign=149",
-   "source": "20 Minutes",
-   "langue": "fr",
-   "date": "2026-11-25T07:24+00:00",
-   "image": "https://img.20mn.fr/fGUvf3aBTGC_ivWw1SQXTik/1200x768_arthur-rinderknech-fra-participe-aux-8es-de-finale-du-rolex-paris-masters-a-la-paris-la-defense-arena-de-nanterre-a-l-ouest-de-paris-en-france-le-jeudi-5-novembre-2026-saidichristophe-saidi1182-credit-christophe-saidi-sipa-2611060922",
-   "titre": "Arthur Rinderknech nie avoir refusé un contrôle antidopage et jure qu’il sera « innocenté »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/dopage/rinderknech-defie-lagence-antidopage-et-risque-tres-gros",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T07:08+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Rinderknech-1288-1024x584.jpg",
-   "titre": "Rinderknech défie l’agence antidopage et risque très gros !",
    "blessure": false
   }
  ]
