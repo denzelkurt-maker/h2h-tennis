@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T15:46+00:00",
+ "maj": "2026-12-07T17:41+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 44 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 14 articles",
+  "We Love Tennis": "ok, 13 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -35,6 +35,33 @@
    "date": "2026-12-07T18:02+00:00",
    "image": null,
    "titre": "7 décembre 1985 : Le jour où Martina Navratilova a battu sa plus grande rivale en finale de l’Open d’Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/je-pensais-que-roger-federer-et-moi-etions-amis-mais-il-ne-ma-meme-pas-dit-bonjour-il-a-simplement-continue-son-chemin-et-jai-fondu-en-larmes-raconte-pierluigi-basile-invite-au-mas",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T17:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/09/Federer-lunettes-1024x555.jpeg",
+   "titre": "« Je pensais que Roger Federer et moi étions amis, mais il ne m’a même pas dit bonjour, il a simplement continué son chemin, et j’ai fondu en larmes », raconte Pierluigi Basile, invité au Masters Next Gen",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/medvedev-previent-alcaraz-sinner-et-zverev-je-suis-parfaitement-capable-de-remporter-a-nouveau-un-grand-chelem",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T16:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-1-1024x551.jpeg",
+   "titre": "Medvedev prévient Alcaraz, Sinner et Zverev : « Je suis parfaitement capable de remporter à nouveau un Grand Chelem »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/moise-kouame-avant-le-tournoi-le-plus-special-de-lannee-comme-il-ny-a-que-huit-joueurs-on-peut-devenir-se-faire-des-amis",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T16:10+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-pres-1024x543.jpeg",
+   "titre": "Moïse Kouame, avant le tournoi le plus spécial de l’année : « Comme il n’y a que huit joueurs, on peut devenir se faire des amis »",
    "blessure": false
   },
   {
@@ -147,6 +174,15 @@
    "date": "2026-12-07T10:12+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Khachanov-1024x555.jpeg",
    "titre": "Karen Khachanov dévoile le secret d’Alcaraz : « Le secret de Carlos Alcaraz réside dans son instinct et dans une combinaison de plusieurs facteurs…De plus, il n’abordait pas la fin de saison avec la même fatigue que les ",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/karen-khachanov-devoile-le-secret-de-carlos-alcaraz-cela-reside-dans-son-instinct-et-dans-une-combinaison-de-facteurs",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T10:12+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Khachanov-1024x555.jpeg",
+   "titre": "Karen Khachanov dévoile le secret de Carlos Alcaraz : « Cela réside dans son instinct et dans une combinaison de facteurs »",
    "blessure": false
   },
   {
@@ -3714,42 +3750,6 @@
    "date": "2026-11-25T11:12+00:00",
    "image": "https://www.franceinfo.fr/pictures/62rPx4wd9ZPcGkbwUpnuAAi--w8/0x198:6192x3681/432x243/filters:format(jpg)/2026/11/25/6b06a43b25302256645691.jpg",
    "titre": "Arthur Rinderknech accusé d'avoir refusé un contrôle antidopage, le tennisman français se dit \"convaincu\" d'être \"innocenté\"",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/la-declaration-tres-bizarre-de-david-ferrer-en-tant-que-capitaine-de-coupe-davis-la-gagner-ou-non-mest-un-peu-egal",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T11:10+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Ferrer-capitaine-1024x521.jpeg",
-   "titre": "La déclaration très bizarre de David Ferrer : « En tant que capitaine de Coupe Davis, la gagner ou non m’est un peu égal »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/berrettini-degoute-de-voir-alcaraz-a-la-coupe-davis-jai-pense-que-tu-ne-viendrais-pas",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T10:47+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/07/Alcaraz-Berrettini-wim-2023-filet-1024x436.jpeg",
-   "titre": "Berrettini dégouté de voir Alcaraz à la Coupe Davis : « J’ai pensé que tu ne viendrais pas »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.20minutes.fr/arts-stars/cinema/4265582-20261125-vu-forty-love-romeo-beckham-paul-kircher?at_medium=display&at_campaign=149",
-   "source": "20 Minutes",
-   "langue": "fr",
-   "date": "2026-11-25T10:43+00:00",
-   "image": "https://img.20mn.fr/PfPb9BmMSmqPHSl5__YEgyk/1200x768_roeo-bekcham-et-paul-kircher-dans-forty-love-de-pierre-ange-carlotti",
-   "titre": "On a vu « Forty Love » avec Romeo Beckham et Paul Kircher",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/L-itia-confirme-qu-une-procedure-est-en-cours-contre-arthur-rinderknech-pour-avoir-refuse-de-se-soumettre-a-un-controle/1745997#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-25T10:39+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-rinderknech-a-l-issue-de-son-dernier-match-de-la-saison-atp-2026-perdu-de-justesse-en-huitiemes-de-finale-du-masters-1000-de-paris-contre-ben-shelton-p-lahalle-l-equipe/1500000002659213/0:0,2000:1333-828-552-75/8ec05.jpg",
-   "titre": "L'ITIA confirme qu'une procédure est en cours contre Arthur Rinderknech, « pour avoir refusé de se soumettre à un contrôle »",
    "blessure": false
   }
  ]
