@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T21:39+00:00",
+ "maj": "2026-12-07T23:38+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,24 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-07T21:38+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
+   "titre": "Gaël Monfils",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/coupe-davis/coupe-davis-caen-tient-la-corde-pour-accueillir-le-match-france-chili-plusieurs-incertitudes-a-lever-pour-monfils_AV-202612070933.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-07T21:38+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/mVUcdvAjjallkC0anogYiHtpPok=/0x0:2048x1152/800x0/images/Gael-Monfils-en-marge-du-Rolex-Masters-de-Paris-en-2026-2397474.jpg",
+   "titre": "Coupe Davis: Caen tient la corde pour accueillir le match France-Chili, plusieurs incertitudes à lever pour Monfils",
+   "blessure": false
+  },
   {
    "lien": "https://www.ubitennis.net/2026/12/three-things-learned-from-the-2026-atp-season/",
    "source": "Ubitennis",
@@ -1086,15 +1104,6 @@
    "date": "2026-12-03T10:55+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-1024x536.jpeg",
    "titre": "Steve Johnson : « Si Jannik Sinner est absent jusqu’à Wimbledon, on va assister à des tirages au sort passionnants durant l’été 2027. Ce serait un scénario croustillant »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-03T10:43+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
-   "titre": "Gaël Monfils",
    "blessure": false
   },
   {
@@ -3741,17 +3750,6 @@
    "date": "2026-11-25T12:38+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2022/01/Feliciano-Lopez-AO-2022-1024x542.jpeg",
    "titre": "Feliciano Lopez tranche entre Alexander Zverev, Jannik Sinner et Carlos Alcaraz : « Ils est, à mes yeux, le meilleur joueur du monde »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50592114/arthur-rinderknech-charged-refusing-give-doping-sample",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-25T12:26+00:00",
-   "image": null,
-   "vo": "Rinderknech charged with refusing to give doping sample",
-   "titre": "Rinderknech accusé d'avoir refusé de fournir un échantillon de contrôle antidopage",
-   "titre_fr": "Rinderknech accusé d'avoir refusé de fournir un échantillon de contrôle antidopage",
    "blessure": false
   }
  ]
