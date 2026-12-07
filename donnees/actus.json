@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T11:41+00:00",
+ "maj": "2026-12-07T14:03+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 44 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 15 articles",
+  "We Love Tennis": "ok, 14 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -35,6 +35,44 @@
    "date": "2026-12-07T18:02+00:00",
    "image": null,
    "titre": "7 décembre 1985 : Le jour où Martina Navratilova a battu sa plus grande rivale en finale de l’Open d’Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/wta/suspendue-quatre-ans-la-laureate-de-wimbledon-2023-na-pas-dit-son-dernier-mot",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T13:59+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/07/Vondrousova-finale-wim-2023-1024x503.jpeg",
+   "titre": "Suspendue quatre ans, la lauréate de Wimbledon 2023 n’a pas dit son dernier mot !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/uts-news/griekspoor-replaces-tsitsipas-at-uts-gothenburg-will-face-humbert-in-the-quarterfinals-868154.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-07T13:35+00:00",
+   "image": null,
+   "vo": "Griekspoor replaces Tsitsipas at UTS Gothenburg, will face Humbert in the quarterfinals",
+   "titre": "Griekspoor remplace Tsitsipas à l'UTS de Göteborg et affrontera Humbert en quarts de finale",
+   "titre_fr": "Griekspoor remplace Tsitsipas à l'UTS de Göteborg et affrontera Humbert en quarts de finale",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/greg-rusedski-alcaraz-et-sinner-sont-certes-assez-bons-pour-remporter-20-titres-du-grand-chelem-mais-seront-ils-capables-de-tenir-aussi-longtemps-que-federer-nadal-et-djokovic-probablement-pas",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T12:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Carlos-Alcaraz-26-1024x555.jpeg",
+   "titre": "Greg Rusedski : « Alcaraz et Sinner sont certes assez bons pour remporter 20 titres du Grand Chelem mais seront-ils capables de tenir aussi longtemps que Federer, Nadal et Djokovic ? Probablement pas »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-cette-decision-cruciale-comporte-des-aspects-positifs-et-negatifs-notamment-pour-mes-fils",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T12:26+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-emotion-hommage-RG-2025-1024x552.jpeg",
+   "titre": "Rafael Nadal : « Cette décision cruciale comporte des aspects positifs et négatifs, notamment pour mes fils »",
    "blessure": false
   },
   {
@@ -3714,44 +3752,6 @@
    "vo": "Arthur Rinderknech Maintains Innocence Over Allegedly Refusing Doping Test",
    "titre": "Arthur Rinderknech clame son innocence après avoir prétendument refusé de se soumettre à un contrôle antidopage",
    "titre_fr": "Arthur Rinderknech clame son innocence après avoir prétendument refusé de se soumettre à un contrôle antidopage",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/11/lars-graff-beijing-wants-grand-slam-standards-and-chinese-fans-love-sinner-the-way-england-loved-borg/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-11-25T08:20+00:00",
-   "image": null,
-   "vo": "Lars Graff: “Beijing wants Grand Slam standards – and Chinese fans love Sinner the way England loved Borg”",
-   "titre": "Lars Graff : « Pékin veut des standards de Grand Chelem – et les fans chinois aiment Sinner comme l’Angleterre aimait Borg »",
-   "titre_fr": "Lars Graff : « Pékin veut des standards de Grand Chelem – et les fans chinois aiment Sinner comme l’Angleterre aimait Borg »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/lincertitude-plane-toujours-au-dessus-de-carlos-alcaraz-tout-va-bien-je-nai-pas-encore-touche-de-balle-ni-meme-pris-une-raquette-en-main",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T08:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-celebration--1024x512.jpeg",
-   "titre": "L’incertitude plane toujours au dessus de Carlos Alcaraz : « Tout va bien. Je n’ai pas encore touché de balle, ni même pris une raquette en main »",
-   "blessure": true
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/je-serai-innocente-le-dementi-ferme-de-rinderknech-sous-la-menace-d-une-suspension-de-quatre-ans_AV-202611250352.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-25T08:10+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/VVc3E8VdR0KzhZ844yOSDz8q4ak=/0x40:2048x1192/800x0/images/Arthur-Rinderknech-en-Coupe-Davis-le-18-09-2026-2350813.jpg",
-   "titre": "\"Je serai innocenté\": le démenti ferme de Rinderknech, sous la menace d'une suspension de quatre ans",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rinderknech-sort-du-silence-dans-son-affaire-de-dopage-je-suis-convaincu-que-lorsque-cette-affaire-sera-presentee-devant-le-tribunal-independant-je-serai-innocente-de-cette-accusation",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T07:31+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Rinderknech-pres--1024x545.jpeg",
-   "titre": "Rinderknech sort du silence dans son affaire de dopage : « Je suis convaincu que, lorsque cette affaire sera présentée devant le tribunal indépendant, je serai innocenté de cette accusation »",
    "blessure": false
   }
  ]

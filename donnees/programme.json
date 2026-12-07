@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T11:41+00:00",
+ "maj": "2026-12-07T14:03+00:00",
  "source": "ESPN (API publique)",
  "note": "matchs de simple ATP à venir sur 3 jours et tournois ATP des 5 prochaines semaines ; heures en UTC ; Challenger et ITF non couverts",
  "colonnes_tournois": [
@@ -28,21 +28,21 @@
  "tournois": [
   [
    "865-2026",
-   "Next Gen ATP Finals presented by PIF",
-   "2026-12-10",
+   "Next Gen ATP Finals",
+   "2026-12-09",
    "2026-12-11",
    "Reggio Calabria, Italy"
   ],
   [
-   "925-2027",
-   "ASB Classic",
-   "2027-01-02",
-   "2027-01-11",
+   "970-2027",
+   "Brisbane International presented by ANZ",
+   "2027-01-01",
+   "2027-01-12",
    null
   ],
   [
-   "970-2027",
-   "Brisbane International presented by ANZ",
+   "925-2027",
+   "ASB Classic",
    "2027-01-02",
    "2027-01-11",
    null
@@ -57,6 +57,86 @@
  ],
  "matchs": [
   [
+   "2026-12-09T13:00Z",
+   1,
+   "Centre Court",
+   "865-2026",
+   "Group Stage",
+   "pre",
+   [
+    "de03256d-59df-32fc-b787-0a11a84f6ed9",
+    "Moise Kouame",
+    "France",
+    2
+   ],
+   [
+    "01fde2a0-7f10-3a44-8aac-90a7317eef2d",
+    "Pierluigi Basile",
+    "Italy",
+    8
+   ]
+  ],
+  [
+   "2026-12-09T14:30Z",
+   1,
+   "Centre Court",
+   "865-2026",
+   "Group Stage",
+   "pre",
+   [
+    "34cda057-aa66-3258-b9a4-5c7b1ab6ff4e",
+    "Rei Sakamoto",
+    "Japan",
+    3
+   ],
+   [
+    "222ff8ff-6016-306e-9601-21b0a2ef1f2b",
+    "Jan Kumstat",
+    "Czechia",
+    6
+   ]
+  ],
+  [
+   "2026-12-09T18:30Z",
+   1,
+   "Centre Court",
+   "865-2026",
+   "Group Stage",
+   "pre",
+   [
+    "73ced8f2-e156-3811-aad1-a174612ff11d",
+    "Federico Cina",
+    "Italy",
+    4
+   ],
+   [
+    "c06c67e8-5c7e-3668-872e-fa44e69c3cca",
+    "Darwin Blanch",
+    "USA",
+    5
+   ]
+  ],
+  [
+   "2026-12-09T20:00Z",
+   1,
+   "Centre Court",
+   "865-2026",
+   "Group Stage",
+   "pre",
+   [
+    "7bfb16e7-c6b4-3fb1-9f48-09e851da9050",
+    "Martin Landaluce",
+    "Spain",
+    1
+   ],
+   [
+    "3ea01206-9d24-36d0-9141-062f602ec4cf",
+    "Joel Josef Schwaerzler",
+    "Austria",
+    7
+   ]
+  ],
+  [
    "2026-12-10T05:00Z",
    0,
    "",
@@ -67,13 +147,13 @@
     "7bfb16e7-c6b4-3fb1-9f48-09e851da9050",
     "Martin Landaluce",
     "Spain",
-    null
+    1
    ],
    [
     "73ced8f2-e156-3811-aad1-a174612ff11d",
     "Federico Cina",
     "Italy",
-    null
+    4
    ]
   ],
   [
@@ -87,33 +167,13 @@
     "7bfb16e7-c6b4-3fb1-9f48-09e851da9050",
     "Martin Landaluce",
     "Spain",
-    null
+    1
    ],
    [
     "c06c67e8-5c7e-3668-872e-fa44e69c3cca",
     "Darwin Blanch",
     "USA",
-    null
-   ]
-  ],
-  [
-   "2026-12-10T05:00Z",
-   0,
-   "",
-   "865-2026",
-   "Group Stage",
-   "pre",
-   [
-    "7bfb16e7-c6b4-3fb1-9f48-09e851da9050",
-    "Martin Landaluce",
-    "Spain",
-    null
-   ],
-   [
-    "3ea01206-9d24-36d0-9141-062f602ec4cf",
-    "Joel Josef Schwaerzler",
-    "Austria",
-    null
+    5
    ]
   ],
   [
@@ -127,33 +187,13 @@
     "73ced8f2-e156-3811-aad1-a174612ff11d",
     "Federico Cina",
     "Italy",
-    null
-   ],
-   [
-    "c06c67e8-5c7e-3668-872e-fa44e69c3cca",
-    "Darwin Blanch",
-    "USA",
-    null
-   ]
-  ],
-  [
-   "2026-12-10T05:00Z",
-   0,
-   "",
-   "865-2026",
-   "Group Stage",
-   "pre",
-   [
-    "73ced8f2-e156-3811-aad1-a174612ff11d",
-    "Federico Cina",
-    "Italy",
-    null
+    4
    ],
    [
     "3ea01206-9d24-36d0-9141-062f602ec4cf",
     "Joel Josef Schwaerzler",
     "Austria",
-    null
+    7
    ]
   ],
   [
@@ -167,13 +207,13 @@
     "c06c67e8-5c7e-3668-872e-fa44e69c3cca",
     "Darwin Blanch",
     "USA",
-    null
+    5
    ],
    [
     "3ea01206-9d24-36d0-9141-062f602ec4cf",
     "Joel Josef Schwaerzler",
     "Austria",
-    null
+    7
    ]
   ],
   [
@@ -187,13 +227,13 @@
     "de03256d-59df-32fc-b787-0a11a84f6ed9",
     "Moise Kouame",
     "France",
-    null
+    2
    ],
    [
     "34cda057-aa66-3258-b9a4-5c7b1ab6ff4e",
     "Rei Sakamoto",
     "Japan",
-    null
+    3
    ]
   ],
   [
@@ -207,33 +247,13 @@
     "de03256d-59df-32fc-b787-0a11a84f6ed9",
     "Moise Kouame",
     "France",
-    null
+    2
    ],
    [
     "222ff8ff-6016-306e-9601-21b0a2ef1f2b",
     "Jan Kumstat",
     "Czechia",
-    null
-   ]
-  ],
-  [
-   "2026-12-10T05:00Z",
-   0,
-   "",
-   "865-2026",
-   "Group Stage",
-   "pre",
-   [
-    "de03256d-59df-32fc-b787-0a11a84f6ed9",
-    "Moise Kouame",
-    "France",
-    null
-   ],
-   [
-    "01fde2a0-7f10-3a44-8aac-90a7317eef2d",
-    "Pierluigi Basile",
-    "Italy",
-    null
+    6
    ]
   ],
   [
@@ -247,33 +267,13 @@
     "34cda057-aa66-3258-b9a4-5c7b1ab6ff4e",
     "Rei Sakamoto",
     "Japan",
-    null
-   ],
-   [
-    "222ff8ff-6016-306e-9601-21b0a2ef1f2b",
-    "Jan Kumstat",
-    "Czechia",
-    null
-   ]
-  ],
-  [
-   "2026-12-10T05:00Z",
-   0,
-   "",
-   "865-2026",
-   "Group Stage",
-   "pre",
-   [
-    "34cda057-aa66-3258-b9a4-5c7b1ab6ff4e",
-    "Rei Sakamoto",
-    "Japan",
-    null
+    3
    ],
    [
     "01fde2a0-7f10-3a44-8aac-90a7317eef2d",
     "Pierluigi Basile",
     "Italy",
-    null
+    8
    ]
   ],
   [
@@ -287,13 +287,13 @@
     "222ff8ff-6016-306e-9601-21b0a2ef1f2b",
     "Jan Kumstat",
     "Czechia",
-    null
+    6
    ],
    [
     "01fde2a0-7f10-3a44-8aac-90a7317eef2d",
     "Pierluigi Basile",
     "Italy",
-    null
+    8
    ]
   ]
  ],
@@ -2984,7 +2984,7 @@
  "challenger_maj": "2026-12-06T19:37+00:00",
  "challenger_source": "Wikipédia (CC BY-SA 4.0), pages « AAAA ATP Challenger Tour »",
  "sonde_classement": {
-  "date": "2026-12-07T11:41+00:00",
+  "date": "2026-12-07T14:03+00:00",
   "essais": [
    {
     "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/rankings",
