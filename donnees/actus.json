@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T14:03+00:00",
+ "maj": "2026-12-07T15:46+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -35,6 +35,42 @@
    "date": "2026-12-07T18:02+00:00",
    "image": null,
    "titre": "7 décembre 1985 : Le jour où Martina Navratilova a battu sa plus grande rivale en finale de l’Open d’Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/matteo-berrettini-annonce-la-couleur-pour-2027-cest-mon-objectif",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T15:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Matteo-Berrettini-1024x555.jpeg",
+   "titre": "Matteo Berrettini annonce la couleur pour 2027 : « C’est mon objectif »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/joao-fonseca-apres-avoir-fait-faux-bond-a-carlos-alcaraz-je-me-sens-un-peu-mal-mais-ce-nest-rien-dinquietant-ca-ne-va-pas-mempecher-daller-en-australie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-07T14:25+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Fonseca-RG-2026-1024x543.jpeg",
+   "titre": "Joao Fonseca, après avoir fait faux bond à Carlos Alcaraz : « Je me sens un peu mal, mais ce n’est rien d’inquiétant, ça ne va pas m’empêcher d’aller en Australie »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Finales-atp-next-gen-moise-kouame-connait-ses-adversaires-en-phase-de-groupes/1749091#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-07T14:09+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/moise-kouame-va-decouvrir-les-finales-atp-next-gen-p-lahalle-l-equipe/1500000002670462/0:0,2000:1333-828-552-75/12ce7.jpg",
+   "titre": "Finales ATP Next Gen : Moïse Kouame connaît ses adversaires en phase de groupes",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/atp/masters-next-gen-moise-kouame-candidat-au-titre-et-a-un-incroyable-jackpot_AV-202612070553.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-07T14:00+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/TTXZGc6UblfWfA6wNZNUt_D2LNo=/0x0:2048x1152/800x0/images/Moise-Kouame-lors-du-Rolex-Paris-Masters-le-3-novembre-2026-2377260.jpg",
+   "titre": "Masters Next Gen: Moïse Kouame candidat au titre et à un incroyable jackpot",
    "blessure": false
   },
   {
@@ -3714,44 +3750,6 @@
    "date": "2026-11-25T10:39+00:00",
    "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-rinderknech-a-l-issue-de-son-dernier-match-de-la-saison-atp-2026-perdu-de-justesse-en-huitiemes-de-finale-du-masters-1000-de-paris-contre-ben-shelton-p-lahalle-l-equipe/1500000002659213/0:0,2000:1333-828-552-75/8ec05.jpg",
    "titre": "L'ITIA confirme qu'une procédure est en cours contre Arthur Rinderknech, « pour avoir refusé de se soumettre à un contrôle »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rick-macci-inquiet-pour-jannik-sinner-le-facteur-x-sera-sa-capacite-a-se-deplacer-car-ses-deplacements",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T09:48+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-wim-gazon-1024x550.jpeg",
-   "titre": "Rick Macci inquiet pour Jannik Sinner : « Le facteur X sera sa capacité à se déplacer, car ses déplacements… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/corretja-a-propos-de-jodar-avec-son-pere-ils-devront-dabord-analyser-ce-qui-sest-passe-au-cours-de-cette-premiere-saison-qui-a-ete-extremement-positive-comme-ils-sont-tres-amb",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T09:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Jodar-1024x488.jpeg",
-   "titre": "Corretja à propos de Jodar : « Avec son père, ils devront d’abord analyser ce qui s’est passé au cours de cette première saison, qui a été extrêmement positive. Comme ils sont très ambitieux, ils en voudront certainement",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rennae-stubb-se-paie-alexander-zverev-il-nest-numero-un-que-de-nom-vous-savez-ce-que-je-trouve-interessant-nest-ce-pas-alexander-zverev-qui-disait-que-les-courts-etaient-ralen",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T08:49+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Alcaraz--1024x512.jpeg",
-   "titre": "Rennae Stubb se paie Alexander Zverev : « Il n’est numéro un que de nom. Vous savez ce que je trouve intéressant ? N’est-ce pas Alexander Zverev qui disait que les courts étaient ralentis pour favoriser Jannik Sinner et ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/11/arthur-rinderknech-maintains-innocence-over-allegedly-refusing-doping-test/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-11-25T08:29+00:00",
-   "image": null,
-   "vo": "Arthur Rinderknech Maintains Innocence Over Allegedly Refusing Doping Test",
-   "titre": "Arthur Rinderknech clame son innocence après avoir prétendument refusé de se soumettre à un contrôle antidopage",
-   "titre_fr": "Arthur Rinderknech clame son innocence après avoir prétendument refusé de se soumettre à un contrôle antidopage",
    "blessure": false
   }
  ]
