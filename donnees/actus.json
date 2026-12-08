@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T13:57+00:00",
+ "maj": "2026-12-08T15:42+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,80 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/miami-rome-next-gen-atp-finals-tout-ce-que-vous-avez-toujours-voulu-savoir-sur-martin-landaluce-sans-prendre-le-temps-de-chercher-811314.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-08T15:38+00:00",
+   "image": null,
+   "titre": "Miami, Rome, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Martín Landaluce (sans prendre le temps de chercher)",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-sur-novak-djokovic-il-a-ete-privilegie-tres-gate-par-la-nature-car-il-a-pu-mener-quasiment-toute-sa-carriere-sans-subir-de-blessure-grave",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T15:36+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Djokovic-Nadal-1024x561.jpeg",
+   "titre": "Rafael Nadal sur Novak Djokovic : « Il a été privilégié, très gâté par la nature car il a pu mener quasiment toute sa carrière sans subir de blessure grave »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/roland-garros-titre-en-challenger-next-gen-atp-finals-tout-ce-que-vous-avez-toujours-voulu-savoir-sur-federico-cina-sans-prendre-le-temps-de-chercher-811313.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-08T15:29+00:00",
+   "image": null,
+   "titre": "Roland-Garros, titre en Challenger, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Federico Cinà (sans prendre le temps de chercher)",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/next-gen-atp-finals-2026-dates-joueurs-groupes-format-dotation-et-palmares-811312.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-08T15:20+00:00",
+   "image": null,
+   "titre": "Next Gen ATP Finals 2026 : dates, joueurs, groupes, format, dotation et palmarès",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alexander-bublik-a-propos-de-jannik-sinner-jai-des-choses-bien-plus-interessantes-a-faire-que-de-passer-mes-journees-a-reflechir-a-la-maniere-de-le-battre",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T15:05+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Bublik-1024x555.jpeg",
+   "titre": "Alexander Bublik, à propos de Jannik Sinner : « J’ai des choses bien plus intéressantes à faire que de passer mes journées à réfléchir à la manière de le battre »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/il-y-a-quelques-doutes-et-inquietudes-sur-le-fait-que-carlos-alcaraz-puisse-depasser-roger-federer-rafael-nadal-et-novak-djokovic-en-nombre-de-titres-du-grand-chelem-estime-steve-johnson",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T14:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
+   "titre": "« Il y a quelques doutes et inquiétudes sur le fait que Carlos Alcaraz puisse dépasser Roger Federer, Rafael Nadal et Novak Djokovic en nombre de titres du Grand Chelem », estime Steve Johnson",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/greg-rusedski-ancien-4e-mondial-et-finaliste-de-lus-open-dans-ma-generation-il-y-avait-un-joueur-appele-pete-sampras-qui-a-remporte-14-titres-du-grand-chelem-et-tout-le-monde-pensait-que-ce",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T14:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2020/07/Rusedski-1024x469.jpg",
+   "titre": "Greg Rusedski (ancien 4e mondial et finaliste de l’US Open) : « Dans ma génération, il y avait un joueur appelé Pete Sampras qui a remporté 14 titres du Grand Chelem, et tout le monde pensait que ce chiffre serait imbatt",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/players-schedule-format-saudi-arabia-everything-you-always-wanted-to-know-about-next-gen-atp-finals-2024-but-never-had-time-to-find-out-798882.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-08T14:00+00:00",
+   "image": null,
+   "vo": "Next Gen ATP Finals 2026: dates, players, groups, format, prize money and past winners",
+   "titre": "Next Gen ATP Finals 2026 : dates, joueurs, groupes, format, dotation et anciens vainqueurs",
+   "titre_fr": "Next Gen ATP Finals 2026 : dates, joueurs, groupes, format, dotation et anciens vainqueurs",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/max-sartori-le-recruteur-qui-a-decouvert-jannik-sinner-vous-nimaginez-pas-a-quel-point-il-a-pleure-pendant-les-premiers-mois-quand-il-est-arrive-a-lacademie-cetait-vraiment-dur",
    "source": "We Love Tennis",
@@ -100,6 +174,15 @@
    "date": "2026-12-08T10:17+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2022/11/Connors-Jimmy-1024x497.jpg",
    "titre": "Jimmy Connors révèle son pari fou durant la bataille des sexes face à Navratilova : «Combien souhaitez-vous miser, Monsieur Connors ?”, me demande-t-il. “Un million de dollars”, je lui réponds »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals-2026-les-groupes-landaluce-tete-de-serie-du-groupe-rouge-kouame-dans-le-groupe-bleu-811305.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-08T10:04+00:00",
+   "image": null,
+   "titre": "Next Gen ATP Finals 2026, les groupes : Landaluce tête de série du groupe rouge, Kouame dans le groupe bleu",
    "blessure": false
   },
   {
@@ -260,7 +343,7 @@
    "langue": "fr",
    "date": "2026-12-07T16:50+00:00",
    "image": null,
-   "titre": "Griekspoor remplace Tsitsipas à l’UTS Gothenburg et affrontera Humbert en quarts de finale",
+   "titre": "Griekspoor remplace Tsitsipas à l’UTS Göteborg et affrontera Humbert en quarts de finale",
    "blessure": false
   },
   {
@@ -3663,93 +3746,6 @@
    "vo": "No. 2 Sinner missing Australian Open to rehab knee",
    "titre": "Jannik Sinner, numéro 2 mondial, absent de l’Open d’Australie pour cause de rééducation du genou",
    "titre_fr": "Jannik Sinner, numéro 2 mondial, absent de l’Open d’Australie pour cause de rééducation du genou",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/L-italie-se-sort-du-piege-tendu-par-la-coree-du-sud-en-quarts-de-finale-de-la-coupe-davis-un-choc-a-venir-en-demi-finales-contre-la-tchequie/1746242#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-25T23:22+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "L'Italie se sort du piège tendu par la Corée du Sud en quarts de finale de la Coupe Davis, un choc à venir en demi-finales contre la Tchéquie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/berrettini-and-vavassori-send-italy-into-davis-cup-semi-finals-867889.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-25T22:54+00:00",
-   "image": null,
-   "vo": "Berrettini and Vavassori send Italy into Davis Cup semi-finals",
-   "titre": "Berrettini et Vavassori qualifient l'Italie pour les demi-finales de la Coupe Davis",
-   "titre_fr": "Berrettini et Vavassori qualifient l'Italie pour les demi-finales de la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Kwon-soonwoo-renverse-flavio-cobolli-l-italie-au-pied-du-mur-avant-le-double-en-quarts-de-finale-de-la-coupe-davis/1746182#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-25T20:36+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/flavio-cobolli-a-perdu-contre-kwon-soonwoo-f-faugere-l-equipe/1500000002659747/0:0,1998:1332-828-552-75/d6cf2.jpg",
-   "titre": "Kwon Soonwoo renverse Flavio Cobolli, l'Italie au pied du mur avant le double en quarts de finale de la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/kwon-stuns-cobolli-italy-and-korea-level-at-1-1-the-doubles-will-decide-867876.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-25T20:20+00:00",
-   "image": null,
-   "vo": "Kwon stuns Cobolli, Italy and Korea level at 1-1: the doubles will decide",
-   "titre": "Kwon surprend Cobolli, l’Italie et la Corée sont à égalité 1-1 : le double décidera de l’issue",
-   "titre_fr": "Kwon surprend Cobolli, l’Italie et la Corée sont à égalité 1-1 : le double décidera de l’issue",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/i-think-i-am-innocent-zverev-stands-by-his-lequipe-words-not-too-concerned-by-patea-case-867863.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-25T20:18+00:00",
-   "image": null,
-   "vo": "“I think I am innocent”: Zverev stands by his L’Équipe words, “not too concerned” by Patea case",
-   "titre": "« Je pense que je suis innocent » : Zverev maintient ses propos tenus à L’Équipe, « pas trop inquiet » par l’affaire Patea",
-   "titre_fr": "« Je pense que je suis innocent » : Zverev maintient ses propos tenus à L’Équipe, « pas trop inquiet » par l’affaire Patea",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/tennis-soutien-total-arthur-l-avenir-de-rinderknech-sous-la-menace-d-une-suspension-pour-dopage-se-jouera-en-fevrier_AN-202611250920.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-25T19:28+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/6SfQ7DU6xNmsoYYx_uIFkoGCIWM=/230x187:2038x1204/800x0/images/Le-Francais-Arthur-Rinderknech-lors-d-un-Master-1000-en-aout-2026-2333407.jpg",
-   "titre": "Tennis: \"Soutien total Arthur!\", l’avenir de Rinderknech, sous la menace d’une suspension pour dopage, se jouera en février",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-recadre-le-president-de-latp-je-pense-que-cest-un-commentaire-injuste-de-sa-part",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T18:48+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Masters-1024x520.jpeg",
-   "titre": "Alexander Zverev recadre le président de l’ATP : « Je pense que c’est un commentaire injuste de sa part »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Trois-jours-apres-avoir-remporte-les-finales-atp-theo-arribage-et-albano-olivetti-battus-en-championnats-de-france-par-equipes/1746152#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-25T18:33+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/albano-olivetti-et-theo-arribage-la-semaine-derniere-a-turin-f-faugere-l-equipe/1500000002659687/0:0,2000:1333-828-552-75/8a22d.jpg",
-   "titre": "Trois jours après avoir remporté les Finales ATP, Théo Arribagé et Albano Olivetti battus en Championnats de France par équipes",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/laveu-de-carlos-alcaraz-je-ne-vais-pas-mentir-jaurais-probablement-pu-faire-les-choses-un-peu-differemment",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T18:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-conf-presse-1024x555.jpeg",
-   "titre": "L’aveu de Carlos Alcaraz : « Je ne vais pas mentir, j’aurais probablement pu faire les choses un peu différemment »",
    "blessure": false
   }
  ]
