@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T09:51+00:00",
+ "maj": "2026-12-08T11:39+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 44 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 13 articles",
+  "We Love Tennis": "ok, 14 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -35,6 +35,24 @@
    "date": "2026-12-08T11:27+00:00",
    "image": null,
    "titre": "8 décembre 1985 : Le jour où Edberg, 19 ans, s’est révélé au grand public en se payant le n°1 mondial, Lendl",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-declaration-osee-dun-top-30-sur-alcaraz-et-sinner-je-pense-meme-quils-ont-amene-le-tennis-a-un-niveau-de-vitesse-superieur-a-celui-du-big-three",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T10:56+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Etcheverry-1024x537.jpeg",
+   "titre": "La déclaration osée d’un top 30 sur Alcaraz et Sinner : « Je pense même qu’ils ont amené le tennis à un niveau de vitesse supérieur à celui du Big Three »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jimmy-connors-revele-son-pari-fou-durant-la-bataille-des-sexes-face-a-navratilova-combien-souhaitez-vous-miser-monsieur-connors-me-demande-t-il-un-million-de-dollars",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T10:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/11/Connors-Jimmy-1024x497.jpg",
+   "titre": "Jimmy Connors révèle son pari fou durant la bataille des sexes face à Navratilova : «Combien souhaitez-vous miser, Monsieur Connors ?”, me demande-t-il. “Un million de dollars”, je lui réponds »",
    "blessure": false
   },
   {
@@ -55,6 +73,17 @@
    "vo": "Cruz Hewitt ‘Dreaming’ Of Australian Open Wildcard After Banking Junior Award",
    "titre": "Cruz Hewitt « rêve » d'une wild-card pour l'Open d'Australie après avoir remporté le prix des juniors",
    "titre_fr": "Cruz Hewitt « rêve » d'une wild-card pour l'Open d'Australie après avoir remporté le prix des juniors",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals-2026-groups-landaluce-leads-the-red-group-kouame-heads-the-blue-group-868157.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-08T08:52+00:00",
+   "image": null,
+   "vo": "Next Gen ATP Finals 2026 groups: Landaluce top seed in the Red Group, Kouame in the Blue Group",
+   "titre": "Groupes des Next Gen ATP Finals 2026 : Landaluce tête de série du groupe Rouge, Kouame du groupe Bleu",
+   "titre_fr": "Groupes des Next Gen ATP Finals 2026 : Landaluce tête de série du groupe Rouge, Kouame du groupe Bleu",
    "blessure": false
   },
   {
@@ -3723,33 +3752,6 @@
    "date": "2026-11-25T16:54+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Mouratoglou-1-1024x582.jpeg",
    "titre": "Patrick Mouratoglou : « Cette déclaration de Carlos Alcaraz montre simplement qu’il dit ce qu’il pense, et c’est quelque chose que j’adore chez lui »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Athletisme/Actualites/Podcast-dans-les-coulisses-de-la-lutte-antidopage-episode-1-toc-toc-toc-c-est-pour-un-controle/1539503#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-25T16:40+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Dans les coulisses de la lutte antidopage #1 - «Toc toc toc, c'est pour un contrôle»",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Carlos-alcaraz-apres-l-operation-au-genou-droit-de-jannik-sinner-le-tennis-a-besoin-de-lui/1746100#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-25T16:21+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/jannik-sinner-et-carlos-alcaraz-ne-se-sont-affrontes-qu-une-seule-fois-cette-saison-a-monte-carlo-f-faugere-l-equipe/1500000002659565/92:96,1922:1316-828-552-75/e534b.jpg",
-   "titre": "Carlos Alcaraz après l'opération au genou droit de Jannik Sinner : « Le tennis a besoin de lui »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/boris-becker-sur-un-joueur-actuel-du-top-10-je-pense-quil-a-ete-un-peu-depasse-par-la-situation",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T16:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Boris-Becker-1024x521.jpeg",
-   "titre": "Boris Becker sur un joueur actuel du Top 10 : « Je pense qu’il a été un peu dépassé par la situation »",
    "blessure": false
   }
  ]
