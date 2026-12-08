@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T15:42+00:00",
+ "maj": "2026-12-08T17:41+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 44 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 14 articles",
+  "We Love Tennis": "ok, 15 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -28,6 +28,91 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Les-finales-atp-next-gen-par-ceux-qui-y-ont-participe-c-est-la-premiere-fois-qu-on-a-vraiment-les-projecteurs-braques-sur-nous/1748692#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-08T17:14+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Les Finales ATP Next Gen, un tremplin pour Kouame et les jeunes générations",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-message-fort-de-jannik-sinner-deux-semaines-apres-son-operation",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T17:05+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Sinner-323-1024x543.jpg",
+   "titre": "Le message fort de Jannik Sinner, deux semaines après son opération",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/nothing-to-worry-about-fonseca-pulls-out-of-sao-paulo-exhibition-against-alcaraz-with-left-knee-problem-868169.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-08T16:25+00:00",
+   "image": null,
+   "vo": "“Nothing to worry about”: Fonseca pulls out of São Paulo exhibition against Alcaraz with left knee problem",
+   "titre": "“Nothing to worry about”: Fonseca pulls out of São Paulo exhibition against Alcaraz with left knee problem",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/roland-garros-brest-next-gen-atp-finals-everything-you-always-wanted-to-know-about-moise-kouame-but-never-had-time-to-find-out-865195.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-08T16:23+00:00",
+   "image": null,
+   "vo": "Roland-Garros, Brest, Next Gen ATP Finals: Everything you always wanted to know about Moise Kouame (but never had time to find out)",
+   "titre": "Roland-Garros, Brest, Next Gen ATP Finals: Everything you always wanted to know about Moise Kouame (but never had time to find out)",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-murray-si-novak-djokovic-met-fin-a-sa-carriere-et-ne-souhaite-pas-que-jassiste-a-son-hommage-cela-me-convient-je-ne-vais-pas-essayer-dimposer-ma-presence-dans-une-situation-ou-l",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T16:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-Djokovic-Federer-Murray-hommage-RG-2025-1024x476.jpeg",
+   "titre": "Andy Murray : « Si Novak Djokovic met fin à sa carrière et ne souhaite pas que j’assiste à son hommage, cela me convient. Je ne vais pas essayer d’imposer ma présence dans une situation où l’on ne veut pas de moi »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/miami-rome-next-gen-atp-finals-everything-you-always-wanted-to-know-about-martin-landaluce-but-never-had-time-to-find-out-868166.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-08T16:18+00:00",
+   "image": null,
+   "vo": "Miami, Rome, Next Gen ATP Finals: Everything you always wanted to know about Martin Landaluce (but never had time to find out)",
+   "titre": "Miami, Rome, Next Gen ATP Finals: Everything you always wanted to know about Martin Landaluce (but never had time to find out)",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/roland-garros-challenger-title-next-gen-atp-finals-everything-you-always-wanted-to-know-about-federico-cina-but-never-had-time-to-find-out-868165.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-08T16:15+00:00",
+   "image": null,
+   "vo": "Roland-Garros, Challenger title, Next Gen ATP Finals: Everything you always wanted to know about Federico Cina (but never had time to find out)",
+   "titre": "Roland-Garros, Challenger title, Next Gen ATP Finals: Everything you always wanted to know about Federico Cina (but never had time to find out)",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp/rien-dinquietant-fonseca-declare-forfait-pour-lexhibition-contre-alcaraz-a-sao-paulo-a-cause-du-genou-gauche-811316.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-08T15:45+00:00",
+   "image": null,
+   "titre": "« Rien d’inquiétant » : Fonseca déclare forfait pour l’exhibition contre Alcaraz à São Paulo à cause du genou gauche",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/roland-garros-brest-next-gen-atp-finals-tout-ce-que-vous-avez-toujours-voulu-savoir-sur-moise-kouame-sans-prendre-le-temps-de-chercher-811315.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-08T15:43+00:00",
+   "image": null,
+   "titre": "Roland-Garros, Brest, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Moïse Kouamé (sans prendre le temps de chercher)",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/miami-rome-next-gen-atp-finals-tout-ce-que-vous-avez-toujours-voulu-savoir-sur-martin-landaluce-sans-prendre-le-temps-de-chercher-811314.html",
    "source": "Tennis Majors",
@@ -3664,89 +3749,6 @@
    "image": "https://img.20mn.fr/Om_no53jQoKnvoCH89GNhik/1200x768_ipa91073026-milan-italie-jannik-sinner-et-giacomo-campora-pdg-d-allianz-italia-presentent-la-campagne-de-communication-avec-toi-tout-au-long-du-match-qui-donne-un-apercu-de-la-campagne-mondiale-be-like-sinner-qui-sera-diffusee-en-2027-sur-la-photo-jannik-sinner-lors-de-sa-presentation-ipa-agency-net-ip-apressitaly-ipa91073026-credit-nick-zonna-ipa-agency-net-sipa-2611101938",
    "titre": "Open d’Australie : Jannik Sinner déclare forfait après son opération du genou",
    "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jodar-parle-de-lhumilite-dalcaraz-je-me-souviens-quil-y-a-deux-ans-jetais-ici-en-tant-que-sparring-partner-et-que-javais-passe-la-semaine-avec-lui-il-na-a",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T08:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Jodar-victoire-1024x515.jpeg",
-   "titre": "Jodar parle de l’humilité d’Alcaraz : « Je me souviens qu’il y a deux ans, j’étais ici en tant que sparring-partner et que j’avais passé la semaine avec lui. Il n’a absolument pas changé. Deux ans se sont écoulés et il e",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-revele-la-difference-entre-le-big-3-et-sinner-et-alcaraz-nous-etant-trois-et-non-deux-navons-jamais-eu-de-marge-de-manoeuvre-les-exigences-etaient-maximales-nous-n",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T08:09+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Federer-Nadal-Djokovic-Murray-hommage-RG-2025-1024x555.jpeg",
-   "titre": "Rafael Nadal révéle la différence entre le BIG 3 et Sinner et Alcaraz : « Nous, étant trois et non deux, n’avons jamais eu de marge de manœuvre. Les exigences étaient maximales. Nous n’avons jamais cessé de nous mettre l",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/26-novembre-1998-le-jour-ou-sampras-a-termine-la-saison-numero-un-pour-la-sixieme-annee-consecutive-309678.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-26T07:45+00:00",
-   "image": null,
-   "titre": "26 novembre 1998 : Le jour où Sampras a terminé la saison numéro un pour la sixième année consécutive",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/cobolli-encore-battu-en-larmes-en-conference-de-presse-sen-prend-a-musetti-et-berrettini-honnetement-les-tensions-entre-mes-coequipiers-mont-destabilise",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T07:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Cobolli-revers-1024x458.jpeg",
-   "titre": "Cobolli encore battu, en larmes en conférence de presse s’en prend à Musetti et Berrettini : « Honnêtement, les tensions entre mes coéquipiers m’ont déstabilisé »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Comme-attendu-jannik-sinner-declare-forfait-pour-l-open-d-australie-apres-son-operation-du-genou-droit/1746265#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-26T07:36+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/jannik-sinner-ne-sera-pas-present-a-melbourne-en-janvier-prochain-p-lahalle-l-equipe/1500000002660020/254:153,1833:1206-828-552-75/22215.jpg",
-   "titre": "Comme attendu, Jannik Sinner déclare forfait pour l'Open d'Australie après son opération du genou droit",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-premiere-mauvaise-nouvelle-tombe-pour-jannik-sinner-nous-sommes-en-contact-regulier-avec-lequipe-de-jannik-et-ils-nous-ont-confirme-quil-ne-nous-rejoindrait-pas",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T07:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-1024x536.jpeg",
-   "titre": "La première mauvaise nouvelle tombe pour Jannik Sinner : « Nous sommes en contact régulier avec l’équipe de Jannik et ils nous ont confirmé qu’il ne nous rejoindrait pas… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/open-australie/tennis-jannik-sinner-a-annonce-son-forfait-pour-l-open-d-australie_AV-202611260159.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-26T05:00+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/qBrOIEACzESf8-EUjiLdeIPFWhA=/0x106:2048x1258/800x0/images/Jannik-Sinner-lors-des-ATP-Finals-le-15-novembre-2026-2390764.jpg",
-   "titre": "Tennis: Jannik Sinner a annoncé son forfait pour l'Open d'Australie",
-   "blessure": true
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/jannick-sinner_DN-202406110409.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-26T05:00+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/X8QnxtLcqgDgVPP3QdjFW2iSZtQ=/100x351:1796x1305/800x0/images/Jannik-Sinner-le-2-juin-2024-1876896.jpg",
-   "titre": "Jannik Sinner",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50599895/jannik-sinner-missing-2027-australian-open-rehab-knee",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-26T01:55+00:00",
-   "image": null,
-   "vo": "No. 2 Sinner missing Australian Open to rehab knee",
-   "titre": "Jannik Sinner, numéro 2 mondial, absent de l’Open d’Australie pour cause de rééducation du genou",
-   "titre_fr": "Jannik Sinner, numéro 2 mondial, absent de l’Open d’Australie pour cause de rééducation du genou",
-   "blessure": false
   }
  ]
 }
