@@ -1,6 +1,6 @@
 # Contrôle de l'appli
 
-- Date (UTC) : 2026-12-07T06:25:21.858Z
+- Date (UTC) : 2026-12-08T06:11:00.242Z
 - Version de l'appli : 0.11.0
 - État : **OK**
 
@@ -14,12 +14,12 @@
 ```json
 {
  "public": {
-  "duree_chargement_s": 2.193,
+  "duree_chargement_s": 2.972,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 358884,
+   "matchs": 358947,
    "joueurs": 11957,
-   "tournois": 10561,
+   "tournois": 10562,
    "doublons": 0,
    "complements_dechiffres": false,
    "classement": {
@@ -53,20 +53,20 @@
    },
    "depuis_juin": {
     "Challenger tableau": {
-     "matchs": 3985,
-     "score_complet": 2199,
+     "matchs": 4004,
+     "score_complet": 2206,
      "stats": 0,
-     "score_complet_pct": 55.2
+     "score_complet_pct": 55.1
     },
     "Challenger qualifications": {
-     "matchs": 3249,
-     "score_complet": 1935,
+     "matchs": 3287,
+     "score_complet": 1963,
      "stats": 0,
-     "score_complet_pct": 59.6
+     "score_complet_pct": 59.7
     },
     "ITF": {
-     "matchs": 10388,
-     "score_complet": 6045,
+     "matchs": 10394,
+     "score_complet": 6048,
      "stats": 0,
      "score_complet_pct": 58.2
     },
@@ -86,12 +86,12 @@
   }
  },
  "complet": {
-  "duree_chargement_s": 1.947,
+  "duree_chargement_s": 2.599,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 359377,
+   "matchs": 359446,
    "joueurs": 11974,
-   "tournois": 10562,
+   "tournois": 10563,
    "doublons": 0,
    "complements_dechiffres": true,
    "classement": {
@@ -125,20 +125,20 @@
    },
    "depuis_juin": {
     "Challenger tableau": {
-     "matchs": 4116,
-     "score_complet": 4110,
-     "stats": 3832,
+     "matchs": 4140,
+     "score_complet": 4134,
+     "stats": 3861,
      "score_complet_pct": 99.9
     },
     "Challenger qualifications": {
-     "matchs": 3332,
-     "score_complet": 3326,
-     "stats": 2821,
+     "matchs": 3375,
+     "score_complet": 3369,
+     "stats": 2862,
      "score_complet_pct": 99.8
     },
     "ITF": {
-     "matchs": 10618,
-     "score_complet": 10586,
+     "matchs": 10620,
+     "score_complet": 10588,
      "stats": 4234,
      "score_complet_pct": 99.7
     },
