@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T03:42+00:00",
+ "maj": "2026-12-08T05:39+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -23,7 +23,7 @@
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 16 articles",
-  "ESPN": "erreur : no element found: line 1, column 0",
+  "ESPN": "ok, 20 articles",
   "Tennis Majors (EN)": "ok, 19 articles",
   "Ubitennis": "ok, 17 articles"
  },
@@ -55,6 +55,15 @@
    "date": "2026-12-07T21:38+00:00",
    "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/mVUcdvAjjallkC0anogYiHtpPok=/0x0:2048x1152/800x0/images/Gael-Monfils-en-marge-du-Rolex-Masters-de-Paris-en-2026-2397474.jpg",
    "titre": "Coupe Davis: Caen tient la corde pour accueillir le match France-Chili, plusieurs incertitudes à lever pour Monfils",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-07T21:38+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
+   "titre": "Gaël Monfils",
    "blessure": false
   },
   {
@@ -1124,15 +1133,6 @@
    "date": "2026-12-03T10:55+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-1024x536.jpeg",
    "titre": "Steve Johnson : « Si Jannik Sinner est absent jusqu’à Wimbledon, on va assister à des tirages au sort passionnants durant l’été 2027. Ce serait un scénario croustillant »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-03T10:43+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
-   "titre": "Gaël Monfils",
    "blessure": false
   },
   {
