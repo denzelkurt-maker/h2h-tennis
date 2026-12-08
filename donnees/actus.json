@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T08:07+00:00",
+ "maj": "2026-12-08T09:51+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 44 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 14 articles",
+  "We Love Tennis": "ok, 13 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -36,6 +36,35 @@
    "image": null,
    "titre": "8 décembre 1985 : Le jour où Edberg, 19 ans, s’est révélé au grand public en se payant le n°1 mondial, Lendl",
    "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/berrettini-a-propos-de-rafael-nadal-avant-le-match-il-commencait-a-faire-des-allers-retours-dans-les-couloirs-et-tu-commencais-a-entendre-ce-taureau-qui-courait-qui-sautait-qui-tapait-partout",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T09:25+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Matteo-Berrettini-victoire-1024x555.jpeg",
+   "titre": "Berrettini à propos de Rafael Nadal : « Avant le match, il commençait à faire des allers-retours dans les couloirs et tu commençais à entendre ce taureau qui courait, qui sautait, qui tapait partout »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/cruz-hewitt-dreaming-of-australian-open-wildcard-after-banking-junior-award/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-08T09:20+00:00",
+   "image": null,
+   "vo": "Cruz Hewitt ‘Dreaming’ Of Australian Open Wildcard After Banking Junior Award",
+   "titre": "Cruz Hewitt « rêve » d'une wild-card pour l'Open d'Australie après avoir remporté le prix des juniors",
+   "titre_fr": "Cruz Hewitt « rêve » d'une wild-card pour l'Open d'Australie après avoir remporté le prix des juniors",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-en-veut-a-certaines-personne-en-australie-je-faisais-partie-des-cinq-meilleurs-joueurs-des-ma-premiere-blessure-tout-le-monde-a-disparu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T08:21+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-revers-1-1024x501.jpeg",
+   "titre": "Lorenzo Musetti en veut à certaines personne : « En Australie, je faisais partie des cinq meilleurs joueurs. Dès ma première blessure, tout le monde a disparu »",
+   "blessure": true
   },
   {
    "lien": "https://www.welovetennis.fr/atp/adam-jones-salue-la-classe-dalcaraz-avant-la-finale-de-wimbledon-je-lui-montre-mes-parents-je-lui-dis-oh-mon-pere-et-ma-mere-sont-la-bas-et-sans-la-moindre-hesitation-il-est-alle-directe",
@@ -3721,35 +3750,6 @@
    "date": "2026-11-25T16:15+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Boris-Becker-1024x521.jpeg",
    "titre": "Boris Becker sur un joueur actuel du Top 10 : « Je pense qu’il a été un peu dépassé par la situation »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/marcel-granollers-sur-carlos-alcaraz-beaucoup-de-gens-ne-comprennent-pas",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T15:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-1024x552.jpeg",
-   "titre": "Marcel Granollers sur Carlos Alcaraz : « Beaucoup de gens ne comprennent pas »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/11/alexander-zverev-challenges-gaudenzis-painkiller-claim-downplays-former-partners-legal-action/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-11-25T15:21+00:00",
-   "image": null,
-   "vo": "Alexander Zverev Challenges Gaudenzi’s Painkiller Claim, Downplays Former Partner’s Legal Action",
-   "titre": "Alexander Zverev conteste l’affirmation de Gaudenzi concernant les antidouleurs et minimise l’action en justice de son ancienne partenaire",
-   "titre_fr": "Alexander Zverev conteste l’affirmation de Gaudenzi concernant les antidouleurs et minimise l’action en justice de son ancienne partenaire",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-sur-la-nouvelle-plainte-de-son-ex-compagne-pour-etre-honnete-ca-ne-minquiete-pas-trop",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T15:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-presse-conf-1024x579.jpeg",
-   "titre": "Alexander Zverev sur la nouvelle plainte de son ex-compagne : « Pour être honnête, ça ne m’inquiète pas trop »",
    "blessure": false
   }
  ]
