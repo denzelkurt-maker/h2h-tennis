@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T05:39+00:00",
+ "maj": "2026-12-08T08:07+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -23,7 +23,7 @@
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 16 articles",
-  "ESPN": "ok, 20 articles",
+  "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 19 articles",
   "Ubitennis": "ok, 17 articles"
  },
@@ -38,6 +38,15 @@
    "blessure": false
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/adam-jones-salue-la-classe-dalcaraz-avant-la-finale-de-wimbledon-je-lui-montre-mes-parents-je-lui-dis-oh-mon-pere-et-ma-mere-sont-la-bas-et-sans-la-moindre-hesitation-il-est-alle-directe",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T07:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Alcaraz-trophee-Wimbledon-2025-1024x546.jpeg",
+   "titre": "Adam Jones, salue la classe d’Alcaraz : « Avant la finale de Wimbledon, je lui montre mes parents. Je lui dis : Oh, mon père et ma mère sont là-bas. Et sans la moindre hésitation, il est allé directement les voir, leur a",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/australian-open-news/december-8-1995-the-day-stefan-edberg-beat-ivan-lendl-to-reach-his-first-slam-final-311498.html",
    "source": "Tennis Majors (EN)",
    "langue": "en",
@@ -46,6 +55,15 @@
    "vo": "December 8, 1985: The day a teenager named Edberg reached his first Grand Slam final beating then world No 1 Lendl",
    "titre": "8 décembre 1985 : le jour où un adolescent nommé Edberg a atteint sa première finale de Grand Chelem en battant Lendl, alors numéro 1 mondial",
    "titre_fr": "8 décembre 1985 : le jour où un adolescent nommé Edberg a atteint sa première finale de Grand Chelem en battant Lendl, alors numéro 1 mondial",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/cerundolo-tombeur-de-sinner-a-roland-garros-devoile-qui-est-le-plus-dur-a-affronter-entre-litalien-et-alcaraz-les-gens-deviennent-completement-fous-de-lui-des-quil-entre-sur-le-court",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T07:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/03/cerundolo.jpg",
+   "titre": "Cerundolo, tombeur de Sinner à Roland-Garros dévoile qui est le plus dur à affronter entre l’Italien et Alcaraz : « Les gens deviennent complètement fous de lui. Dès qu’il entre sur le court, c’est… Waouh ! »",
    "blessure": false
   },
   {
@@ -3732,26 +3750,6 @@
    "date": "2026-11-25T15:12+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-presse-conf-1024x579.jpeg",
    "titre": "Alexander Zverev sur la nouvelle plainte de son ex-compagne : « Pour être honnête, ça ne m’inquiète pas trop »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/rinderknech-denies-refusing-doping-test-as-he-faces-possible-four-year-ban-867856.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-25T15:11+00:00",
-   "image": null,
-   "vo": "Rinderknech denies refusing doping test as he faces possible four-year ban",
-   "titre": "Rinderknech nie avoir refusé de se soumettre à un contrôle antidopage alors qu'il risque une suspension de quatre ans",
-   "titre_fr": "Rinderknech nie avoir refusé de se soumettre à un contrôle antidopage alors qu'il risque une suspension de quatre ans",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/filippo-volandri-capitaine-italien-jai-ecrit-a-jannik-sinner-il-y-a-deja-plusieurs-mois-et-voici-ce-quil-mavait-repondu",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T14:48+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-1024x555.jpeg",
-   "titre": "Filippo Volandri, capitaine italien : « J’ai écrit à Jannik Sinner il y a déjà plusieurs mois et voici ce qu’il m’avait répondu »",
    "blessure": false
   }
  ]
