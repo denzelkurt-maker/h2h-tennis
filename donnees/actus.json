@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T17:41+00:00",
+ "maj": "2026-12-08T19:46+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 44 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 15 articles",
+  "We Love Tennis": "ok, 14 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -28,6 +28,24 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/gasquet-est-categorique-quand-je-perdais-contre-federer-nadal-et-djokovic-ce-netait-pas-une-histoire-de-mental",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T18:09+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Nadal-Gasquet-filet-RG-2021-e1653587494766-1024x471.jpeg",
+   "titre": "Gasquet est catégorique : « Quand je perdais contre Federer, Nadal et Djokovic, ce n’était pas une histoire de mental »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/ljubicic-ex-entraineur-de-federer-jouer-contre-djokovic-cetait-linverse-que-face-a-nadal-tactiquement-roger-savait-quoi-faire-mentalement-il-se-sentait-toujours-capable-de-battre-novak-s",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T17:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/10/Djokovic-Federer-Wim-2014-1024x550.jpg",
+   "titre": "Ljubicic, ex-entraîneur de Federer : « Jouer contre Djokovic, c’était l’inverse que face à Nadal. Tactiquement Roger savait quoi faire. Mentalement, il se sentait toujours capable de battre Novak, s’il pouvait faire les ",
+   "blessure": false
+  },
   {
    "lien": "https://www.lequipe.fr/Tennis/Article/Les-finales-atp-next-gen-par-ceux-qui-y-ont-participe-c-est-la-premiere-fois-qu-on-a-vraiment-les-projecteurs-braques-sur-nous/1748692#at_medium=RSS_feeds",
    "source": "L'Équipe",
@@ -53,8 +71,9 @@
    "date": "2026-12-08T16:25+00:00",
    "image": null,
    "vo": "“Nothing to worry about”: Fonseca pulls out of São Paulo exhibition against Alcaraz with left knee problem",
-   "titre": "“Nothing to worry about”: Fonseca pulls out of São Paulo exhibition against Alcaraz with left knee problem",
-   "blessure": true
+   "titre": "« Rien d’inquiétant » : Fonseca se retire de l’exhibition de São Paulo contre Alcaraz en raison d’un problème au genou gauche",
+   "blessure": true,
+   "titre_fr": "« Rien d’inquiétant » : Fonseca se retire de l’exhibition de São Paulo contre Alcaraz en raison d’un problème au genou gauche"
   },
   {
    "lien": "https://www.tennismajors.com/atp/roland-garros-brest-next-gen-atp-finals-everything-you-always-wanted-to-know-about-moise-kouame-but-never-had-time-to-find-out-865195.html",
@@ -63,8 +82,9 @@
    "date": "2026-12-08T16:23+00:00",
    "image": null,
    "vo": "Roland-Garros, Brest, Next Gen ATP Finals: Everything you always wanted to know about Moise Kouame (but never had time to find out)",
-   "titre": "Roland-Garros, Brest, Next Gen ATP Finals: Everything you always wanted to know about Moise Kouame (but never had time to find out)",
-   "blessure": false
+   "titre": "Roland-Garros, Brest, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Moïse Kouamé (mais que vous n'avez jamais eu le temps de découvrir)",
+   "blessure": false,
+   "titre_fr": "Roland-Garros, Brest, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Moïse Kouamé (mais que vous n'avez jamais eu le temps de découvrir)"
   },
   {
    "lien": "https://www.welovetennis.fr/atp/andy-murray-si-novak-djokovic-met-fin-a-sa-carriere-et-ne-souhaite-pas-que-jassiste-a-son-hommage-cela-me-convient-je-ne-vais-pas-essayer-dimposer-ma-presence-dans-une-situation-ou-l",
@@ -82,8 +102,9 @@
    "date": "2026-12-08T16:18+00:00",
    "image": null,
    "vo": "Miami, Rome, Next Gen ATP Finals: Everything you always wanted to know about Martin Landaluce (but never had time to find out)",
-   "titre": "Miami, Rome, Next Gen ATP Finals: Everything you always wanted to know about Martin Landaluce (but never had time to find out)",
-   "blessure": false
+   "titre": "Miami, Rome, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Martin Landaluce (mais que vous n'avez jamais eu le temps de découvrir)",
+   "blessure": false,
+   "titre_fr": "Miami, Rome, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Martin Landaluce (mais que vous n'avez jamais eu le temps de découvrir)"
   },
   {
    "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/roland-garros-challenger-title-next-gen-atp-finals-everything-you-always-wanted-to-know-about-federico-cina-but-never-had-time-to-find-out-868165.html",
@@ -92,8 +113,9 @@
    "date": "2026-12-08T16:15+00:00",
    "image": null,
    "vo": "Roland-Garros, Challenger title, Next Gen ATP Finals: Everything you always wanted to know about Federico Cina (but never had time to find out)",
-   "titre": "Roland-Garros, Challenger title, Next Gen ATP Finals: Everything you always wanted to know about Federico Cina (but never had time to find out)",
-   "blessure": false
+   "titre": "Roland-Garros, titre Challenger, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Federico Cina (mais que vous n'avez jamais eu le temps de découvrir)",
+   "blessure": false,
+   "titre_fr": "Roland-Garros, titre Challenger, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Federico Cina (mais que vous n'avez jamais eu le temps de découvrir)"
   },
   {
    "lien": "https://www.tennismajors.com/fr/atp/rien-dinquietant-fonseca-declare-forfait-pour-lexhibition-contre-alcaraz-a-sao-paulo-a-cause-du-genou-gauche-811316.html",
@@ -156,6 +178,15 @@
    "date": "2026-12-08T15:05+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Bublik-1024x555.jpeg",
    "titre": "Alexander Bublik, à propos de Jannik Sinner : « J’ai des choses bien plus intéressantes à faire que de passer mes journées à réfléchir à la manière de le battre »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/bublik-jai-des-choses-bien-plus-interessantes-a-faire-que-de-passer-mes-journees-a-reflechir-a-la-maniere-de-battre-sinner",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T15:05+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Bublik-1024x555.jpeg",
+   "titre": "Bublik : « J’ai des choses bien plus intéressantes à faire que de passer mes journées à réfléchir à la manière de battre Sinner »",
    "blessure": false
   },
   {
@@ -3722,33 +3753,6 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Rinderknech--1024x511.jpeg",
    "titre": "Le sécrétaire général adjoint de l’ALFD en remet une couche sur le cas Rinderknech : « Un sportif est informé par l’agence dès qu’il rentre dans le groupe cible. Ils ne sont pas pris à défaut »",
    "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/berrettini-apparu-avec-de-la-glace-en-conference-de-presse-rassure-cest-la-routine-apres-chaque-match",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T09:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Berrettini-maudit-1024x555.jpeg",
-   "titre": "Berrettini, apparu avec de la glace en conférence de presse, rassure : « C’est la routine après chaque match »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/marat-safin-est-categorique-si-sinner-et-alcaraz-avaient-affronte-djokovic-nadal-et-federer-a-leur-prime-ils-nauraient-jamais-atteint-la-place-de-numero-1-ou-numero-2",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T09:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Safin-1400_01-1024x574.jpg",
-   "titre": "Marat Safin est catégorique : « Si Sinner et Alcaraz avaient affronté Djokovic, Nadal et Federer à leur prime, ils n’auraient jamais atteint la place de numéro 1 ou numéro 2 »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.20minutes.fr/sport/tennis/open_d_australie/4265867-20261126-open-australie-jannik-sinner-declare-forfait-apres-operation-genou?at_medium=display&at_campaign=149",
-   "source": "20 Minutes",
-   "langue": "fr",
-   "date": "2026-11-26T08:52+00:00",
-   "image": "https://img.20mn.fr/Om_no53jQoKnvoCH89GNhik/1200x768_ipa91073026-milan-italie-jannik-sinner-et-giacomo-campora-pdg-d-allianz-italia-presentent-la-campagne-de-communication-avec-toi-tout-au-long-du-match-qui-donne-un-apercu-de-la-campagne-mondiale-be-like-sinner-qui-sera-diffusee-en-2027-sur-la-photo-jannik-sinner-lors-de-sa-presentation-ipa-agency-net-ip-apressitaly-ipa91073026-credit-nick-zonna-ipa-agency-net-sipa-2611101938",
-   "titre": "Open d’Australie : Jannik Sinner déclare forfait après son opération du genou",
-   "blessure": true
   }
  ]
 }
