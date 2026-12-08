@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T11:39+00:00",
+ "maj": "2026-12-08T13:57+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -29,6 +29,44 @@
  },
  "articles": [
   {
+   "lien": "https://www.welovetennis.fr/atp/max-sartori-le-recruteur-qui-a-decouvert-jannik-sinner-vous-nimaginez-pas-a-quel-point-il-a-pleure-pendant-les-premiers-mois-quand-il-est-arrive-a-lacademie-cetait-vraiment-dur",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T12:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2020/11/Sinner-et-Piatti-e1736266750117-1024x506.jpg",
+   "titre": "Max Sartori (le recruteur qui a découvert Jannik Sinner) : « Vous n’imaginez pas à quel point il a pleuré pendant les premiers mois quand il est arrivé à l’académie. C’était vraiment dur »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/the-same-level-as-the-big-three-tomas-martin-etcheverry-heaps-praise-on-alcaraz-and-sinner/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-08T12:22+00:00",
+   "image": null,
+   "vo": "“The Same Level As The Big Three”- Tomas Martin Etcheverry Heaps Praise On Alcaraz And Sinner",
+   "titre": "« Au même niveau que les trois grands » : Tomas Martin Etcheverry fait l'éloge d'Alcaraz et de Sinner",
+   "titre_fr": "« Au même niveau que les trois grands » : Tomas Martin Etcheverry fait l'éloge d'Alcaraz et de Sinner",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-ancien-top-20-previent-alcaraz-et-sinner-si-ce-joueur-continue-sa-progression-son-jeu-pourrait-representer-une-menace-serieuse-pour-carlos-et-jannik",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T12:13+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/07/Alcaraz-Sinner-wim-2025-1024x503.jpeg",
+   "titre": "Un ancien Top 20 prévient Alcaraz et Sinner : « Si ce joueur continue sa progression, son jeu pourrait représenter une menace sérieuse pour Carlos et Jannik »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/arthur-fils-devoile-deja-son-objectif-pour-2027-jaimerais-bien-y-retourner",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T11:40+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Fils-regard-smash-1024x540.jpeg",
+   "titre": "Arthur Fils dévoile déjà son objectif pour 2027 : « J’aimerais bien y retourner »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/fr/atp-actualite/8-decembre-1985-le-jour-ou-edberg-a-pris-le-dessus-sur-lendl-311490.html",
    "source": "Tennis Majors",
    "langue": "fr",
@@ -44,6 +82,15 @@
    "date": "2026-12-08T10:56+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Etcheverry-1024x537.jpeg",
    "titre": "La déclaration osée d’un top 30 sur Alcaraz et Sinner : « Je pense même qu’ils ont amené le tennis à un niveau de vitesse supérieur à celui du Big Three »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-declaration-osee-dun-top-30-sur-alcaraz-et-sinner-je-pense-meme-quils-ont-amene-le-tennis-a-un-niveau-de-vitesse-superieur-a-celui-de-federer-nadal-et-djokovic",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T10:56+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Sinner-2.jpeg",
+   "titre": "La déclaration osée d’un joueur du top 30 sur Alcaraz et Sinner : « Je pense même qu’ils ont amené le tennis à un niveau de vitesse supérieur à celui de Federer, Nadal et Djokovic »",
    "blessure": false
   },
   {
@@ -122,6 +169,15 @@
    "date": "2026-12-08T07:15+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2021/03/cerundolo.jpg",
    "titre": "Cerundolo, tombeur de Sinner à Roland-Garros dévoile qui est le plus dur à affronter entre l’Italien et Alcaraz : « Les gens deviennent complètement fous de lui. Dès qu’il entre sur le court, c’est… Waouh ! »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/juan-manuel-cerundolo-tombeur-de-jannik-sinner-a-roland-garros-interroge-sur-carlos-alcaraz-les-gens-deviennent-completement-fous-de-lui-des-quil-entre-sur-le-court-cest",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-08T07:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/03/cerundolo.jpg",
+   "titre": "Juan Manuel Cerundolo, tombeur de Jannik Sinner à Roland-Garros, interrogé sur Carlos Alcaraz : « Les gens deviennent complètement fous de lui. Dès qu’il entre sur le court, c’est… Waouh ! »",
    "blessure": false
   },
   {
@@ -3694,64 +3750,6 @@
    "date": "2026-11-25T18:11+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-conf-presse-1024x555.jpeg",
    "titre": "L’aveu de Carlos Alcaraz : « Je ne vais pas mentir, j’aurais probablement pu faire les choses un peu différemment »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tous-sports/Actualites/Refus-d-un-controle-antidopage-tout-savoir-sur-la-procedure-et-sur-ce-que-risque-arthur-rinderknech/1746134#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-25T17:58+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-rinderknech-lors-de-son-deuxieme-tour-a-roland-garros-en-mai-dernier-face-a-matteo-berrettini-f-faugere-l-equipe/1500000002659638/0:0,1500:1000-828-552-75/05557.jpg",
-   "titre": "Refus d'un contrôle antidopage : tout savoir sur la procédure et sur ce que risque Arthur Rinderknech",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50595041/alexander-zverev-not-too-concerned-ex-partner-lawsuit",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-25T17:48+00:00",
-   "image": null,
-   "vo": "Zverev: 'Not too concerned' with ex-partner's lawsuit in alleged abuse case",
-   "titre": "Zverev : « Pas trop inquiet » par la plainte de son ex-compagne dans une affaire de violences présumées",
-   "titre_fr": "Zverev : « Pas trop inquiet » par la plainte de son ex-compagne dans une affaire de violences présumées",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/gros-desaccord-entre-anciens-numero-1-mondiaux-sur-zverev-ou-veux-tu-en-venir-il-na-battu-ni-sinner-ni-alcaraz-au-cours-des-deux-dernieres-saisons-et-ils-ont-ete-blesses-pendant-la-moitie-de-l",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T17:42+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-coupe-trophee-numero-1-1-1024x546.jpeg",
-   "titre": "Gros désaccord entre anciens numéro 1 mondiaux sur Zverev : « Où veux-tu en venir ? Il n’a battu ni Sinner ni Alcaraz au cours des deux dernières saisons et ils ont été blessés pendant la moitié de l’année »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/eventually-youre-killing-yourself-alcaraz-wishes-sinner-a-speedy-recovery-and-admits-he-could-have-done-things-differently-867859.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-25T17:39+00:00",
-   "image": null,
-   "vo": "“Eventually you’re killing yourself”: Alcaraz wishes Sinner a speedy recovery and admits he could have done things differently",
-   "titre": "« À la fin, tu te tues » : Alcaraz souhaite un prompt rétablissement à Sinner et admet qu'il aurait pu agir différemment",
-   "titre_fr": "« À la fin, tu te tues » : Alcaraz souhaite un prompt rétablissement à Sinner et admet qu'il aurait pu agir différemment",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-photo-de-musetti-et-berrettini-qui-fait-parler-on-se-demande-sil-etait-judicieux-de-les-reunir-dans-une-competition-ou-lesprit-dequipe-revet-une-importance-capitale",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T17:02+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Musetti-1024x625.jpg",
-   "titre": "La photo de Musetti et Berrettini qui fait parler : « On se demande s’il était judicieux de les réunir dans une compétition où l’esprit d’équipe revêt une importance capitale »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-cette-declaration-de-carlos-alcaraz-montre-simplement-quil-dit-ce-quil-pense-et-cest-quelque-chose-que-jadore-chez-lui",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-25T16:54+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Mouratoglou-1-1024x582.jpeg",
-   "titre": "Patrick Mouratoglou : « Cette déclaration de Carlos Alcaraz montre simplement qu’il dit ce qu’il pense, et c’est quelque chose que j’adore chez lui »",
    "blessure": false
   }
  ]
