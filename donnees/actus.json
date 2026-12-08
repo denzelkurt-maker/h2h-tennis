@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T21:33+00:00",
+ "maj": "2026-12-08T23:41+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,7 +15,7 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "ok, 44 articles",
+  "L'Équipe": "ok, 43 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 14 articles",
@@ -28,6 +28,15 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Les-finales-atp-next-gen-par-ceux-qui-y-ont-participe-c-est-la-premiere-fois-qu-on-a-vraiment-les-projecteurs-braques-sur-nous/1748692#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-08T21:58+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Les Finales ATP Next Gen, un tremplin pour Kouame et les jeunes générations",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/gasquet-est-categorique-quand-je-perdais-contre-federer-nadal-et-djokovic-ce-netait-pas-une-histoire-de-mental",
    "source": "We Love Tennis",
@@ -44,15 +53,6 @@
    "date": "2026-12-08T17:48+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2023/10/Djokovic-Federer-Wim-2014-1024x550.jpg",
    "titre": "Ljubicic, ex-entraîneur de Federer : « Jouer contre Djokovic, c’était l’inverse que face à Nadal. Tactiquement Roger savait quoi faire. Mentalement, il se sentait toujours capable de battre Novak, s’il pouvait faire les ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Les-finales-atp-next-gen-par-ceux-qui-y-ont-participe-c-est-la-premiere-fois-qu-on-a-vraiment-les-projecteurs-braques-sur-nous/1748692#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-08T17:14+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Les Finales ATP Next Gen, un tremplin pour Kouame et les jeunes générations",
    "blessure": false
   },
   {
