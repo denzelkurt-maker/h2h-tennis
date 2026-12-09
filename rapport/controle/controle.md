@@ -1,6 +1,6 @@
 # Contrôle de l'appli
 
-- Date (UTC) : 2026-12-08T06:11:00.242Z
+- Date (UTC) : 2026-12-09T06:50:54.264Z
 - Version de l'appli : 0.11.0
 - État : **OK**
 
@@ -14,12 +14,12 @@
 ```json
 {
  "public": {
-  "duree_chargement_s": 2.972,
+  "duree_chargement_s": 4.127,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 358947,
-   "joueurs": 11957,
-   "tournois": 10562,
+   "matchs": 359073,
+   "joueurs": 11958,
+   "tournois": 10570,
    "doublons": 0,
    "complements_dechiffres": false,
    "classement": {
@@ -44,7 +44,7 @@
      ]
     ]
    },
-   "photos": 1193,
+   "photos": 1194,
    "joueurs_avec_poids": 781,
    "sinner": {
     "nom": "Jannik Sinner",
@@ -53,8 +53,8 @@
    },
    "depuis_juin": {
     "Challenger tableau": {
-     "matchs": 4004,
-     "score_complet": 2206,
+     "matchs": 4073,
+     "score_complet": 2243,
      "stats": 0,
      "score_complet_pct": 55.1
     },
@@ -65,10 +65,10 @@
      "score_complet_pct": 59.7
     },
     "ITF": {
-     "matchs": 10394,
-     "score_complet": 6048,
+     "matchs": 10451,
+     "score_complet": 6072,
      "stats": 0,
-     "score_complet_pct": 58.2
+     "score_complet_pct": 58.1
     },
     "ATP qualifications": {
      "matchs": 746,
@@ -86,12 +86,12 @@
   }
  },
  "complet": {
-  "duree_chargement_s": 2.599,
+  "duree_chargement_s": 3.057,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 359446,
-   "joueurs": 11974,
-   "tournois": 10563,
+   "matchs": 359591,
+   "joueurs": 11975,
+   "tournois": 10571,
    "doublons": 0,
    "complements_dechiffres": true,
    "classement": {
@@ -116,7 +116,7 @@
      ]
     ]
    },
-   "photos": 1193,
+   "photos": 1194,
    "joueurs_avec_poids": 781,
    "sinner": {
     "nom": "Jannik Sinner",
@@ -125,9 +125,9 @@
    },
    "depuis_juin": {
     "Challenger tableau": {
-     "matchs": 4140,
-     "score_complet": 4134,
-     "stats": 3861,
+     "matchs": 4214,
+     "score_complet": 4208,
+     "stats": 3917,
      "score_complet_pct": 99.9
     },
     "Challenger qualifications": {
@@ -137,8 +137,8 @@
      "score_complet_pct": 99.8
     },
     "ITF": {
-     "matchs": 10620,
-     "score_complet": 10588,
+     "matchs": 10691,
+     "score_complet": 10656,
      "stats": 4234,
      "score_complet_pct": 99.7
     },
