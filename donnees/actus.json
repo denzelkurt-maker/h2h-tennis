@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T23:41+00:00",
+ "maj": "2026-12-09T12:00+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,16 +18,135 @@
   "L'Équipe": "ok, 43 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 14 articles",
+  "We Love Tennis": "ok, 15 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
-  "20 Minutes": "ok, 16 articles",
+  "20 Minutes": "ok, 17 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 19 articles",
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-sortie-de-nadal-qui-pourrait-surmotiver-djokovic-il-ne-remportera-de-25e-titre-en-grand-chelem",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T11:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Djokovic-RG-2026-1024x543.jpeg",
+   "titre": "La sortie de Nadal qui pourrait surmotiver Djokovic : « Il ne remportera de 25e titre en Grand Chelem »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.20minutes.fr/sport/tennis/open_d_australie/4268865-20261209-open-australie-novak-djokovic-present-liste-engages-record-federer-ligne-mire?at_medium=display&at_campaign=149",
+   "source": "20 Minutes",
+   "langue": "fr",
+   "date": "2026-12-09T11:17+00:00",
+   "image": "https://img.20mn.fr/VOJGMuifRE60ZYHlGPIlAyk/1200x768_1er-fevrier-2026-la-4e-tete-de-serie-novak-djokovic-de-serbie-en-action-contre-l-espagnol-carlos-alcaraz-tete-de-serie-numero-1-au-rod-laver-arena-lors-de-la-finale-du-simple-masculin-lors-de-la-15e-journee-de-l-open-d-australie-2026-a-melbourne-en-australie-sydney-low-cal-sport-media-sipa-etats-unis-image-de-credit-sydney-low-cal-sport-media-sipa-etats-unis-67351474-zeus-2602030437",
+   "titre": "Open d’Australie : Novak Djokovic présent sur la liste des engagés, avec un record de Federer en ligne de mire",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/arthur-fils-sentraine-dans-un-lieu-paradisiaque-je-suis-ici-avec-mon-equipe-et-nous-effectuons-notre-preparation-physique-dans-des-conditions-assez-difficiles-il-fait-tres-humide-mais-ce-sont",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T10:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Arthur-Fils-conf-presse-sourire-1024x568.jpeg",
+   "titre": "Arthur Fils s’entraîne dans un lieu paradisiaque : « Je suis ici avec mon équipe et nous effectuons notre préparation physique dans des conditions assez difficiles. Il fait très humide, mais ce sont aussi des conditions ",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/berrettini-revele-le-tournoi-le-plus-couteux-pour-les-joueurs-nous-pouvons-depenser-jusqua-100-000-dollars-en-dix-jour",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T10:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Matteo-Berrettini-2026-1024x555.jpeg",
+   "titre": "Berrettini révèle le tournoi le plus couteux pour les joueurs : « Nous pouvons dépenser jusqu’à 100 000 dollars en dix jour »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/9-decembre-1985-le-jour-ou-stefan-edberg-a-remporte-son-premier-grand-chelem-a-lopen-daustralie-311602.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-09T09:45+00:00",
+   "image": null,
+   "titre": "9 décembre 1985 : Le jour où Edberg a remporté son premier Grand Chelem, à l’Open d’Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-record-de-plus-pour-djokovic-qui-depasse-encore-federer",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T09:05+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-victoire-1024x567.jpeg",
+   "titre": "Un record de plus pour Djokovic qui dépasse encore Federer !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/-il-n-atteindra-pas-les-25-rafael-nadal-ne-voit-pas-novak-djokovic-remporter-un-nouveau-grand-chelem/1749499#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-09T08:53+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/rafael-nadal-lors-d-une-conference-de-presse-en-2025-f-faugere-l-equipe/1500000002671723/0:0,1999:1333-828-552-75/5079f.jpg",
+   "titre": "« Il n'atteindra pas les 25 » : Rafael Nadal ne voit pas Novak Djokovic remporter un nouveau Grand Chelem",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/nadal-explique-pourquoi-djokovic-la-depasse-en-titres-du-grand-chelem-cest-aussi-quelquun-de-privilegie-que-mere-nature-a-particulierement-gate-et-qui-a-pu-disputer-toute-sa-c",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T08:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-conf-RG-2025-1-1024x540.jpeg",
+   "titre": "Nadal explique pourquoi Djokovic l’a dépassé en titres du Grand Chelem : « C’est aussi quelqu’un de privilégié, que mère Nature a particulièrement gâté et qui a pu disputer toute sa carrière en étant plus ou moins épargn",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-desole-pour-fonseca-javais-vraiment-hate-de-jouer-avec-lui-et-je-lui-souhaite-un-bon-et-rapide-retablissement-afin-quil-puisse-aborder-lannee-2027-en-plei",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T08:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
+   "titre": "Carlos Alcaraz désolé pour Fonseca : « J’avais vraiment hâte de jouer avec lui et je lui souhaite un bon et rapide rétablissement afin qu’il puisse aborder l’année 2027 en pleine forme »",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/novak-djokovic_DN-201503030236.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-09T07:39+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5Kgaf5d8UB9gUvAUZje4yFfOSys=/9x0:1961x1098/800x0/images/-876052.jpg",
+   "titre": "Novak Djokovic",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/open-australie/open-d-australie-novak-djokovic-inscrit-pour-une-22e-participation-record_AV-202612090251.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-09T07:39+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/anahedybvnyg1X8GV9xRIJENBWI=/0x29:2048x1181/800x0/images/Novak-Djokovic-au-Masters-1000-de-Paris-le-4-novembre-2026-2398379.jpg",
+   "titre": "Open d'Australie: Novak Djokovic inscrit pour une 22e participation record",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-cador-italien-inquiet-pour-sa-sante-mon-medecin-me-dit-toujours-que-jai-les-resultats-danalyses-dune-personne-de-80-ans",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T07:20+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/01/Team-italie-Sinner-Berrettini-Fognini-Sonego-ATP-Cup-e1668966234653-1024x527.jpeg",
+   "titre": "Un cador Italien inquiet pour sa santé : « Mon médecin me dit toujours que j’ai les résultats d’analyses d’une personne de 80 ans »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/australian-open-news/december-9-1985-the-day-stefan-edberg-claimed-his-first-grand-slam-title-311613.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-08T23:32+00:00",
+   "image": null,
+   "vo": "December 9, 1985: The day Stefan Edberg claimed his first Grand Slam title",
+   "titre": "9 décembre 1985 : le jour où Stefan Edberg a remporté son premier titre du Grand Chelem",
+   "titre_fr": "9 décembre 1985 : le jour où Stefan Edberg a remporté son premier titre du Grand Chelem",
+   "blessure": false
+  },
   {
    "lien": "https://www.lequipe.fr/Tennis/Article/Les-finales-atp-next-gen-par-ceux-qui-y-ont-participe-c-est-la-premiere-fois-qu-on-a-vraiment-les-projecteurs-braques-sur-nous/1748692#at_medium=RSS_feeds",
    "source": "L'Équipe",
@@ -1857,15 +1976,6 @@
    "blessure": true
   },
   {
-   "lien": "https://rmcsport.bfmtv.com/tennis/novak-djokovic_DN-201503030236.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-01T15:27+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5Kgaf5d8UB9gUvAUZje4yFfOSys=/9x0:1961x1098/800x0/images/-876052.jpg",
-   "titre": "Novak Djokovic",
-   "blessure": false
-  },
-  {
    "lien": "https://rmcsport.bfmtv.com/tennis/une-incroyable-histoire-comment-djokovic-s-est-retrouve-dans-le-film-mon-beau-pere-ma-belle-fille-et-moi-avec-ben-stiller-et-robert-de-niro_AV-202612010633.html",
    "source": "RMC Sport",
    "langue": "fr",
@@ -3642,116 +3752,6 @@
    "date": "2026-11-26T15:07+00:00",
    "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
    "titre": "Pas de retrouvailles entre Zverev et Alcaraz : l'Allemagne éliminée en quarts de finale de la Coupe Davis par la Grande-Bretagne",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/lallemagne-de-zverev-eliminee-des-les-quarts-de-finale-fin-de-saison-pour-le-numero-1-mondial",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T14:51+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Zverev-8941-1024x545.jpg",
-   "titre": "L’Allemagne de Zverev éliminée dès les quarts de finale, fin de saison pour le numéro 1 mondial !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Alexander-zverev-devient-le-12e-joueur-du-xxie-siecle-a-remporter-70-matches-en-une-annee/1746344#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-26T14:46+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Alexander Zverev devient le 12e joueur du XXIe siècle à remporter 70 matches en une année",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/toni-nadal-rafa-a-exclu-mon-fils-du-groupe-familial-whatsapp-apres-une-plaisanterie-de-sa-part-a-ce-sujet",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T14:08+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Toni-Nadal-RG-2025-1024x523.jpg",
-   "titre": "Toni Nadal : « Rafa a exclu mon fils du groupe familial WhatsApp après une plaisanterie de sa part à ce sujet »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-je-ne-suis-pas-tres-grand-et-je-ne-peux-donc-pas-servir-comme-dautres-joueurs-mais-nous-avons-beaucoup-travaille-sur-la-precision",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T13:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-service-1024x550.jpeg",
-   "titre": "Carlos Alcaraz : « Je ne suis pas très grand et je ne peux donc pas servir comme d’autres joueurs, mais nous avons beaucoup travaillé sur la précision »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/le-numero-1-autrichien-avant-le-quart-de-finale-contre-lespagne-franchement-je-prefere-affronter-alcaraz-que-jodar",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T12:42+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
-   "titre": "Le numéro 1 autrichien avant le quart de finale contre l’Espagne : « Franchement, je préfère affronter Alcaraz que Jodar »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/david-ferrer-sur-son-experience-dentraineur-dalexander-zverev-les-gens-ne-se-rendent-pas-compte",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T12:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Ferrer-capitaine-Espagne-1024x560.jpeg",
-   "titre": "David Ferrer sur son expérience d’entraîneur d’Alexander Zverev : « Les gens ne se rendent pas compte »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/november-26-1998-the-day-sampras-locked-up-his-record-sixth-year-end-no-1-ranking-309661.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-26T11:53+00:00",
-   "image": null,
-   "vo": "November 26, 1998: The day Pete Sampras secured the year-end No 1 ranking for a record sixth straight time",
-   "titre": "26 novembre 1998 : le jour où Pete Sampras a obtenu le classement n° 1 de fin d'année pour la sixième fois consécutive, un record",
-   "titre_fr": "26 novembre 1998 : le jour où Pete Sampras a obtenu le classement n° 1 de fin d'année pour la sixième fois consécutive, un record",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/sadio-doumbia-26e-mondial-en-double-sur-laffaire-rinderknech-sil-y-a-un-mec-sur-lequel-je-ne-miserais-pas-une-piece-pour-se-doper-cest-lui",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T11:41+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Rinderknech-pres--1024x545.jpeg",
-   "titre": "Sadio Doumbia, 26e mondial en double, sur l’affaire Rinderknech : « S’il y a un mec sur lequel je ne miserais pas une pièce pour se doper, c’est lui »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/coupe-davis/un-triangle-amoureux-au-coeur-des-tensions-les-retrouvailles-glaciales-entre-musetti-et-berrettini-agitent-l-italie-en-coupe-davis_AV-202611260558.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-26T11:35+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/GX5aVQ6Rbkya3aytsdj2wyL67_Y=/0x84:1744x1065/800x0/images/Matteo-Berrettini-et-Lorenzo-Musetti-en-Coupe-Davis-le-25-novembre-2026-2391069.jpg",
-   "titre": "Un triangle amoureux au coeur des tensions? Les retrouvailles glaciales entre Musetti et Berrettini agitent l'Italie en Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-sur-le-nouveau-phenomene-du-circuit-cest-une-eponge-cest-ce-qui-fait-de-lui-un-grand-joueur-et-une-personne-formidable",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T11:08+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Turin-1024x568.jpeg",
-   "titre": "Carlos Alcaraz sur le nouveau phénomène du circuit : « C’est une éponge. C’est ce qui fait de lui un grand joueur et une personne formidable »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/zverev-agace-en-conference-de-presse-a-propos-de-son-affaire-judiciaire-pour-etre-honnete-je-nai-pas-vraiment-envie-de-parler-de-ce-sujet-car-cela-remonte-a-cinq-ou-six-ans-je-me-suis",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T10:46+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alexander-Zverev-conf-1024x512.jpeg",
-   "titre": "Zverev agacé en conférence de presse à propos de son affaire judiciaire : « Pour être honnête, je n’ai pas vraiment envie de parler de ce sujet, car cela remonte à cinq ou six ans. Je me suis déjà exprimé là-dessus »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/dopage/le-secretaire-general-adjoint-de-lalfd-en-remet-une-couche-sur-le-cas-rinderknech-un-sportif-est-informe-par-lagence-des-quil-rentre-dans-le-groupe-cible-ils-ne-sont-pas-pris",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T10:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Rinderknech--1024x511.jpeg",
-   "titre": "Le sécrétaire général adjoint de l’ALFD en remet une couche sur le cas Rinderknech : « Un sportif est informé par l’agence dès qu’il rentre dans le groupe cible. Ils ne sont pas pris à défaut »",
    "blessure": false
   }
  ]
