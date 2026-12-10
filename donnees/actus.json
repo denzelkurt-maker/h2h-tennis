@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T12:00+00:00",
+ "maj": "2026-12-10T03:41+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,16 +18,244 @@
   "L'Équipe": "ok, 43 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 15 articles",
+  "We Love Tennis": "ok, 16 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 17 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 19 articles",
+  "Tennis Majors (EN)": "ok, 20 articles",
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/teenage-mcenroe-crushed-great-britain-davis-cup-final-311746.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-10T09:55+00:00",
+   "image": null,
+   "vo": "December 10, 1978: The day 19-year-old John McEnroe single-handedly crushed Great Britain in the Davis Cup final",
+   "titre": "10 décembre 1978 : le jour où John McEnroe, âgé de 19 ans, a écrasé à lui seul la Grande-Bretagne en finale de la Coupe Davis",
+   "titre_fr": "10 décembre 1978 : le jour où John McEnroe, âgé de 19 ans, a écrasé à lui seul la Grande-Bretagne en finale de la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/10-decembre-1978-jour-ou-mcenroe-19-ans-a-offert-coupe-davis-aux-etats-unis-311731.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-10T09:00+00:00",
+   "image": null,
+   "titre": "10 décembre 1978 : le jour où McEnroe, 19 ans, a offert la Coupe Davis aux Etats-Unis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/uts-news/greg-rusedski-to-coach-ugo-humbert-at-uts-gothenburg-868194.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-09T22:33+00:00",
+   "image": null,
+   "vo": "Greg Rusedski to coach Ugo Humbert at UTS Gothenburg",
+   "titre": "Greg Rusedski va entraîner Ugo Humbert à l'UTS de Göteborg",
+   "titre_fr": "Greg Rusedski va entraîner Ugo Humbert à l'UTS de Göteborg",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/atp-cuts-doubles-share-of-prize-money-and-draw-sizes-from-2028-868195.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-09T22:25+00:00",
+   "image": null,
+   "vo": "ATP cuts doubles share of prize money and draw sizes from 2028",
+   "titre": "L'ATP réduit de moitié la part des primes et la taille des tableaux en double à partir de 2028",
+   "titre_fr": "L'ATP réduit de moitié la part des primes et la taille des tableaux en double à partir de 2028",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/blanch-comes-back-from-a-set-and-a-3-0-deficit-to-beat-cina-at-next-gen-atp-finals-868196.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-09T22:18+00:00",
+   "image": null,
+   "vo": "Blanch comes back from a set and a 3-0 deficit to beat Cina at Next Gen ATP Finals",
+   "titre": "Blanch revient d'un set et d'un déficit de 3-0 pour battre Cina aux Next Gen ATP Finals",
+   "titre_fr": "Blanch revient d'un set et d'un déficit de 3-0 pour battre Cina aux Next Gen ATP Finals",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Programmation-repensee-moins-d-equipes-en-tournoi-la-nouvelle-formule-du-double-sur-l-atp-adoptee/1749711#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-09T21:12+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/la-paire-francaise-albano-olivetti-et-theo-arribage-ont-remporte-cette-annee-les-finales-atp-a-turin-en-double-f-faugere-l-equipe/1500000002672327/0:0,2000:1333-828-552-75/63111.jpg",
+   "titre": "Programmation repensée, moins d'équipes en tournoi : la nouvelle formule du double sur l'ATP adoptée",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Ancien-n-4-mondial-greg-rusedski-est-le-nouveau-coach-de-ugo-humbert/1749708#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-09T21:08+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/greg-rusedski-au-centre-en-tribunes-lors-de-roland-garros-2026-s-mantey-l-equipe/1500000002672323/91:141,1868:1326-828-552-75/26f52.jpg",
+   "titre": "Ancien n°4 mondial, Greg Rusedski est le nouveau coach de Ugo Humbert",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-tranche-entre-andy-murray-et-stan-wawrinka-il-evoluait-a-un-niveau-different-cest-dommage-quil-nait-remporte-que-trois-titres-du-grand-chelem",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T18:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-conf-RG-2025-2-1024x568.jpeg",
+   "titre": "Rafael Nadal tranche entre Andy Murray et Stan Wawrinka : « Il évoluait à un niveau différent. C’est dommage qu’il n’ait remporté que trois titres du Grand Chelem »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-beats-sakamoto-in-50-minutes-at-next-gen-atp-finals-868185.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-09T18:22+00:00",
+   "image": null,
+   "vo": "Kumstat beats Sakamoto in 50 minutes at Next Gen ATP Finals",
+   "titre": "Kumstat bat Sakamoto en 50 minutes aux Next Gen ATP Finals",
+   "titre_fr": "Kumstat bat Sakamoto en 50 minutes aux Next Gen ATP Finals",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/kouame-saves-eight-match-points-to-beat-basile-at-next-gen-atp-finals-868184.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-09T18:17+00:00",
+   "image": null,
+   "vo": "Kouame saves eight match points to beat Basile at Next Gen ATP Finals",
+   "titre": "Kouamé sauve huit balles de match pour battre Basile lors des Next Gen ATP Finals",
+   "titre_fr": "Kouamé sauve huit balles de match pour battre Basile lors des Next Gen ATP Finals",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/wta/la-laureate-de-ledition-2025-apres-son-forfait-je-ne-suis-pas-enceinte",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T18:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Keys-trophee-1024x512.jpeg",
+   "titre": "La lauréate de l’édition 2025 après son forfait : « Je ne suis pas enceinte »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stefanos-tsitsipas-roger-federer-rafael-nadal-et-novak-djokovic-nacceptent-pas-ca-quoi-quils-fassent-et-cest-ce-qui-les-rend-si-speciaux",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T17:51+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/11/Tsitsipas-conf-presse-Paris-2024-1024x575.jpeg",
+   "titre": "Stefanos Tsitsipas : « Roger Federer, Rafael Nadal et Novak Djokovic n’acceptent pas ça, quoi qu’ils fassent, et c’est ce qui les rend si spéciaux »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/roger-federer-je-ne-sais-pas-si-je-revais-de-remporter-un-tournoi-du-grand-chelem-ou-meme-dentrer-dans-le-top-10-alors-faire-partie-des-plus-grands-joueurs-de-tous-les-temps-est-incroyab",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T17:25+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Federer-1-1024x539.jpeg",
+   "titre": "Roger Federer : « Je ne sais pas si je rêvais de remporter un tournoi du Grand Chelem ou même d’entrer dans le top 10, alors faire partie des plus grands joueurs de tous les temps est incroyable »",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/masters-next-gen-avec-huit-balles-de-match-sauvees-kouame-signe-une-belle-remontada_AV-202612090714.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-09T17:24+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SmW9H1QZuIB4Kz7V8WpdThQ-Zy4=/0x106:2048x1258/800x0/images/Moise-Kouame-lors-de-sa-victoire-face-a-Pierluigi-Basile-au-Masters-NextGen-le-9-decembre-2026-2398726.jpg",
+   "titre": "Masters NextGen: avec huit balles de match sauvées, Kouame signe une belle \"remontada\"",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/arthur-fils-si-je-devais-resumer-ma-saison-2026-en-un-seul-mot-ce-serait-celui-ci",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T16:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Arthur-Fils-Turin-1024x555.jpeg",
+   "titre": "Arthur Fils : « Si je devais résumer ma saison 2026 en un seul mot, ce serait celui-ci »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp-wta/apres-jannik-sinner-nouveau-forfait-de-poids-pour-lopen-daustralie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T16:30+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/03/Keys-Sabalenka-Open-Australie-trophee-finale-2025-1024x543.jpg",
+   "titre": "Après Jannik Sinner, nouveau forfait de poids pour l’Open d’Australie !",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/next-gen-atp-finals/moise-kouame-apres-avoir-sauve-huit-balles-de-match-je-crois-que-cest-la-premiere-fois-de-ma-vie-que-ca-marrive",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T15:57+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-pres-1024x543.jpeg",
+   "titre": "Moïse Kouame, après avoir sauvé huit balles de match : « Je crois que c’est la première fois de ma vie que ça m’arrive »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Pour-sa-premiere-rencontre-aux-finales-next-gen-moise-kouame-s-en-sort-face-a-pierluigi-basile-apres-avoir-sauve-huit-balles-de-match/1749605#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-09T15:53+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/moise-kouame-a-remporte-son-premier-match-des-finales-next-gen-r4924-italyphotopress-ipp/1500000002672130/0:0,1849:1232-828-552-75/c6e34.jpg",
+   "titre": "Pour sa première rencontre aux Finales Next Gen, Moïse Kouame s'en sort face à Pierluigi Basile après avoir sauvé huit balles de match",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/next-gen-atp-finals/boris-becker-sur-le-premier-match-de-moise-kouame-cest-ce-quon-appelle-un-stade-vide",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T15:27+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Boris-Becker-1-1024x568.jpeg",
+   "titre": "Boris Becker, sur le premier match de Moïse Kouame : « C’est ce qu’on appelle un stade vide… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/je-suis-surpris-par-les-propos-de-rafael-nadal-sur-novak-djokovic-je-ne-me-prononcerais-pas-personnellement-sur-ce-sujet-affirme-jose-moron",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T14:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/09/Nadal-Djokovic-rires-Laver-Cup-1024x539.jpeg",
+   "titre": "« Je suis surpris par les propos de Rafael Nadal sur Novak Djokovic. Je ne me prononcerais pas personnellement sur ce sujet », affirme José Moron",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/flavio-cobolli-sur-sa-finale-perdue-contre-alexander-zverev-a-roland-garros-ca-reste-tres-douloureux-den-parler-meme-si-cest-lun-des-plus-beaux-jours-de-ma-vie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T13:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Zverev-Cobolli-finale-RG-2026-trophees-1024x532.jpeg",
+   "titre": "Flavio Cobolli sur sa finale perdue contre Alexander Zverev à Roland-Garros : « Ça reste très douloureux d’en parler même si c’est l’un des plus beaux jours de ma vie »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/next-gen-atp-finals/federico-cina-142e-mondial-nhesite-pas-entre-federer-nadal-et-djokovic-cest-mon-joueur-prefere-jaime-beaucoup-son-attitude-sur-le-court",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T13:24+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/02/Federer-Nadal-Djokovic.jpeg",
+   "titre": "Federico Cina, 142e mondial, n’hésite pas entre Federer, Nadal et Djokovic : « C’est mon joueur préféré. J’aime beaucoup son attitude sur le court »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-gros-aveu-dandrey-rublev-aujourdhui-23e-mondial-cetait-horrible-ca-ne-me-manque-pas",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T12:59+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/07/Rublev-pres-wim-2025-1024x543.jpeg",
+   "titre": "Le gros aveu d’Andrey Rublev, aujourd’hui 23e mondial : « C’était horrible. Ça ne me manque pas »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-cest-a-ce-moment-la-de-ma-carriere-que-je-me-suis-senti-comme-lun-des-meilleurs-joueurs-du-monde",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T12:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-presse-conf-1024x579.jpeg",
+   "titre": "Alexander Zverev : « C’est à ce moment-là de ma carrière que je me suis senti comme l’un des meilleurs joueurs du monde »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/la-sortie-de-nadal-qui-pourrait-surmotiver-djokovic-il-ne-remportera-de-25e-titre-en-grand-chelem",
    "source": "We Love Tennis",
@@ -35,6 +263,15 @@
    "date": "2026-12-09T11:22+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Djokovic-RG-2026-1024x543.jpeg",
    "titre": "La sortie de Nadal qui pourrait surmotiver Djokovic : « Il ne remportera de 25e titre en Grand Chelem »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-sortie-de-nadal-qui-pourrait-surmotiver-djokovic-il-ne-remportera-pas-de-25e-titre-en-grand-chelem",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T11:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Djokovic-RG-2026-1024x543.jpeg",
+   "titre": "La sortie de Nadal qui pourrait surmotiver Djokovic : « Il ne remportera pas de 25e titre en Grand Chelem »",
    "blessure": false
   },
   {
@@ -62,6 +299,15 @@
    "date": "2026-12-09T10:11+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Matteo-Berrettini-2026-1024x555.jpeg",
    "titre": "Berrettini révèle le tournoi le plus couteux pour les joueurs : « Nous pouvons dépenser jusqu’à 100 000 dollars en dix jour »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/berrettini-revele-le-tournoi-le-plus-couteux-pour-les-joueurs-nous-pouvons-depenser-jusqua-100-000-dollars-en-dix-jours",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-09T10:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Matteo-Berrettini-2026-1024x555.jpeg",
+   "titre": "Berrettini révèle le tournoi le plus couteux pour les joueurs : « Nous pouvons dépenser jusqu’à 100 000 dollars en dix jours »",
    "blessure": false
   },
   {
@@ -3506,252 +3752,6 @@
    "date": "2026-11-27T08:50+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Alex-1024x546.jpg",
    "titre": "Alex Corretja confiant pour Carlos Alcaraz : « Le plus important, c’est qu’il s’est engagé à donner tout ce qu’il a. C’est l’un des grands titres qui manquent à son palmarès »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/toni-nadal-revele-la-veritable-raison-des-problemes-sur-le-circuit-actuellement-jen-ai-parle-avec-federer-la-principale-cause-des-blessures-nest-pas-le-calendrier-mais",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-27T08:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Toni-Nadal-RG-2025-1024x523.jpg",
-   "titre": "Toni Nadal revèle la véritable raison des problèmes sur le circuit actuellement : « J’en ai parlé avec Federer, la principale cause des blessures n’est pas le calendrier, mais… »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/toni-nadal-jen-ai-parle-avec-roger-federer-et-la-principale-cause-de-la-multiplication-des-blessures-nest-pas-le-calendrier-mais",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-27T08:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Toni-Nadal-RG-2025-1024x523.jpg",
-   "titre": "Toni Nadal : « J’en ai parlé avec Roger Federer, et la principale cause de la multiplication des blessures n’est pas le calendrier, mais… »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/alcaraz-de-retour-en-simple-des-samedi-david-ferrer-repond-je-verrai-samedi-je-ne-le-sais-pas-encore-mais-oui-cest-une-possibilite",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-27T07:37+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Ferrer-capitaine-1024x521.jpeg",
-   "titre": "Alcaraz de retour en simple dès samedi, David Ferrer répond : « Je verrai samedi. Je ne le sais pas encore, mais oui, c’est une possibilité »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/carlos-alcaraz-de-retour-sur-le-court-des-samedi-david-ferrer-repond-je-ne-le-sais-pas-encore",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-27T07:37+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Ferrer-capitaine-1024x521.jpeg",
-   "titre": "Carlos Alcaraz de retour sur le court dès samedi ? David Ferrer répond : « Je ne le sais pas encore »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/actu/zverev-remet-les-pendules-a-lheure-ces-debats-et-discussion-sur-ma-place-du-numero-un-mondial-sont-menees-par-des-gens-qui-nont-jamais-joue-au-tennis",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-27T07:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Zverev-Allemagne-Coupe-Davis-1024x552.jpeg",
-   "titre": "Zverev remet les pendules à l’heure : « Ces debats et discussion sur ma place du numéro un mondial sont menées par des gens qui n’ont jamais joué au tennis »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/zverev-remet-les-pendules-a-lheure-ces-debats-et-discussions-sur-ma-place-de-numero-1-mondial-sont-menes-par-des-gens-qui-nont-jamais-joue-au-tennis",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-27T07:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Zverev-Allemagne-Coupe-Davis-1024x552.jpeg",
-   "titre": "Zverev remet les pendules à l’heure : « Ces débats et discussions sur ma place de numéro 1 mondial sont menés par des gens qui n’ont jamais joué au tennis »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Quand-martina-hingis-se-dispute-avec-son-futur-mari-sous-les-yeux-de-bruno-garay/1745568#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-27T07:00+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/martina-hingis-en-mars-2010-aux-haras-de-bory-dans-les-yvelines-corinne-dubreuil-l-equipe/1500000002657572/0:0,2000:1333-828-552-75/40abe.jpg",
-   "titre": "Quand Martina Hingis se dispute avec son futur mari sous les yeux de Bruno Garay",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/alcaraz-could-play-singles-against-great-britain-says-ferrer-867910.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-27T06:34+00:00",
-   "image": null,
-   "vo": "Alcaraz could play singles against Great Britain, says Ferrer",
-   "titre": "Alcaraz pourrait jouer en simple contre la Grande-Bretagne, selon Ferrer",
-   "titre_fr": "Alcaraz pourrait jouer en simple contre la Grande-Bretagne, selon Ferrer",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Video/Coupe-davis-espagne-david-ferrer-encense-rafael-jodar-apres-la-qualification/20246424#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-26T23:15+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "David Ferrer encense Rafael Jodar après la qualification",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50604939/alexander-zverev-germany-davis-cup-loss-britain-quarterfinals",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-26T21:46+00:00",
-   "image": null,
-   "vo": "Zverev, Germany out of Davis Cup after loss to Britain in quarterfinals",
-   "titre": "Zverev et l'Allemagne éliminés de la Coupe Davis après leur défaite face à la Grande-Bretagne en quarts de finale",
-   "blessure": false,
-   "titre_fr": "Zverev et l'Allemagne éliminés de la Coupe Davis après leur défaite face à la Grande-Bretagne en quarts de finale"
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50606263/spain-beats-austria-set-davis-cup-semifinal-vs-britain",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-26T21:46+00:00",
-   "image": null,
-   "vo": "Spain beats Austria without Alcaraz to set up Davis Cup semi vs. Britain",
-   "titre": "L'Espagne bat l'Autriche sans Alcaraz et se qualifie pour la demi-finale de la Coupe Davis contre la Grande-Bretagne",
-   "titre_fr": "L'Espagne bat l'Autriche sans Alcaraz et se qualifie pour la demi-finale de la Coupe Davis contre la Grande-Bretagne",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-merida-send-spain-into-davis-cup-semi-finals-against-great-britain-867900.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-26T20:35+00:00",
-   "image": null,
-   "vo": "“He knows what to do in important moments” – Jodar and Merida send Spain into Davis Cup semi-finals against Great Britain",
-   "titre": "« Il sait quoi faire dans les moments importants » – Jodar et Merida qualifient l'Espagne pour les demi-finales de la Coupe Davis contre la Grande-Bretagne",
-   "blessure": false,
-   "titre_fr": "« Il sait quoi faire dans les moments importants » – Jodar et Merida qualifient l'Espagne pour les demi-finales de la Coupe Davis contre la Grande-Bretagne"
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Le-cas-arthur-rinderknech-et-son-refus-de-controle-antidopage-un-avertissement-general-pour-les-joueurs-ca-aurait-tres-bien-pu-m-arriver/1746190#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-26T20:10+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "«Ça aurait pu m'arriver» : Rinderknech, l'avertissement général",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Sans-carlos-alcaraz-preserve-l-espagne-elimine-l-autriche-et-assure-sa-place-en-demi-finales-de-la-coupe-davis/1746462#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-26T19:58+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/alors-qu-il-restait-sur-trois-defaites-aux-finales-atp-de-turin-rafael-jodar-a-redresse-la-barre-a-bologne-pour-envoyer-l-espagne-en-demi-finales-de-la-coupe-davis-f-faugere-l-equipe/1500000002660748/54:137,1779:1287-828-552-75/33624.jpg",
-   "titre": "Sans Carlos Alcaraz, préservé, l'Espagne élimine l'Autriche et assure sa place en demi-finales de la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-cetait-un-moment-auquel-je-ne-mattendais-pas-cest-peut-etre-plus-fort-que-davoir-un-court-a-mon-nom",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T18:59+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-emotion-hommage-RG-2025-1024x552.jpeg",
-   "titre": "Rafael Nadal : « C’était un moment auquel je ne m’attendais pas. C’est peut-être plus fort que d’avoir un court à mon nom »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/meme-si-je-respecte-carlos-alcaraz-au-plus-haut-point-et-que-je-sais-quil-deviendra-lun-des-meilleurs-joueurs-de-lhistoire-cest-une-enorme-betise-de-dire-quil-battrait-haut",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T18:26+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Paris-2026-1024x512.jpeg",
-   "titre": "« Même si je respecte Carlos Alcaraz au plus haut point, et que je sais qu’il deviendra l’un des meilleurs joueurs de l’histoire, c’est une énorme bêtise de dire qu’il battrait haut la main Roger Federer ou Rafael Nadal ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-carlos-alcaraz-et-jannik-sinner-sont-dun-tout-autre-niveau-que-les-autres-mais-alexander-zverev-pense-le-contraire-et-cette-conviction-explique-en-grande-partie-pourq",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T17:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Mouratoglou-1024x620.jpeg",
-   "titre": "Patrick Mouratoglou : « Carlos Alcaraz et Jannik Sinner sont d’un tout autre niveau que les autres mais Alexander Zverev pense le contraire, et cette conviction explique en grande partie pourquoi il est numéro un mondial",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Video/Allemagne-alexander-zverev-repond-aux-critiques-sur-son-statut-de-numero-1-mondial/20246401#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-26T17:35+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Zverev répond aux critiques sur son statut de numéro 1 mondial",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/boris-becker-sur-les-trois-joueurs-a-surveiller-en-2027-ils-pourraient-finir-dans-le-top-10-lannee-prochaine",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T17:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Boris-Becker-1024x521.jpeg",
-   "titre": "Boris Becker sur les trois joueurs à surveiller en 2027 : « Ils pourraient finir dans le Top 10 l’année prochaine »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-accueilli-comme-un-roi-dans-son-nouveau-job-cest-lune-des-plus-grandes-legendes-qui-souhaite-partager-son-avenir-avec-nous",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T16:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Nadal-1024x552.jpg",
-   "titre": "Rafael Nadal accueilli comme un roi dans son nouveau job : « C’est l’une des plus grandes légendes qui souhaite partager son avenir avec nous »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/arthur-fery-32e-mondial-apres-sa-nouvelle-defaite-contre-alexander-zverev-on-a-un-peu-limpression-que-tout-depend-de-lui",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T16:19+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Zverev-Fery-filet-wim-1024x496.jpeg",
-   "titre": "Arthur Fery, 32e mondial, après sa nouvelle défaite contre Alexander Zverev : « On a un peu l’impression que tout dépend de lui »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50604558/great-britain-davis-cup-semifinals",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-26T16:01+00:00",
-   "image": null,
-   "vo": "GB reach first Davis Cup semifinal in 7 years after win against Germany",
-   "titre": "La Grande-Bretagne atteint sa première demi-finale de Coupe Davis en 7 ans après sa victoire contre l'Allemagne",
-   "blessure": false,
-   "titre_fr": "La Grande-Bretagne atteint sa première demi-finale de Coupe Davis en 7 ans après sa victoire contre l'Allemagne"
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-francais-droguet-80e-mondial-sur-laffaire-rinderknech-quand-je-suis-entre-dans-le-systeme-antidopage-jai-tout-de-suite-parle-aux-mecs-un-peu-plus-ages-pour-quils-mexpliquent",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T15:52+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/08/Droguet-USO-2023-1-1024x555.jpeg",
-   "titre": "Le Français Droguet, 80e mondial, sur l’affaire Rinderknech : « Quand je suis entré dans le système antidopage, j’ai tout de suite parlé aux mecs un peu plus âgés pour qu’ils m’expliquent »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/great-britain-knock-out-zverevs-germany-to-reach-davis-cup-semi-finals-867896.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-26T15:19+00:00",
-   "image": null,
-   "vo": "Great Britain knock out Zverev’s Germany to reach Davis Cup semi-finals",
-   "titre": "La Grande-Bretagne élimine l'Allemagne de Zverev et se qualifie pour les demi-finales de la Coupe Davis",
-   "titre_fr": "La Grande-Bretagne élimine l'Allemagne de Zverev et se qualifie pour les demi-finales de la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/fabrice-santoro-sur-alexander-zverev-quand-on-commence-a-jouer-au-tennis-a-lage-de-5-ans-et-que-progressivement-on-se-projette-vers-une-carriere-de-tennisman-professionnel-on-reve-de-q",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-26T15:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Fabrice-Santoro--1024x555.jpeg",
-   "titre": "Fabrice Santoro sur Alexander Zverev : « Quand on commence à jouer au tennis à l’âge de 5 ans, et que progressivement, on se projette vers une carrière de tennisman professionnel, on rêve de quoi ? »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Pas-de-retrouvailles-entre-zverev-et-alcaraz-l-allemagne-eliminee-en-quarts-de-finale-de-la-coupe-davis-par-la-grande-bretagne/1746352#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-26T15:07+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Pas de retrouvailles entre Zverev et Alcaraz : l'Allemagne éliminée en quarts de finale de la Coupe Davis par la Grande-Bretagne",
    "blessure": false
   }
  ]
