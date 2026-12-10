@@ -1,6 +1,6 @@
 # Contrôle de l'appli
 
-- Date (UTC) : 2026-12-09T06:50:54.264Z
+- Date (UTC) : 2026-12-10T20:51:35.480Z
 - Version de l'appli : 0.11.0
 - État : **OK**
 
@@ -14,12 +14,12 @@
 ```json
 {
  "public": {
-  "duree_chargement_s": 4.127,
+  "duree_chargement_s": 2.88,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 359073,
-   "joueurs": 11958,
-   "tournois": 10570,
+   "matchs": 359218,
+   "joueurs": 11966,
+   "tournois": 10572,
    "doublons": 0,
    "complements_dechiffres": false,
    "classement": {
@@ -53,8 +53,8 @@
    },
    "depuis_juin": {
     "Challenger tableau": {
-     "matchs": 4073,
-     "score_complet": 2243,
+     "matchs": 4103,
+     "score_complet": 2260,
      "stats": 0,
      "score_complet_pct": 55.1
     },
@@ -65,10 +65,10 @@
      "score_complet_pct": 59.7
     },
     "ITF": {
-     "matchs": 10451,
-     "score_complet": 6072,
+     "matchs": 10562,
+     "score_complet": 6126,
      "stats": 0,
-     "score_complet_pct": 58.1
+     "score_complet_pct": 58
     },
     "ATP qualifications": {
      "matchs": 746,
@@ -77,21 +77,21 @@
      "score_complet_pct": 49.3
     },
     "ATP tableau": {
-     "matchs": 1188,
+     "matchs": 1192,
      "score_complet": 1150,
      "stats": 0,
-     "score_complet_pct": 96.8
+     "score_complet_pct": 96.5
     }
    }
   }
  },
  "complet": {
-  "duree_chargement_s": 3.057,
+  "duree_chargement_s": 2.243,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 359591,
-   "joueurs": 11975,
-   "tournois": 10571,
+   "matchs": 359743,
+   "joueurs": 11985,
+   "tournois": 10573,
    "doublons": 0,
    "complements_dechiffres": true,
    "classement": {
@@ -125,10 +125,10 @@
    },
    "depuis_juin": {
     "Challenger tableau": {
-     "matchs": 4214,
-     "score_complet": 4208,
-     "stats": 3917,
-     "score_complet_pct": 99.9
+     "matchs": 4247,
+     "score_complet": 4240,
+     "stats": 3943,
+     "score_complet_pct": 99.8
     },
     "Challenger qualifications": {
      "matchs": 3375,
@@ -137,8 +137,8 @@
      "score_complet_pct": 99.8
     },
     "ITF": {
-     "matchs": 10691,
-     "score_complet": 10656,
+     "matchs": 10806,
+     "score_complet": 10771,
      "stats": 4234,
      "score_complet_pct": 99.7
     },
@@ -149,10 +149,10 @@
      "score_complet_pct": 99.6
     },
     "ATP tableau": {
-     "matchs": 1203,
+     "matchs": 1207,
      "score_complet": 1203,
-     "stats": 1183,
-     "score_complet_pct": 100
+     "stats": 1187,
+     "score_complet_pct": 99.7
     }
    }
   }
