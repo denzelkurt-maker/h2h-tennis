@@ -1,8 +1,14 @@
 name: Collecte H2H Tennis
 
 on:
+  # GitHub peut retarder ou abandonner un déclenchement planifié : quatre essais chaque matin.
+  # Le premier qui réussit fait la collecte du jour, les suivants s'arrêtent en quelques secondes
+  # (voir l'étape « Collecte déjà faite aujourd'hui ? »), donc les quotas ne sont consommés qu'une fois.
   schedule:
-    - cron: "17 5 * * *"   # chaque nuit à 05:17 UTC (06:17 à Paris en hiver)
+    - cron: "17 4 * * *"   # 05:17 à Paris en hiver
+    - cron: "17 5 * * *"   # 06:17
+    - cron: "37 6 * * *"   # 07:37
+    - cron: "7 8 * * *"    # 09:07
   workflow_dispatch:        # bouton « Run workflow » pour lancer à la main
 
 permissions:
@@ -25,14 +31,29 @@ jobs:
       - name: Récupérer le dépôt
         run: |
           git clone --depth 1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" .
+      - name: Collecte déjà faite aujourd'hui ?
+        id: garde
+        run: |
+          # un lancement à la main passe toujours ; un lancement planifié s'arrête si la collecte du jour a déjà réussi
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(cat etat/derniere-collecte.txt 2>/dev/null)" = "$(date -u +%Y-%m-%d)" ]; then
+            echo "Collecte du jour déjà faite : rien à faire"
+            echo "faite=oui" >> "$GITHUB_OUTPUT"
+          else
+            echo "faite=non" >> "$GITHUB_OUTPUT"
+          fi
       - name: Installer les outils (Kaggle, chiffrement)
+        if: steps.garde.outputs.faite == 'non'
         run: python3 -m pip install --quiet --upgrade kaggle cryptography
       - name: Lancer le collecteur
         id: collecteur
+        if: steps.garde.outputs.faite == 'non'
         continue-on-error: true
         run: python3 collecteur.py
       - name: Enregistrer les données et le rapport
+        if: steps.garde.outputs.faite == 'non'
         run: |
+          # la date n'est notée que si le collecteur a réussi : sinon l'essai suivant du matin retente
+          if [ "${{ steps.collecteur.outcome }}" = "success" ]; then date -u +%Y-%m-%d > etat/derniere-collecte.txt; fi
           git config user.name "collecteur-h2h"
           git config user.email "collecteur-h2h@users.noreply.github.com"
           git add -A
