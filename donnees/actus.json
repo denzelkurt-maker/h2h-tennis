@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T10:38+00:00",
+ "maj": "2026-12-11T22:37+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,7 +15,7 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "ok, 43 articles",
+  "L'Équipe": "ok, 42 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 17 articles",
@@ -25,9 +25,197 @@
   "20 Minutes": "ok, 17 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 20 articles",
-  "Ubitennis": "ok, 17 articles"
+  "Ubitennis": "ok, 16 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/others-news/holger-rune-every-time-i-step-on-the-court-now-i-appreciate-it-so-much-more-868250.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-11T20:13+00:00",
+   "image": null,
+   "vo": "Holger Rune: “Every time I step on the court now, I appreciate it so much more”",
+   "titre": "Holger Rune : « Chaque fois que je foule le court maintenant, j'apprécie cela tellement plus »",
+   "titre_fr": "Holger Rune : « Chaque fois que je foule le court maintenant, j'apprécie cela tellement plus »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-beats-basile-and-becomes-the-first-to-win-his-next-gen-atp-finals-group-without-losing-a-set-868256.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-11T19:58+00:00",
+   "image": null,
+   "vo": "Kumstat beats Basile and becomes the first to win his Next Gen ATP Finals group without losing a set",
+   "titre": "Kumstat bat Basile et devient le premier à remporter son groupe des Next Gen ATP Finals sans perdre un set",
+   "titre_fr": "Kumstat bat Basile et devient le premier à remporter son groupe des Next Gen ATP Finals sans perdre un set",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/next-gen-atp-finals-sakamoto-elimine-kouame-et-retrouvera-landaluce-en-demi-finales-811439.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-11T19:49+00:00",
+   "image": null,
+   "titre": "Next Gen ATP Finals : Sakamoto élimine Kouamé et retrouvera Landaluce en demi-finales",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/sakamoto-beats-kouame-to-reach-next-gen-atp-finals-semi-finals-will-face-landaluce-868255.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-11T19:48+00:00",
+   "image": null,
+   "vo": "Sakamoto beats Kouame to reach Next Gen ATP Finals semi-finals, will face Landaluce",
+   "titre": "Sakamoto bat Kouame et accède aux demi-finales des Next Gen ATP Finals ; il affrontera Landaluce",
+   "titre_fr": "Sakamoto bat Kouame et accède aux demi-finales des Next Gen ATP Finals ; il affrontera Landaluce",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/ugo-humbert-desormais-coache-par-un-ex-4e-mondial-et-finaliste-de-lus-open-je-voulais-vraiment-un-gaucher-qui-a-ete-tout-en-haut-du-classement-et-qui-a-joue-les-tres-gros-matchs",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T18:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Humbert-coup-droit-1024x538.jpeg",
+   "titre": "Ugo Humbert, désormais coaché par un ex-4e mondial et finaliste de l’US Open : « Je voulais vraiment un gaucher, qui a été tout en haut du classement et qui a joué les très gros matchs »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/philipp-kohlschreiber-ancien-16e-mondial-sur-alexander-zverev-ce-jour-la-on-avait-tous-le-meme-sentiment-ce-gamin-allait-devenir-un-joueur-exceptionnel",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T18:10+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Kohlschreiber-RG-2021-e1655804821282-1024x525.jpeg",
+   "titre": "Philipp Kohlschreiber (ancien 16e mondial) sur Alexander Zverev : « Ce jour-là, on avait tous le même sentiment : ce gamin allait devenir un joueur exceptionnel »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-declaration-forte-de-rafael-nadal-sur-sa-rivalite-avec-roger-federer-et-novak-djokovic-si-nous-netions-pas-trois-a-nous-battre-pour-ces-chiffres-on-se-serait-un-peu-relache-mais-il-n",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T17:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/09/Federer-Nadal-Djokovic-Murray-Laver-Cup-1024x539.jpeg",
+   "titre": "La déclaration forte de Rafael Nadal sur sa rivalité avec Roger Federer et Novak Djokovic : « Si nous n’étions pas trois à nous battre pour ces chiffres, on se serait un peu relâché. Mais il n’y avait pas de place pour l",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/steve-johnson-sur-le-pere-et-coach-de-zverev-alexander-senior-quand-sascha-avait-13-ou-14-ans-cetait-comme-si-je-pouvais-mentrainer-avec-lui-quand-je-le-voulais-je-me-souviens",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T17:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-coupe-trophee-numero-1-pere-coach-1024x500.jpeg",
+   "titre": "Steve Johnson sur le père et coach de Zverev, Alexander Senior : « Quand Sascha avait 13 ou 14 ans, c’était comme si je pouvais m’entraîner avec lui quand je le voulais. Je me souviens que son père était venu me voir pou",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/uts-news/holger-rune-chaque-moment-sur-le-court-je-le-savoure-davantage-desormais-811419.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-11T17:04+00:00",
+   "image": null,
+   "titre": "Holger Rune : « Chaque moment sur le court, je le savoure davantage désormais »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/how-tennis-handicap-markets-go-beyond-the-match-result/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-11T17:03+00:00",
+   "image": null,
+   "vo": "How tennis handicap markets go beyond the match result",
+   "titre": "Comment les marchés de paris à handicap au tennis vont au-delà du résultat du match",
+   "titre_fr": "Comment les marchés de paris à handicap au tennis vont au-delà du résultat du match",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/max-sartori-ex-coach-de-jannik-sinner-si-on-utilisait-cette-methode-dentrainement-aujourdhui-on-nous-arreterait",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T16:37+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Sinner-sourire--1024x547.jpeg",
+   "titre": "Max Sartori, ex-coach de Jannik Sinner : « Si on utilisait cette méthode d’entraînement aujourd’hui, on nous arrêterait »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/next-gen-atp-finals/le-grand-espoir-du-tennis-francais-moise-kouame-deja-elimine",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T16:20+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-decu-1024x537.jpeg",
+   "titre": "Le grand espoir du tennis français, Moïse Kouamé, déjà éliminé",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Battu-par-le-japonais-rei-sakamoto-moise-kouame-s-arrete-aux-portes-des-demies-aux-finales-atp-next-gen/1750139#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-11T15:44+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Battu par le Japonais Rei Sakamoto, Moïse Kouame s'arrête aux portes des demies aux Finales ATP Next Gen",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/tarpischev-si-medvedev-avait-mene-ce-travail-a-son-terme-il-aurait-pu-redevenir-numero-1-mondial",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T15:42+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-rale-1024x530.jpeg",
+   "titre": "Tarpischev : « Si Medvedev avait mené ce travail à son terme, il aurait pu redevenir numéro 1 mondial »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-sur-la-blessure-de-jannik-sinner-roger-federer-a-remporte-un-open-daustralie-en-partant-de-zero-meme-novak-djokovic-semblait-fini-et-a-recommence-a-gagner",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T15:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
+   "titre": "Patrick Mouratoglou sur la blessure de Jannik Sinner : « Roger Federer a remporté un Open d’Australie en partant de zéro, même Novak Djokovic semblait fini et a recommencé à gagner »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/david-ferrer-nouveau-coach-de-casper-ruud-la-premiere-personne-que-jai-appelee-cest-rafael-nadal-et-voici-ce-quil-ma-dit",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T14:31+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/06/Nadal-Ruud-trophee-Roland-Garros-2022-e1663504625522-1024x535.jpeg",
+   "titre": "David Ferrer, nouveau coach de Casper Ruud : « La première personne que j’ai appelée, c’est Rafael Nadal. Et voici ce qu’il m’a dit… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/zverev-a-toujours-une-excuse-arrete-sascha-tu-ne-seras-jamais-devant-alcaraz-et-sinner-ils-ont-un-truc-en-plus-que-toi-je-suis-desole-de-te-le-dire-lache-eric-salliot",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T14:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-1-1024x544.jpeg",
+   "titre": "« Zverev a toujours une excuse. Arrête Sascha ! Tu ne seras jamais devant Alcaraz et Sinner, ils ont un truc en plus que toi. Je suis désolé de te le dire », lâche Eric Salliot",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-tres-mauvaise-idee-de-pam-shriver-pour-revolutionner-le-tennis-novak-djokovic-roger-federer-et-rafael-nadal-sen-sont-sortis-mais-ont-quand-meme-eu-enormement-de-blessures",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T12:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-Djokovic-Federer-Murray-hommage-RG-2025-1024x476.jpeg",
+   "titre": "La très mauvaise idée de Pam Shriver pour révolutionner le tennis : « Novak Djokovic, Roger Federer et Rafael Nadal s’en sont sortis mais ont quand même eu énormément de blessures »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/auger-aliassime-sur-son-nouvel-entraineur-ancien-coach-de-roger-federer-cest-la-premiere-fois-que-ca-marrive",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T12:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Auger-Aliassime-pres-wim-1024x555.jpeg",
+   "titre": "Auger-Aliassime sur son nouvel entraîneur, ancien coach de Roger Federer : « C’est la première fois que ça m’arrive »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/matteo-berrettini-quand-jai-affronte-roger-federer-sur-le-centre-court-de-wimbledon-je-nai-absolument-rien-compris-a-ce-qui-marrivait-je-narrivais-pas-a-y-voi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T11:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Matteo-Berrettini-1024x512.jpeg",
+   "titre": "Matteo Berrettini : « Quand j’ai affronté Roger Federer sur le Centre Court de Wimbledon, je n’ai absolument rien compris à ce qui m’arrivait. Je n’arrivais pas à y voir clair »",
+   "blessure": false
+  },
   {
    "lien": "https://www.ubitennis.net/2026/12/anastasia-potapova-agrees-to-play-no-more-events-in-russia-belarus-until-war-ends/",
    "source": "Ubitennis",
@@ -3568,196 +3756,6 @@
    "vo": "Leon Smith ends 16 years as Great Britain captain: ‘I had floods of tears’",
    "titre": "Leon Smith met fin à 16 ans en tant que capitaine de la Grande-Bretagne : « J'ai versé des torrents de larmes »",
    "titre_fr": "Leon Smith met fin à 16 ans en tant que capitaine de la Grande-Bretagne : « J'ai versé des torrents de larmes »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/alcaraz-ready-to-play-doubles-in-davis-cup-final-if-spain-need-him-867943.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-28T17:39+00:00",
-   "image": null,
-   "vo": "Alcaraz ready to play doubles in Davis Cup final if Spain need him",
-   "titre": "Alcaraz prêt à jouer en double lors de la finale de la Coupe Davis si l'Espagne a besoin de lui",
-   "titre_fr": "Alcaraz prêt à jouer en double lors de la finale de la Coupe Davis si l'Espagne a besoin de lui",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/tsonga-un-jour-je-discutais-avec-federer-dans-les-vestiaires-et-je-lui-dis-dis-moi-roger-tu-ne-portes-jamais-rien-cest-toujours-quelquun-dautre-qui-tamenes-ton-sac-il-ma-regard",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T17:38+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Tsonga-Federer-wimbledon-2011-1024x552.jpg",
-   "titre": "Tsonga : « Un jour, je discutais avec Federer dans les vestiaires, et je lui dis : ‘Dis moi, Roger, tu ne portes jamais rien, c’est toujours quelqu’un d’autre qui t’amènes ton sac. Il m’a regardé en prenant son air un pe",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/tsonga-un-jour-je-discutais-avec-federer-dans-les-vestiaires-et-je-lui-dis-dis-moi-roger-tu-ne-portes-jamais-rien-cest-toujours-quelquun-dautre-qui-tamenes-ton-sac-il-ma-rega",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T17:38+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Tsonga-Federer-wimbledon-2011-1024x552.jpg",
-   "titre": "Tsonga : « Un jour, je discutais avec Federer dans les vestiaires, et je lui dis : ‘Dis moi, Roger, tu ne portes jamais rien, c’est toujours quelqu’un d’autre qui t’amènes ton sac’. Il m’a regardé en prenant son air un p",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/roddick-va-mettre-tout-le-monde-daccord-pourquoi-demandons-nous-a-zverev-et-alcaraz-de-jouer-la-derniere-semaine-de-novembre-cette-competition-nest-tout-simplement-plus-la-meme-elle",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T17:18+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Roddick-1-1024x515.jpg",
-   "titre": "Roddick va mettre tout le monde d’accord : « Pourquoi demandons-nous à Zverev et Alcaraz de jouer la dernière semaine de novembre ? Cette compétition n’est tout simplement plus la même. Elle n’a plus que le nom »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50621213/carlos-alcaraz-leads-spain-davis-cup-final-italy",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-28T17:10+00:00",
-   "image": null,
-   "vo": "Alcaraz, Spain through to Davis Cup final with 2-0 win over Britain",
-   "titre": "Alcaraz, l'Espagne en finale de la Coupe Davis grâce à une victoire 2-0 sur la Grande-Bretagne",
-   "blessure": false,
-   "titre_fr": "Alcaraz, l'Espagne en finale de la Coupe Davis grâce à une victoire 2-0 sur la Grande-Bretagne"
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/laveu-dalcaraz-apres-avoir-envoye-lespagne-en-finale-ca-me-met-un-peu-mal-a-laise",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T16:37+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-presse-conf-2-1024x519.jpeg",
-   "titre": "L’aveu d’Alcaraz après avoir envoyé l’Espagne en finale : « Ça me met un peu mal à l’aise »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/11/spain-cruise-into-davis-cup-final-as-leon-smith-bids-farewell-after-17-years/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-11-28T16:12+00:00",
-   "image": null,
-   "vo": "Spain Cruise Into Davis Cup Final As Leon Smith Bids Farewell After 17 Years",
-   "titre": "L'Espagne se qualifie pour la finale de la Coupe Davis alors que Leon Smith fait ses adieux après 17 ans",
-   "titre_fr": "L'Espagne se qualifie pour la finale de la Coupe Davis alors que Leon Smith fait ses adieux après 17 ans",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/cameron-norrie-surclasse-par-le-nouveau-phenomene-du-circuit-il-a-une-facon-etrange-de-jouer-mais-elle-est-unique",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T16:07+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Jodar-victoire-1024x515.jpeg",
-   "titre": "Cameron Norrie, surclassé par le nouveau phénomène du circuit : « Il a une façon étrange de jouer, mais elle est unique »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp-wta/alexandra-eala-qui-pourrait-battre-le-record-de-roger-federer-et-rafael-nadal-cest-lune-des-raisons-pour-lesquelles-des-evenements-comme-celui-ci-sont-si-particuliers",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T15:46+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Eala-public--1024x546.jpeg",
-   "titre": "Alexandra Eala, qui pourrait battre le record de Roger Federer et Rafael Nadal : « C’est l’une des raisons pour lesquelles des événements comme celui-ci sont si particuliers",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-en-admiration-devant-le-nouveau-recital-de-carlos-alcaraz-si-vous-aimez-le-tennis-vous-ne-pouvez-quaimer-ce-quil-fait-sur-le-court",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T15:16+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/04/Stan-Wawrinka-e1675698588638-1024x527.jpeg",
-   "titre": "Stan Wawrinka, en admiration devant le nouveau récital de Carlos Alcaraz : « Si vous aimez le tennis, vous ne pouvez qu’aimer ce qu’il fait sur le court »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-alcaraz-send-spain-past-great-britain-into-davis-cup-final-against-italy-867936.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-28T15:14+00:00",
-   "image": null,
-   "vo": "Jodar and Alcaraz send Spain past Great Britain into Davis Cup final against Italy",
-   "titre": "Jodar et Alcaraz permettent à l'Espagne de battre la Grande-Bretagne et d'accéder à la finale de la Coupe Davis contre l'Italie",
-   "titre_fr": "Jodar et Alcaraz permettent à l'Espagne de battre la Grande-Bretagne et d'accéder à la finale de la Coupe Davis contre l'Italie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/L-espagne-domine-nettement-la-grande-bretagne-et-rejoint-l-italie-en-finale-de-la-coupe-davis-carlos-alcaraz-facile-pour-son-retour/1746914#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-28T14:55+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "L'Espagne domine nettement la Grande-Bretagne et rejoint l'Italie en finale de la Coupe Davis, Carlos Alcaraz facile pour son retour",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/plus-impressionnant-que-jamais-carlos-alcaraz-envoie-lespagne-en-finale",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T14:33+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-coupe-davis-saladier-1-1024x516.jpeg",
-   "titre": "Plus impressionnant que jamais, Carlos Alcaraz envoie l’Espagne en finale",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rennae-stubbs-apres-sa-charge-contre-alexander-zverev-cetait-une-blague",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T14:06+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Masters-1024x520.jpeg",
-   "titre": "Rennae Stubbs après sa charge contre Alexander Zverev : « C’était une blague »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/sebastien-grosjean-nouveau-coach-du-numero-2-francais",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T13:54+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/06/Sebastien-Grosjean-RG-2023-1024x566.jpeg",
-   "titre": "Sebastien Grosjean nouveau coach du numéro 2 français",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/november-28-1999-the-day-pete-sampras-won-the-atp-finals-for-the-fifth-time-310165.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-28T13:35+00:00",
-   "image": null,
-   "vo": "November 28, 1999: The day Pete Sampras won the ATP Finals for the fifth time",
-   "titre": "28 novembre 1999 : le jour où Pete Sampras a remporté les ATP Finals pour la cinquième fois",
-   "titre_fr": "28 novembre 1999 : le jour où Pete Sampras a remporté les ATP Finals pour la cinquième fois",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/vous-allez-encaisser-de-l-argent-avec-le-sang-de-millions-d-ukrainiens-moutet-et-mannarino-critiques-pour-leur-participation-a-un-tournoi-en-russie_AV-202611280297.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-28T13:34+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/rZKaiGBaDgo7LH24_a0VR4vD7Fs=/0x0:2048x1152/800x0/images/Corentin-Moutet-lors-de-sa-victoire-au-2e-tour-de-l-Open-d-Australie-contre-Michael-Zheng-3-6-6-1-6-3-2-0-ab-le-21-janvier-2026-2221945.jpg",
-   "titre": "\"Vous allez encaisser de l’argent avec le sang de millions d’Ukrainiens\": Moutet et Mannarino critiqués pour leur participation à un tournoi en Russie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Un-nouvel-entraineur-pour-luca-van-assche-sebastien-grosjean-rejoint-le-staff-du-numero-2-francais/1746901#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-28T13:30+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/luca-van-assche-devant-ses-entraineurs-sebastien-villette-et-sebastien-grosjean-samedi-a-paris-p-lahalle-l-equipe/1500000002662115/0:0,2000:1333-828-552-75/29693.jpg",
-   "titre": "Un nouvel entraîneur pour Luca Van Assche : Sébastien Grosjean rejoint le staff du numéro 2 français",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-classe-de-zverev-sur-la-longue-absence-de-sinner-meme-sil-est-evidemment-lun-de-mes-plus-grands-rivaux-et-lun-des-adversaires-les-plus-difficiles-a-affronter-pour-moi-je-souhaite-tout-de",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T13:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-Zverev-accolade--1024x555.jpeg",
-   "titre": "La classe de Zverev sur la longue absence de Sinner : « Même s’il est évidemment l’un de mes plus grands rivaux et l’un des adversaires les plus difficiles à affronter pour moi, je souhaite tout de même qu’il revienne su",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-petit-frere-de-carlos-alcaraz-fait-parler-de-lui-il-va-falloir-quil-soit-tres-tres-costaud-dans-la-tete-parce-quinevitablement-et-quasiment-tous-les-jours-de-sa-vie-de-joueur",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T12:51+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Turin-1024x568.jpeg",
-   "titre": "Le petit frère de Carlos Alcaraz fait parler de lui : « Il va falloir qu’il soit très très costaud dans la tête, parce qu’inévitablement et quasiment tous les jours de sa vie de joueur, il n’existera qu’en étant comparé ",
    "blessure": false
   }
  ]
