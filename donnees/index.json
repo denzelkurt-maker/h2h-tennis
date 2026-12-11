@@ -4,8 +4,8 @@
   "empreinte": "b4b358a05070"
  },
  "cito-2026.json": {
-  "octets": 599726,
-  "empreinte": "4202c5c87955"
+  "octets": 601354,
+  "empreinte": "7416b191c406"
  },
  "classement.json": {
   "octets": 135086,
@@ -84,8 +84,8 @@
   "empreinte": "0fd7fc90798a"
  },
  "double-2026-12.json": {
-  "octets": 4831,
-  "empreinte": "5f137cbdbe17"
+  "octets": 4967,
+  "empreinte": "c4d354368da4"
  },
  "joueurs-historique.json": {
   "octets": 621241,
@@ -97,7 +97,7 @@
  },
  "photos.json": {
   "octets": 525534,
-  "empreinte": "e8b19a29a121"
+  "empreinte": "1b1b89aeb22f"
  },
  "programme.json": {
   "octets": 34386,
