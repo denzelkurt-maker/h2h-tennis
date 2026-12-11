@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-10T20:15+00:00",
+ "maj": "2026-12-11T10:38+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -16,7 +16,7 @@
  ],
  "flux": {
   "L'Équipe": "ok, 43 articles",
-  "Tennis Majors": "ok, 20 articles",
+  "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 17 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
@@ -28,6 +28,142 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.ubitennis.net/2026/12/anastasia-potapova-agrees-to-play-no-more-events-in-russia-belarus-until-war-ends/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-11T10:30+00:00",
+   "image": null,
+   "vo": "Anastasia Potapova Agrees To Play No More Events In Russia, Belarus Until War Ends",
+   "titre": "Anastasia Potapova accepte de ne plus participer à des tournois en Russie et en Biélorussie jusqu'à la fin de la guerre",
+   "titre_fr": "Anastasia Potapova accepte de ne plus participer à des tournois en Russie et en Biélorussie jusqu'à la fin de la guerre",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/juanjo-moreno-kinesitherapeute-dalcaraz-voici-tout-ce-que-nous-allons-faire-avec-carlos-au-cours-des-prochaines-semaines",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T10:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
+   "titre": "Juanjo Moreno, kinésithérapeute d’Alcaraz : « Voici tout ce que nous allons faire avec Carlos au cours des prochaines semaines »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/holger-rune-eyes-grand-slam-breakthrough-in-2027/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-11T10:25+00:00",
+   "image": null,
+   "vo": "Holger Rune Eyes Grand Slam Breakthrough In 2027",
+   "titre": "Holger Rune vise une percée en Grand Chelem en 2027",
+   "titre_fr": "Holger Rune vise une percée en Grand Chelem en 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/rafael-nadal-denies-dismissing-djokovics-chances-of-winning-another-grand-slam/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-11T10:20+00:00",
+   "image": null,
+   "vo": "Rafael Nadal Denies Dismissing Djokovic’s Chances Of Winning Another Grand Slam",
+   "titre": "Rafael Nadal nie avoir écarté les chances de Djokovic de remporter un autre tournoi du Grand Chelem",
+   "titre_fr": "Rafael Nadal nie avoir écarté les chances de Djokovic de remporter un autre tournoi du Grand Chelem",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/landaluce-domine-blanch-et-file-en-demi-finales-des-next-gen-atp-finals-schwaerzler-elimine-cina-811413.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-11T10:08+00:00",
+   "image": null,
+   "titre": "Landaluce domine Blanch et file en demi-finales des Next Gen ATP Finals, Schwaerzler élimine Cina",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp/rune-vise-le-grand-chelem-en-2027-je-sens-que-cest-le-moment-811389.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-11T10:03+00:00",
+   "image": null,
+   "titre": "Rune vise le Grand Chelem en 2027 : « Je sens que c’est le moment »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/les-propos-de-rafael-nadal-ont-ete-deformes-mais-dire-que-djokovic-natteindra-jamais-les-25-grands-chelems-naurait-ete-en-rien-irrespectueux-envers-novak",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T09:46+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
+   "titre": "« Les propos de Rafael Nadal ont été déformés mais dire que Djokovic n’atteindra jamais les 25 Grands Chelems n’aurait été en rien irrespectueux envers Novak »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/australian-open-news/december-11-1983-the-day-mats-wilander-triumphed-on-the-australian-open-grass-311805.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-11T09:22+00:00",
+   "image": null,
+   "vo": "December 11, 1983: The day clay-court star Wilander won the Australian Open on grass",
+   "titre": "11 décembre 1983 : le jour où Wilander, la star des courts en terre battue, a remporté l’Open d’Australie sur gazon",
+   "titre_fr": "11 décembre 1983 : le jour où Wilander, la star des courts en terre battue, a remporté l’Open d’Australie sur gazon",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-le-dernier-match-de-groupe-de-moise-kouame/1750034#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-11T09:20+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "À quelle heure et sur quelle chaîne voir le dernier match de la phase de groupes de Moïse Kouame ?",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/11-decembre-1983-le-jour-ou-wilander-sest-impose-sur-le-gazon-de-lopen-daustralie-311799.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-11T09:00+00:00",
+   "image": null,
+   "titre": "11 décembre 1983 : le jour où Wilander, spécialiste de la terre battue, s’est imposé sur le gazon de l’Open d’Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp-wta/une-ancienne-numero-1-mondiale-sur-nick-kyrgios-si-une-femme-doit-vous-remettre-a-votre-place-cest-que-vous-avez-probablement-dit-des-choses-inappropriees",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T08:38+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Kyrgios-fatigue-banc-OA-2025-1024x517.jpeg",
+   "titre": "Une ancienne numéro 1 mondiale sur Nick Kyrgios : « Si une femme doit vous remettre à votre place, c’est que vous avez probablement dit des choses inappropriées »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/exhibition/open-de-bourg-de-peage/open-marques-avenue-place-au-spectacle-des-ce-vendredi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T08:20+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/Capture-decran-2026-12-11-a-09.18.02-1024x848.png",
+   "titre": "Open Marques Avenue : place au spectacle dès ce vendredi !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-reve-de-patrick-mouratoglou-pour-tsitsipas-meme-si-jannik-sinner-et-carlos-alcaraz-ont-releve-le-niveau-du-jeu-et-que-cela-ne-sera-facile-pour-personne-je-veux-aider-stefanos-a-remporter-un-to",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-11T07:52+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Mouratoglou-1024x620.jpeg",
+   "titre": "Le rêve de Patrick Mouratoglou pour Tsitsipas : « Même si Jannik Sinner et Carlos Alcaraz ont relevé le niveau du jeu et que cela ne sera facile pour personne, je veux aider Stefanos à remporter un tournoi du Grand Chele",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/landaluce-beats-blanch-to-reach-next-gen-atp-finals-semi-finals-as-schwaerzler-knocks-out-cina-868246.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-10T22:32+00:00",
+   "image": null,
+   "vo": "Landaluce beats Blanch to reach Next Gen ATP Finals semi-finals as Schwaerzler knocks out Cina",
+   "titre": "Landaluce bat Blanch et atteint les demi-finales des Next Gen ATP Finals, tandis que Schwaerzler élimine Cina",
+   "titre_fr": "Landaluce bat Blanch et atteint les demi-finales des Next Gen ATP Finals, tandis que Schwaerzler élimine Cina",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/mouratoglou-enterre-totalement-federer-nadal-et-djokovic-sinner-et-alcaraz-sont-les-joueurs-les-plus-complets-de-lhistoire-ils-nont-aucun-point-faible-contrairement-au-big-3",
    "source": "We Love Tennis",
@@ -3623,136 +3759,6 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Turin-1024x568.jpeg",
    "titre": "Le petit frère de Carlos Alcaraz fait parler de lui : « Il va falloir qu’il soit très très costaud dans la tête, parce qu’inévitablement et quasiment tous les jours de sa vie de joueur, il n’existera qu’en étant comparé ",
    "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/moutet-et-mannarino-au-coeur-dune-polemique-la-fft-reagit-il-est-recommande-aux-joueurs-francais-de-ne-pas-prendre-part-a-ce-type-de-manifestation-en-russie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T12:26+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/10/Mannarino-Paris-Bercy-2024-1024x540.jpeg",
-   "titre": "Moutet et Mannarino au coeur d’une polémique, la FFT réagit : « Il est recommandé aux joueurs français de ne pas prendre part à ce type de manifestation en Russie »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.20minutes.fr/sport/tennis/4266469-20261128-tennis-francais-mannarino-moutet-vivement-critiques-participation-tournoi-russie?at_medium=display&at_campaign=149",
-   "source": "20 Minutes",
-   "langue": "fr",
-   "date": "2026-11-28T11:59+00:00",
-   "image": "https://img.20mn.fr/Giqt-kcCSr-xwb9MuLHWVyk/1200x768_le-francais-adrian-mannarino-en-action-contre-le-suedois-jan-simonsson-lors-du-match-de-tennis-de-l-open-de-stockholm-a-stockholm-en-suede-le-samedi-7-novembre-2026-agence-de-presse-fredrik-sandberg-tt-via-ap-xpag646-26311575666567-sweden-out-credit-obligatoire-2611071725",
-   "titre": "Tennis : Les Français Mannarino et Moutet vivement critiqués pour leur participation à un tournoi en Russie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-quand-jai-remporte-roland-garros-pour-la-premiere-fois-en-2005-je-me-disais-que-je-pourrais-desormais-vivre-le-reste-de-ma-carriere-plus-sereinement-mais-en-realite-ca-a-e",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T11:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-conf-RG-2025-2-1024x568.jpeg",
-   "titre": "Rafael Nadal : « Quand j’ai remporté Roland-Garros pour la première fois en 2005, je me disais que je pourrais désormais vivre le reste de ma carrière plus sereinement, mais en réalité, ça a été tout le contraire »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/julien-benneteau-si-jetais-a-la-place-de-carlos-alcaraz-et-que-javais-deja-gagne-sept-titres-du-grand-chelem-a-seulement-23-ans-je-me-dirais-jen-profite-jen",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T11:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/07/Benneteau-1-1024x513.jpeg",
-   "titre": "Julien Benneteau : « Si j’étais à la place de Carlos Alcaraz et que j’avais déjà gagné sept titres du Grand Chelem à seulement 23 ans, je me dirais : j’en profite, j’engrange »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-apres-mon-abandon-contre-novak-djokovic-en-quarts-de-finale-de-lopen-daustralie-jai-vraiment-frole-la-depression",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T10:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-Musetti-filet-1024x509.jpeg",
-   "titre": "Lorenzo Musetti : « Après mon abandon contre Novak Djokovic en quarts de finale de l’Open d’Australie, j’ai vraiment frôlé la dépression »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/tomas-berdych-capitaine-tcheque-apres-la-defaite-de-son-equipe-contre-litalie-je-ne-vais-pas-cacher-que-je-ne-suis-pas-fan-de-ce-format",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T09:59+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/09/Berdych-10529-1024x510.jpg",
-   "titre": "Tomas Berdych, capitaine tchèque, après la défaite de son équipe contre l’Italie : « Je ne vais pas cacher que je ne suis pas fan de ce format »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp-wta/martina-navratilova-a-propos-dalexander-zverev-cest-ridicule",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T09:25+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/09/Navratilova-1024x597.jpeg",
-   "titre": "Martina Navratilova, à propos d’Alexander Zverev : « C’est ridicule »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/corentin-moutet-en-pleine-polemique-je-me-suis-tout-simplement-fait-plaisir",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T08:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Moutet-GP-Aura-1024x604.jpg",
-   "titre": "Corentin Moutet, en pleine polémique : « Je me suis tout simplement fait plaisir »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/kyle-edmund-ex-14e-mondial-si-jannik-sinner-et-carlos-alcaraz-avaient-tous-les-deux-ete-en-pleine-forme-et-quils-avaient-affronte-alexander-zverev-je-ne-pense-pas-que-ce-dernier-serait",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T08:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Sinner-2.jpeg",
-   "titre": "Kyle Edmund, ex-14e mondial : « Si Jannik Sinner et Carlos Alcaraz avaient tous les deux été en pleine forme et qu’ils avaient affronté Alexander Zverev, je ne pense pas que ce dernier serait numéro 1 mondial. Mais encor",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/berdych-im-not-a-fan-of-this-format-after-czechias-loss-to-italy-867932.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-28T07:59+00:00",
-   "image": null,
-   "vo": "Berdych: ‘I’m not a fan of this format’ after Czechia’s loss to Italy",
-   "titre": "Berdych : « Je ne suis pas fan de ce format » après la défaite de la Tchéquie face à l'Italie",
-   "titre_fr": "Berdych : « Je ne suis pas fan de ce format » après la défaite de la Tchéquie face à l'Italie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/tim-henman-sur-novak-djokovic-je-ne-suis-absolument-pas-daccord-avec-les-personnes-qui-affirment-quil-nuit-a-son-heritage-et-quil-devrait-prendre-sa-retraite",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T07:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
-   "titre": "Tim Henman sur Novak Djokovic : « Je ne suis absolument pas d’accord avec les personnes qui affirment qu’il nuit à son héritage et qu’il devrait prendre sa retraite »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/filippo-volandri-capitaine-italien-apres-la-nouvelle-qualification-en-finale-sans-sinner-nimporte-qui-aimerait-pouvoir-compter-sur-un-joueur-comme-jannik-mais-nous-avons-toujours-eu-l",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T07:10+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Italie-Coupe-Davis-Berrettini-Musetti-Cobolli-1024x522.jpeg",
-   "titre": "Filippo Volandri, capitaine italien, après la nouvelle qualification en finale sans Sinner : « N’importe qui aimerait pouvoir compter sur un joueur comme Jannik, mais nous avons toujours eu l’habitude de nous comporter c",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/masters-atp/28-novembre-1999-le-jour-ou-sampras-a-remporte-le-masters-pour-la-5e-fois-contre-agassi-310161.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-28T06:03+00:00",
-   "image": null,
-   "titre": "28 novembre 1999 : le jour où Sampras a battu Agassi et remporté le Masters pour la 5e fois",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50618699/italy-advances-davis-cup-final-win-czech-republic",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-28T04:36+00:00",
-   "image": null,
-   "vo": "Italy advances to Davis Cup final with win over Czech Republic",
-   "titre": "L'Italie se qualifie pour la finale de la Coupe Davis grâce à sa victoire sur la République tchèque",
-   "blessure": false,
-   "titre_fr": "L'Italie se qualifie pour la finale de la Coupe Davis grâce à sa victoire sur la République tchèque"
   }
  ]
 }
