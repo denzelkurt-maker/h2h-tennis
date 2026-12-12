@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T22:37+00:00",
+ "maj": "2026-12-12T20:08+00:00",
  "source": "ESPN (API publique)",
  "note": "matchs de simple ATP à venir sur 3 jours et tournois ATP des 5 prochaines semaines ; heures en UTC ; Challenger et ITF non couverts",
  "colonnes_tournois": [
@@ -30,7 +30,7 @@
    "865-2026",
    "Next Gen ATP Finals",
    "2026-12-09",
-   "2026-12-13",
+   "2026-12-14",
    "Reggio Calabria, Italy"
   ],
   [
@@ -71,27 +71,7 @@
  ],
  "matchs": [
   [
-   "2026-12-12T18:00Z",
-   1,
-   "Centre Court",
-   "865-2026",
-   "Semifinal",
-   "pre",
-   [
-    "7bfb16e7-c6b4-3fb1-9f48-09e851da9050",
-    "Martin Landaluce",
-    "Spain",
-    1
-   ],
-   [
-    "34cda057-aa66-3258-b9a4-5c7b1ab6ff4e",
-    "Rei Sakamoto",
-    "Japan",
-    3
-   ]
-  ],
-  [
-   "2026-12-12T19:30Z",
+   "2026-12-12T20:10Z",
    1,
    "Centre Court",
    "865-2026",
@@ -2795,10 +2775,10 @@
   "salle",
   "categorie"
  ],
- "challenger_maj": "2026-12-11T22:38+00:00",
+ "challenger_maj": "2026-12-12T20:08+00:00",
  "challenger_source": "Wikipédia (CC BY-SA 4.0), pages « AAAA ATP Challenger Tour »",
  "sonde_classement": {
-  "date": "2026-12-12T03:45+00:00",
+  "date": "2026-12-12T20:08+00:00",
   "essais": [
    {
     "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/rankings",
