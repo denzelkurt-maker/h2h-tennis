@@ -1,6 +1,6 @@
 # Contrôle de l'appli
 
-- Date (UTC) : 2026-12-11T22:39:50.534Z
+- Date (UTC) : 2026-12-12T19:47:46.349Z
 - Version de l'appli : 0.11.0
 - État : **OK**
 
@@ -14,10 +14,10 @@
 ```json
 {
  "public": {
-  "duree_chargement_s": 4.271,
+  "duree_chargement_s": 3.093,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 359308,
+   "matchs": 359345,
    "joueurs": 11966,
    "tournois": 10572,
    "doublons": 0,
@@ -59,16 +59,16 @@
      "score_complet_pct": 55.1
     },
     "Challenger qualifications": {
-     "matchs": 3287,
-     "score_complet": 1963,
+     "matchs": 3311,
+     "score_complet": 1978,
      "stats": 0,
      "score_complet_pct": 59.7
     },
     "ITF": {
-     "matchs": 10623,
-     "score_complet": 6156,
+     "matchs": 10632,
+     "score_complet": 6164,
      "stats": 0,
-     "score_complet_pct": 57.9
+     "score_complet_pct": 58
     },
     "ATP qualifications": {
      "matchs": 746,
@@ -77,19 +77,19 @@
      "score_complet_pct": 49.3
     },
     "ATP tableau": {
-     "matchs": 1196,
+     "matchs": 1200,
      "score_complet": 1150,
      "stats": 0,
-     "score_complet_pct": 96.2
+     "score_complet_pct": 95.8
     }
    }
   }
  },
  "complet": {
-  "duree_chargement_s": 2.996,
+  "duree_chargement_s": 2.472,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 359870,
+   "matchs": 359877,
    "joueurs": 11985,
    "tournois": 10573,
    "doublons": 0,
@@ -131,14 +131,14 @@
      "score_complet_pct": 99.8
     },
     "Challenger qualifications": {
-     "matchs": 3395,
-     "score_complet": 3389,
+     "matchs": 3400,
+     "score_complet": 3394,
      "stats": 2881,
      "score_complet_pct": 99.8
     },
     "ITF": {
-     "matchs": 10880,
-     "score_complet": 10845,
+     "matchs": 10882,
+     "score_complet": 10847,
      "stats": 4234,
      "score_complet_pct": 99.7
     },
@@ -151,7 +151,7 @@
     "ATP tableau": {
      "matchs": 1215,
      "score_complet": 1203,
-     "stats": 1195,
+     "stats": 1194,
      "score_complet_pct": 99
     }
    }
