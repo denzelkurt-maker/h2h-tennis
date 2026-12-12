@@ -1198,14 +1198,14 @@
   "2026-12-10": {
    "pages": 1,
    "lignes_atp": 89,
-   "final": false,
-   "le": "2026-12-11"
+   "final": true,
+   "le": "2026-12-12"
   },
   "2026-12-11": {
    "pages": 1,
-   "lignes_atp": 66,
+   "lignes_atp": 73,
    "final": false,
-   "le": "2026-12-11"
+   "le": "2026-12-12"
   }
  },
  "parametres": {
@@ -1218,9 +1218,9 @@
   "2026": "2026-12-10"
  },
  "quota": {
-  "restant": 481,
+  "restant": 479,
   "remise_a_zero": "2027-01-09T20:49+00:00",
-  "le": "2026-12-11"
+  "le": "2026-12-12"
  },
  "classement_essais": {
   "2026-12-08": 1
