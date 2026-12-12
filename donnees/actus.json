@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-11T22:37+00:00",
+ "maj": "2026-12-12T03:45+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 16 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/on-this-day-december-12-1993-korda-stich-tennis-grand-slam-cup-311828.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-12T09:50+00:00",
+   "image": null,
+   "vo": "December 12, 1993: Korda edges home favourite Stich to win Grand Slam Cup in Germany",
+   "titre": "12 décembre 1993 : Korda bat de justesse Stich, le favori local, pour remporter la Grand Slam Cup en Allemagne",
+   "titre_fr": "12 décembre 1993 : Korda bat de justesse Stich, le favori local, pour remporter la Grand Slam Cup en Allemagne",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/12-decembre-1981-le-jour-ou-john-mcenroe-sest-embrouille-avec-son-propre-capitaine-de-coupe-davis-520587.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-12T09:00+00:00",
+   "image": null,
+   "titre": "12 décembre 1981 : le jour où John McEnroe s’est embrouillé avec son propre capitaine de Coupe Davis, Arthur Ashe",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/others-news/holger-rune-every-time-i-step-on-the-court-now-i-appreciate-it-so-much-more-868250.html",
    "source": "Tennis Majors (EN)",
@@ -3736,26 +3756,6 @@
    "date": "2026-11-28T18:43+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-saladier-1024x530.jpeg",
    "titre": "Carlos Alcaraz annonce la couleur avant la finale contre l’Italie : « C’est le dernier jour de la saison et probablement l’un des plus importants de ma vie »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alcaraz-encense-par-son-capitaine-david-ferrer-carlos-incarne-lhumilite-et-le-respect-avec-lui-dans-lequipe-la-vie-peut-etre-merveilleuse",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-28T18:19+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Ferrer-1024x502.jpeg",
-   "titre": "Alcaraz encensé par son capitaine, David Ferrer : « Carlos incarne l’humilité et le respect. Avec lui dans l’équipe, la vie peut être merveilleuse »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/leon-smith-ends-16-years-as-great-britain-captain-i-had-floods-of-tears-867942.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-28T17:43+00:00",
-   "image": null,
-   "vo": "Leon Smith ends 16 years as Great Britain captain: ‘I had floods of tears’",
-   "titre": "Leon Smith met fin à 16 ans en tant que capitaine de la Grande-Bretagne : « J'ai versé des torrents de larmes »",
-   "titre_fr": "Leon Smith met fin à 16 ans en tant que capitaine de la Grande-Bretagne : « J'ai versé des torrents de larmes »",
    "blessure": false
   }
  ]
