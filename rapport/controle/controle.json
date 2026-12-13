@@ -1,14 +1,14 @@
 {
- "date": "2026-12-13T00:00:49.320Z",
+ "date": "2026-12-13T19:14:00.702Z",
  "version_appli": "0.11.0",
  "passages": {
   "public": {
-   "duree_chargement_s": 3.811,
+   "duree_chargement_s": 2.68,
    "chiffres": {
     "version_appli": "0.11.0",
-    "matchs": 359345,
+    "matchs": 359381,
     "joueurs": 11966,
-    "tournois": 10572,
+    "tournois": 10573,
     "doublons": 0,
     "complements_dechiffres": false,
     "classement": {
@@ -42,22 +42,22 @@
     },
     "depuis_juin": {
      "Challenger tableau": {
-      "matchs": 4128,
-      "score_complet": 2275,
+      "matchs": 4140,
+      "score_complet": 2281,
       "stats": 0,
       "score_complet_pct": 55.1
      },
      "Challenger qualifications": {
-      "matchs": 3311,
-      "score_complet": 1978,
+      "matchs": 3313,
+      "score_complet": 1980,
       "stats": 0,
-      "score_complet_pct": 59.7
+      "score_complet_pct": 59.8
      },
      "ITF": {
-      "matchs": 10632,
-      "score_complet": 6164,
+      "matchs": 10652,
+      "score_complet": 6168,
       "stats": 0,
-      "score_complet_pct": 58
+      "score_complet_pct": 57.9
      },
      "ATP qualifications": {
       "matchs": 746,
@@ -66,21 +66,21 @@
       "score_complet_pct": 49.3
      },
      "ATP tableau": {
-      "matchs": 1200,
+      "matchs": 1202,
       "score_complet": 1150,
       "stats": 0,
-      "score_complet_pct": 95.8
+      "score_complet_pct": 95.7
      }
     }
    }
   },
   "complet": {
-   "duree_chargement_s": 3.815,
+   "duree_chargement_s": 2.264,
    "chiffres": {
     "version_appli": "0.11.0",
-    "matchs": 359877,
+    "matchs": 359919,
     "joueurs": 11985,
-    "tournois": 10573,
+    "tournois": 10575,
     "doublons": 0,
     "complements_dechiffres": true,
     "classement": {
@@ -114,20 +114,20 @@
     },
     "depuis_juin": {
      "Challenger tableau": {
-      "matchs": 4272,
-      "score_complet": 4265,
-      "stats": 3964,
+      "matchs": 4285,
+      "score_complet": 4277,
+      "stats": 3974,
       "score_complet_pct": 99.8
      },
      "Challenger qualifications": {
-      "matchs": 3400,
-      "score_complet": 3394,
+      "matchs": 3402,
+      "score_complet": 3396,
       "stats": 2881,
       "score_complet_pct": 99.8
      },
      "ITF": {
-      "matchs": 10882,
-      "score_complet": 10847,
+      "matchs": 10904,
+      "score_complet": 10868,
       "stats": 4234,
       "score_complet_pct": 99.7
      },
@@ -138,10 +138,10 @@
       "score_complet_pct": 99.6
      },
      "ATP tableau": {
-      "matchs": 1215,
-      "score_complet": 1203,
-      "stats": 1194,
-      "score_complet_pct": 99
+      "matchs": 1220,
+      "score_complet": 1206,
+      "stats": 1196,
+      "score_complet_pct": 98.9
      }
     }
    }
