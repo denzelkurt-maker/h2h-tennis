@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-12T20:08+00:00",
+ "maj": "2026-12-13T08:54+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -24,10 +24,97 @@
   "franceinfo": "ok, 19 articles",
   "20 Minutes": "ok, 17 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 20 articles",
+  "Tennis Majors (EN)": "ok, 21 articles",
   "Ubitennis": "ok, 16 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/kriek-victoire-open-australie-double-annee-312031.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-13T09:00+00:00",
+   "image": null,
+   "titre": "13 décembre 1982 : Le jour où Kriek a gagné l’Open d’Australie pour la deuxième fois… dans la même année",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/blanch-stuns-kumstat-to-reach-the-next-gen-atp-finals-final-where-landaluce-awaits-868314.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-13T08:45+00:00",
+   "image": null,
+   "vo": "Blanch stuns Kumstat to reach the Next Gen ATP Finals final, where Landaluce awaits",
+   "titre": "Blanch surprend Kumstat et se qualifie pour la finale des Next Gen ATP Finals, où Landaluce l'attend",
+   "titre_fr": "Blanch surprend Kumstat et se qualifie pour la finale des Next Gen ATP Finals, où Landaluce l'attend",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-expert-alerte-tout-le-monde-apres-les-blessures-dalcaraz-et-sinner-cela-devient-un-veritable-fleau-pour-ce-sport-je-ne-suis-pas-sur-que-le-monde-du-tennis-puisse-continuer-a-survivre-comme-n",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T08:41+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/03/Alcaraz-Sinner-filet-IW-2024-1024x542.jpeg",
+   "titre": "Un expert alerte tout le monde après les blessures d’Alcaraz et Sinner : « Cela devient un véritable fléau pour ce sport. Je ne suis pas sûr que le monde du tennis puisse continuer à survivre comme nous le souhaitons »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-suis-je-satisfait-de-mes-22-titres-en-grand-chelem-pour-moi-cetait-un-miracle-datteindre-ce-chiffre-mais-je-vais-vous-dire-ce-qui-me-procure-la-veritable-satisfaction",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T08:09+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Nadal-oly-1024x519.jpg",
+   "titre": "Rafael Nadal : « Suis-je satisfait de mes 22 titres en Grand Chelem ? Pour moi, c’était un miracle d’atteindre ce chiffre. Mais je vais vous dire ce qui me procure la véritable satisfaction… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/australian-open-news/december-13-1982-kriek-achieves-unique-double-at-australian-open-311860.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-13T08:00+00:00",
+   "image": null,
+   "vo": "December 13, 1982: The day Johan Kriek achieved an unprecedented Australian Open double",
+   "titre": "13 décembre 1982 : le jour où Johan Kriek a réalisé un doublé sans précédent à l'Open d'Australie",
+   "titre_fr": "13 décembre 1982 : le jour où Johan Kriek a réalisé un doublé sans précédent à l'Open d'Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-apres-sa-victoire-face-a-un-futur-talent-jarrive-a-peine-a-masseoir-il-ma-fait-courir-comme-un-fou",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T07:42+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
+   "titre": "Carlos Alcaraz, après sa victoire face à un futur talent : « J’arrive à peine à m’asseoir, il m’a fait courir comme un fou »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-bouleverse-cest-une-immense-tragedie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T07:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-profil-1024x604.jpeg",
+   "titre": "Novak Djokovic bouleversé : « C’est une immense tragédie »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/La-finale-des-next-gen-atp-finals-opposera-martin-landaluce-a-darwin-blanch/1750547#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-12T22:03+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "La finale des Next Gen ATP Finals opposera Martin Landaluce à Darwin Blanch",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/uts-news/auger-aliassime-nakashima-humbert-rune-uts-specialists-only-in-the-gothenburg-final-four-868309.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-12T20:25+00:00",
+   "image": null,
+   "vo": "Auger-Aliassime, Nakashima, Humbert, Rune: UTS specialists only in the Gothenburg Final Four",
+   "titre": "Auger-Aliassime, Nakashima, Humbert, Rune : seuls les spécialistes de l'UTS en finale à quatre de Göteborg",
+   "titre_fr": "Auger-Aliassime, Nakashima, Humbert, Rune : seuls les spécialistes de l'UTS en finale à quatre de Göteborg",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/exhibition/open-de-bourg-de-peage/collignon-renverse-vacherot-et-remet-la-team-monde-aux-commandes-avant-la-journee-decisive",
    "source": "We Love Tennis",
@@ -43,7 +130,7 @@
    "langue": "fr",
    "date": "2026-12-12T18:09+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Borg-719-1024x518.jpg",
-   "titre": "Leo Borg sur son père, Bjorn : « Il veut être très impliqué dans mon tennis, mais c’est peut-être là que j’ai du mal. Alors quand il me dit quelque chose, je me dis : ‘Ah, d’accord, d’accord, d’accord’ »",
+   "titre": "Leo Borg sur son père, Björn : « Il veut être très impliqué dans mon tennis, mais c’est peut-être là que j’ai du mal. Alors quand il me dit quelque chose, je me dis : ‘Ah, d’accord, d’accord, d’accord’ »",
    "blessure": false
   },
   {
@@ -101,7 +188,7 @@
    "langue": "fr",
    "date": "2026-12-12T17:11+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Vacherot-regard-1024x580.jpeg",
-   "titre": "Valentin Vacherot sur le fameux débat autour d’Alexander Zverev : « Il n’a pas battu Carlos Alcaraz et Jannik Sinner en 1 vs 1 un mais quand tu gagnes deux Grands Chelems sur quatre, c’est normal que tu sois numéro 1 mon",
+   "titre": "Valentin Vacherot sur le fameux débat autour d’Alexander Zverev : « Il n’a pas battu Carlos Alcaraz et Jannik Sinner en 1 vs 1, mais quand tu gagnes deux Grands Chelems sur quatre, c’est normal que tu sois numéro 1 mondi",
    "blessure": false
   },
   {
@@ -3682,91 +3769,6 @@
    "titre": "La phase finale à 8 de la Coupe Davis reste à Bologne en 2027, l'avenir est incertain au-delà",
    "titre_fr": "La phase finale à 8 de la Coupe Davis reste à Bologne en 2027, l'avenir est incertain au-delà",
    "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/alcaraz-aligne-pour-le-double-decisif-lors-de-la-finale-entre-lespagne-et-litalie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-29T19:52+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-coupe-davis-saladier-1-1024x516.jpeg",
-   "titre": "Alcaraz aligné pour le double décisif lors de la finale entre l’Espagne et l’Italie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Vainqueur-de-flavio-cobolli-carlos-alcaraz-remet-l-espagne-et-l-italie-a-egalite-la-finale-de-la-coupe-davis-se-jouera-au-double-decisif/1747293#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-29T19:30+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Vainqueur de Flavio Cobolli, Carlos Alcaraz remet l'Espagne et l'Italie à égalité, la finale de la Coupe Davis se jouera au double décisif",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/alcaraz-beats-cobolli-to-send-davis-cup-final-to-deciding-doubles-867984.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-29T19:27+00:00",
-   "image": null,
-   "vo": "Alcaraz beats Cobolli, then heads straight into deciding doubles in Davis Cup final",
-   "titre": "Alcaraz bat Cobolli, puis se dirige directement vers le double décisif de la finale de la Coupe Davis",
-   "blessure": false,
-   "titre_fr": "Alcaraz bat Cobolli, puis se dirige directement vers le double décisif de la finale de la Coupe Davis"
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/la-reponse-cinglante-dalcaraz-place-au-double-decisif-entre-lespagne-et-litalie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-29T19:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-poing-1024x512.jpeg",
-   "titre": "La réponse cinglante d’Alcaraz, place au double décisif entre l’Espagne et l’Italie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/musetti-enterre-definitivement-la-hache-de-guerre-avec-berrettini-matteo-est-le-chef-dequipe-le-leader-du-vestiaire-nous-avons-affronte-de-nombreuses-epreuves-mais-nous-en-sommes-sorti",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-29T17:49+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-Berrettini-Coupe-Davis-Italie-1024x514.jpeg",
-   "titre": "Musetti enterre définitivement la hache de guerre avec Berrettini : « Matteo est le chef d’équipe, le leader du vestiaire. Nous avons affronté de nombreuses épreuves, mais nous en sommes sortis plus forts »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/coupe-davis-musetti-bat-un-jodar-au-bout-du-rouleau-pour-donner-lavantage-a-litalie-en-finale-lespagne-dalcaraz-dos-au-mur-811115.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-29T17:36+00:00",
-   "image": null,
-   "titre": "« Le meilleur match de ma carrière en Coupe Davis » : Musetti donne l’avantage à l’Italie en finale",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/musetti-beats-ailing-jodar-to-give-italy-the-lead-in-davis-cup-final-867972.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-29T17:30+00:00",
-   "image": null,
-   "vo": "‘The best match of my Davis Cup career’: Musetti gives Italy the lead in final",
-   "titre": "« Le meilleur match de ma carrière en Coupe Davis » : Musetti donne l'avantage à l'Italie en finale",
-   "blessure": false,
-   "titre_fr": "« Le meilleur match de ma carrière en Coupe Davis » : Musetti donne l'avantage à l'Italie en finale"
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/musetti-renverse-jodar-la-pression-est-sur-alcaraz",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-29T17:26+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-revers-1024x522.jpeg",
-   "titre": "Musetti renverse Jodar, la pression est sur Alcaraz",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Lorenzo-musetti-renverse-rafael-jodar-et-offre-le-premier-point-a-l-italie-en-finale-de-la-coupe-davis/1747241#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-29T17:25+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Lorenzo Musetti renverse Rafael Jodar et offre le premier point à l'Italie en finale de la Coupe Davis",
-   "blessure": false
   }
  ]
 }
