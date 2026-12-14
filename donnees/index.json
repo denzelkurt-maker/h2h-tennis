@@ -1,11 +1,11 @@
 {
  "actus.json": {
-  "octets": 230124,
-  "empreinte": "3038a6156734"
+  "octets": 227922,
+  "empreinte": "8c74b1b1a97b"
  },
  "cito-2026.json": {
-  "octets": 602146,
-  "empreinte": "ddbd6f157e48"
+  "octets": 606166,
+  "empreinte": "f63a1b7ad170"
  },
  "classement.json": {
   "octets": 135086,
@@ -32,16 +32,16 @@
   "empreinte": "70e1b0782213"
  },
  "double-2024.json": {
-  "octets": 324400,
-  "empreinte": "ade697a7343b"
+  "octets": 324393,
+  "empreinte": "e16d520c7af4"
  },
  "double-2025.json": {
   "octets": 324378,
   "empreinte": "72e8b29148d1"
  },
  "double-2026-01.json": {
-  "octets": 40453,
-  "empreinte": "b12439b49e07"
+  "octets": 41566,
+  "empreinte": "e600bcf5ec4a"
  },
  "double-2026-02.json": {
   "octets": 30634,
@@ -52,8 +52,8 @@
   "empreinte": "e7b042cc4a00"
  },
  "double-2026-04.json": {
-  "octets": 33640,
-  "empreinte": "84d738b54b42"
+  "octets": 33633,
+  "empreinte": "b2594a3aee74"
  },
  "double-2026-05.json": {
   "octets": 29488,
@@ -84,24 +84,24 @@
   "empreinte": "7872528ed1cb"
  },
  "double-2026-12.json": {
-  "octets": 3227,
-  "empreinte": "ae7db5915ca2"
+  "octets": 2129,
+  "empreinte": "ed02ae7a5e01"
  },
  "joueurs-historique.json": {
   "octets": 621241,
   "empreinte": "7a514f692aa9"
  },
  "joueurs-recents.json": {
-  "octets": 49500,
-  "empreinte": "3dc199a1576b"
+  "octets": 49555,
+  "empreinte": "ed44c7c2e233"
  },
  "photos.json": {
   "octets": 525534,
-  "empreinte": "307d822bb769"
+  "empreinte": "c790fa95207f"
  },
  "programme.json": {
-  "octets": 33497,
-  "empreinte": "d44c30cb5f3f"
+  "octets": 33177,
+  "empreinte": "7b2f5ae7ea31"
  },
  "simple-2011.json": {
   "octets": 492691,
@@ -208,8 +208,8 @@
   "empreinte": "88145fba4ad1"
  },
  "simple-2026-12.json": {
-  "octets": 62470,
-  "empreinte": "a9906404cafe"
+  "octets": 65640,
+  "empreinte": "7f6aa37fcc1e"
  },
  "stats-simple-2011.json": {
   "octets": 650600,
@@ -296,7 +296,7 @@
   "empreinte": "49d9ee7f6444"
  },
  "tml-2026.json": {
-  "octets": 286754,
-  "empreinte": "2c8a16610ecb"
+  "octets": 295110,
+  "empreinte": "75b7136537eb"
  }
 }
