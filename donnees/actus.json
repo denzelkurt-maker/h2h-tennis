@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T08:54+00:00",
+ "maj": "2026-12-14T02:12+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 41 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 18 articles",
+  "We Love Tennis": "ok, 16 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 19 articles",
@@ -28,6 +28,326 @@
   "Ubitennis": "ok, 16 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/14-decembre-1988-jour-steeb-battu-wilander-numero-1-mondial-finale-coupe-davis-312173.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-14T09:20+00:00",
+   "image": null,
+   "titre": "14 décembre 1988 : le jour où Steeb a réalisé l’exploit de battre Wilander, n°1 mondial, en finale de Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-14-1988-unheralded-steeb-reverses-two-set-deficit-saves-match-point-to-shock-wilander-in-davis-cup-final-312193.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-14T08:00+00:00",
+   "image": null,
+   "vo": "December 14, 1988: The day unheralded Carl Uwe Steeb shocked world No 1 Wilander in the Davis Cup final",
+   "titre": "14 décembre 1988 : le jour où Carl Uwe Steeb, inconnu, a surpris Wilander, numéro 1 mondial, en finale de la Coupe Davis",
+   "titre_fr": "14 décembre 1988 : le jour où Carl Uwe Steeb, inconnu, a surpris Wilander, numéro 1 mondial, en finale de la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/exhibition/open-de-bourg-de-peage/machac-a-le-dernier-mot-face-a-vacherot-la-team-monde-sacree",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T18:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/PHOTO-2026-12-13-19-11-59-1024x768.jpg",
+   "titre": "Machac a le dernier mot face à Vacherot, la Team Monde sacrée !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/brad-gilbert-tres-honnete-avec-alexander-zverev-si-jannik-sinner-et-carlos-alcaraz-avaient-ete-en-bonne-sante-toute-lannee-je-pense-que-nous-parlerions-de-douze-titres-du-grand-chelem-co",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T18:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alexander-Zverev-1024x555.jpeg",
+   "titre": "Brad Gilbert très honnête avec Alexander Zverev : « Si Jannik Sinner et Carlos Alcaraz avaient été en bonne santé toute l’année, je pense que nous parlerions de douze titres du Grand Chelem consécutifs »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Invaincu-durant-le-tournoi-martin-landaluce-remporte-les-finales-atp-next-gen/1750710#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-13T18:04+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Invaincu durant le tournoi, Martin Landaluce remporte les Finales ATP Next Gen",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/uts-news/nakashima-beats-humbert-in-uts-gothenburg-final-on-the-day-he-is-crowned-2026-uts-champion-868350.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-13T17:46+00:00",
+   "image": null,
+   "vo": "Nakashima beats Humbert in UTS Gothenburg final, on the day he is crowned 2026 UTS Champion",
+   "titre": "Nakashima bat Humbert en finale de l'UTS de Göteborg, le jour où il est sacré champion de l'UTS 2024",
+   "titre_fr": "Nakashima bat Humbert en finale de l'UTS de Göteborg, le jour où il est sacré champion de l'UTS 2024",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/uts-news/nakashima-plus-fort-que-humbert-en-finale-duts-goteborg-le-jour-de-son-sacre-de-champion-uts-2026-811587.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-13T17:43+00:00",
+   "image": null,
+   "titre": "Nakashima plus fort que Humbert en finale d’UTS Göteborg, le jour de son sacre de champion UTS 2026",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/john-isner-tape-du-poing-sur-la-table-tout-le-monde-a-un-probleme-avec-sinner-alcaraz-et-zverev-ce-nest-pas-une-question-qui-concerne-uniquement-les-joueurs-uniquement",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T17:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Isner-face-RG-2021-e1680354560116-1024x499.jpeg",
+   "titre": "John Isner tape du poing sur la table : « Tout le monde a un problème avec Sinner, Alcaraz et Zverev, ce n’est pas une question qui concerne uniquement les joueurs uniquement »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Arthur-cazaux-remporte-un-challenger-pour-son-retour-apres-son-operation-du-coude-droit/1750688#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-13T17:02+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Arthur Cazaux remporte un Challenger pour son retour après son opération du coude droit",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/frances-tiafoe-semballe-pour-un-joueur-du-circuit-il-va-avoir-une-carriere-de-dingue-sil-continue-sur-cette-lancee",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T16:52+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Tien-Sinner-1024x512.jpeg",
+   "titre": "Frances Tiafoe s’emballe pour un joueur du circuit : « Il va avoir une carrière de dingue s’il continue sur cette lancée »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/uts-news/rublev-beats-leo-borg-to-finish-fifth-at-uts-gothenburg-868346.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-13T16:41+00:00",
+   "image": null,
+   "vo": "Rublev beats Leo Borg to finish fifth at UTS Gothenburg",
+   "titre": "Rublev bat Leo Borg et termine cinquième à l'UTS de Göteborg",
+   "titre_fr": "Rublev bat Leo Borg et termine cinquième à l'UTS de Göteborg",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/uts-news/rublev-dompte-leo-borg-et-termine-cinquieme-de-luts-goteborg-811576.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-13T16:39+00:00",
+   "image": null,
+   "titre": "Rublev dompte Leo Borg et termine cinquième de l’UTS Göteborg",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/uts-news/nakashima-edges-rune-in-sudden-death-to-reach-uts-gothenburg-final-868345.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-13T16:35+00:00",
+   "image": null,
+   "vo": "Nakashima edges Rune in sudden death to reach UTS Gothenburg final",
+   "titre": "Nakashima bat Rune en mort subite et accède à la finale de l'UTS de Göteborg",
+   "titre_fr": "Nakashima bat Rune en mort subite et accède à la finale de l'UTS de Göteborg",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp-wta/un-nouveau-couple-sur-le-circuit-entre-deux-joueurs-du-top-100",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T16:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/Ruse-186-1024x517.jpg",
+   "titre": "Un nouveau couple sur le circuit entre deux joueurs du Top 100 !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/uts-news/nakashima-ecarte-rune-a-la-mort-subite-et-rejoint-humbert-en-finale-de-luts-goteborg-811572.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-13T15:47+00:00",
+   "image": null,
+   "titre": "Nakashima écarte Rune à la mort subite et rejoint Humbert en finale de l’UTS Göteborg",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-sur-un-nouveau-duo-du-circuit-cest-une-collaboration-inattendue-elle-ma-surpris",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T15:40+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Mouratoglou-1024x620.jpeg",
+   "titre": "Patrick Mouratoglou sur un nouveau duo du circuit : « C’est une collaboration inattendue. Elle m’a surpris »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/nick-kyrgios-annonce-clairement-la-couleur-pour-la-suite-de-sa-carriere-je-ne-suis-plus-que-lombre-de-moi-meme",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T15:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/08/Kyrgios-1024x513.jpeg",
+   "titre": "Nick Kyrgios annonce clairement la couleur pour la suite de sa carrière : « Je ne suis plus que l’ombre de moi-même »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/uts-news/humbert-balaie-auger-aliassime-et-file-en-finale-de-luts-goteborg-nakashima-sacre-n1-mondial-uts-de-fin-dannee-811563.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-13T14:44+00:00",
+   "image": null,
+   "titre": "Humbert balaie Auger-Aliassime et file en finale de l’UTS Göteborg, Nakashima sacré n°1 mondial UTS de fin d’année",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/exhibition/open-de-bourg-de-peage/malgre-une-folle-remontee-de-jacquemot-cirstea-lemporte",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T14:33+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/10/Cirstea-OA-2022-1024x518.jpg",
+   "titre": "Malgré une folle remontée de Jacquemot, Cirstea l’emporte",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/uts-news/humbert-crushes-auger-aliassime-to-reach-uts-gothenburg-final-nakashima-crowned-year-end-no-1-868337.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-13T14:31+00:00",
+   "image": null,
+   "vo": "Humbert crushes Auger-Aliassime to reach UTS Gothenburg final, Nakashima crowned Year-End No. 1",
+   "titre": "Humbert écrase Auger-Aliassime pour accéder à la finale de l'UTS de Göteborg, Nakashima sacré n° 1 en fin d'année",
+   "titre_fr": "Humbert écrase Auger-Aliassime pour accéder à la finale de l'UTS de Göteborg, Nakashima sacré n° 1 en fin d'année",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-sinvite-dans-le-debat-sur-la-suppression-des-matchs-en-cinq-sets-il-faut-etre-prudent-lorsquon-envisage-de-changer-les-regles",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T14:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Sinner-regard-wim-1024x544.jpeg",
+   "titre": "Jannik Sinner s’invite dans le débat sur la suppression des matchs en cinq sets : « Il faut être prudent lorsqu’on envisage de changer les règles »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/uts-news/blockx-bounces-back-to-claim-first-uts-win-against-griekspoor-in-gothenburg-868325.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-13T14:08+00:00",
+   "image": null,
+   "vo": "Blockx bounces back to claim first UTS win against Griekspoor in Gothenburg",
+   "titre": "Blockx rebondit et remporte sa première victoire en UTS contre Griekspoor à Göteborg",
+   "titre_fr": "Blockx rebondit et remporte sa première victoire en UTS contre Griekspoor à Göteborg",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/uts-news/blockx-se-reprend-et-decroche-sa-premiere-victoire-uts-face-a-griekspoor-a-goteborg-811549.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-13T14:04+00:00",
+   "image": null,
+   "titre": "Blockx se reprend et décroche sa première victoire UTS face à Griekspoor à Göteborg",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-principal-souhait-de-carlos-alcaraz-pour-2027-cest-ce-que-je-veux-avant-tout",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T13:52+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
+   "titre": "Le principal souhait de Carlos Alcaraz pour 2027 : « C’est ce que je veux avant tout »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Balshaw-remporte-le-challenger-de-monastir/1750632#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-13T13:25+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/deuxieme-titre-de-l-annee-pour-felix-balshaw-p-lahalle-l-equipe/1500000002675729/0:0,1999:1333-828-552-75/76032.jpg",
+   "titre": "Le Français Félix Balshaw remporte le Challenger de Monastir",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-prediction-dholger-rune-a-propos-de-novak-djokovic-je-pense-quil-a-ses-meilleures-chances-sur-ces-deux-tournois",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T13:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/09/Djokovic-3-1024x436.jpg",
+   "titre": "La prédiction d’Holger Rune à propos de Novak Djokovic : « Je pense qu’il a ses meilleures chances sur ces deux tournois »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/uts-news/deux-borg-un-scandinavium-un-pere-comble-de-fierte-et-un-fils-qui-a-pousse-auger-aliassime-jusqua-la-mort-subite-811539.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-13T12:40+00:00",
+   "image": null,
+   "titre": "Deux Borg, un Scandinavium : un père comblé de fierté et un fils qui a poussé Auger-Aliassime jusqu’à la mort subite",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/valentin-vacherot-devoile-ses-trois-grands-objectifs-pour-2026",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T12:40+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Vacherot-MC-1024x555.jpeg",
+   "titre": "Valentin Vacherot dévoile ses trois grands objectifs pour 2027 !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/uts-news/auger-aliassime-nakashima-humbert-rune-que-des-specialistes-de-luts-au-final-four-de-goteborg-811529.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-13T12:37+00:00",
+   "image": null,
+   "titre": "Auger-Aliassime, Nakashima, Humbert, Rune : que des spécialistes de l’UTS au Final Four de Göteborg",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/uts-news/two-borgs-one-scandinavium-a-proud-father-and-a-son-who-pushed-auger-aliassime-to-sudden-death-868319.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-13T12:22+00:00",
+   "image": null,
+   "vo": "Two Borgs, one Scandinavium: a proud father, and a son who pushed Auger-Aliassime to sudden death",
+   "titre": "Deux Borg, un Scandinavium : un père fier et un fils qui a poussé Auger-Aliassime au jeu décisif",
+   "titre_fr": "Deux Borg, un Scandinavium : un père fier et un fils qui a poussé Auger-Aliassime au jeu décisif",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/moise-kouame-jai-discute-avec-mon-entourage-et-ils-mont-dit-regarde-carlos-alcaraz-il-est-si-bon-pour-trois-raisons",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T11:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-pres-1024x543.jpeg",
+   "titre": "Moïse Kouame : « J’ai discuté avec mon entourage et ils m’ont dit : Regarde Carlos Alcaraz. Il est si bon pour trois raisons »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/mouratoglou-previent-sinner-impuissant-devant-alcaraz-ce-sera-une-periode-longue-et-compliquee",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T10:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-pres-wim-1024x546.jpeg",
+   "titre": "Mouratoglou prévient Sinner, impuissant devant Alcaraz : « Ce sera une période longue et compliquée »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-en-remet-une-couche-sur-novak-djokovic-jai-dit-que-si-je-devais-parier-ma-vie-il-ne-gagnera-pas-un-25e-grand-chelem-car-a-39-ans-je-trouve-ca-complique",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T10:20+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Djokovic-Nadal-1024x561.jpeg",
+   "titre": "Rafael Nadal en remet une couche sur Novak Djokovic : « J’ai dit que si je devais parier ma vie, il ne gagnera pas un 25e Grand Chelem, car à 39 ans, je trouve ça compliqué »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/ce-que-dit-holger-rune-sur-alcaraz-et-sinner-na-rien-detonnant-je-pense-quil-est-plus-facile-de-jouer-contre-carlos-que-contre-jannik-estime-jose-moron",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-13T09:46+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Sinner-2.jpeg",
+   "titre": "« Ce que dit Holger Rune sur Alcaraz et Sinner n’a rien d’étonnant. Je pense qu’il est plus facile de jouer contre Carlos que contre Jannik », estime José Moron",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/fr/open-australie-actualite/kriek-victoire-open-australie-double-annee-312031.html",
    "source": "Tennis Majors",
@@ -3451,324 +3771,6 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Murray-1649-2-1024x584.jpg",
    "titre": "Andy Murray désigne le GOAT du tennis et de tous les sports confondus",
    "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/bublik-sinvite-dans-le-debat-sur-la-place-de-numero-1-mondial-de-zverev-oui-il-est-toujours-en-retard-tout-le-temps-et-partout-mais-quand-il-arrive-a-lentrainement-il-sentraine-pendant-t",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T17:02+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Bublik-1024x555.jpeg",
-   "titre": "Bublik s’invite dans le débat sur la place de numéro 1 mondial de Zverev : « Oui, il est toujours en retard, tout le temps et partout. Mais quand il arrive à l’entraînement, il s’entraîne pendant trois, voire quatre heur",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lleyton-hewitt-sur-le-joueur-le-plus-difficile-a-affronter-entre-federer-nadal-et-djokovic-si-je-devais-en-choisir-un-en-particulier-ce-serait-lui-cest-du-jamais-vu",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T16:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2020/05/Hewitt-e1658069901116-1024x563.jpg",
-   "titre": "Lleyton Hewitt sur le joueur le plus difficile à affronter entre Federer, Nadal et Djokovic : « Si je devais en choisir un en particulier, ce serait lui. C’est du jamais vu »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-deteste-les-excuses-si-jai-perdu-ou-que-je-nai-pas-pu-disputer-un-tournoi-du-grand-chelem-a-cause-dune-blessure-au-bout-du-compte-le-resultat-est-que-jai-perdu",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T15:16+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-conf-RG-2025-2-1024x568.jpeg",
-   "titre": "Rafael Nadal déteste les excuses : « Si j’ai perdu ou que je n’ai pas pu disputer un tournoi du Grand Chelem à cause d’une blessure, au bout du compte, le résultat est que j’ai perdu »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/berdych-dit-tout-haut-ce-que-tout-le-monde-pense-tout-bas-sur-litalie-il-a-ete-decide-que-la-competition-se-deroulerait-dans-un-seul-pays-que-ce-pays-serait-toujours-en-finale",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T14:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Italie-Coupe-Davis-victoire-saladier-1024x509.jpeg",
-   "titre": "Berdych dit tout haut ce que tout le monde pense tout bas sur l’Italie : « Il a été décidé que la compétition se déroulerait dans un seul pays, que ce pays serait toujours en finale »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/les-images-pleines-de-classe-de-carlos-alcaraz-apres-la-defaite-en-finale-de-lespagne-contre-litalie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T14:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Capture-decran-2026-11-30-a-15.04.19-1024x606.png",
-   "titre": "Les images pleines de classe de Carlos Alcaraz après la défaite en finale de l’Espagne contre l’Italie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/litalie-encore-sacree-le-president-de-la-federation-se-lache-totalement-plus-le-tennis-mondial-va-mal-plus-nous-sommes-contents-car-nous-avons-plus-de-chances-de-devenir-numero-un",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T13:51+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Binaghi-1024x462.jpg",
-   "titre": "L’Italie encore sacrée, le président de la Fédération se lâche totalement : « Plus le tennis mondial va mal, plus nous sommes contents, car nous avons plus de chances de devenir numéro un »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-programme-de-carlos-alcaraz-jusqua-lopen-daustralie-devoile",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T13:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-revers--1024x541.jpeg",
-   "titre": "Le programme de Carlos Alcaraz jusqu’à l’Open d’Australie dévoilé",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/feliciano-lopez-directeur-du-tournoi-lespagne-a-perdu-la-finale-mais-a-gagne-le-match-le-plus-important-ce-dimanche",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T12:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Feliciano-Lopez-1024x593.jpeg",
-   "titre": "Feliciano Lopez, directeur du tournoi : « L’Espagne a perdu la finale mais a gagné le match le plus important ce dimanche »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/david-ferrer-capitaine-espagnol-apres-la-defaite-en-finale-contre-litalie-je-nai-pas-besoin-de-donner-de-conseils",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T12:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Ferrer-1024x502.jpeg",
-   "titre": "David Ferrer, capitaine espagnol, après la défaite en finale contre l’Italie : « Je n’ai pas besoin de donner de conseils »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rick-macci-si-jannik-sinner-revient-en-pleine-forme-alors-cest-fini-pour-alexander-zverev-il-est-sans-aucun-doute-un-solide-numero-trois",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T11:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alexander-Zverev-1024x555.jpeg",
-   "titre": "Rick Macci : « Si Jannik Sinner revient en pleine forme, alors c’est fini pour Alexander Zverev. Il est sans aucun doute un solide numéro trois »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/alcaraz-fait-passer-un-message-apres-la-defaite-en-finale-de-lespagne-contre-litalie-pour-etre-honnete-jouer-presque-chaque-annee-au-meme-endroit-ca-fait-un-peu-bizarre",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T11:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-presse-conf-2-1024x519.jpeg",
-   "titre": "Alcaraz fait passer un message après la défaite en finale de l’Espagne contre l’Italie : « Pour être honnête, jouer presque chaque année au même endroit, ça fait un peu bizarre »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-jackpot-pour-daniil-medvedev-apres-le-forfait-de-jannik-sinner",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T10:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-Masters-1024x551.jpeg",
-   "titre": "Le jackpot pour Daniil Medvedev après le forfait de Jannik Sinner !",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/meme-si-cette-competition-na-plus-rien-a-voir-avec-celle-davant-il-faut-bien-avouer-que-musetti-a-ete-enorme-pour-faire-la-paix-avec-berrettini-et-faire-oublier-labsence",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T10:26+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-revers-1024x522.jpeg",
-   "titre": "« Même si cette compétition n’a plus rien à voir avec celle d’avant, il faut bien avouer que Musetti a été énorme, pour faire la paix avec Berrettini et faire oublier l’absence de Sinner », souligne Benoît Maylin",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Blockx-gea-atmane-jacquet-blinkova-jacquemot-qui-va-jouer-ce-week-end-a-grenoble-pour-les-titres-de-champion-de-france-par-equipes/1747426#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-30T09:57+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Blockx, Gea, Atmane, Jacquet, Blinkova, Jacquemot... Qui va jouer ce week-end à Grenoble pour les titres de champion de France par équipes ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/flavio-cobolli-apres-avoir-encore-ete-battu-par-carlos-alcaraz-je-pense-quil-est-lun-des-meilleurs-joueurs-de-lhistoire",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T09:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Cobolli-1024x491.jpeg",
-   "titre": "Flavio Cobolli, après avoir encore été battu par Carlos Alcaraz : « Je pense qu’il est l’un des meilleurs joueurs de l’histoire »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-jodar-apres-la-defaite-en-finale-de-lespagne-cest-different-de-ce-quon-ressent-sur-le-circuit",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T09:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Jodar-1024x488.jpeg",
-   "titre": "Rafael Jodar, après la défaite en finale de l’Espagne : « C’est différent de ce qu’on ressent sur le circuit »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/30-novembre-2003-le-jour-ou-philippoussis-heroique-australie-coupe-davis-310478.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-30T09:00+00:00",
-   "image": null,
-   "titre": "30 novembre 2003 : le jour où Philippoussis, héroïque, a permis à l’Australie de soulever sa 28e Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/filippo-volandri-capitaine-italien-apres-son-nouveau-sacre-quil-soit-la-ou-non-jannik-sinner-fait-partie-de-lequipe-il-a-ete-en-contact-avec-moi-toute-la-semaine",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T08:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Sinner-Volandri-1024x487.jpeg",
-   "titre": "Filippo Volandri, capitaine italien, après son nouveau sacre : « Qu’il soit là ou non, Jannik Sinner fait partie de l’équipe. Il a été en contact avec moi toute la semaine »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-nouveau-heros-italien-jannik-sinner-et-carlos-alcaraz-sont-dun-tout-autre-niveau-mais-jai-un-objectif-pour-la-saison-prochaine",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T08:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-Italie-1024x510.jpeg",
-   "titre": "Lorenzo Musetti, nouveau héros italien : « Jannik Sinner et Carlos Alcaraz sont d’un tout autre niveau mais j’ai un objectif pour la saison prochaine »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-reaction-de-jannik-sinner-apres-la-victoire-en-finale-de-litalie-contre-lespagne-de-carlos-alcaraz",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T07:40+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Sinner-323-1024x543.jpg",
-   "titre": "La réaction de Jannik Sinner après la victoire en finale de l’Italie contre l’Espagne de Carlos Alcaraz",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/limmense-deception-de-carlos-alcaraz-je-ne-vais-pas-mentir-ca-fait-vraiment-mal-on-etait-si-pres-du-but-et-en-meme-temps-si-loin",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T07:05+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
-   "titre": "L’immense déception de Carlos Alcaraz : « Je ne vais pas mentir, ça fait vraiment mal. On était si près du but et en même temps si loin »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/alcaraz-finds-davis-cup-in-the-same-place-almost-every-year-a-little-bit-weird-868035.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-30T06:02+00:00",
-   "image": null,
-   "vo": "Alcaraz finds Davis Cup in the same place almost every year ‘a little bit weird’",
-   "titre": "Alcaraz trouve « un peu bizarre » que la Coupe Davis se déroule presque chaque année au même endroit",
-   "titre_fr": "Alcaraz trouve « un peu bizarre » que la Coupe Davis se déroule presque chaque année au même endroit",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/november-30-2003-injured-philippoussis-helps-australia-to-davis-cup-triumph-310464.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-30T04:11+00:00",
-   "image": null,
-   "vo": "November 30, 2003: The day Philippoussis fought through injury to help Australia triumph in Davis Cup",
-   "titre": "30 novembre 2003 : le jour où Philippoussis a lutté contre sa blessure pour aider l'Australie à remporter la Coupe Davis",
-   "titre_fr": "30 novembre 2003 : le jour où Philippoussis a lutté contre sa blessure pour aider l'Australie à remporter la Coupe Davis",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50638016/alcaraz-bid-first-davis-cup-ends-loss-champions-italy",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-11-29T23:29+00:00",
-   "image": null,
-   "vo": "Alcaraz bid for first Davis Cup ends in doubles loss to champion Italy",
-   "titre": "La tentative d'Alcaraz de remporter sa première Coupe Davis se termine par une défaite en double face aux champions italiens",
-   "blessure": false,
-   "titre_fr": "La tentative d'Alcaraz de remporter sa première Coupe Davis se termine par une défaite en double face aux champions italiens"
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/L-italie-reine-sans-partage-de-la-coupe-davis-a-douche-les-espoirs-de-carlos-alcaraz-de-finir-l-annee-en-apotheose/1747368#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-29T23:00+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "L'Italie a douché les espoirs d'Alcaraz",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/11/italy-ousts-alcaraz-led-spain-in-thriller-to-retain-davis-cup-title/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-11-29T22:45+00:00",
-   "image": null,
-   "vo": "Italy Ousts Alcaraz-Led Spain In Thriller To Retain Davis Cup Title",
-   "titre": "L'Italie élimine l'Espagne menée par Alcaraz dans un match à suspense pour conserver son titre en Coupe Davis",
-   "titre_fr": "L'Italie élimine l'Espagne menée par Alcaraz dans un match à suspense pour conserver son titre en Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/coupe-davis-malgre-alcaraz-litalie-plus-forte-que-lespagne-gagne-son-quatrieme-titre-daffilee-811147.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-11-29T22:24+00:00",
-   "image": null,
-   "titre": "Coupe Davis : malgré Alcaraz, l’Italie, plus forte que l’Espagne, gagne son quatrième titre d’affilée",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.franceinfo.fr/sports/tennis/coupe-davis/l-italie-domine-l-espagne-de-carlos-alcaraz-et-remporte-la-coupe-davis-pour-la-quatrieme-annee-d-affilee_8306202.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
-   "source": "franceinfo",
-   "langue": "fr",
-   "date": "2026-11-29T22:19+00:00",
-   "image": "https://www.franceinfo.fr/pictures/qetWaxANwJoQK2WpicGCuHUC57E/0x0:6000x3375/432x243/filters:format(jpg)/2026/11/29/6b0ca12c458cf797404309.jpg",
-   "titre": "L'Italie domine l'Espagne de Carlos Alcaraz et remporte la Coupe Davis pour la quatrième année d'affilée",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/coupe-davis/imbattable-meme-sans-sinner-l-italie-remporte-son-quatrieme-sacre-de-suite-en-coupe-davis-face-a-l-espagne-d-alcaraz_AN-202611290447.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-11-29T22:10+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/FIogypWUOqcuXlrXWQ1gDXhinTg=/0x115:2048x1267/800x0/images/Lorenzo-Musetti-avec-l-Italie-en-finale-de-Coupe-Davis-29-novembre-2026-2392805.jpg",
-   "titre": "Imbattable même sans Sinner: l'Italie remporte son quatrième sacre de suite en Coupe Davis face à l'Espagne d'Alcaraz",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/coupe-davis/litalie-soffre-un-incroyable-quadruple-contre-lespagne-dalcaraz",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-29T21:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Italie-Coupe-Davis-victoire-1024x504.jpeg",
-   "titre": "L’Italie s’offre un incroyable quadruplé contre l’Espagne d’Alcaraz",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/A-domicile-lorenzo-musetti-et-andrea-vavassori-s-imposent-dans-le-double-decisif-et-offrent-a-l-italie-une-quatrieme-coupe-davis-consecutive/1747339#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-29T21:57+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "L'Italie s'impose face à l'Espagne de Carlos Alcaraz et remporte sa quatrième Coupe Davis d'affilée",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/breaking-news-italy-beat-spain-to-win-fourth-consecutive-davis-cup-title-868002.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-29T21:57+00:00",
-   "image": null,
-   "vo": "Despite Alcaraz, Italy too strong for Spain to win fourth straight Davis Cup",
-   "titre": "Malgré Alcaraz, l'Italie est trop forte pour que l'Espagne remporte sa quatrième Coupe Davis consécutive",
-   "titre_fr": "Malgré Alcaraz, l'Italie est trop forte pour que l'Espagne remporte sa quatrième Coupe Davis consécutive",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/roger-federer-repond-a-djokovic-au-sujet-de-leur-relation-novak-ne-se-rend-pas-encore-compte",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-29T20:36+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/07/Federer-Djokovic-wimbledon-1024x523.jpeg",
-   "titre": "Roger Federer répond à Djokovic au sujet de leur relation : « Novak ne se rend pas encore compte »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/davis-cup-final-8-stays-in-bologna-in-2027-future-undecided-beyond-867980.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-11-29T19:56+00:00",
-   "image": null,
-   "vo": "Davis Cup Final 8 stays in Bologna in 2027, future undecided beyond",
-   "titre": "La phase finale à 8 de la Coupe Davis reste à Bologne en 2027, l'avenir est incertain au-delà",
-   "titre_fr": "La phase finale à 8 de la Coupe Davis reste à Bologne en 2027, l'avenir est incertain au-delà",
-   "blessure": true
   }
  ]
 }
