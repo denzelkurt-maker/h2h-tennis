@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T18:00+00:00",
+ "maj": "2026-12-14T20:01+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -29,19 +29,39 @@
  },
  "articles": [
   {
+   "lien": "https://www.welovetennis.fr/atp/magnus-norman-ancien-coach-de-wawrinka-desormais-avec-jannik-sinner-stan-ma-dit-je-pense-que-tu-fais-une-grosse-erreur",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T18:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Suisse-Wawrinka-482-2-1024x513.jpg",
+   "titre": "Magnus Norman, ancien coach de Wawrinka, désormais avec Jannik Sinner : « Stan m’a dit : ‘Je pense que tu fais une grosse erreur’ »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/nadal-embarrasse-au-sujet-de-djokovic-a-vrai-dire-jai-rectifie-mes-propos-ce-que-je-ne-fais-jamais-et-je-lai-fait-parce-quil-sagit-dun-joueur-avec-l",
    "source": "We Love Tennis",
    "langue": "fr",
-   "date": "2026-12-14T17:50+00:00",
+   "date": "2026-12-14T18:19+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2019/09/Djokovic-Nadal-RG15-e1653064162461.jpg",
    "titre": "Nadal embarrassé au sujet de Djokovic : « À vrai dire, j’ai rectifié mes propos, ce que je ne fais jamais, et je l’ai fait parce qu’il s’agit d’un joueur avec lequel j’ai partagé des moments incroyables et que je respect",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/uts-news/nakashima-uts-gave-me-a-different-mindset-and-i-feel-very-close-to-the-top-guys-868375.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-14T18:05+00:00",
+   "image": null,
+   "vo": "Nakashima: “UTS gave me a different mindset, and I feel very close to the top guys”",
+   "titre": "Nakashima : « L'UTS m'a donné un état d'esprit différent, et je me sens très proche des meilleurs joueurs »",
+   "titre_fr": "Nakashima : « L'UTS m'a donné un état d'esprit différent, et je me sens très proche des meilleurs joueurs »",
    "blessure": false
   },
   {
    "lien": "https://www.welovetennis.fr/atp/casper-ruud-rejoint-par-un-recent-4e-mondial-chez-rafael-nadal",
    "source": "We Love Tennis",
    "langue": "fr",
-   "date": "2026-12-14T17:10+00:00",
+   "date": "2026-12-14T17:30+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/Capture-decran-2026-12-14-a-17.47.51-1024x553.png",
    "titre": "Casper Ruud rejoint par un récent 4e mondial chez Rafael Nadal",
    "blessure": false
@@ -98,6 +118,15 @@
    "date": "2026-12-14T13:14+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/09/Sinner-Alcaraz-1024x555.jpeg",
    "titre": "Entre Alcaraz et Sinner, Auger-Aliassime a clairement fait son choix : « À mes yeux, c’est celui qui est capable de jouer au plus haut niveau n’importe quel jour. J’ai toujours été impressionné par ce qu’il faisait »",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/tennis-moise-kouame-recoit-une-invitation-pour-l-open-d-australie_AD-202612140499.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-14T13:09+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SmW9H1QZuIB4Kz7V8WpdThQ-Zy4=/0x106:2048x1258/800x0/images/Moise-Kouame-lors-de-sa-victoire-face-a-Pierluigi-Basile-au-Masters-NextGen-le-9-decembre-2026-2398726.jpg",
+   "titre": "Tennis: Moïse Kouame reçoit une invitation pour l'Open d'Australie",
    "blessure": false
   },
   {
@@ -3741,33 +3770,6 @@
    "date": "2026-12-01T15:27+00:00",
    "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/af3FE0KeoLHD8_ayGWxw0b9-_4w=/0x106:2048x1258/800x0/images/Le-tennisman-serbe-Novak-Djokovic-lors-de-son-premier-tour-a-Roland-Garros-24-mai-2026-2291448.jpg",
    "titre": "\"Une incroyable histoire\", comment Djokovic s’est retrouvé dans le film \"Mon beau-père, ma belle-fille et moi\" avec Ben Stiller et Robert De Niro",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-si-je-vais-jouer-ce-tournoi-en-fin-dannee-pour-linstant-oui",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T15:26+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
-   "titre": "Carlos Alcaraz : « Si je vais jouer ce tournoi en fin d’année ? Pour l’instant, oui »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/adriano-panatta-lorenzo-musetti-a-joue-comme-un-phenomene-il-a-un-objectif-pour-2027",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T14:51+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-revers-1024x522.jpeg",
-   "titre": "Adriano Panatta : « Lorenzo Musetti a joué comme un phénomène. Il a un objectif pour 2027 »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/greg-rusedski-sur-jannik-sinner-je-nai-jamais-vu-un-joueur-aussi-fort-que-lui-dans-ce-domaine",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T14:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-1024x555.jpeg",
-   "titre": "Greg Rusedski sur Jannik Sinner : « Je n’ai jamais vu un joueur aussi fort que lui dans ce domaine »",
    "blessure": false
   }
  ]
