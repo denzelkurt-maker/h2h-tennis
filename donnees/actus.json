@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T02:12+00:00",
+ "maj": "2026-12-14T18:00+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,181 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "ok, 41 articles",
+  "L'Équipe": "ok, 39 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 16 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
-  "franceinfo": "ok, 19 articles",
+  "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 17 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 21 articles",
   "Ubitennis": "ok, 16 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/nadal-embarrasse-au-sujet-de-djokovic-a-vrai-dire-jai-rectifie-mes-propos-ce-que-je-ne-fais-jamais-et-je-lai-fait-parce-quil-sagit-dun-joueur-avec-l",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T17:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2019/09/Djokovic-Nadal-RG15-e1653064162461.jpg",
+   "titre": "Nadal embarrassé au sujet de Djokovic : « À vrai dire, j’ai rectifié mes propos, ce que je ne fais jamais, et je l’ai fait parce qu’il s’agit d’un joueur avec lequel j’ai partagé des moments incroyables et que je respect",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/casper-ruud-rejoint-par-un-recent-4e-mondial-chez-rafael-nadal",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T17:10+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/Capture-decran-2026-12-14-a-17.47.51-1024x553.png",
+   "titre": "Casper Ruud rejoint par un récent 4e mondial chez Rafael Nadal",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Arthur-cazaux-vainqueur-du-challenger-de-copenhague-apres-quasi-9-mois-d-absence-je-me-sens-plus-fort-qu-avant-l-operation/1750945#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-14T17:08+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-cazaux-ici-au-masters-1000-de-paris-en-2025-reprend-la-competition-apres-de-longs-mois-de-convalescence-p-lahalle-l-equipe/1500000002676775/0:0,2000:1333-828-552-75/8ebad.jpg",
+   "titre": "Arthur Cazaux, vainqueur du Challenger de Copenhague après quasi 9 mois d'absence : « Je me sens plus fort qu'avant l'opération »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/wawrinka-si-javais-un-probleme-personnel-et-que-je-devais-choisir-entre-appeler-federer-nadal-et-djokovic-jhesiterais-entre-ces-deux-la",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T16:41+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Suisse-Wawrinka-452-2-1024x534.jpg",
+   "titre": "Wawrinka : « Si j’avais un problème personnel et que je devais choisir entre appeler Federer, Nadal et Djokovic, j’hésiterais entre ces deux-là »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-on-me-crachait-dessus-on-me-bousculait-on-me-donnait-des-coups-de-poing-a-la-sortie-de-lecole-la-nuit-je-ne-dormais-pas-et-je-vomissais",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T16:23+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/11/PHOTO-2022-11-04-18-09-43-1024x628.jpg",
+   "titre": "Patrick Mouratoglou : « On me crachait dessus, on me bousculait, on me donnait des coups de poing à la sortie de l’école. La nuit, je ne dormais pas et je vomissais »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-magnifique-declaration-darthur-rinderknech-a-lucas-pouille-son-ancien-coach-de-retour-sur-le-circuit-aujourdhui-nos-chemins-se-separent-mais-lamitie-reste",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T14:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/07/Pouille-coach-wim-2025-1024x513.jpeg",
+   "titre": "La magnifique déclaration d’Arthur Rinderknech à Lucas Pouille, son ancien coach de retour sur le circuit : « Aujourd’hui, nos chemins se séparent, mais l’amitié reste »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/federer-nadal-djokovic-jannik-sinner-devoile-ses-deux-idoles-de-jeunesse",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T13:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Sinner-conf-presse-1024x579.jpeg",
+   "titre": "Federer, Nadal, Djokovic… Jannik Sinner dévoile ses deux idoles de jeunesse",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/entre-alcaraz-et-sinner-auger-aliassime-a-clairement-fait-son-choix-a-mes-yeux-cest-celui-qui-est-capable-de-jouer-au-plus-haut-niveau-nimporte-quel-jour-jai-toujours-ete-impressio",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T13:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/09/Sinner-Alcaraz-1024x555.jpeg",
+   "titre": "Entre Alcaraz et Sinner, Auger-Aliassime a clairement fait son choix : « À mes yeux, c’est celui qui est capable de jouer au plus haut niveau n’importe quel jour. J’ai toujours été impressionné par ce qu’il faisait »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/magnifique-cadeau-de-noel-pour-moise-kouame-grand-espoir-du-tennis-francais",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T12:35+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-sourire-1024x513.jpeg",
+   "titre": "Magnifique cadeau de Noël pour Moïse Kouame, grand espoir du tennis français !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lenorme-bond-au-classement-darthur-cazaux-titre-apres-neuf-mois-dabsence",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T12:25+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Arthur-Cazaux-1024x555.jpeg",
+   "titre": "L’énorme bond au classement d’Arthur Cazaux, titré après neuf mois d’absence",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/guy-forget-toni-nadal-ma-dit-ce-quil-repetait-toujours-a-rafa-tu-es-le-meilleur-joueur-du-monde-mais-quand-tu-poses-la-raquette-tu-ne-vaux-pas-mieux-que-lemploye-ou-le-monsieur-a-cote",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T11:59+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Guy-Forget-Paris-1024x585.jpeg",
+   "titre": "Guy Forget : « Toni Nadal m’a dit ce qu’il répétait toujours à Rafa : ‘tu es le meilleur joueur du monde, mais quand tu poses la raquette, tu ne vaux pas mieux que l’employé ou le monsieur à côté’ »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/arthur-rinderknech-qui-risque-une-grosse-suspension-je-sais-que-ma-totale-bonne-foi-et-mon-innocence-seront-prouvees-et-que-je-continuerai-a-faire-ce-que-jaime-le-plus",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T11:19+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Arthur-Rinderknech-tete-basse-1024x555.jpeg",
+   "titre": "Arthur Rinderknech, qui risque une grosse suspension : « Je sais que ma totale bonne foi et mon innocence seront prouvées et que je continuerai à faire ce que j’aime le plus »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/actu/tennis-elbow-genou-ou-epaule-comment-preserver-ses-articulations-quand-on-enchaine-les-matchs",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T11:10+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/ollivves-tennis-3417780_1920.jpg",
+   "titre": "Tennis elbow, genou ou épaule : comment préserver ses articulations quand on enchaîne les matchs ?",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-cette-ville-occupe-une-place-particuliere-dans-mon-coeur-par-rapport-a-ce-que-jy-ai-accompli",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T10:56+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Sinner-1024x559.jpeg",
+   "titre": "Jannik Sinner : « Cette ville occupe une place particulière dans mon coeur par rapport à ce que j’y ai accompli »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/todd-woodbridge-met-en-garde-carlos-alcaraz-si-novak-djokovic-a-un-peu-de-chance-et-que-celle-ci-se-traduit-par-moins-de-temps-passe-sur-le-court-alors-qui-sait",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T10:27+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Alcaraz-Djokovic-trophees-1024x538.jpg",
+   "titre": "Todd Woodbridge met en garde Carlos Alcaraz : « Si Novak Djokovic a un peu de chance et que celle-ci se traduit par moins de temps passé sur le court, alors qui sait… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.franceinfo.fr/sports/tennis/l-edition-2026-de-roland-garros-a-permis-d-injecter-411-millions-d-euros-dans-l-economie-francilienne_8328522.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
+   "source": "franceinfo",
+   "langue": "fr",
+   "date": "2026-12-14T10:07+00:00",
+   "image": "https://www.franceinfo.fr/pictures/1Ubgwi7r8f0MQwLCxbWAnrJuUJo/0x195:4300x2614/432x243/filters:format(jpg)/2026/12/14/6b1fbe3969eeb903614923.jpg",
+   "titre": "L'édition 2026 de Roland-Garros a permis d'injecter 411 millions d'euros dans l'économie francilienne",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/martin-landaluce-apres-son-sacre-au-masters-next-gen-ce-qui-compte-le-moins-ce-sont-les-victoires",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T09:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Martin-Landaluce-1024x555.jpeg",
+   "titre": "Martin Landaluce, après son sacre au Masters Next Gen : « Ce qui compte le moins, ce sont les victoires »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-nouveau-coach-dugo-humbert-ancien-top-5-et-finaliste-en-grand-chelem-lobjectif-ultime-sera-daller-loin-dans-les-tournois-majeurs",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-14T09:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Humbert-entree-1024x534.jpeg",
+   "titre": "Le nouveau coach d’Ugo Humbert, ancien Top 5 et finaliste en Grand Chelem : « L’objectif ultime sera d’aller loin dans les tournois majeurs »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/14-decembre-1988-jour-steeb-battu-wilander-numero-1-mondial-finale-coupe-davis-312173.html",
    "source": "Tennis Majors",
@@ -46,6 +208,17 @@
    "vo": "December 14, 1988: The day unheralded Carl Uwe Steeb shocked world No 1 Wilander in the Davis Cup final",
    "titre": "14 décembre 1988 : le jour où Carl Uwe Steeb, inconnu, a surpris Wilander, numéro 1 mondial, en finale de la Coupe Davis",
    "titre_fr": "14 décembre 1988 : le jour où Carl Uwe Steeb, inconnu, a surpris Wilander, numéro 1 mondial, en finale de la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/landaluce-saves-three-set-points-to-beat-sakamoto-and-reach-the-next-gen-atp-finals-final-against-blanch-868313.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-13T20:31+00:00",
+   "image": null,
+   "vo": "Landaluce saves three set points to beat Sakamoto and reach the Next Gen ATP Finals final against Blanch",
+   "titre": "Landaluce sauve trois balles de set pour battre Sakamoto et accéder à la finale des Next Gen ATP Finals contre Blanch",
+   "titre_fr": "Landaluce sauve trois balles de set pour battre Sakamoto et accéder à la finale des Next Gen ATP Finals contre Blanch",
    "blessure": false
   },
   {
@@ -1339,6 +1512,15 @@
    "date": "2026-12-10T10:11+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2022/07/Mouratoglou-wim-1024x527.jpeg",
    "titre": "Mouratoglou persiste et signe : « Contrairement à Federer, Nadal et Djokovic, Alcaraz et Sinner n’ont aucune faiblesse. Ils sont les joueurs les plus complets de l’histoire »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.20minutes.fr/tv/sport/tennis/4268726-20261210-psg-mondial-rugby-tour-france-roland-garros-paris-annee-sportive-2027?at_medium=display&at_campaign=149",
+   "source": "20 Minutes",
+   "langue": "fr",
+   "date": "2026-12-10T10:09+00:00",
+   "image": "https://img.20mn.fr/C7h8LzXmSC2QZCYCpBYuEik/1200x768_chroniqueurs-emission-20-minutes-arena-livrent-paris-annee-2027-va-bientot-ouvrir-tout-moins-aimeraient-voir-nouvelle-annee-sport-sequence-laquelle-pa",
+   "titre": "PSG, Mondial de rugby, Tour de France, Roland-Garros… Nos paris pour l’année sportive 2027",
    "blessure": false
   },
   {
@@ -3586,190 +3768,6 @@
    "date": "2026-12-01T14:28+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-1024x555.jpeg",
    "titre": "Greg Rusedski sur Jannik Sinner : « Je n’ai jamais vu un joueur aussi fort que lui dans ce domaine »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/quand-roger-federer-et-rafael-nadal-se-sont-affrontes-a-lopen-daustralie-en-2017-nous-ne-savions-pas-que-ce-serait-la-derniere-finale-de-grand-chelem-a-laquelle-nous-assisterions",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T13:56+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/12/Federer-Nadal-OA-2017-1024x512.jpg",
-   "titre": "« Quand Roger Federer et Rafael Nadal se sont affrontés à l’Open d’Australie en 2017, nous ne savions pas que ce serait la dernière finale de Grand Chelem à laquelle nous assisterions entre les deux », rappelle José Moro",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-1-1991-the-day-guy-forget-beat-pete-sampras-to-secure-davis-cup-glory-for-france-310576.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-01T13:40+00:00",
-   "image": null,
-   "vo": "December 1, 1991: The day Forget stunned Sampras to give France its first Davis Cup title since 1932",
-   "titre": "1er décembre 1991 : le jour où Forget a stupéfié Sampras pour offrir à la France son premier titre en Coupe Davis depuis 1932",
-   "blessure": false,
-   "titre_fr": "1er décembre 1991 : le jour où Forget a stupéfié Sampras pour offrir à la France son premier titre en Coupe Davis depuis 1932"
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/les-vacances-pas-comme-les-autres-de-tommy-paul-13e-mondial-mes-maldives-a-moi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T13:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/TOMMY_PAUL-1024x574.jpg",
-   "titre": "Les vacances pas comme les autres de Tommy Paul, 13e mondial : « Mes Maldives à moi »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/andy-roddick-sur-un-ex-top-5-jimagine-ou-du-moins-jespere-que-son-equipe-est-aux-anges-face-a-ce-quil-a-montre-depuis-son-retour",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T12:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Roddick-1-1024x515.jpg",
-   "titre": "Andy Roddick sur un ex-top 5 : « J’imagine, ou du moins j’espère, que son équipe est aux anges face à ce qu’il a montré depuis son retour »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lukrainien-stakhovsky-repond-au-francais-mannarino-je-pense-que-tu-as-vraiment-merde-sur-ce-coup-la",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T12:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/08/Serhiy-Stakhovsky.jpeg",
-   "titre": "L’Ukrainien Stakhovsky répond au Français Mannarino : « Je pense que tu as vraiment merdé sur ce coup-là »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/moise-kouame-na-pas-froid-aux-yeux-dans-ce-domaine-je-veux-etre-aussi-bon-voir-meilleur-que-novak-djokovic",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T11:54+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-sourire-1024x513.jpeg",
-   "titre": "Moïse Kouame n’a pas froid aux yeux : « Dans ce domaine, je veux être aussi bon voir meilleur que Novak Djokovic »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/nadal-et-federer-face-a-face-sur-un-court-non-vous-ne-revez-pas",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T11:18+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/Capture-decran-2026-12-01-a-12.17.43.png",
-   "titre": "Nadal et Federer face à face sur un court, non vous ne rêvez pas !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/tomas-berdych-est-remonte-il-a-ete-decide-que-la-competition-se-deroulerait-dans-un-seul-pays-et-que-ce-pays-serait-systematiquement-present-lors-de-la-phase-finale-un-point-cest-tout-c",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T10:49+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/09/Berdych-10529-1024x510.jpg",
-   "titre": "Tomás Berdych est remonté : « Il a été décidé que la compétition se déroulerait dans un seul pays et que ce pays serait systématiquement présent lors de la phase finale, un point c’est tout. Ce n’est pas ça, la Coupe Dav",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/wta/potapova-menace-par-le-president-de-la-federation-autrichienne-cela-implique-egalement-de-ne-pas-participer-a-un-tournoi-a-saint-petersbourg-dans-un-pays-qui-mene-une-guerre-dont-il-est-clairemen",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T10:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Potapova-1065-1024x498.jpg",
-   "titre": "Potapova menacée par le président de la fédération Autrichienne : « Cela implique également de ne pas participer à un tournoi à Saint-Pétersbourg, dans un pays qui mène une guerre dont il est clairement l’agresseur »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/anastasia-potapova-faces-bjk-cup-and-olympic-uncertainty-after-austria-demands-meeting/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-01T10:05+00:00",
-   "image": null,
-   "vo": "Anastasia Potapova Faces BJK Cup And Olympic Uncertainty After Austria Demands Meeting",
-   "titre": "Anastasia Potapova confrontée à des incertitudes concernant la Billie Jean King Cup et les Jeux olympiques après la demande de réunion de l’Autriche",
-   "titre_fr": "Anastasia Potapova confrontée à des incertitudes concernant la Billie Jean King Cup et les Jeux olympiques après la demande de réunion de l’Autriche",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/david-ferrer-en-remet-une-couche-concernant-le-format-de-la-coupe-davis-je-considere-que-ce-format-de-competition-ne-rend-pas-justice-aux-grands-joueurs",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T09:43+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Ferrer-1024x502.jpeg",
-   "titre": "David Ferrer en remet une couche concernant le format de la Coupe Davis : « Je considère que ce format de compétition ne rend pas justice aux grands joueurs »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/nishikori-parle-pour-une-des-premieres-fois-depuis-sa-retraite-je-pense-que-je-suis-arrive-jusque-la-en-faisant-peser-un-poids-non-negligeable-sur-les-personnes-qui-mentouraient",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T09:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/03/Nishikori-24-e1690560305302-1024x586.jpg",
-   "titre": "Nishikori parle pour une des premières fois depuis sa retraite : « Je pense que je suis arrivé jusque-là en faisant peser un poids non négligeable sur les personnes qui m’entouraient »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/1er-decembre-1996-le-jour-ou-anaud-boetsch-a-sauve-trois-balles-de-match-avant-de-faire-gagner-la-coupe-davis-a-la-france-518236.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-01T09:00+00:00",
-   "image": null,
-   "titre": "1er décembre 1996 : le jour où Arnaud Boetsch a sauvé trois balles de match avant de faire gagner la Coupe Davis à la France",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/dolgopolov-repond-a-mannarino-qui-defend-sa-participation-a-une-exhibition-en-russie-imaginez-tenir-de-tels-propos-le-jour-meme-ou-une-nouvelle-enquete-revele-que-plus-de-35-000-enfants-ukrainien",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T08:10+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/03/Dolgopolov-2016-1024x474.jpg",
-   "titre": "Dolgopolov répond à Mannarino, qui défend sa participation à une exhibition en Russie : « Imaginez tenir de tels propos le jour même où une nouvelle enquête révèle que plus de 35 000 enfants ukrainiens auraient été enlev",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jose-moron-defend-granollers-cible-des-critiques-apres-la-finale-de-la-coupe-davis-il-a-joue-dans-des-endroits-que-vous-ne-sauriez-meme-pas-situer-sur-une-carte-et-a-defendu-lespagne-lor",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T07:39+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Granollers-Coupe-Davis-espagne-1024x509.jpeg",
-   "titre": "José Morón défend Granollers, cible des critiques après la finale de la Coupe Davis : « Il a joué dans des endroits que vous ne sauriez même pas situer sur une carte et a défendu l’Espagne lorsque presque personne ne vou",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/les-propos-honteux-de-carmen-llera-ecrivaine-espagnole-en-direct-a-la-radio-je-deteste-alcaraz-il-me-repugne-physiquement",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T07:10+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Espagne-1024x533.jpeg",
-   "titre": "Les propos honteux de Carmen Llera, écrivaine espagnole, en direct à la radio : « Je déteste Alcaraz, il me répugne physiquement »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alcaraz-federer-borg-la-photo-iconique-aux-38-grands-chelems",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T18:33+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/09/Federer-Borg-Laver-Cup-1024x480.jpeg",
-   "titre": "Alcaraz, Federer, Borg, la photo iconique aux 38 Grands Chelems",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Les-propos-polemiques-du-president-de-la-federation-italienne-de-tennis-angelo-binaghi-le-tennis-du-reste-du-monde-ne-nous-interesse-pas-au-contraire-plus-il-va-mal-plus-nous-sommes-contents/1747564#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-11-30T17:51+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Le président de la Fédération italienne de tennis Angelo Binaghi : « Le tennis du reste du monde ne nous intéresse pas, au contraire, plus il va mal, plus nous sommes contents »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/moutet-associe-en-double-avec-bublik-avec-qui-il-avait-failli-se-battre-nous-navons-pas-besoin-detre-les-meilleurs-amis-du-monde-pour-jouer-ensemble-et-nous-respecter",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T17:35+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Moutet-1024x512.jpeg",
-   "titre": "Moutet associé en double avec Bublik, avec qui il avait failli se battre : « Nous n’avons pas besoin d’être les meilleurs amis du monde pour jouer ensemble et nous respecter »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/andy-murray-designe-le-goat-du-tennis-et-de-tous-les-sports-confondus",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-11-30T17:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Murray-1649-2-1024x584.jpg",
-   "titre": "Andy Murray désigne le GOAT du tennis et de tous les sports confondus",
    "blessure": false
   }
  ]
