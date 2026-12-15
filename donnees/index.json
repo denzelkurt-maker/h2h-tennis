@@ -4,8 +4,8 @@
   "empreinte": "7fceea26fd7e"
  },
  "cito-2026.json": {
-  "octets": 606166,
-  "empreinte": "a2929907065b"
+  "octets": 607018,
+  "empreinte": "46d53c3228c5"
  },
  "classement.json": {
   "octets": 135086,
@@ -52,8 +52,8 @@
   "empreinte": "e7b042cc4a00"
  },
  "double-2026-04.json": {
-  "octets": 33633,
-  "empreinte": "b2594a3aee74"
+  "octets": 33778,
+  "empreinte": "dfd4b962880b"
  },
  "double-2026-05.json": {
   "octets": 29488,
@@ -97,7 +97,7 @@
  },
  "photos.json": {
   "octets": 525534,
-  "empreinte": "c790fa95207f"
+  "empreinte": "1fa47a92a272"
  },
  "programme.json": {
   "octets": 33177,

@@ -1215,15 +1215,15 @@
   },
   "2026-12-14": {
    "pages": 1,
-   "lignes_atp": 25,
+   "lignes_atp": 40,
    "final": false,
-   "le": "2026-12-14"
+   "le": "2026-12-15"
   },
   "2026-12-13": {
    "pages": 1,
    "lignes_atp": 61,
-   "final": false,
-   "le": "2026-12-14"
+   "final": true,
+   "le": "2026-12-15"
   }
  },
  "parametres": {
@@ -1236,9 +1236,9 @@
   "2026": "2026-12-10"
  },
  "quota": {
-  "restant": 471,
+  "restant": 469,
   "remise_a_zero": "2027-01-09T20:49+00:00",
-  "le": "2026-12-14"
+  "le": "2026-12-15"
  },
  "classement_essais": {
   "2026-12-14": 1
