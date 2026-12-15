@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-14T20:01+00:00",
+ "maj": "2026-12-15T14:26+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 39 articles",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 16 articles",
+  "We Love Tennis": "ok, 17 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 18 articles",
@@ -28,6 +28,185 @@
   "Ubitennis": "ok, 16 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/tennis-actu/coupe-du-grand-chelem/15-decembre-1990-le-jour-ou-brad-gilbert-se-qualifie-pour-la-finale-de-la-coupe-du-grand-chelem-dispute-wheaton-312351.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-15T15:46+00:00",
+   "image": null,
+   "titre": "15 décembre 1990 : Le jour où Brad Gilbert a failli en venir aux mains avec David Wheaton",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-si-jetais-pilote-de-formule-1-et-que-je-devais-choisir-un-joueur-du-circuit-comme-coequipier-je-le-choisirais-peut-etre-lui-parce-quon-sentend-tres-bien",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T13:33+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Sinner-conf-1024x582.jpeg",
+   "titre": "Jannik Sinner : « Si j’étais pilote de Formule 1 et que je devais choisir un joueur du circuit comme coéquipier, je le choisirais peut-être lui parce qu’on s’entend très bien »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/december-15-1990-the-day-brad-gilbert-squared-up-to-david-wheaton-312361.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-15T13:30+00:00",
+   "image": null,
+   "vo": "December 15, 1990: The day Gilbert and Wheaton had to be separated by an official in the midst of a heated match",
+   "titre": "15 décembre 1990 : le jour où Gilbert et Wheaton ont dû être séparés par un arbitre au milieu d'un match animé",
+   "titre_fr": "15 décembre 1990 : le jour où Gilbert et Wheaton ont dû être séparés par un arbitre au milieu d'un match animé",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/wawrinka-si-je-devais-choisir-entre-federer-nadal-et-djokovic-pour-passer-20-heures-en-voiture-sans-mennuyer-je-le-choisirais-lui-parce-quon-a-tellement-de-moments-a-partager",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T12:43+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Wawrinka-victoire-1024x532.jpeg",
+   "titre": "Wawrinka : « Si je devais choisir entre Federer, Nadal et Djokovic pour passer 20 heures en voiture sans m’ennuyer, je le choisirais lui parce qu’on a tellement de moments à partager »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-sur-le-moment-ou-tout-a-bascule-pour-jannik-sinner-cest-a-cause-de-cette-chute-quil-sest-blesse-meme-sil-a-ensuite-remporte-le-tournoi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T12:21+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Jannik-Sinner-chute-1024x555.jpeg",
+   "titre": "Patrick Mouratoglou sur le moment où tout a basculé pour Jannik Sinner : « C’est à cause de cette chute qu’il s’est blessé, même s’il a ensuite remporté le tournoi »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/magnus-norman-ex-coach-de-wawrinka-avant-la-finale-de-lus-open-contre-djokovic-imaginez-un-peu-la-scene-nous-etions-assis-lun-a-cote-de-lautre-dans-les-vestiaires-en-train-de-pleurer-qu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T11:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/04/Wawrinka-S-3393-e1649599570990-1024x550.jpg",
+   "titre": "Magnus Norman, ex-coach de Wawrinka, avant la finale de l’US Open contre Djokovic : « Imaginez un peu la scène : nous étions assis l’un à côté de l’autre dans les vestiaires en train de pleurer. Quelques instants plus ta",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-confirme-sa-presence-sur-un-tournoi-mythique-et-un-peu-maudit",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T11:12+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-6-1024x578.jpeg",
+   "titre": "Carlos Alcaraz confirme sa présence sur un tournoi mythique et un peu maudit",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jose-moron-sur-novak-djokovic-cette-decision-me-surprend-car-on-pourrait-penser-que-la-fatigue-est-son-pire-ennemi-a-ce-stade-juste-avant-un-grand-chelem",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T10:27+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Djokovic-discours-trophees-Australie-1024x499.jpg",
+   "titre": "José Moron sur Novak Djokovic : « Cette décision me surprend, car on pourrait penser que la fatigue est son pire ennemi à ce stade, juste avant un Grand Chelem. »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/a-dream-come-true-cruise-hewitt-to-make-australian-open-debut-at-18/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-15T10:27+00:00",
+   "image": null,
+   "vo": "‘A Dream Come True’ – Cruise Hewitt To Make Australian Open Debut At 18",
+   "titre": "« Un rêve devenu réalité » : Cruise Hewitt fera ses débuts à l'Open d'Australie à 18 ans",
+   "titre_fr": "« Un rêve devenu réalité » : Cruise Hewitt fera ses débuts à l'Open d'Australie à 18 ans",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/novak-djokovic-set-to-start-2027-season-in-adelaide/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-15T10:21+00:00",
+   "image": null,
+   "vo": "Novak Djokovic Set To Start 2027 Season in Adelaide",
+   "titre": "Novak Djokovic s'apprête à débuter la saison 2027 à Adélaïde",
+   "titre_fr": "Novak Djokovic s'apprête à débuter la saison 2027 à Adélaïde",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/mats-wilander-sur-la-separation-entre-alcaraz-et-ferrero-je-ne-pense-pas-que-carlos-ait-encore-besoin-dautant-de-conseils",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T09:46+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Wilander-micro--1024x593.jpeg",
+   "titre": "Mats Wilander sur la séparation entre Alcaraz et Ferrero : « Je ne pense pas que Carlos ait encore besoin d’autant de conseils »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/steve-flink-a-propos-de-djokovic-il-sera-interessant-de-voir-comment-il-parviendra-a-conserver-sa-motivation-jusquaux-jeux-olympiques-de-los-angeles-en-2028-cela-semble-etre-son-principa",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T09:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/08/Djokovic-JO-Paris-Serbie-medaille-or-1024x546.jpeg",
+   "titre": "Steve Flink à propos de Djokovic : « Il sera intéressant de voir comment il parviendra à conserver sa motivation jusqu’aux Jeux olympiques de Los Angeles en 2028. Cela semble être son principal objectif. Même si, personn",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/zverev-est-libere-depuis-roland-garros-cela-faisait-dix-ans-que-je-jouais-a-ce-niveau-mais-ce-netait-jamais-suffisant-pour-remporter-un-titre-du-grand-chelem-a-paris-j",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T08:39+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-conf-presse-1-1024x530.jpeg",
+   "titre": "Zverev est libéré depuis Roland-Garros : « Cela faisait dix ans que je jouais à ce niveau, mais ce n’était jamais suffisant pour remporter un titre du Grand Chelem… À Paris, j’ai eu le sentiment qu’un poids énorme venait",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Novak-djokovic-debutera-sa-saison-a-adelaide-avant-l-open-d-australie/1751040#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-15T08:36+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/novak-djokovic-lors-du-rolex-paris-masters-p-lahalle-l-equipe/1500000002677021/0:0,2000:1333-828-552-75/9253c.jpg",
+   "titre": "Novak Djokovic débutera sa saison à Adélaïde avant l'Open d'Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-routine-de-jannik-sinner-pendant-sa-convalescence-jaime-me-lever-tard-profiter-de-chaque-minute-de-la-journee-avec-ma-famille-et-mes-amis-jai-lhabitude-dal",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T08:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-pres-wim-1024x546.jpeg",
+   "titre": "La routine de Jannik Sinner pendant sa convalescence : « J’aime me lever tard, profiter de chaque minute de la journée avec ma famille et mes amis. J’ai l’habitude d’aller jouer au golf, de passer du temps à la campagne,",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/djokovic-a-choisi-son-premier-tournoi-de-la-saison",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T07:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-coup-droit-1024x546.jpeg",
+   "titre": "Djokovic a choisi son premier tournoi de la saison !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/wawrinka-tranche-entre-federer-nadal-et-djokovic-cest-le-defi-le-plus-difficile-qui-soit-pour-un-joueur-de-tennis",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T07:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/STAN_WAWRINKA-8-1024x581.jpg",
+   "titre": "Wawrinka tranche entre Federer, Nadal et Djokovic : « C’est le défi le plus difficile qui soit pour un joueur de tennis »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/australian-open-news/cruz-hewitt-popyrin-et-hunter-recoivent-une-wild-card-pour-laustralian-open-2027-811627.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-14T21:55+00:00",
+   "image": null,
+   "titre": "Cruz Hewitt, Popyrin et Hunter reçoivent une wild card pour l’Australian Open 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/cruz-hewitt-popyrin-and-hunter-get-australian-open-2027-wildcards-lifting-the-australian-count-to-15-868386.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-14T20:00+00:00",
+   "image": null,
+   "vo": "Cruz Hewitt, Popyrin and Hunter get Australian Open 2027 wildcards, lifting the Australian count to 15",
+   "titre": "Cruz Hewitt, Popyrin et Hunter obtiennent des wild-cards pour l'Open d'Australie 2027, portant le nombre d'Australiens à 15",
+   "titre_fr": "Cruz Hewitt, Popyrin et Hunter obtiennent des wild-cards pour l'Open d'Australie 2027, portant le nombre d'Australiens à 15",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/magnus-norman-ancien-coach-de-wawrinka-desormais-avec-jannik-sinner-stan-ma-dit-je-pense-que-tu-fais-une-grosse-erreur",
    "source": "We Love Tennis",
@@ -3593,183 +3772,6 @@
    "vo": "December 2, 2001: The day Nicolas Escude won France its ninth Davis Cup title",
    "titre": "2 décembre 2001 : le jour où Nicolas Escudé a offert à la France son neuvième titre en Coupe Davis",
    "titre_fr": "2 décembre 2001 : le jour où Nicolas Escudé a offert à la France son neuvième titre en Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/actu/ivan-lendl-a-un-ancien-top-10-je-ne-te-promets-pas-que-tu-gagneras-un-grand-chelem-en-jouant-de-maniere-agressive-je-te-promets-que-tu-ne-le-gagneras-pas-en-jouant-de-maniere-passive",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T10:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/06/Ivan-Lendl-1024x488.jpeg",
-   "titre": "Ivan Lendl à un ancien top 10 : « Je ne te promets pas que tu gagneras un Grand Chelem en jouant de manière agressive. Je te promets que tu ne le gagneras pas en jouant de manière passive »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/ivan-lendl-a-un-ancien-top-10-je-ne-te-promets-pas-que-tu-gagneras-un-grand-chelem-en-jouant-de-maniere-agressive-je-te-promets-que-tu-ne-le-gagneras-pas-en-jouant-de-maniere-passive",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T10:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/06/Ivan-Lendl-1024x488.jpeg",
-   "titre": "Ivan Lendl à un ancien top 10 : « Je ne te promets pas que tu gagneras un Grand Chelem en jouant de manière agressive. Je te promets que tu ne le gagneras pas en jouant de manière passive »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-raconte-lun-de-ses-plus-grands-regrets-lui-qui-a-manque-loccasion-de-rencontrer-son-idole-jai-dit-a-ma-femme-que-je-ne-pouvais-pas-venir-car-javais-entrainement-lapr",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T09:38+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
-   "titre": "Novak Djokovic raconte l’un de ses plus grands regrets, lui qui a manqué l’occasion de rencontrer son idole : « J’ai dit à ma femme que je ne pouvais pas venir car j’avais entraînement l’après-midi. Au bout de dix minute",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/john-isner-tres-inquiet-pour-sinner-il-pourrait-etre-eloigne-des-courts-pendants-pres-dune-annee-entiere",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T09:21+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Isner-face-RG-2021-e1680354560116-1024x499.jpeg",
-   "titre": "John Isner très inquiet pour Sinner : « Il pourrait être éloigné des courts pendants près d’une année entière »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/une-des-pepites-du-circuit-deja-vraiment-dans-le-dur-je-me-suis-dit-mec-il-faut-que-je-trouve-une-psychologue-il-faut-que-je-mette-de-lordre-dans-ma-vie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T08:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Fonseca-emotions.png",
-   "titre": "Une des pépites du circuit déjà vraiment dans le dur : « Je me suis dit : Mec, il faut que je trouve une psychologue, il faut que je mette de l’ordre dans ma vie »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/benoit-maylin-revele-son-entraineur-de-lannee-au-depart-tout-le-monde-rigole-en-le-voyant-dans-le-box-mais-il-a-tout-cree",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T08:19+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Jodar-pere-coach-1024x533.jpeg",
-   "titre": "Benoît Maylin révèle son entraineur de l’année : « Au départ, tout le monde rigole en le voyant dans le box, mais il a tout créé »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/humbert-replaces-darderi-at-uts-gothenburg-and-will-face-tsitsipas-in-the-quarterfinals-868104.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-02T08:13+00:00",
-   "image": null,
-   "vo": "Humbert replaces Darderi at UTS Gothenburg and will face Tsitsipas in the quarterfinals",
-   "titre": "Humbert remplace Darderi à l'UTS de Göteborg et affrontera Tsitsipas en quarts de finale",
-   "titre_fr": "Humbert remplace Darderi à l'UTS de Göteborg et affrontera Tsitsipas en quarts de finale",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-devoile-le-gros-changement-sur-le-circuit-cela-a-completement-change-apres-le-covid-on-nen-tire-plus-rien",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T07:48+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/STAN_WAWRINKA-8-1024x581.jpg",
-   "titre": "Stan Wawrinka dévoile le gros changement sur le circuit : « Cela a complètement changé après le Covid…On n’en tire plus rien »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/toni-nadal-sur-le-nouvel-entraineur-de-ruud-casper-a-un-peu-perdu-en-intensite-dans-son-jeu-avec-ferrer-il-va-la-retrouver-car-si-david-avait-une-qualite-cetait-bien-lintensite-sur-chaque",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T07:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Toni-Nadal-RG-2025-1024x523.jpg",
-   "titre": "Toni Nadal sur le nouvel entraineur de Ruud : « Casper a un peu perdu en intensité dans son jeu ; avec Ferrer, il va la retrouver, car si David avait une qualité, c’était bien l’intensité sur chaque balle »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/2026-atp-awards-jodar-and-fery-up-for-breakthrough-monfils-and-wawrinka-for-sportsmanship-three-fathers-among-coach-of-the-year-nominees-868091.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-01T23:24+00:00",
-   "image": null,
-   "vo": "2026 ATP Awards: Jodar and Fery up for Breakthrough, Monfils and Wawrinka for Sportsmanship, three fathers among Coach of the Year nominees",
-   "titre": "ATP Awards 2026 : Jodar et Fery en lice pour le prix de la révélation, Monfils et Wawrinka pour le prix de l’esprit sportif, trois pères parmi les nominés pour le prix de l’entraîneur de l’année",
-   "titre_fr": "ATP Awards 2026 : Jodar et Fery en lice pour le prix de la révélation, Monfils et Wawrinka pour le prix de l’esprit sportif, trois pères parmi les nominés pour le prix de l’entraîneur de l’année",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/australian-open-news/looking-forward-to-returning-for-ao-2028-sinner-will-miss-the-2027-australian-open-868088.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-01T23:22+00:00",
-   "image": null,
-   "vo": "“Looking forward to returning for AO 2028”: Sinner will miss the 2027 Australian Open",
-   "titre": "« J’ai hâte de revenir pour l’Open d’Australie 2028 » : Sinner manquera l’Open d’Australie 2027",
-   "titre_fr": "« J’ai hâte de revenir pour l’Open d’Australie 2028 » : Sinner manquera l’Open d’Australie 2027",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-revele-lavantage-quil-avait-sur-federer-nadal-et-djokovic-je-pense-que-ca-ma-beaucoup-aide-meme-si-je-ne-me-compare-jamais-a-eux",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T18:32+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/wawrinka.rvisual-4-1024x534.jpg",
-   "titre": "Stan Wawrinka révèle l’avantage qu’il avait sur Federer, Nadal et Djokovic : « Je pense que ça m’a beaucoup aidé, même si je ne me compare jamais à eux »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Roger-federer-et-rafael-nadal-se-retrouvent-sur-un-court-pour-une-seance-d-entrainement/1747789#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-01T17:43+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/roger-federer-et-rafael-nadal-ont-joue-en-double-en-2022-a-la-laver-cup-p-lahalle-l-equipe/1500000002665097/0:0,2000:1333-828-552-75/05b41.jpg",
-   "titre": "Roger Federer et Rafael Nadal se retrouvent sur un court pour une séance d'entraînement",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Goran-ivanisevic-entraineur-d-arthur-fils-et-sebastien-villette-entraineur-de-luca-van-assche-nommes-par-l-atp-pour-etre-coach-de-l-annee/1747778#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-01T17:23+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/luca-van-assche-devant-ses-deux-entraineurs-sebastien-villette-et-sebastien-grosjean-p-lahalle-l-equipe/1500000002665067/78:148,1610:1170-828-552-75/e344c.jpg",
-   "titre": "Goran Ivanisevic, entraîneur d'Arthur Fils, et Sébastien Villette, entraîneur de Luca Van Assche, nommés par l'ATP pour l'élection du coach de l'année",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alexander-bublik-si-jannik-sinner-na-pas-supporte-la-chaleur-a-roland-garros-cest-son-probleme",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T17:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Bublik-1820-1024x556.jpg",
-   "titre": "Alexander Bublik : « Si Jannik Sinner n’a pas supporté la chaleur à Roland-Garros, c’est son problème »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/angelo-binaghi-patron-du-tennis-italien-je-pensais-comme-tout-le-monde-que-carlos-alcaraz-remporterait-sa-premiere-coupe-davis-mais-il-sen-remettra",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T16:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-saladier-1024x530.jpeg",
-   "titre": "Angelo Binaghi, patron du tennis italien : « Je pensais comme tout le monde que Carlos Alcaraz remporterait sa première Coupe Davis, mais il s’en remettra »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/ben-stiller-sur-les-debuts-dacteur-de-novak-djokovic-je-lui-ai-dit-quon-tournait-le-film-et-je-lui-ai-propose-sil-avait-un-peu-de-repos-entre-ses-matchs-de-venir-nous-rendre",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T16:29+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Djokovic-conf-1024x529.jpg",
-   "titre": "Ben Stiller sur les débuts d’acteur de Novak Djokovic : « Je lui ai dit qu’on tournait le film et je lui ai proposé, s’il avait un peu de repos entre ses matchs, de venir nous rendre visite »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/monfils-et-wawrinka-retraites-mais-en-concurrence-avec-alcaraz-pour-un-titre-honorifique",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-01T15:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/04/Monfils-Wawrinka-sourire-MC-2024-1024x535.jpg",
-   "titre": "Monfils et Wawrinka retraités mais en concurrence avec Alcaraz pour un titre honorifique",
-   "blessure": true
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/une-incroyable-histoire-comment-djokovic-s-est-retrouve-dans-le-film-mon-beau-pere-ma-belle-fille-et-moi-avec-ben-stiller-et-robert-de-niro_AV-202612010633.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-01T15:27+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/af3FE0KeoLHD8_ayGWxw0b9-_4w=/0x106:2048x1258/800x0/images/Le-tennisman-serbe-Novak-Djokovic-lors-de-son-premier-tour-a-Roland-Garros-24-mai-2026-2291448.jpg",
-   "titre": "\"Une incroyable histoire\", comment Djokovic s’est retrouvé dans le film \"Mon beau-père, ma belle-fille et moi\" avec Ben Stiller et Robert De Niro",
    "blessure": false
   }
  ]
