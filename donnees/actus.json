@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T07:12+00:00",
+ "maj": "2026-12-16T19:09+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,64 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 660",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 1862",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 16 articles",
+  "We Love Tennis": "ok, 14 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 17 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 21 articles",
-  "Ubitennis": "ok, 16 articles"
+  "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-senior-pere-et-coach-de-sascha-elu-meilleur-entraineur-de-lannee-on-se-rend-compte-que-tout-le-travail-que-lon-a-fourni-a-ete-reconnu-par-le-public-et-par-ses-collegues-et",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T17:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-coupe-trophee-numero-1-pere-coach-1024x500.jpeg",
+   "titre": "Alexander Zverev Senior, père et coach de Sascha, élu meilleur entraîneur de l’année : « On se rend compte que tout le travail que l’on a fourni a été reconnu par le public et par ses collègues, et c’est très gratifiant ",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lucas-pouille-sur-le-niveau-du-tennis-actuel-avant-en-plus-de-federer-nadal-djokovic-et-murray-il-y-avait-zverev-wawrinka-del-potro-cilic-berdych-tsonga-monfils-ferrer-il-y-avait-une-d",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T17:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Federer-Nadal-Djokovic-Murray-hommage-RG-2025-1024x555.jpeg",
+   "titre": "Lucas Pouille sur le niveau du tennis actuel : « Avant, en plus de Federer, Nadal, Djokovic et Murray, il y avait Zverev, Wawrinka, Del Potro, Cilic, Berdych, Tsonga, Monfils, Ferrer. Il y avait une densité de monstres b",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lentraineur-de-lannee-devoile-et-cest-une-grande-premiere",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T16:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2019/12/AMBIANCE-529-1024x683.jpeg",
+   "titre": "L’entraîneur de l’année dévoilé, et c’est une grande première !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-triste-confession-de-jannik-sinner-il-est-malheureusement-decede-il-y-a-quelques-semaines",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T16:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
+   "titre": "La triste confession de Jannik Sinner : « Il est malheureusement décédé il y a quelques semaines »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/wilander-jai-appris-une-chose-a-propos-de-carlos-alcaraz-et-il-doit-remercier-roger-federer-rafael-nadal-et-novak-djokovic-pour-cela",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T14:38+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-public-1-1024x510.jpeg",
+   "titre": "Wilander : « J’ai appris une chose à propos de Carlos Alcaraz, et il doit remercier Roger Federer, Rafael Nadal et Novak Djokovic pour cela »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-16-1984-the-day-sweden-upset-the-mighty-usa-to-win-the-davis-cup-312562.html",
    "source": "Tennis Majors (EN)",
@@ -40,12 +85,124 @@
    "blessure": false
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/andy-murray-sur-sa-collaboration-mitigee-avec-djokovic-je-mattendais-a-ce-que-ce-soit-extremement-difficile-car-novak-est-quelquun-dexigeant-dans-sa-facon-daborder-le",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T13:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Murray-box-1024x556.jpeg",
+   "titre": "Andy Murray sur sa collaboration mitigée avec Djokovic : « Je m’attendais à ce que ce soit extrêmement difficile car Novak est quelqu’un d’exigeant dans sa façon d’aborder le tennis »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-cri-du-coeur-de-fabio-fognini-pour-jannik-sinner-esperons-quil-se-retablisse-vite-car-il-nous-manque-ses-duels-avec-carlos-alcaraz-nous-manquent",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T13:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/01/Italie-atp-cup-berrettini-sinner-sonego-fognini-bolelli-1024x568.jpeg",
+   "titre": "La cri du coeur de Fabio Fognini pour Jannik Sinner : « Espérons qu’il se rétablisse vite, car il nous manque. Ses duels avec Carlos Alcaraz nous manquent »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-jeune-talent-du-circuit-deja-top-30-previent-indirectement-alcaraz-et-sinner-si-je-suis-en-forme-au-service-je-me-rapproche-deux",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T12:54+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Blockx-coup-droit-1024x531.jpeg",
+   "titre": "Un jeune talent du circuit, déjà top 30, prévient indirectement Alcaraz et Sinner : « Si je suis en forme au service, je me rapproche d’eux »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lavis-de-lucas-pouille-sur-alcaraz-et-sinner-fait-parler-djokovic-nest-plus-ce-quil-etait-en-2015-mais-meme-ce-nole-la-aurait-du-mal-face-a-lactuel",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T12:26+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
+   "titre": "L’avis de Lucas Pouille sur Alcaraz et Sinner fait parler : « Djokovic n’est plus ce qu’il était en 2015, mais même ce Nole-là aurait du mal face à l’actuel »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-joueur-du-top-100-aide-par-rafael-nadal-il-ma-indique-les-points-que-je-devais-ameliorer-et-les-domaines-dans-lesquels-il-voyait-une-marge-de-progression-pour-mon-jeu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T11:59+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-conf-RG-2025-1024x564.jpeg",
+   "titre": "Un joueur du top 100 aidé par Rafael Nadal : « Il m’a indiqué les points que je devais améliorer et les domaines dans lesquels il voyait une marge de progression pour mon jeu »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-murray-le-premier-jour-ou-jai-commence-a-entrainer-novak-djokovic-nous-avons-fait-un-footing-ensemble-et-mon-mollet-gauche-sest-crispe-au-bout-de-cinq-minutes-jav",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T11:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Murray-regard--1024x512.jpeg",
+   "titre": "Andy Murray : « Le premier jour où j’ai commencé à entraîner Novak Djokovic, nous avons fait un footing ensemble et mon mollet gauche s’est crispé au bout de cinq minutes. J’avais honte de dire quoi que ce soit, donc j’a",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-francais-arthur-cazaux-apres-son-retour-victorieux-le-but-est-datteindre-ce-classement-lannee-prochaine",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T10:53+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Arthur-Cazaux-1024x555.jpeg",
+   "titre": "Le Français Arthur Cazaux après son retour victorieux : « Le but est d’atteindre ce classement l’année prochaine »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rick-macci-avertit-carlos-alcaraz-il-pourrait-bien-se-retrouver-aux-cotes-de-novak-djokovic-mais-le-tennis-est-un-sport-plus-physique-et-plus-exigeant-que-jamais-il-est-donc-plus-difficile-de-res",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T10:25+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-1024x552.jpeg",
+   "titre": "Rick Macci avertit Carlos Alcaraz : « Il pourrait bien se retrouver aux côtés de Novak Djokovic mais le tennis est un sport plus physique et plus exigeant que jamais, il est donc plus difficile de rester en bonne santé e",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/fr/tennis-actu/coupe-du-grand-chelem/16-decembre-1990-le-jour-ou-pete-sampras-a-encaisse-ce-qui-etait-alors-le-plus-grand-prize-money-de-tous-les-temps-521400.html",
    "source": "Tennis Majors",
    "langue": "fr",
    "date": "2026-12-16T10:00+00:00",
    "image": null,
    "titre": "16 décembre 1990 : le jour où Pete Sampras a encaissé ce qui était alors le plus grand prize money de tous les temps",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/former-croatian-tennis-chief-jovanoski-handed-18-year-ban-for-match-fixing/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-16T09:43+00:00",
+   "image": null,
+   "vo": "Former Croatian Tennis Chief Jovanoski Handed 18-Year Ban For Match-Fixing",
+   "titre": "L'ancien dirigeant du tennis croate Jovanoski écope d'une suspension de 18 ans pour matchs truqués",
+   "titre_fr": "L'ancien dirigeant du tennis croate Jovanoski écope d'une suspension de 18 ans pour matchs truqués",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-superbe-hommage-dun-joueur-du-top-30-a-la-legende-stan-wawrinka-tenir-tete-pendant-tant-dannees-a-roger-federer-rafael-nadal-et-novak-djokovic",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-16T09:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Wawrinka-Lyon-1024x553.jpg",
+   "titre": "Le superbe hommage d’un joueur du top 30 à la « légende » Stan Wawrinka : « Tenir tête pendant tant d’années à Roger Federer, Rafael Nadal et Novak Djokovic… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/mats-wilander-makes-coaching-recommendations-for-rafael-jodar/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-16T08:58+00:00",
+   "image": null,
+   "vo": "Mats Wilander Makes Coaching Recommendations For Rafael Jodar",
+   "titre": "Mats Wilander donne des conseils d’entraînement à Rafael Jodar",
+   "titre_fr": "Mats Wilander donne des conseils d’entraînement à Rafael Jodar",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp-actualite/onze-questions-que-vous-vous-posez-sur-brandon-nakashima-federer-virginie-b-nak-443791.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-16T08:25+00:00",
+   "image": null,
+   "titre": "Champion UTS, Next Gen ATP Finals, finale de Masters 1000 : tout ce que vous avez toujours voulu savoir sur Brandon Nakashima (sans prendre le temps de chercher)",
    "blessure": false
   },
   {
@@ -3617,161 +3774,6 @@
    "date": "2026-12-03T12:26+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Toni-Nadal-RG-2025-1024x523.jpg",
    "titre": "Toni Nadal : « À l’exception notable de Sinner et Alcaraz, il n’est pas rare de voir des joueurs actuels du top 10 battus par des adversaires d’un calibre nettement inférieur. Murray, Del Potro, Ferrer ou Wawrinka subiss",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Respire/Va-savoir/Actualites/Comment-survivre-au-dry-december-le-mois-presque-sans-tennis/1747985#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-03T12:05+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Comment survivre au «dry December» ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alexander-bublik-a-mon-avis-carlos-alcaraz-a-la-taille-ideale",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-03T11:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Alcaraz-sourire-titre-ciel-1024x508.jpeg",
-   "titre": "Alexander Bublik : « À mon avis, Carlos Alcaraz a la taille idéale »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/nitto-atp-finals/3-decembre-2000-jour-ou-kuerten-a-remporte-le-master-pour-terminer-numero-1-310783.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-03T11:30+00:00",
-   "image": null,
-   "titre": "3 décembre 2000 : le jour où Kuerten est devenu le premier joueur sud-américain à terminer l’année numéro 1 mondial",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/steve-johnson-si-jannik-sinner-est-absent-jusqua-wimbledon-on-va-assister-a-des-tirages-au-sort-passionnants-durant-lete-2027-ce-serait-un-scenario-croustillant",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-03T10:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-1024x536.jpeg",
-   "titre": "Steve Johnson : « Si Jannik Sinner est absent jusqu’à Wimbledon, on va assister à des tirages au sort passionnants durant l’été 2027. Ce serait un scénario croustillant »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alex-corretja-je-trouve-scandaleux-quil-ne-figure-pas-parmi-les-meilleurs-entraineurs-de-lannee",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-03T09:59+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Jodar-pere-coach-1024x533.jpeg",
-   "titre": "Alex Corretja : « Je trouve scandaleux qu’il ne figure pas parmi les meilleurs entraîneurs de l’année ! »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jose-luis-clerc-sur-alexander-zverev-ca-menerve-que-beaucoup-de-gens-et-de-medias-sen-prennent-a-lui-parce-quil-na-pas-battu-sinner-et-alcaraz-jannik-etait-pre",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-03T08:48+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-1-1024x544.jpeg",
-   "titre": "José Luis Clerc sur Alexander Zverev : « Ça m’énerve que beaucoup de gens et de médias s’en prennent à lui parce qu’il n’a pas battu Sinner et Alcaraz. Jannik était présent à Roland-Garros et Carlos à l’US Open »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/dominic-thiem-le-simple-fait-de-voir-roger-federer-rafael-nadal-ou-novak-djokovic-dans-les-vestiaires-ou-a-lentree-du-court-avant-meme-que-le-match-ait-commence-vous-ressentiez-quelque",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-03T07:52+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/01/Thiem-OA-2024-1024x552.jpeg",
-   "titre": "Dominic Thiem : « Le simple fait de voir Roger Federer, Rafael Nadal ou Novak Djokovic dans les vestiaires ou à l’entrée du court, avant même que le match ait commencé, vous ressentiez quelque chose de spécial »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Auger-aliassime-ruud-rublev-muller-mpetshi-perricard-nos-deceptions-atp-en-2026/1748027#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-03T04:58+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/andrey-rublev-casper-ruud-felix-auger-aliassime-alexandre-mueller-et-giovanni-mpetschi-perricard-de-gauche-a-droite-ont-decu-en-2026-l-equipe/1500000002665936/0:0,1500:1000-828-552-75/ef5a0.jpg",
-   "titre": "Auger-Aliassime, Ruud, Rublev, Müller, Mpetshi Perricard : nos déceptions ATP en 2026",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/brad-gilbert-je-pense-que-zverev-pourra-facilement-conserver-sa-premiere-place-mondiale-et-qualcaraz-ne-le-rattrapera-pas-avant-cette-date",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T18:35+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-coupe-trophee-numero-1-1-1024x546.jpeg",
-   "titre": "Brad Gilbert : « Je pense que Zverev pourra facilement conserver sa première place mondiale et qu’Alcaraz ne le rattrapera pas avant cette date »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-si-lun-des-mes-deux-fils-veut-devenir-joueur-de-tennis-professionnel-bien-sur-je-suis-peut-etre-la-personne-la-mieux-placee-pour-lecouter-ou-laider",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T17:49+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-sortie-hommage-court-fils-Junior-1024x561.jpeg",
-   "titre": "Rafael Nadal : « Si l’un des mes deux fils veut devenir joueur de tennis professionnel, bien sûr, je suis peut-être la personne la mieux placée pour l’écouter ou l’aider »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-le-probleme-des-joueurs-actuels-roger-federer-ma-beaucoup-aide-a-ce-sujet-je-me-disais-toujours-un-joueur-du-meme-age-que-moi-va-peut-etre-disputer-plus-de-tournois-et-se",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T17:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Wawrinka-Lyon-1024x553.jpg",
-   "titre": "Stan Wawrinka sur le problème des joueurs actuels : « Roger Federer m’a beaucoup aidé à ce sujet. Je me disais toujours : ‘Un joueur du même âge que moi va peut-être disputer plus de tournois, et sera mieux classé, mais ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/cobolli-parts-ways-with-two-members-of-his-team-before-2027-his-father-stefano-stays-on-as-coach-868134.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-02T17:12+00:00",
-   "image": null,
-   "vo": "Cobolli parts ways with two members of his team before 2027, his father Stefano stays on as coach",
-   "titre": "Cobolli se sépare de deux membres de son équipe avant 2027, son père Stefano reste entraîneur",
-   "titre_fr": "Cobolli se sépare de deux membres de son équipe avant 2027, son père Stefano reste entraîneur",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Jodar-fery-blockx-gea-kouame-nos-revelations-atp-en-2026/1747914#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-02T16:47+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/rafael-jodar-alexander-blockx-arthur-fery-arthur-gea-et-moise-kouame-de-gauche-a-droite-l-equipe/1500000002665524/0:0,1000:667-828-552-75/8ba84.jpg",
-   "titre": "Jodar, Fery, Blockx, Gea, Kouame : nos révélations ATP en 2026",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/frederic-verdier-tranche-entre-zverev-sinner-et-alcaraz-je-me-moque-de-la-regularite-pour-moi-le-joueur-de-lannee-cest-celui-qui-arrive-a-memballer-et-la-dessus-il-ny-a-aucun-debat",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T16:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Alcaraz-ceremonie--1024x512.jpeg",
-   "titre": "Frédéric Verdier tranche entre Zverev, Sinner et Alcaraz : « Je me moque de la régularité, pour moi le joueur de l’année, c’est celui qui arrive à m’emballer, et là-dessus, il n’y a aucun débat »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/toni-nadal-oncle-et-coach-historique-de-rafa-on-peut-sexprimer-plus-librement-en-public-quand-on-est-de-gauche-que-quand-on-se-positionne-a-droite",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T15:49+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/05/Toni-Nadal-1024x555.jpeg",
-   "titre": "Toni Nadal, oncle et coach historique de Rafa : « On peut s’exprimer plus librement en public quand on est de gauche que quand on se positionne à droite »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/uts-news/humbert-remplace-darderi-a-uts-goteborg-et-affrontera-tsitsipas-en-quarts-de-finale-811251.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-02T15:02+00:00",
-   "image": null,
-   "titre": "Humbert remplace Darderi à UTS Göteborg et affrontera Tsitsipas en quarts de finale",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/dans-mon-pays-on-mappelle-le-mini-carlos-alcaraz-ce-qui-me-plait-en-partie-mais-me-derange-aussi-un-peu",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T14:53+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Turin-1024x568.jpeg",
-   "titre": "« Dans mon pays, on m’appelle le mini Carlos Alcaraz, ce qui me plaît en partie, mais me dérange aussi un peu »",
    "blessure": false
   }
  ]

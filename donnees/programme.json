@@ -75,6 +75,15 @@
   ],
   [
    "2026-01-05",
+   "Bangkok Open I",
+   "Nonthaburi",
+   "Thailand",
+   "Hard",
+   0,
+   50
+  ],
+  [
+   "2026-01-05",
    "Bengaluru Open",
    "Bengaluru",
    "India",
@@ -101,13 +110,13 @@
    50
   ],
   [
-   "2026-01-05",
-   "Nonthaburi Challenger",
+   "2026-01-12",
+   "Bangkok Open II",
    "Nonthaburi",
    "Thailand",
    "Hard",
    0,
-   50
+   75
   ],
   [
    "2026-01-12",
@@ -126,15 +135,6 @@
    "Hard",
    1,
    50
-  ],
-  [
-   "2026-01-12",
-   "Nonthaburi Challenger II",
-   "Nonthaburi",
-   "Thailand",
-   "Hard",
-   0,
-   75
   ],
   [
    "2026-01-19",
@@ -2442,6 +2442,15 @@
   ],
   [
    "2026-12-07",
+   "Bangkok Open III",
+   "Nonthaburi",
+   "Thailand",
+   "Hard",
+   0,
+   50
+  ],
+  [
+   "2026-12-07",
    "Corcovado Tennis Open",
    "Rio de Janeiro",
    "Brazil",
@@ -2486,21 +2495,21 @@
    50
   ],
   [
-   "2026-12-07",
-   "Nonthaburi Challenger III",
-   "Nonthaburi",
-   "Thailand",
-   "Hard",
-   0,
-   50
-  ],
-  [
    "2026-12-14",
    "A-Rete Park Challenger",
    "Guanzate",
    "Italy",
    "Hard",
    1,
+   50
+  ],
+  [
+   "2026-12-14",
+   "Bangkok Open IV",
+   "Nonthaburi",
+   "Thailand",
+   "Hard",
+   0,
    50
   ],
   [
@@ -2518,15 +2527,6 @@
    "La Paz",
    "Bolivia",
    "Clay",
-   0,
-   50
-  ],
-  [
-   "2026-12-14",
-   "Nonthaburi Challenger IV",
-   "Nonthaburi",
-   "Thailand",
-   "Hard",
    0,
    50
   ],
@@ -2747,10 +2747,10 @@
   "salle",
   "categorie"
  ],
- "challenger_maj": "2026-12-15T14:27+00:00",
+ "challenger_maj": "2026-12-16T19:09+00:00",
  "challenger_source": "Wikipédia (CC BY-SA 4.0), pages « AAAA ATP Challenger Tour »",
  "sonde_classement": {
-  "date": "2026-12-16T07:12+00:00",
+  "date": "2026-12-16T19:09+00:00",
   "essais": [
    {
     "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/rankings",
