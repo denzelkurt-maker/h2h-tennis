@@ -1,8 +1,12 @@
 # Rapport de collecte H2H Tennis
 
-- Date (UTC) : 2026-12-15T02:32:05+00:00
+- Date (UTC) : 2026-12-16T00:29:37+00:00
 - Version du collecteur : 1.11.1
-- État : **OK**
+- État : **OK avec alertes**
+
+## Alertes
+
+- sportsapi365 : 2 scores prêts mais concordance insuffisante ou échantillon trop petit (18/18), rien n'est appliqué
 
 ## Chiffres
 
@@ -114,12 +118,12 @@
   "avant_fenetre": 15147,
   "noms_rapproches": 2616,
   "doublons_sackmann": 1041,
-  "noms_nouveaux": 565,
-  "ajoutes": 19498,
-  "score_complet": 9918,
+  "noms_nouveaux": 566,
+  "ajoutes": 19546,
+  "score_complet": 9941,
   "noms_rapproches_orthographe": 72,
   "noms_homonymes_resolus_par_activite": 22,
-  "qualifs_itf_ignorees": 15526,
+  "qualifs_itf_ignorees": 15696,
   "categorie_inconnue": 189,
   "coupe_davis_ignoree": 74
  },
@@ -229,16 +233,16 @@
  },
  "wikipedia": {
   "pages_trouvees": 331,
-  "pages_lues": 2,
-  "matchs": 14,
-  "budget_restant": 498
+  "pages_lues": 5,
+  "matchs": 21,
+  "budget_restant": 495
  },
  "doubles": {
-  "matchs": 24919,
+  "matchs": 24924,
   "joueurs_double_nouveaux": 372,
   "noms_rapproches_orthographe": 122,
-  "sans_date": 73,
-  "date_ou_surface_par_simple": 192,
+  "sans_date": 72,
+  "date_ou_surface_par_simple": 191,
   "noms_abreges_rapproches": 478
  },
  "tml": {
@@ -263,8 +267,8 @@
  ],
  "cito": {
   "appels_cette_nuit": 2,
-  "quota_restant": 469,
-  "reserve_gardee": 73,
+  "quota_restant": 467,
+  "reserve_gardee": 70,
   "remise_a_zero": "2027-01-09T20:49+00:00",
   "cout_mesure": {
    "journee": {
@@ -272,23 +276,23 @@
     "unites": 1
    }
   },
-  "lignes_par_appel_journee": 101.0,
+  "lignes_par_appel_journee": 132.0,
   "parametres": {
    "taille": 200,
    "stats": true,
    "tour": true
   },
   "journees_restant_a_rattraper": 0,
-  "matchs_atp_en_cache": 23858,
+  "matchs_atp_en_cache": 23950,
   "details": {
-   "lignes_recues": 101,
-   "lignes_gardee": 101,
-   "avec_stats": 88
+   "lignes_recues": 132,
+   "lignes_gardee": 132,
+   "avec_stats": 100
   }
  },
  "cito_trous_restants": {
   "raisons": {
-   "absent_de_cito_ou_noms_differents": 385,
+   "absent_de_cito_ou_noms_differents": 388,
    "dans_cito_autre_raison": 63,
    "dans_cito_score_incomplet": 14
   },
@@ -312,50 +316,49 @@
  },
  "cito_integration": {
   "doubles_gardes_pour_plus_tard": 185,
-  "joueurs_rapproches": 3443,
+  "joueurs_rapproches": 3446,
   "deja_dans_archive": 1367,
   "qualifs_itf_ignorees": 2495,
   "joueurs_homonymes_par_activite": 23,
-  "joueurs_rapproches_orthographe": 93,
+  "joueurs_rapproches_orthographe": 95,
   "juniors_ignores": 308,
-  "scores_completes": 8564,
-  "statistiques_ajoutees": 12882,
-  "rien_a_ajouter": 2933,
+  "scores_completes": 8586,
+  "statistiques_ajoutees": 12922,
+  "rien_a_ajouter": 2934,
   "deja_dans_tennismylife": 121,
   "equipes_ignorees": 335,
-  "joueurs_nouveaux": 460,
+  "joueurs_nouveaux": 466,
   "vainqueur_corrige": 6,
   "vainqueur_different_ignore": 9,
   "scores_retournes": 1,
-  "matchs_absents_ailleurs_I15": 148,
-  "matchs_absents_ailleurs_C": 155,
-  "matchs_absents_ailleurs_I25": 116,
+  "matchs_absents_ailleurs_I15": 175,
+  "matchs_absents_ailleurs_C": 162,
+  "matchs_absents_ailleurs_I25": 131,
   "matchs_absents_ailleurs_A": 13,
   "matchs_absents_ailleurs_G": 7,
   "matchs_absents_ailleurs_M": 4,
   "categories_inconnues": {}
  },
  "sa365": {
-  "trous_avant": 361,
-  "jours_avec_trous": 134,
+  "trous_avant": 364,
+  "jours_avec_trous": 135,
   "jours_restants_avant": 1,
   "plafond_requetes": 6,
   "appels": 1,
-  "quota_restant": 144,
-  "lignes_lues": 210,
+  "quota_restant": 143,
+  "lignes_lues": 172,
   "arret": null,
   "validation": {
-   "echantillon": 30,
-   "identique": 30,
+   "echantillon": 18,
+   "identique": 18,
    "taux_identique": 1.0
   },
   "differences": [],
   "scores_appliques": 0,
-  "joueurs_rapproches": 249,
-  "joueurs_nouveaux": 141,
-  "sans_correspondance": 162,
-  "score_sa365_incomplet": 1,
-  "joueurs_rapproches_orthographe": 8,
+  "joueurs_rapproches": 216,
+  "joueurs_rapproches_orthographe": 10,
+  "sans_correspondance": 130,
+  "joueurs_nouveaux": 71,
   "jours_restants_apres": 0
  },
  "trous_depuis_archive": {
@@ -372,21 +375,21 @@
    "avec_stats_%": 97.6
   },
   "Challenger qualifications": {
-   "matchs": 3336,
+   "matchs": 3342,
    "score_complet_%": 99.8,
-   "trous_score": 6,
-   "avec_stats_%": 88.3
+   "trous_score": 8,
+   "avec_stats_%": 88.2
   },
   "Challenger tableau": {
-   "matchs": 4146,
+   "matchs": 4186,
    "score_complet_%": 99.9,
    "trous_score": 6,
-   "avec_stats_%": 97.3
+   "avec_stats_%": 97.2
   },
   "ITF": {
-   "matchs": 10528,
+   "matchs": 10579,
    "score_complet_%": 99.8,
-   "trous_score": 25,
+   "trous_score": 26,
    "avec_stats_%": 42.0
   }
  },
@@ -395,13 +398,13 @@
   "jours_par_categorie": {
    "ATP qualifications": 3,
    "ATP tableau": 5,
-   "Challenger qualifications": 6,
+   "Challenger qualifications": 7,
    "Challenger tableau": 6,
-   "ITF": 21
+   "ITF": 22
   },
   "matchs_sans_date_par_categorie": {},
-  "jours_distincts_ATP_et_Challenger": 19,
-  "jours_distincts_tout": 36
+  "jours_distincts_ATP_et_Challenger": 20,
+  "jours_distincts_tout": 37
  },
  "trous_detail": {
   "ATP qualifications": {
@@ -443,7 +446,7 @@
   "Challenger qualifications": {
    "sans_aucun_score": 0,
    "diagnostic": {
-    "absent_de_cito": 6
+    "absent_de_cito": 8
    },
    "tournois_les_plus_touches": {
     "Royan Challenger (2026-06-14)": 1,
@@ -451,7 +454,9 @@
     "Kingston 2 Challenger (2026-08-23)": 1,
     "Plovdiv 3 Challenger (2026-08-30)": 1,
     "Lima 3 Challenger (2026-11-08)": 1,
-    "La Paz 1 Challenger (2026-12-06)": 1
+    "La Paz 1 Challenger (2026-12-06)": 1,
+    "Nonthaburi 4 Challenger (2026-12-13)": 1,
+    "Blumenau Challenger (2026-12-13)": 1
    },
    "exemples": [
     "Royan Challenger Q1 : « 4-6 2-6 »",
@@ -459,7 +464,9 @@
     "Kingston 2 Challenger QF : « 5-7 5-7 »",
     "Plovdiv 3 Challenger Q1 : « 2-6 2-6 »",
     "Lima 3 Challenger Q1 : « 2-6 3-6 »",
-    "La Paz 1 Challenger Q1 : « 6-4 3-6 3-6 »"
+    "La Paz 1 Challenger Q1 : « 6-4 3-6 3-6 »",
+    "Nonthaburi 4 Challenger Q2 : « 4-6 6-3 3-6 »",
+    "Blumenau Challenger Q2 : « 6-3 5-7 0-6 »"
    ]
   },
   "Challenger tableau": {
@@ -487,7 +494,7 @@
   "ITF": {
    "sans_aucun_score": 0,
    "diagnostic": {
-    "absent_de_cito": 25
+    "absent_de_cito": 26
    },
    "tournois_les_plus_touches": {
     "M25 Guadalajara (2026-11-03)": 4,
@@ -497,11 +504,11 @@
     "M25 Santa Margherita di Pula (2026-10-19)": 2,
     "M15 Zamora (2026-11-10)": 2,
     "M25 Chihuahua (2026-11-17)": 2,
+    "M15 Santiago (2026-12-08)": 2,
     "M25 Wetzlar (2026-07-28)": 1,
     "M25 Pitesti (2026-07-28)": 1,
     "M25 Oviedo (2026-08-24)": 1,
-    "M25 Santa Margherita di Pula (2026-10-06)": 1,
-    "M25 Santa Margherita di Pula (2026-10-12)": 1
+    "M25 Santa Margherita di Pula (2026-10-06)": 1
    },
    "exemples": [
     "M15 Brasilia 1T : « 0-6 3-6 »",
@@ -520,10 +527,10 @@
   "joueurs_wikidata_avec_photo": 2125,
   "rapproches_naissance_et_nom": 2304,
   "ecartes_naissance_differente": 66,
-  "rapproches_nom_seul": 81,
+  "rapproches_nom_seul": 82,
   "photos_a_lire_cette_nuit": 0,
   "joueurs_avec_photo": 1196,
-  "joueurs_avec_poids": 781
+  "joueurs_avec_poids": 782
  },
  "classement_commons": {
   "rangs": 2323,
@@ -562,7 +569,7 @@
    "2026-09": 3091,
    "2026-10": 2913,
    "2026-11": 3102,
-   "2026-12": 1009
+   "2026-12": 1057
   },
   "stats": {
    "2011": 9374,
@@ -593,10 +600,10 @@
    "2023": 4089,
    "2024": 4316,
    "2025": 4340,
-   "2026-01": 568,
+   "2026-01": 553,
    "2026-02": 408,
    "2026-03": 481,
-   "2026-04": 453,
+   "2026-04": 452,
    "2026-05": 400,
    "2026-06": 490,
    "2026-07": 418,
@@ -604,7 +611,7 @@
    "2026-09": 398,
    "2026-10": 408,
    "2026-11": 468,
-   "2026-12": 26
+   "2026-12": 47
   }
  }
 }
@@ -613,23 +620,24 @@
 ## Déroulement
 
 ```
-   1.2s  Historique Sackmann relu depuis la copie du dépôt : 339936 matchs
-   1.7s  Valuebetennis 2026 : 51475 matchs ATP
-   2.3s  Valuebetennis intégré : ajoutes=19498, avant_fenetre=15147, categorie_inconnue=189, coupe_davis_ignoree=74, doublons_sackmann=1041, noms_homonymes_resolus_par_activite=22, noms_nouveaux=565, noms_rapproches=2616, noms_rapproches_orthographe=72, qualifs_itf_ignorees=15526, score_complet=9918
-   3.8s  Kaggle : lignes=1177, non_rapproches=124, rapproches=1053, scores_completes=521
-   5.5s  Kaggle (catégories, salle, classements) : classements_recents_kaggle=785, lignes_non_rapprochees=1186, lignes_rapprochees=37827, tournois_250_500=785, tournois_A_sans_categorie=3, tournois_salle_renseignee=970
-  32.3s  Wikipédia : budget_restant=498, matchs=14, pages_lues=2, pages_trouvees=331
-  33.1s  Doubles intégrés : date_ou_surface_par_simple=192, joueurs_double_nouveaux=372, matchs=24919, noms_abreges_rapproches=478, noms_rapproches_orthographe=122, sans_date=73
-  34.3s  TennisMyLife 2026.csv : 2830 matchs
-  35.5s  TennisMyLife 2026_challenger.csv : 7997 matchs
-  36.5s  TennisMyLife 2026_atp_quali.csv : 1282 matchs
-  36.8s  TennisMyLife : avant_fenetre=5025, coupe_davis_ignoree=114, deja_dans_archive=410, joueurs_homonymes_par_activite=5, joueurs_rapproches=966, joueurs_rapproches_orthographe=19, matchs_absents_ailleurs_A=16, matchs_absents_ailleurs_C=125, matchs_absents_ailleurs_G=154, matchs_absents_ailleurs_M=9, scores_completes=2626, statistiques_ajoutees=6236, tournois_salle_completee=11, vainqueur_different_ignore=20
-  53.2s  Cito : 2 appels, 23858 matchs en cache, 0 journées à rattraper, quota restant 469
-  54.1s  Cito intégré : deja_dans_archive=1367, deja_dans_tennismylife=121, doubles_gardes_pour_plus_tard=185, equipes_ignorees=335, joueurs_homonymes_par_activite=23, joueurs_nouveaux=460, joueurs_rapproches=3443, joueurs_rapproches_orthographe=93, juniors_ignores=308, matchs_absents_ailleurs_A=13, matchs_absents_ailleurs_C=155, matchs_absents_ailleurs_G=7, matchs_absents_ailleurs_I15=148, matchs_absents_ailleurs_I25=116, matchs_absents_ailleurs_M=4, qualifs_itf_ignorees=2495, rien_a_ajouter=2933, scores_completes=8564, scores_retournes=1, statistiques_ajoutees=12882, vainqueur_corrige=6, vainqueur_different_ignore=9
-  55.4s  sportsapi365 : {"trous_avant": 361, "jours_avec_trous": 134, "jours_restants_avant": 1, "plafond_requetes": 6, "appels": 1, "quota_restant": 144, "lignes_lues": 210, "arret": null, "validation": {"echantillon": 30, "identique": 30, "taux_identique": 1.0}, "scores_appliques": 0, "joueurs_rapproches": 249, "joueurs_nouveaux": 141, "sans_correspondance": 162, "score_sa365_incomplet": 1, "joueurs_rapproches_orthographe": 8, "jours_restants_apres": 0}
-  55.8s  Diagnostic des trous (absent de Cito / Cito incomplet aussi / Cito complet non appliqué) : ATP qualifications 3/0/0; ATP tableau 1/14/0; Challenger qualifications 6/0/0; Challenger tableau 6/0/0; ITF 25/0/0
-  55.8s  Trous depuis la fin de l'archive : ATP qualifications 3/892; ATP tableau 15/1260; Challenger qualifications 6/3336; Challenger tableau 6/4146; ITF 25/10528
-  68.5s  Photos : 1196 joueurs avec photo libre, 781 avec poids
-  68.8s  Classement Commons : 2323 rangs, licence CC0-1.0, modifié 2026-12-06T23:11:15Z, {'rattaches_nom': 1620, 'rattaches_code': 475, 'rattaches_aucun': 228}
-  72.4s  Données écrites : 11739 joueurs
+   1.0s  Historique Sackmann relu depuis la copie du dépôt : 339936 matchs
+   1.5s  Valuebetennis 2026 : 51693 matchs ATP
+   2.1s  Valuebetennis intégré : ajoutes=19546, avant_fenetre=15147, categorie_inconnue=189, coupe_davis_ignoree=74, doublons_sackmann=1041, noms_homonymes_resolus_par_activite=22, noms_nouveaux=566, noms_rapproches=2616, noms_rapproches_orthographe=72, qualifs_itf_ignorees=15696, score_complet=9941
+   4.8s  Kaggle : lignes=1177, non_rapproches=124, rapproches=1053, scores_completes=521
+   6.3s  Kaggle (catégories, salle, classements) : classements_recents_kaggle=785, lignes_non_rapprochees=1186, lignes_rapprochees=37827, tournois_250_500=785, tournois_A_sans_categorie=3, tournois_salle_renseignee=970
+  35.1s  Wikipédia : budget_restant=495, matchs=21, pages_lues=5, pages_trouvees=331
+  35.9s  Doubles intégrés : date_ou_surface_par_simple=191, joueurs_double_nouveaux=372, matchs=24924, noms_abreges_rapproches=478, noms_rapproches_orthographe=122, sans_date=72
+  37.4s  TennisMyLife 2026.csv : 2830 matchs
+  39.2s  TennisMyLife 2026_challenger.csv : 7997 matchs
+  40.5s  TennisMyLife 2026_atp_quali.csv : 1282 matchs
+  40.8s  TennisMyLife : avant_fenetre=5025, coupe_davis_ignoree=114, deja_dans_archive=410, joueurs_homonymes_par_activite=5, joueurs_rapproches=966, joueurs_rapproches_orthographe=19, matchs_absents_ailleurs_A=16, matchs_absents_ailleurs_C=125, matchs_absents_ailleurs_G=154, matchs_absents_ailleurs_M=9, scores_completes=2626, statistiques_ajoutees=6236, tournois_salle_completee=11, vainqueur_different_ignore=20
+  58.3s  Cito : 2 appels, 23950 matchs en cache, 0 journées à rattraper, quota restant 467
+  59.0s  Cito intégré : deja_dans_archive=1367, deja_dans_tennismylife=121, doubles_gardes_pour_plus_tard=185, equipes_ignorees=335, joueurs_homonymes_par_activite=23, joueurs_nouveaux=466, joueurs_rapproches=3446, joueurs_rapproches_orthographe=95, juniors_ignores=308, matchs_absents_ailleurs_A=13, matchs_absents_ailleurs_C=162, matchs_absents_ailleurs_G=7, matchs_absents_ailleurs_I15=175, matchs_absents_ailleurs_I25=131, matchs_absents_ailleurs_M=4, qualifs_itf_ignorees=2495, rien_a_ajouter=2934, scores_completes=8586, scores_retournes=1, statistiques_ajoutees=12922, vainqueur_corrige=6, vainqueur_different_ignore=9
+  60.2s  ALERTE sportsapi365 : 2 scores prêts mais concordance insuffisante ou échantillon trop petit (18/18), rien n'est appliqué
+  60.2s  sportsapi365 : {"trous_avant": 364, "jours_avec_trous": 135, "jours_restants_avant": 1, "plafond_requetes": 6, "appels": 1, "quota_restant": 143, "lignes_lues": 172, "arret": null, "validation": {"echantillon": 18, "identique": 18, "taux_identique": 1.0}, "scores_appliques": 0, "joueurs_rapproches": 216, "joueurs_rapproches_orthographe": 10, "sans_correspondance": 130, "joueurs_nouveaux": 71, "jours_restants_apres": 0}
+  60.6s  Diagnostic des trous (absent de Cito / Cito incomplet aussi / Cito complet non appliqué) : ATP qualifications 3/0/0; ATP tableau 1/14/0; Challenger qualifications 8/0/0; Challenger tableau 6/0/0; ITF 26/0/0
+  60.6s  Trous depuis la fin de l'archive : ATP qualifications 3/892; ATP tableau 15/1260; Challenger qualifications 8/3342; Challenger tableau 6/4186; ITF 26/10579
+  64.8s  Photos : 1196 joueurs avec photo libre, 782 avec poids
+  65.4s  Classement Commons : 2323 rangs, licence CC0-1.0, modifié 2026-12-06T23:11:15Z, {'rattaches_nom': 1620, 'rattaches_code': 475, 'rattaches_aucun': 228}
+  68.7s  Données écrites : 11740 joueurs
 ```
