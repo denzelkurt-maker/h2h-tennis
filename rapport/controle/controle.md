@@ -1,6 +1,6 @@
 # Contrôle de l'appli
 
-- Date (UTC) : 2026-12-15T05:00:07.643Z
+- Date (UTC) : 2026-12-16T00:30:23.032Z
 - Version de l'appli : 0.11.0
 - État : **OK**
 
@@ -14,12 +14,12 @@
 ```json
 {
  "public": {
-  "duree_chargement_s": 2.292,
+  "duree_chargement_s": 3.248,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 359428,
-   "joueurs": 11967,
-   "tournois": 10576,
+   "matchs": 359476,
+   "joueurs": 11968,
+   "tournois": 10577,
    "doublons": 0,
    "complements_dechiffres": false,
    "classement": {
@@ -45,7 +45,7 @@
     ]
    },
    "photos": 1196,
-   "joueurs_avec_poids": 781,
+   "joueurs_avec_poids": 782,
    "sinner": {
     "nom": "Jannik Sinner",
     "matchs": 565,
@@ -53,20 +53,20 @@
    },
    "depuis_juin": {
     "Challenger tableau": {
-     "matchs": 4146,
-     "score_complet": 2286,
+     "matchs": 4160,
+     "score_complet": 2294,
      "stats": 0,
      "score_complet_pct": 55.1
     },
     "Challenger qualifications": {
-     "matchs": 3348,
-     "score_complet": 2003,
+     "matchs": 3373,
+     "score_complet": 2013,
      "stats": 0,
-     "score_complet_pct": 59.8
+     "score_complet_pct": 59.7
     },
     "ITF": {
-     "matchs": 10657,
-     "score_complet": 6172,
+     "matchs": 10666,
+     "score_complet": 6177,
      "stats": 0,
      "score_complet_pct": 57.9
     },
@@ -86,12 +86,12 @@
   }
  },
  "complet": {
-  "duree_chargement_s": 2.078,
+  "duree_chargement_s": 2.646,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 360022,
-   "joueurs": 11989,
-   "tournois": 10582,
+   "matchs": 360119,
+   "joueurs": 11996,
+   "tournois": 10585,
    "doublons": 0,
    "complements_dechiffres": true,
    "classement": {
@@ -117,7 +117,7 @@
     ]
    },
    "photos": 1196,
-   "joueurs_avec_poids": 781,
+   "joueurs_avec_poids": 782,
    "sinner": {
     "nom": "Jannik Sinner",
     "matchs": 565,
@@ -125,20 +125,20 @@
    },
    "depuis_juin": {
     "Challenger tableau": {
-     "matchs": 4308,
-     "score_complet": 4301,
-     "stats": 4030,
+     "matchs": 4348,
+     "score_complet": 4341,
+     "stats": 4068,
      "score_complet_pct": 99.8
     },
     "Challenger qualifications": {
-     "matchs": 3463,
-     "score_complet": 3457,
-     "stats": 2945,
+     "matchs": 3469,
+     "score_complet": 3461,
+     "stats": 2949,
      "score_complet_pct": 99.8
     },
     "ITF": {
-     "matchs": 10918,
-     "score_complet": 10882,
+     "matchs": 10969,
+     "score_complet": 10932,
      "stats": 4234,
      "score_complet_pct": 99.7
     },
