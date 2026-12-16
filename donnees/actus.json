@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-15T14:26+00:00",
+ "maj": "2026-12-16T07:12+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,10 +15,10 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "ok, 39 articles",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 660",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 17 articles",
+  "We Love Tennis": "ok, 16 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 18 articles",
@@ -29,12 +29,115 @@
  },
  "articles": [
   {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-16-1984-the-day-sweden-upset-the-mighty-usa-to-win-the-davis-cup-312562.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-16T14:28+00:00",
+   "image": null,
+   "vo": "December 16, 1984: The day Sweden upended John McEnroe and Jimmy Connors on the way to Davis Cup glory",
+   "titre": "16 décembre 1984 : le jour où la Suède a battu John McEnroe et Jimmy Connors sur la voie de la gloire en Coupe Davis",
+   "titre_fr": "16 décembre 1984 : le jour où la Suède a battu John McEnroe et Jimmy Connors sur la voie de la gloire en Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/tennis-actu/coupe-du-grand-chelem/16-decembre-1990-le-jour-ou-pete-sampras-a-encaisse-ce-qui-etait-alors-le-plus-grand-prize-money-de-tous-les-temps-521400.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-16T10:00+00:00",
+   "image": null,
+   "titre": "16 décembre 1990 : le jour où Pete Sampras a encaissé ce qui était alors le plus grand prize money de tous les temps",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/when-every-point-counts-the-fascinating-mathematics-of-tennis-tie-breaks-and-betting-odds-867682.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-15T22:06+00:00",
+   "image": null,
+   "vo": "When every point counts: The fascinating mathematics of tennis, tie-breaks and betting odds",
+   "titre": "Quand chaque point compte : les mathématiques fascinantes du tennis, des tie-breaks et des cotes de paris",
+   "titre_fr": "Quand chaque point compte : les mathématiques fascinantes du tennis, des tie-breaks et des cotes de paris",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lucas-pouille-ce-qui-me-laisse-penser-que-sinner-et-alcaraz-ne-sont-pas-au-meme-niveau-que-federer-nadal-et-djokovic-cest-quils-ont-encore-du-mal-contre-un-djokovic-de-38-ans",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T18:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Sinner-Alcaraz-1024x555.jpeg",
+   "titre": "Lucas Pouille : « Ce qui me laisse penser que Sinner et Alcaraz ne sont pas au même niveau que Federer, Nadal et Djokovic, c’est qu’ils ont encore du mal contre un Djokovic de 38 ans »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-incapable-de-choisir-cest-comme-demander-a-un-parent-quel-est-son-enfant-prefere",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T18:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Sinner-conf-presse--1024x535.jpeg",
+   "titre": "Jannik Sinner, incapable de choisir : « C’est comme demander à un parent quel est son enfant préféré »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-apres-avoir-pris-une-decision-importante-pour-le-debut-de-saison-cest-une-preparation-ideale-avant-lopen-daustralie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T17:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-coup-droit-1024x546.jpeg",
+   "titre": "Novak Djokovic, après avoir pris une décision importante pour le début de saison : « C’est une préparation idéale avant l’Open d’Australie »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-tenue-de-novak-djokovic-pour-lopen-daustralie-devoilee-3",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T16:41+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-service-1024x573.jpeg",
+   "titre": "La tenue de Novak Djokovic pour l’Open d’Australie dévoilée",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/mats-wilander-sur-le-gros-probleme-de-novak-djokovic-pour-remporter-un-nouveau-grand-chelem-il-a-besoin-de-ca",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T15:56+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-profil-1024x604.jpeg",
+   "titre": "Mats Wilander sur le gros problème de Novak Djokovic : « Pour remporter un nouveau Grand Chelem, il a besoin de ça »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/fr/tennis-actu/coupe-du-grand-chelem/15-decembre-1990-le-jour-ou-brad-gilbert-se-qualifie-pour-la-finale-de-la-coupe-du-grand-chelem-dispute-wheaton-312351.html",
    "source": "Tennis Majors",
    "langue": "fr",
    "date": "2026-12-15T15:46+00:00",
    "image": null,
    "titre": "15 décembre 1990 : Le jour où Brad Gilbert a failli en venir aux mains avec David Wheaton",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alcaraz-pret-a-sacrifier-un-tournoi-mythique-du-calendrier-a-sa-place-je-nhesiterais-pas-une-seconde-cest-trop-risque",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T15:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Carlitos-1024x653.jpg",
+   "titre": "Alcaraz prêt à sacrifier un tournoi mythique du calendrier ? « À sa place, je n’hésiterais pas une seconde. C’est trop risqué »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/grace-a-ce-coup-carlos-alcaraz-a-revolutionne-ce-sport-plus-que-nimporte-quel-autre-joueur-de-toute-son-histoire-il-a-ouvert-la-voie-a-tous-les-entraineurs-et-joueurs-pour-quils-lintegrent-a",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T14:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/05/Alcaraz-amortie-mad-2023-1024x545.jpeg",
+   "titre": "« Grâce à ce coup, Carlos Alcaraz a révolutionné ce sport plus que n’importe quel autre joueur de toute son histoire. Il a ouvert la voie à tous les entraîneurs et joueurs pour qu’ils l’intégrent à leur répertoire », est",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-de-retour-sur-un-lieu-traumatisant-cest-un-tournoi-tres-special-pour-moi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-15T14:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-1-1024x537.jpeg",
+   "titre": "Carlos Alcaraz de retour sur un lieu traumatisant : « C’est un tournoi très spécial pour moi »",
    "blessure": false
   },
   {
@@ -3669,109 +3772,6 @@
    "date": "2026-12-02T14:53+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Turin-1024x568.jpeg",
    "titre": "« Dans mon pays, on m’appelle le mini Carlos Alcaraz, ce qui me plaît en partie, mais me dérange aussi un peu »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/une-legende-du-cinema-sur-djokovic-apres-ses-debuts-dacteur-il-est-tres-intelligent-tres-eloquent-et-parle-un-anglais-parfait-mieux-que-moi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T14:26+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Novak-Djokovic-1024x467.jpeg",
-   "titre": "Une légende du cinéma sur Djokovic après ses débuts d’acteur : « Il est très intelligent, très éloquent et parle un anglais parfait, mieux que moi »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/2-decembre-2001-le-jour-ou-nicolas-escude-a-offert-a-la-france-sa-9e-coupe-davis-310665.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-02T14:00+00:00",
-   "image": null,
-   "titre": "2 décembre 2001 : Le jour où Nicolas Escudé a offert à la France sa 9e Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-joueur-du-top-20-surveille-de-pres-par-del-potro-parfois-apres-une-defaite-il-menvoie-un-message-tu-ne-peux-pas-perdre-ce-match-il-me-pousse-a-mameliorer",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T13:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/03/Del-Potro-1-1024x538.jpeg",
-   "titre": "Un joueur du Top 20 surveillé de près par Del Potro : « Parfois, après une défaite, il m’envoie un message : ‘Tu ne peux pas perdre ce match’. Il me pousse à m’améliorer »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-coup-de-gueule-de-corretja-apres-la-defaite-de-lespagne-dalcaraz-on-peut-donner-son-avis-mais-de-la-a-les-critiquer-ou-les-rabaisser-cela-ne-me-semble-pas-tres-juste",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T13:29+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
-   "titre": "Le coup de gueule de Corretja après la défaite de l’Espagne d’Alcaraz : « On peut donner son avis mais de là à les critiquer ou les rabaisser, cela ne me semble pas très juste »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/nouvelle-inquietude-pour-jannik-sinner-ils-font-preuve-doptimisme-en-parlant-de-trois-mois-de-convalescence-je-pense-quil-faudrait-plutot-compter-entre-quatre-et-six-mois",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T12:54+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-29-at-17.02.19-1024x548.jpeg",
-   "titre": "Nouvelle inquiétude pour Jannik Sinner : « Ils font preuve d’optimisme en parlant de trois mois de convalescence. Je pense qu’il faudrait plutôt compter entre quatre et six mois »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/le-coup-de-gueule-de-toni-nadal-qui-pense-qu-il-est-plus-facile-d-exprimer-son-opinion-quand-on-est-de-gauche-que-quand-on-est-de-droite_AV-202612020510.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-02T12:51+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/66uBCMlWxJ2WIv-19Rg8TjCO4zw=/0x127:2048x1279/800x0/images/Toni-Nadal-a-Roland-Garros-le-25-mai-2025-2178905.jpg",
-   "titre": "Le coup de gueule de Toni Nadal, qui pense qu'\"il est plus facile d'exprimer son opinion quand on est de gauche que quand on est de droite\"",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alexander-bublik-si-carlos-alcaraz-a-lobjectif-de-depasser-roger-federer-rafael-nadal-et-novak-djokovic-au-nombre-de-titres-du-grand-chelem-il-y-parviendra-je-nen-doute-pas",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T12:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Alexander-Bublik-1024x555.jpeg",
-   "titre": "Alexander Bublik : « Si Carlos Alcaraz a l’objectif de dépasser Roger Federer, Rafael Nadal et Novak Djokovic au nombre de titres du Grand Chelem, il y parviendra. Je n’en doute pas »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/il-faudra-remettre-ca-bientot-nadal-et-federer-de-nouveau-reunis-sur-un-court-a-la-rafa-nadal-academy-811256.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-02T12:00+00:00",
-   "image": null,
-   "titre": "« Il faudra remettre ça bientôt » : Nadal et Federer de nouveau réunis sur un court à la Rafa Nadal Academy",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-le-nouveau-coach-de-jannik-sinner-cest-un-entraineur-extraordinaire-il-la-prouve-non-seulement-avec-moi-mais-aussi-avant-moi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-02T11:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/STAN_WAWRINKA-8-1024x581.jpg",
-   "titre": "Stan Wawrinka sur le nouveau coach de Jannik Sinner : « C’est un entraîneur extraordinaire. Il l’a prouvé non seulement avec moi, mais aussi avant moi »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/we-should-do-it-again-soon-nadal-and-federer-back-on-court-together-at-the-rafa-nadal-academy-868118.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-02T11:51+00:00",
-   "image": null,
-   "vo": "“We should do it again soon”: Nadal and Federer back on court together at the Rafa Nadal Academy",
-   "titre": "« Nous devrions le refaire bientôt » : Nadal et Federer de nouveau ensemble sur le court à la Rafa Nadal Academy",
-   "titre_fr": "« Nous devrions le refaire bientôt » : Nadal et Federer de nouveau ensemble sur le court à la Rafa Nadal Academy",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-2-2001-the-day-escude-stunned-australia-to-secure-frances-9th-davis-cup-310685.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-02T11:30+00:00",
-   "image": null,
-   "vo": "December 2, 2001: The day Nicolas Escude won France its ninth Davis Cup title",
-   "titre": "2 décembre 2001 : le jour où Nicolas Escudé a offert à la France son neuvième titre en Coupe Davis",
-   "titre_fr": "2 décembre 2001 : le jour où Nicolas Escudé a offert à la France son neuvième titre en Coupe Davis",
    "blessure": false
   }
  ]
