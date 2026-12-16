@@ -1,9 +1,9 @@
 {
- "date": "2026-12-16T03:41:33.758Z",
+ "date": "2026-12-16T15:28:39.595Z",
  "version_appli": "0.11.0",
  "passages": {
   "public": {
-   "duree_chargement_s": 3.365,
+   "duree_chargement_s": 2.733,
    "chiffres": {
     "version_appli": "0.11.0",
     "matchs": 359476,
@@ -75,7 +75,7 @@
    }
   },
   "complet": {
-   "duree_chargement_s": 2.917,
+   "duree_chargement_s": 2.159,
    "chiffres": {
     "version_appli": "0.11.0",
     "matchs": 360119,
