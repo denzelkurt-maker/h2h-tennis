@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16",
+ "maj": "2026-12-17",
  "sources": "Wikidata (CC0) ; photos Wikimedia Commons, licence et auteur propres à chaque photo, à afficher sous la photo",
  "colonnes": [
   "wikidata",
@@ -13,17 +13,6 @@
   "code_atp"
  ],
  "joueurs": {
-  "catpp2opy45bg": [
-   "Q1442136",
-   null,
-   null,
-   null,
-   null,
-   null,
-   74,
-   183,
-   "M399"
-  ],
   "s101339": [
    "Q399326",
    null,
@@ -15159,6 +15148,17 @@
    null,
    null,
    "L0OA"
+  ],
+  "v49808": [
+   "Q1442136",
+   null,
+   null,
+   null,
+   null,
+   null,
+   74,
+   183,
+   "M399"
   ],
   "v6938": [
    "Q84358193",
