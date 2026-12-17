@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T08:54+00:00",
+ "maj": "2026-12-17T16:57+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,55 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 1862",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 2726",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 15 articles",
+  "We Love Tennis": "ok, 18 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
-  "RMC Sport": "ok, 25 articles",
+  "RMC Sport": "ok, 24 articles",
   "franceinfo": "ok, 18 articles",
-  "20 Minutes": "ok, 17 articles",
+  "20 Minutes": "ok, 15 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 21 articles",
-  "Ubitennis": "ok, 17 articles"
+  "Ubitennis": "ok, 16 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-devance-encore-carlos-alcaraz-pour-un-prix-tres-special",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T16:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-public-1024x538.jpeg",
+   "titre": "Jannik Sinner devance encore Carlos Alcaraz pour un prix très spécial",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lucas-pouille-sans-pitie-avec-le-niveau-du-circuit-a-part-un-joueur-le-tennis-est-tres-stereotype-ca-frappe-fort-du-fond-et-il-ny-a-pas-beaucoup-dautres-choses",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T15:56+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Pouille-35-1024x571.jpg",
+   "titre": "Lucas Pouille sans pitié avec le niveau du circuit : « À part un joueur, le tennis est très stéréotypé. Ça frappe fort du fond et il n’y a pas beaucoup d’autres choses »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/kei-nishikori-ce-match-contre-rafael-nadal-merite-une-note-de-12-sur-10-pour-moi-cest-le-meilleur-match-de-ma-carriere",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T15:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/04/Nishikori-Barcelone-2021-e1785498713184-1024x543.jpeg",
+   "titre": "Kei Nishikori : « Ce match contre Rafael Nadal mérite une note de 12 sur 10 pour moi, c’est le meilleur match de ma carrière »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-defi-loufoque-du-francais-sadio-doumbia-26e-en-double-il-y-avait-djokovic-a-cote-de-moi-zverev-ne-faisait-que-de-me-dire-vas-y-embrasse-le-et-jai-mouille",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T14:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/09/Capture-decran-2025-09-03-a-15.59.54.png",
+   "titre": "Le défi loufoque du Français Sadio Doumbia (26e en double) : « Il y avait Djokovic à côté de moi, Zverev ne faisait que de me dire, ‘vas‑y, embrasse-le’, et j’ai mouillé »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-17-1984-a-first-ever-davis-cup-defeat-for-john-mcenroe-and-peter-fleming-521647.html",
    "source": "Tennis Majors (EN)",
@@ -40,12 +76,111 @@
    "blessure": false
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/corretja-fait-deja-peur-a-tout-le-monde-a-propos-dalcaraz-si-carlos-reste-en-bonne-forme-physique-il-a-toutes-les-chances-detre-splendide-en-2027-et-je-vais-meme-aller-plus-loin",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T14:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-sourire--1024x505.jpeg",
+   "titre": "Corretja fait déjà peur à tout le monde à propos d’Alcaraz : « Si Carlos reste en bonne forme physique, il a toutes les chances d’être splendide en 2027. Et je vais même aller plus loin… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/mats-wilander-emballe-par-une-nouvelle-association-sur-le-circuit-avoir-un-tel-entraineur-dans-son-box-ca-va-etre-absolument-formidable",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T13:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Wilander-1024x580.jpeg",
+   "titre": "Mats Wilander emballé par une nouvelle association sur le circuit : « Avoir un tel entraîneur dans son box, ça va être absolument formidable »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stefanos-tsitsipas-sur-novak-djokovic-il-te-donne-lopportunite-dattaquer-et-de-faire-des-choses-mais-plus-le-match-avance-et-sintensifie-plus-on-a-limpression-que-le-court-devient-petit",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T13:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Djokovic-Tsitsipas-trophee-coupe-RG-2021-e1659183611621-1024x545.jpeg",
+   "titre": "Stefanos Tsitsipas sur Novak Djokovic : « Il te donne l’opportunité d’attaquer et de faire des choses, mais plus le match avance et s’intensifie, plus on a l’impression que le court devient petit, parce qu’il repousse le",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/daniil-medvedev-va-tres-loin-novak-djokovic-possede-un-tel-etat-desprit-que-je-suis-convaincu-que-sil-se-regardait-dans-un-miroir-avant-un-match-en-se-disant-quil-est-robert-d",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T12:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Daniil-Medvedev-conf-presse--1024x574.jpeg",
+   "titre": "Daniil Medvedev va très loin : « Novak Djokovic possède un tel état d’esprit que je suis convaincu que, s’il se regardait dans un miroir avant un match en se disant qu’il est Robert De Niro, puis entrait sur le court ave",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/retraite-depuis-un-an-et-demi-richard-gasquet-fait-des-ravages-dans-un-autre-sport-que-le-tennis",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T12:27+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Gasquet-e1753276611928-1024x567.jpg",
+   "titre": "Retraité depuis un an et demi, Richard Gasquet fait des ravages dans un autre sport que le tennis !",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-meme-quand-la-pression-est-forte-dans-les-moments-clefs-dun-match-il-ne-faut-jamais-oublier-ceci",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T11:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-poing-1024x511.jpeg",
+   "titre": "Jannik Sinner : « Même quand la pression est forte dans les moments clefs d’un match, il ne faut jamais oublier ceci »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-les-gens-sont-choques-quand-je-dis-que-que-carlos-alcaraz-et-jannik-sinner-frappent-plus-fort-que-roger-federer-rafael-nadal-et-novak-djokovic-mais-les-chiffres-sont-extremem",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T11:24+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Mouratoglou-675-1024x527.jpg",
+   "titre": "Patrick Mouratoglou : « Les gens sont choqués quand je dis que Carlos Alcaraz et Jannik Sinner frappent plus fort que Roger Federer, Rafael Nadal et Novak Djokovic, mais les chiffres sont extrêmement clairs »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/17-decembre-1980-jour-ou-becker-ecrase-wilander-finale-coupe-davis-312823.html",
    "source": "Tennis Majors",
    "langue": "fr",
    "date": "2026-12-17T11:00+00:00",
    "image": null,
    "titre": "17 décembre 1989 : Le jour où Becker a écrasé Wilander en finale de la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/certains-predisaient-que-sans-juan-carlos-ferrero-carlos-alcaraz-allait-se-planter-et-ne-remporterait-rien-mais-sil-ne-setait-pas-blesse-la-saison-aurait-pu-etre-historique-affirme-jose-m",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T10:26+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Ferrero-1024x553.jpeg",
+   "titre": "« Certains prédisaient que, sans Juan Carlos Ferrero, Carlos Alcaraz allait se planter et ne remporterait rien. Mais s’il ne s’était pas blessé, la saison aurait pu être historique », affirme José Moron",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/moise-kouame-novak-djokovic-carlos-alcaraz-et-jannik-sinner-ne-sont-pas-parfaits-et-moi-apres-roland-garros-jai-vraiment-voulu-etre-lhomme-parfait-mais-jai-compris-que-cest-impossible",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T09:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Kouame-conf-presse-RG-1024x539.jpeg",
+   "titre": "Moïse Kouame : « Novak Djokovic, Carlos Alcaraz et Jannik Sinner ne sont pas parfaits. Et moi après Roland-Garros, j’ai vraiment voulu être l’homme parfait mais j’ai compris que c’est impossible »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-gros-aveu-dun-pilier-du-top-20-cest-la-premiere-fois-que-je-ressens-ca-jai-traverse-cette-saison-une-periode-pendant-laquelle-jetais-un-peu-perdu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T09:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Australie-De-Minaur-1379-1024x531.jpg",
+   "titre": "Le gros aveu d’un pilier du Top 20 : « C’est la première fois que je ressens ça. J’ai traversé cette saison une période pendant laquelle j’étais un peu perdu »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/mats-wilander-sur-jannik-sinner-absent-depuis-cinq-mois-je-pense-quil-se-rend-compte-de-quelque-chose-sil-veut-battre-carlos-alcaraz",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T08:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Sinner-2.jpeg",
+   "titre": "Mats Wilander sur Jannik Sinner, absent depuis cinq mois : « Je pense qu’il se rend compte de quelque chose s’il veut battre Carlos Alcaraz… »",
    "blessure": false
   },
   {
@@ -3637,145 +3772,6 @@
    "date": "2026-12-04T13:33+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2022/03/Potapova-service-RG-2019-1024x454.png",
    "titre": "Anastasia Potapova (28e) pousse l’indécence jusqu’au bout : « Au fond de moi, je suis toujours russe. Toute personne sensée comprend pourquoi j’ai dû changer de nationalité sportive pour faciliter mes déplacements et ma ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-top-5-hallucinant-des-plus-beaux-points-dalcaraz-en-2026",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-04T13:13+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/Capture-decran-2026-12-04-a-14.06.00.png",
-   "titre": "Le Top 5 hallucinant des plus beaux points d’Alcaraz en 2026 !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-son-avenir-pour-linstant-cest-ce-dont-jai-besoin",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-04T12:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Suisse-Wawrinka-482-2-1024x513.jpg",
-   "titre": "Stan Wawrinka sur son avenir : « Pour l’instant, c’est ce dont j’ai besoin »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/wta/tennis-au-fond-de-moi-je-suis-toujours-russe-potapova-avoue-etre-devenue-autrichienne-par-interet_AN-202612040482.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-04T12:16+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/FR2jvMffLmSxxgmfA55pM8uIy_w=/0x147:2048x1299/800x0/images/Anastasia-Potapova-lors-du-WTA-1000-de-Cincinnati-le-16-aout-2026-2395770.jpg",
-   "titre": "Tennis: \"au fond de moi, je suis toujours russe\", Potapova avoue être devenue autrichienne par intérêt",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-je-jouais-a-ce-niveau-depuis-dix-ans-mais-cela-navait-jamais-suffi-pour-remporter-un-titre-du-grand-chelem-il-y-avait-toujours-quelque-chose-qui-nallait-pas",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-04T11:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Zverev-victoire-banc-RG-2026-1-1024x542.jpeg",
-   "titre": "Alexander Zverev : « Je jouais à ce niveau depuis dix ans, mais cela n’avait jamais suffi pour remporter un titre du Grand Chelem. Il y avait toujours quelque chose qui n’allait pas »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/andy-murray-sur-le-big-4-avec-roger-federer-rafael-nadal-et-novak-djokovic-je-suis-tout-a-fait-conscient-de-ma-place-dans-la-hierarchie-mais-il-y-a-eu-une-periode-au-milieu-de-ma-carriere-ou-l",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-04T10:52+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Murray-regard--1024x512.jpeg",
-   "titre": "Andy Murray sur le Big 4 avec Roger Federer, Rafael Nadal et Novak Djokovic : « Je suis tout à fait conscient de ma place dans la hiérarchie, mais il y a eu une période, au milieu de ma carrière, où la plupart des tourno",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/4-decembre-1985-le-jour-ou-zivojinovic-mangeait-un-sandwich-pendant-que-mcenroe-palabrait-310777.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-04T10:25+00:00",
-   "image": null,
-   "titre": "4 décembre 1985 : Le jour où Zivojinovic mangeait un sandwich pendant que McEnroe palabrait",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/dix-jours-apres-son-operation-jannik-sinner-donne-des-nouvelles",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-04T09:54+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Sinner-323-1024x543.jpg",
-   "titre": "Dix jours après son opération, Jannik Sinner donne des nouvelles",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/taylor-fritz-defend-indirectement-carlos-alcaraz-les-gens-ne-comprennent-pas",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-04T09:25+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Fritz-presse-conf--1024x535.jpeg",
-   "titre": "Taylor Fritz défend indirectement Carlos Alcaraz : « Les gens ne comprennent pas »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/toni-nadal-jai-dit-quelques-fois-a-rafael-au-sujet-de-federer-il-y-a-des-moments-ou-cest-impossible-de-jouer-contre-lui-mais-tu-dois-etre-la-parce-que-cest-difficile-pour-lui-de-mainten",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-04T08:26+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/05/Toni-Nadal-1024x555.jpeg",
-   "titre": "Toni Nadal : « J’ai dit quelques fois à Rafael au sujet de Federer : ‘Il y a des moments où c’est impossible de jouer contre lui, mais tu dois être là parce que c’est difficile pour lui de maintenir tout le temps ce nive",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/australian-open-news/december-4-1985-zivojinovics-snack-break-enrages-mcenroe-311091.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-04T08:00+00:00",
-   "image": null,
-   "vo": "December 4, 1985: The day John McEnroe was enraged by Zivojinovic’s sandwich break",
-   "titre": "4 décembre 1985 : le jour où John McEnroe s'est mis en colère à cause de la pause sandwich de Zivojinovic",
-   "titre_fr": "4 décembre 1985 : le jour où John McEnroe s'est mis en colère à cause de la pause sandwich de Zivojinovic",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/john-isner-sur-le-petit-frere-de-carlos-alcaraz-le-dernier-vainqueur-de-wimbledon-chez-les-juniors-ma-dit-quil-allait-poser-probleme",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-04T07:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Isner-face-RG-2021-e1680354560116-1024x499.jpeg",
-   "titre": "John Isner sur le petit frère de Carlos Alcaraz : « Le dernier vainqueur de Wimbledon chez les juniors m’a dit qu’il allait poser problème »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/nicolas-escude-quand-jentends-certains-dire-quil-faut-passer-les-grands-chelems-en-trois-sets-ca-me-fait-bondir-arretez-de-raconter-nimporte-quoi-cest-lessence-meme-de-notre-sport",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-03T18:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Escude-1024x603.jpeg",
-   "titre": "Nicolas Escudé : « Quand j’entends certains dire qu’il faut passer les Grands Chelems en trois sets, ça me fait bondir. Arrêtez de raconter n’importe quoi. C’est l’essence même de notre sport »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/paolo-bertolucci-previent-jannik-sinner-il-ne-doit-absolument-pas-faire-cela",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-03T17:43+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
-   "titre": "Paolo Bertolucci prévient Jannik Sinner : « Il ne doit absolument pas faire cela »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/toni-nadal-sans-langue-de-bois-sur-la-coupe-davis-le-niveau-etait-vraiment-bas-sans-vouloir-denigrer-certains-joueurs-les-grandes-competitions-ont-toujours-tire-leur-prestige-non-seulement-de-la",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-03T16:47+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-saladier-1024x530.jpeg",
-   "titre": "Toni Nadal sans langue de bois sur la Coupe Davis : « Le niveau était vraiment bas. Sans vouloir dénigrer certains joueurs, les grandes compétitions ont toujours tiré leur prestige non seulement de la tradition et de la ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/dimitrov-the-first-big-name-of-the-open-occitanie-2027-in-montpellier-868133.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-03T15:54+00:00",
-   "image": null,
-   "vo": "Dimitrov, the first big name of the Open Occitanie 2027 in Montpellier",
-   "titre": "Dimitrov, le premier grand nom de l’Open Occitanie 2027 à Montpellier",
-   "titre_fr": "Dimitrov, le premier grand nom de l’Open Occitanie 2027 à Montpellier",
    "blessure": false
   }
  ]

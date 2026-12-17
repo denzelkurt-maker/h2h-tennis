@@ -2736,6 +2736,366 @@
    "Hard",
    1,
    125
+  ],
+  [
+   "2027-02-08",
+   "Chennai Open Challenger",
+   "Chennai",
+   "India",
+   "Hard",
+   0,
+   50
+  ],
+  [
+   "2027-02-08",
+   "Monastir Open",
+   "Monastir",
+   "Tunisia",
+   "Hard",
+   0,
+   50
+  ],
+  [
+   "2027-02-08",
+   "Queensland International II",
+   "Brisbane",
+   "Australia",
+   "Hard",
+   0,
+   75
+  ],
+  [
+   "2027-02-08",
+   "Teréga Open Pau–Pyrénées",
+   "Pau",
+   "France",
+   "Hard",
+   1,
+   125
+  ],
+  [
+   "2027-02-15",
+   "Monastir Open II",
+   "Monastir",
+   "Tunisia",
+   "Hard",
+   0,
+   50
+  ],
+  [
+   "2027-02-15",
+   "Play In Challenger",
+   "Lille",
+   "France",
+   "Hard",
+   1,
+   125
+  ],
+  [
+   "2027-02-15",
+   "Pune Challenger",
+   "Pune",
+   "India",
+   "Hard",
+   0,
+   50
+  ],
+  [
+   "2027-02-22",
+   "Open Saint-Brieuc",
+   "Saint-Brieuc",
+   "France",
+   "Hard",
+   1,
+   100
+  ],
+  [
+   "2027-02-22",
+   "Pune Challenger II",
+   "Pune",
+   "India",
+   "Hard",
+   0,
+   50
+  ],
+  [
+   "2027-03-01",
+   "Brasília Tennis Open",
+   "Brasília",
+   "Brazil",
+   "Clay",
+   0,
+   75
+  ],
+  [
+   "2027-03-01",
+   "Challenger Città di Lugano",
+   "Lugano",
+   "Switzerland",
+   "Hard",
+   1,
+   75
+  ],
+  [
+   "2027-03-01",
+   "Delhi Open",
+   "New Delhi",
+   "India",
+   "Hard",
+   0,
+   50
+  ],
+  [
+   "2027-03-01",
+   "Rwanda Challenger",
+   "Kigali",
+   "Rwanda",
+   "Clay",
+   0,
+   75
+  ],
+  [
+   "2027-03-01",
+   "Thionville Open",
+   "Thionville",
+   "France",
+   "Hard",
+   1,
+   100
+  ],
+  [
+   "2027-03-08",
+   "Arizona Tennis Classic",
+   "Phoenix",
+   "United States",
+   "Hard",
+   0,
+   175
+  ],
+  [
+   "2027-03-08",
+   "Challenger La Manche",
+   "Cherbourg-en-Cotentin",
+   "France",
+   "Hard",
+   1,
+   75
+  ],
+  [
+   "2027-03-08",
+   "Challenger de Santiago",
+   "Santiago",
+   "Chile",
+   "Clay",
+   0,
+   75
+  ],
+  [
+   "2027-03-08",
+   "Copa Cap Cana",
+   "Cap Cana",
+   "Dominican Republic",
+   "Hard",
+   0,
+   175
+  ],
+  [
+   "2027-03-08",
+   "Crete Challenger",
+   "Hersonissos",
+   "Greece",
+   "Hard",
+   0,
+   50
+  ],
+  [
+   "2027-03-08",
+   "Rwanda Challenger II",
+   "Kigali",
+   "Rwanda",
+   "Clay",
+   0,
+   100
+  ],
+  [
+   "2027-03-15",
+   "Crete Challenger II",
+   "Hersonissos",
+   "Greece",
+   "Hard",
+   0,
+   50
+  ],
+  [
+   "2027-03-15",
+   "Morelos Open",
+   "Cuernavaca",
+   "Mexico",
+   "Hard",
+   0,
+   75
+  ],
+  [
+   "2027-03-15",
+   "Murcia Open",
+   "Murcia",
+   "Spain",
+   "Clay",
+   0,
+   75
+  ],
+  [
+   "2027-03-15",
+   "Zadar Open",
+   "Zadar",
+   "Croatia",
+   "Clay",
+   0,
+   75
+  ],
+  [
+   "2027-03-22",
+   "Banorte Tennis Open",
+   "San Luis Potosí",
+   "Mexico",
+   "Clay",
+   0,
+   75
+  ],
+  [
+   "2027-03-22",
+   "Kia Open Bucaramanga",
+   "Bucaramanga",
+   "Colombia",
+   "Clay",
+   0,
+   50
+  ],
+  [
+   "2027-03-22",
+   "Latin America Open",
+   "São Paulo",
+   "Brazil",
+   "Clay",
+   0,
+   100
+  ],
+  [
+   "2027-03-22",
+   "Montemar Challenger",
+   "Alicante",
+   "Spain",
+   "Clay",
+   0,
+   100
+  ],
+  [
+   "2027-03-22",
+   "Morelia Open",
+   "Morelia",
+   "Mexico",
+   "Hard",
+   0,
+   125
+  ],
+  [
+   "2027-03-22",
+   "Napoli Tennis Cup",
+   "Naples",
+   "Italy",
+   "Clay",
+   0,
+   125
+  ],
+  [
+   "2027-03-22",
+   "Yokkaichi Challenger",
+   "Yokkaichi",
+   "Japan",
+   "Hard",
+   0,
+   50
+  ],
+  [
+   "2027-03-29",
+   "Campeonato Internacional de Tênis de Campinas",
+   "Campinas",
+   "Brazil",
+   "Clay",
+   0,
+   75
+  ],
+  [
+   "2027-03-29",
+   "Mexico City Open",
+   "Mexico City",
+   "Mexico",
+   "Clay",
+   0,
+   125
+  ],
+  [
+   "2027-03-29",
+   "Miyazaki Challenger",
+   "Miyazaki",
+   "Japan",
+   "Hard",
+   0,
+   50
+  ],
+  [
+   "2027-03-29",
+   "Open Città della Disfida",
+   "Barletta",
+   "Italy",
+   "Clay",
+   0,
+   75
+  ],
+  [
+   "2027-03-29",
+   "Open Comunidad de Madrid",
+   "Madrid",
+   "Spain",
+   "Clay",
+   0,
+   50
+  ],
+  [
+   "2027-04-05",
+   "Monza Open",
+   "Monza",
+   "Italy",
+   "Clay",
+   0,
+   125
+  ],
+  [
+   "2027-04-05",
+   "Open Menorca",
+   "Menorca",
+   "Spain",
+   "Clay",
+   0,
+   100
+  ],
+  [
+   "2027-04-05",
+   "Santa Cruz Challenger",
+   "Santa Cruz de la Sierra",
+   "Bolivia",
+   "Clay",
+   0,
+   75
+  ],
+  [
+   "2027-04-05",
+   "Savannah Challenger",
+   "Savannah",
+   "United States",
+   "Clay",
+   0,
+   75
   ]
  ],
  "colonnes_challenger": [
@@ -2747,10 +3107,10 @@
   "salle",
   "categorie"
  ],
- "challenger_maj": "2026-12-16T19:09+00:00",
+ "challenger_maj": "2026-12-17T16:57+00:00",
  "challenger_source": "Wikipédia (CC BY-SA 4.0), pages « AAAA ATP Challenger Tour »",
  "sonde_classement": {
-  "date": "2026-12-17T08:54+00:00",
+  "date": "2026-12-17T16:57+00:00",
   "essais": [
    {
     "url": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/rankings",
