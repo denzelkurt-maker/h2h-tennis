@@ -1,6 +1,6 @@
 # Contrôle de l'appli
 
-- Date (UTC) : 2026-12-16T18:54:32.232Z
+- Date (UTC) : 2026-12-17T11:03:43.260Z
 - Version de l'appli : 0.11.0
 - État : **OK**
 
@@ -14,12 +14,12 @@
 ```json
 {
  "public": {
-  "duree_chargement_s": 2.293,
+  "duree_chargement_s": 3.665,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 359476,
-   "joueurs": 11968,
-   "tournois": 10577,
+   "matchs": 359664,
+   "joueurs": 11979,
+   "tournois": 10583,
    "doublons": 0,
    "complements_dechiffres": false,
    "classement": {
@@ -53,10 +53,10 @@
    },
    "depuis_juin": {
     "Challenger tableau": {
-     "matchs": 4160,
-     "score_complet": 2294,
+     "matchs": 4222,
+     "score_complet": 2324,
      "stats": 0,
-     "score_complet_pct": 55.1
+     "score_complet_pct": 55
     },
     "Challenger qualifications": {
      "matchs": 3373,
@@ -65,8 +65,8 @@
      "score_complet_pct": 59.7
     },
     "ITF": {
-     "matchs": 10666,
-     "score_complet": 6177,
+     "matchs": 10792,
+     "score_complet": 6244,
      "stats": 0,
      "score_complet_pct": 57.9
     },
@@ -86,11 +86,11 @@
   }
  },
  "complet": {
-  "duree_chargement_s": 2.155,
+  "duree_chargement_s": 2.898,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 360119,
-   "joueurs": 11996,
+   "matchs": 360227,
+   "joueurs": 12000,
    "tournois": 10585,
    "doublons": 0,
    "complements_dechiffres": true,
@@ -125,9 +125,9 @@
    },
    "depuis_juin": {
     "Challenger tableau": {
-     "matchs": 4348,
-     "score_complet": 4341,
-     "stats": 4068,
+     "matchs": 4377,
+     "score_complet": 4368,
+     "stats": 4091,
      "score_complet_pct": 99.8
     },
     "Challenger qualifications": {
@@ -137,8 +137,8 @@
      "score_complet_pct": 99.8
     },
     "ITF": {
-     "matchs": 10969,
-     "score_complet": 10932,
+     "matchs": 11048,
+     "score_complet": 11011,
      "stats": 4234,
      "score_complet_pct": 99.7
     },
