@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T19:09+00:00",
+ "maj": "2026-12-17T01:37+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-17-1984-a-first-ever-davis-cup-defeat-for-john-mcenroe-and-peter-fleming-521647.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-17T14:15+00:00",
+   "image": null,
+   "vo": "December 17, 1984: The day McEnroe and Fleming were defeated for the first time in the Davis Cup",
+   "titre": "17 décembre 1984 : le jour où McEnroe et Fleming ont été battus pour la première fois en Coupe Davis",
+   "titre_fr": "17 décembre 1984 : le jour où McEnroe et Fleming ont été battus pour la première fois en Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/17-decembre-1980-jour-ou-becker-ecrase-wilander-finale-coupe-davis-312823.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-17T11:00+00:00",
+   "image": null,
+   "titre": "17 décembre 1989 : Le jour où Becker a écrasé Wilander en finale de la Coupe Davis",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/alexander-zverev-senior-pere-et-coach-de-sascha-elu-meilleur-entraineur-de-lannee-on-se-rend-compte-que-tout-le-travail-que-lon-a-fourni-a-ete-reconnu-par-le-public-et-par-ses-collegues-et",
    "source": "We Love Tennis",
@@ -203,6 +223,17 @@
    "date": "2026-12-16T08:25+00:00",
    "image": null,
    "titre": "Champion UTS, Next Gen ATP Finals, finale de Masters 1000 : tout ce que vous avez toujours voulu savoir sur Brandon Nakashima (sans prendre le temps de chercher)",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/b-nak-virginia-federer-11-questions-about-brandon-nakashima-442643.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-16T08:25+00:00",
+   "image": null,
+   "vo": "UTS champion, Next Gen ATP Finals, Masters 1000 final: Everything you always wanted to know about Brandon Nakashima (but never had time to find out)",
+   "titre": "Champion de l’UTS, Next Gen ATP Finals, finale des Masters 1000 : tout ce que vous avez toujours voulu savoir sur Brandon Nakashima (mais que vous n’avez jamais eu le temps de découvrir)",
+   "titre_fr": "Champion de l’UTS, Next Gen ATP Finals, finale des Masters 1000 : tout ce que vous avez toujours voulu savoir sur Brandon Nakashima (mais que vous n’avez jamais eu le temps de découvrir)",
    "blessure": false
   },
   {
@@ -3745,35 +3776,6 @@
    "date": "2026-12-03T13:50+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2022/02/Federer-Wawrinka-double-IW-2014-1024x568.jpg",
    "titre": "Stan Wawrinka sur l’ombre de Roger Federer : « Je n’ai jamais été quelqu’un qui avait besoin qu’on dise de moi : ‘Il est tellement bon. Regardez ce jeune joueur, il a l’air incroyable’. »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-3-1995-the-day-pete-sampras-found-his-clay-feet-and-won-the-davis-cup-518630.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-03T13:13+00:00",
-   "image": null,
-   "vo": "December 3, 1995: The day Pete Sampras found his feet on clay and won the Davis Cup",
-   "titre": "3 décembre 1995 : le jour où Pete Sampras a trouvé ses marques sur terre battue et remporté la Coupe Davis",
-   "titre_fr": "3 décembre 1995 : le jour où Pete Sampras a trouvé ses marques sur terre battue et remporté la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jo-wilfried-tsonga-sur-le-grand-espoir-du-tennis-francais-meme-a-11-ans-on-voyait-deja-quil-avait-quelque-chose-de-different-il-se-comportait-comme-un-vrai-pro",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-03T12:48+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Tsonga-1024x507.jpeg",
-   "titre": "Jo-Wilfried Tsonga sur le grand espoir du tennis français : « Même à 11 ans, on voyait déjà qu’il avait quelque chose de différent. Il se comportait comme un vrai pro »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/toni-nadal-a-lexception-notable-de-sinner-et-alcaraz-il-nest-pas-rare-de-voir-des-joueurs-actuels-du-top-10-battus-par-des-adversaires-dun-calibre-nettement-inferieur",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-03T12:26+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Toni-Nadal-RG-2025-1024x523.jpg",
-   "titre": "Toni Nadal : « À l’exception notable de Sinner et Alcaraz, il n’est pas rare de voir des joueurs actuels du top 10 battus par des adversaires d’un calibre nettement inférieur. Murray, Del Potro, Ferrer ou Wawrinka subiss",
    "blessure": false
   }
  ]
