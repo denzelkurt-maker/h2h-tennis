@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T16:57+00:00",
+ "maj": "2026-12-17T22:30+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,10 +15,10 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 2726",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 6724",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 18 articles",
+  "We Love Tennis": "ok, 17 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 24 articles",
   "franceinfo": "ok, 18 articles",
@@ -29,12 +29,57 @@
  },
  "articles": [
   {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-lhomme-le-plus-important-de-sa-carriere-je-crois-quil-ny-a-pas-eu-un-seul-jour-ou-je-nai-pas-eu-envie-de-mentrainer-avec-lui",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T18:59+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/STAN_WAWRINKA-8-1024x581.jpg",
+   "titre": "Stan Wawrinka sur l’homme le plus important de sa carrière : « Je crois qu’il n’y a pas eu un seul jour où je n’ai pas eu envie de m’entraîner avec lui »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andrey-rublev-sur-la-nouvelle-realite-du-circuit-le-tennis-a-beaucoup-change-ces-cinq-dernieres-annees-la-technique-na-plus-dimportance",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T18:25+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/08/Rublev-1024x549.jpeg",
+   "titre": "Andrey Rublev sur la nouvelle réalité du circuit : « Le tennis a beaucoup changé ces cinq dernières années. La technique n’a plus d’importance »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-revelation-de-la-saison-devoilee-et-cest-tout-sauf-une-surprise",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T17:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Jodar-wim-1024x532.jpeg",
+   "titre": "La révélation de la saison dévoilée, et c’est tout sauf une surprise",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-reaction-de-sinner-apres-avoir-encore-battu-alcaraz-et-djokovic-cest-une-recompense-speciale-peut-etre-lune-des-plus-speciales",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T16:51+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-public-wim-1024x550.jpeg",
+   "titre": "La réaction de Sinner après avoir encore battu Alcaraz et Djokovic : « C’est une récompense spéciale, peut-être l’une des plus spéciales »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/jannik-sinner-devance-encore-carlos-alcaraz-pour-un-prix-tres-special",
    "source": "We Love Tennis",
    "langue": "fr",
    "date": "2026-12-17T16:17+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-public-1024x538.jpeg",
    "titre": "Jannik Sinner devance encore Carlos Alcaraz pour un prix très spécial",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-devance-encore-carlos-alcaraz-pour-un-prix-tres-particulier",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T16:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-public-1024x538.jpeg",
+   "titre": "Jannik Sinner devance encore Carlos Alcaraz pour un prix très particulier",
    "blessure": false
   },
   {
@@ -3728,51 +3773,6 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2023/02/Federer-Nadal-Djokovic.jpeg",
    "titre": "Rick Macci prévient Federer, Nadal et Djokovic : « S’il ne se blesse pas, il deviendra le plus grand joueur de tous les temps, car nous n’avons jamais rien vu de tel »",
    "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/murray-sur-federer-nadal-et-djokovic-cetait-sans-doute-le-meilleur-sur-le-plan-tactique-il-etait-extraordinaire-pour-sadapter-en-cours-de-match",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-04T15:40+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Federer-Nadal-Djokovic-Murray-hommage-RG-2025-1024x555.jpeg",
-   "titre": "Murray sur Federer, Nadal et Djokovic : « C’était sans doute le meilleur sur le plan tactique. Il était extraordinaire pour s’adapter en cours de match »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-alcaraz-peut-en-cacher-un-autre-imaginez-simplement-carlos-cinq-ans-plus-jeune-mais-avec-exactement-la-meme-technique",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-04T15:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-revers-2-1024x515.jpeg",
-   "titre": "Un Alcaraz peut en cacher un autre : « Imaginez simplement Carlos cinq ans plus jeune, mais avec exactement la même technique »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-nouveau-look-improbable-de-daniil-medvedev",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-04T14:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-1-1024x551.jpeg",
-   "titre": "Le nouveau look improbable de Daniil Medvedev",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Alexander-bublik-encense-carlos-alcaraz-s-il-veut-depasser-le-big-three-il-le-fera/1748443#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-04T14:25+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/alexander-bublik-ne-cache-pas-son-admiration-pour-carlos-alcaraz-f-faugere-l-equipe/1500000002667937/157:217,1831:1332-828-552-75/5fb46.jpg",
-   "titre": "Alexander Bublik encense Carlos Alcaraz : « S'il veut dépasser le Big Three, il le fera »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/wta/anastasia-potapova-28e-pousse-lindecence-jusquau-bout-au-fond-de-moi-je-suis-toujours-russe-toute-personne-sensee-comprend-pourquoi-jai-du-changer-de-nationalite-sportive-pour-fac",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-04T13:33+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/03/Potapova-service-RG-2019-1024x454.png",
-   "titre": "Anastasia Potapova (28e) pousse l’indécence jusqu’au bout : « Au fond de moi, je suis toujours russe. Toute personne sensée comprend pourquoi j’ai dû changer de nationalité sportive pour faciliter mes déplacements et ma ",
-   "blessure": false
   }
  ]
 }
