@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T01:37+00:00",
+ "maj": "2026-12-17T08:54+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 1862",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 14 articles",
+  "We Love Tennis": "ok, 15 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 18 articles",
@@ -46,6 +46,33 @@
    "date": "2026-12-17T11:00+00:00",
    "image": null,
    "titre": "17 décembre 1989 : Le jour où Becker a écrasé Wilander en finale de la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-murray-quand-jai-entraine-novak-djokovic-ce-netait-pas-lui-qui-me-disait-de-moccuper-de-ses-raquettes-ou-dautres-choses-de-ce-genre-je-voulais-le-faire-parce-qu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T08:08+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Murray-concentre-1024x531.jpeg",
+   "titre": "Andy Murray : « Quand j’ai entraîné Novak Djokovic, ce n’était pas lui qui me disait de m’occuper de ses raquettes ou d’autres choses de ce genre. Je voulais le faire parce que ça me permettait d’avoir le contrôle »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stefanos-tsitsipas-sur-la-difference-entre-nadal-et-federer-rafa-cest-presque-une-mort-par-asphyxie-il-te-prend-a-la-gorge-et-tetouffe-lentement-alors-que-roger-cest-une-mort-instantanee",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T07:42+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Stefanos-Tsitsipas-1024x555.jpeg",
+   "titre": "Stefanos Tsitsipas sur la différence entre Nadal et Federer : « Rafa, c’est presque une mort par asphyxie, il te prend à la gorge et t’étouffe lentement, alors que Roger, c’est une mort instantanée, un peu comme un tireu",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alex-corretja-previent-carlos-alcaraz-personne-ne-se-souviendra-sil-a-ete-numero-un-mondial-pendant-180-ou-273-semaines-ce-dont-on-se-souviendra-cest-sil-a-remporte-18-ou-26",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-17T07:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
+   "titre": "Alex Corretja prévient Carlos Alcaraz : « Personne ne se souviendra s’il a été numéro un mondial pendant 180 ou 273 semaines, ce dont on se souviendra, c’est s’il a remporté 18 ou 26 tournois du Grand Chelem »",
    "blessure": false
   },
   {
@@ -3749,33 +3776,6 @@
    "vo": "Dimitrov, the first big name of the Open Occitanie 2027 in Montpellier",
    "titre": "Dimitrov, le premier grand nom de l’Open Occitanie 2027 à Montpellier",
    "titre_fr": "Dimitrov, le premier grand nom de l’Open Occitanie 2027 à Montpellier",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/laveu-de-rafael-nadal-sur-sa-carriere-cest-elle-qui-ma-cause-tous-les-problemes-physiques",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-03T15:36+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Nadal-serviette-1024x553.jpeg",
-   "titre": "L’aveu de Rafael Nadal sur sa carrière : « C’est elle qui m’a causé tous les problèmes physiques »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp-wta/ann-li-31e-mondiale-en-extase-devant-roger-federer-cest-lune-des-rares-personnes-capables-de-me-faire-vraiment-perdre-la-tete-il-est-tellement-beau-a-mes-yeux-cest-un-dieu",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-03T15:18+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Federer-639-2-2-1024x601.jpg",
-   "titre": "Ann Li (31e mondiale) en extase devant Roger Federer : « C’est l’une des rares personnes capables de me faire vraiment perdre la tête. Il est tellement beau. À mes yeux, c’est un dieu »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-lombre-de-roger-federer-je-nai-jamais-ete-quelquun-qui-avait-besoin-quon-dise-de-moi-il-est-tellement-bon-regardez-ce-jeune-joueur-il-a-lair-incroyable",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-03T13:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/02/Federer-Wawrinka-double-IW-2014-1024x568.jpg",
-   "titre": "Stan Wawrinka sur l’ombre de Roger Federer : « Je n’ai jamais été quelqu’un qui avait besoin qu’on dise de moi : ‘Il est tellement bon. Regardez ce jeune joueur, il a l’air incroyable’. »",
    "blessure": false
   }
  ]
