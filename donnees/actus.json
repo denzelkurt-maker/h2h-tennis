@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T01:52+00:00",
+ "maj": "2026-12-18T15:24+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,102 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 7938",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 10425",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 17 articles",
+  "We Love Tennis": "ok, 14 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 24 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 15 articles",
-  "ESPN": "ok, 19 articles",
+  "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 21 articles",
-  "Ubitennis": "ok, 16 articles"
+  "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.ubitennis.net/2026/12/australian-open-awards-wildcards-for-2027-as-nick-kyrgios-missed-out/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-18T14:59+00:00",
+   "image": null,
+   "vo": "Australian Open Awards Wildcards For 2027 As Nick Kyrgios Missed Out",
+   "titre": "L'Open d'Australie attribue des wild-cards pour 2027, Nick Kyrgios n'en bénéficiant pas",
+   "titre_fr": "L'Open d'Australie attribue des wild-cards pour 2027, Nick Kyrgios n'en bénéficiant pas",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alex-corretja-hallucine-sur-le-nouveau-phenomene-du-circuit-je-nai-jamais-rien-vu-de-tel-je-narrive-pas-a-comprendre-comment-il-a-pu-faire-cela-en-une-seule-saison",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T14:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/06/Corretja-1024x682.jpeg",
+   "titre": "Alex Corretja hallucine sur le nouveau phénomène du circuit : « Je n’ai jamais rien vu de tel. Je n’arrive pas à comprendre comment il a pu faire cela en une seule saison »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-inquiete-les-experts-ce-qui-est-vraiment-difficile-pour-lui-cest-que-son-cas-est-different-de-celui-de-carlos-alcaraz-il-va-pratiquement-devoir-repartir-de-zero",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T13:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Sinner-wim-1024x543.jpeg",
+   "titre": "Jannik Sinner inquiète les experts : « Ce qui est vraiment difficile pour lui, c’est que son cas est différent de celui de Carlos Alcaraz. Il va pratiquement devoir repartir de zéro »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/mats-wilander-sur-celui-dont-tout-le-monde-parle-apres-alcaraz-sinner-et-zverev-il-dispose-de-nombreux-atouts-mais-sa-technique-nest-pas-geniale",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T12:43+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/09/Wilander-USO-2023-1-1024x599.jpeg",
+   "titre": "Mats Wilander sur celui dont tout le monde parle après Alcaraz, Sinner et Zverev : « Il dispose de nombreux atouts, mais sa technique n’est pas géniale »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/matteo-berrettini-maudit-comme-jamais-sexplique-apres-son-nouveau-forfait-cest-avec-regret-que-je-vous-annonce-que-je-ne-participerai-pas-a-lopen-daustralie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T12:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Berrettini-maudit-1024x555.jpeg",
+   "titre": "Matteo Berrettini, maudit comme jamais, s’explique après son nouveau forfait : « C’est avec regret que je vous annonce que je ne participerai pas à l’Open d’Australie »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/premier-forfait-important-et-cruel-pour-lopen-daustralie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T11:12+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/01/Court-central-Open-Australie-2024-ambiance-1024x683.jpeg",
+   "titre": "Premier forfait important et cruel pour l’Open d’Australie",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/wta/rennae-stubbs-croit-au-retour-de-cette-ancienne-numero-une-mondiale-en-2027-pour-moi-parmi-toutes-les-joueuses-elle-est-certainement-celle-qui-va-le-plus-apprecier-cette-intersaison",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T10:54+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Stubbs-1024x719.jpg",
+   "titre": "Rennae Stubbs croit au retour de cette ancienne numéro une mondiale en 2027 : « Pour moi, parmi toutes les joueuses, elle est certainement celle qui va le plus apprécier cette intersaison »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/kyrgios-prive-de-wild-card-a-lopen-daustralie-honnetement-je-me-fiche-completement-de-ce-que-les-gens-attendent-de-moi-je-vous-garantis-que-je-resterai-dans-lhistoire",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T09:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/08/Kyrgios-USO-2022-1024x537.jpeg",
+   "titre": "Kyrgios privé de Wild-Card à l’Open d’Australie : « Honnêtement, je me fiche complètement de ce que les gens attendent de moi. Je vous garantis que je resterai dans l’histoire…»",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/les-temps-sont-durs-pour-daniil-medvedev-en-europe-je-voyage-toujours-en-classe-economique-ou-avec-easyjet",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T09:10+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-conf-1024x584.jpeg",
+   "titre": "Les temps sont durs pour Daniil Medvedev : « En Europe, je voyage toujours en classe économique ou avec EasyJet »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/fr/wta-actualite/18-decembre-1982-le-jour-ou-chris-evert-a-inflige-deux-roues-de-velo-a-tracy-austin-522063.html",
    "source": "Tennis Majors",
@@ -38,13 +121,41 @@
    "blessure": false
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/lincroyable-anecdote-de-toni-nadal-a-propos-de-rafa-je-lui-ai-demande-comment-il-avait-pu-ne-pas-se-rendre-compte-que-sa-raquette-etait-cassee-il-ma-repondu-jai-tel",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T08:19+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/05/Toni-Nadal-1024x555.jpeg",
+   "titre": "L’incroyable anecdote de Toni Nadal à propos de Rafa : « Je lui ai demandé comment il avait pu ne pas se rendre compte que sa raquette était cassée. Il m’a répondu : “J’ai tellement l’habitude de m’en prendre à moi-même ",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/wta-tour-news/december-18-1982-the-day-chris-evert-double-bagelled-tracy-austin-521900.html",
    "source": "Tennis Majors (EN)",
    "langue": "en",
    "date": "2026-12-18T08:00+00:00",
    "image": null,
    "vo": "December 18, 1982: The day Chris Evert double-bagelled Tracy Austin",
-   "titre": "December 18, 1982: The day Chris Evert double-bagelled Tracy Austin",
+   "titre": "18 décembre 1982 : le jour où Chris Evert a battu Tracy Austin 6-0, 6-0",
+   "blessure": false,
+   "titre_fr": "18 décembre 1982 : le jour où Chris Evert a battu Tracy Austin 6-0, 6-0"
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/dominic-thiem-a-failli-ne-pas-remporter-lus-open-2020-au-debut-je-narrivais-pas-a-gerer-la-situation-javais-envie-de-rentrer-chez-moi-cetait-tout-simplement-un-choc",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T07:47+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/01/Zverev-Thiem-trofeo-01-e1670436085175-1024x535.jpg",
+   "titre": "Dominic Thiem a failli ne pas remporter l’US Open 2020 : « Au début, je n’arrivais pas à gérer la situation, j’avais envie de rentrer chez moi. C’était tout simplement un choc de jouer dans cet incroyable stade vide »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-devoile-son-secret-je-deteste-tellement-perdre-que-lorsque-je-commence-a-traverser-un-moment-difficile-que-je-commence-a-etre-mene-je-trouve-les-ressources-pour-revenir-dans-le-m",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T07:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-public-1-1024x510.jpeg",
+   "titre": "Carlos Alcaraz dévoile son secret : « Je déteste tellement perdre que, lorsque je commence à traverser un moment difficile, que je commence à être mené, je trouve les ressources pour revenir dans le match ou renverser la",
    "blessure": false
   },
   {
@@ -373,8 +484,9 @@
    "date": "2026-12-16T12:06+00:00",
    "image": null,
    "vo": "Former Croatian tennis CEO banned 18 years for giving corrupt wild cards",
-   "titre": "Former Croatian tennis CEO banned 18 years for giving corrupt wild cards",
-   "blessure": false
+   "titre": "L'ancien PDG de la Fédération croate de tennis est banni pendant 18 ans pour avoir accordé des wild cards de manière frauduleuse",
+   "blessure": false,
+   "titre_fr": "L'ancien PDG de la Fédération croate de tennis est banni pendant 18 ans pour avoir accordé des wild cards de manière frauduleuse"
   },
   {
    "lien": "https://www.welovetennis.fr/atp/un-joueur-du-top-100-aide-par-rafael-nadal-il-ma-indique-les-points-que-je-devais-ameliorer-et-les-domaines-dans-lesquels-il-voyait-une-marge-de-progression-pour-mon-jeu",
@@ -730,8 +842,9 @@
    "date": "2026-12-14T21:35+00:00",
    "image": null,
    "vo": "Cruz Hewitt, son of Lleyton, gets Australian Open wild card",
-   "titre": "Cruz Hewitt, son of Lleyton, gets Australian Open wild card",
-   "blessure": false
+   "titre": "Cruz Hewitt, fils de Lleyton, obtient une wild card pour l'Open d'Australie",
+   "blessure": false,
+   "titre_fr": "Cruz Hewitt, fils de Lleyton, obtient une wild card pour l'Open d'Australie"
   },
   {
    "lien": "https://www.tennismajors.com/atp/cruz-hewitt-popyrin-and-hunter-get-australian-open-2027-wildcards-lifting-the-australian-count-to-15-868386.html",
@@ -2098,8 +2211,9 @@
    "date": "2026-12-10T16:54+00:00",
    "image": null,
    "vo": "Frances Tiafoe to face Tommy Paul in California pickleball tournament",
-   "titre": "Frances Tiafoe to face Tommy Paul in California pickleball tournament",
-   "blessure": false
+   "titre": "Frances Tiafoe affrontera Tommy Paul lors du tournoi de pickleball en Californie",
+   "blessure": false,
+   "titre_fr": "Frances Tiafoe affrontera Tommy Paul lors du tournoi de pickleball en Californie"
   },
   {
    "lien": "https://www.welovetennis.fr/atp/cobolli-explique-que-sa-vie-a-change-depuis-sa-finale-a-roland-garros-depuis-cette-finalejai-beaucoup-plus-de-supporters-et-je-fais-beaucoup-plus-de-choses-chaque-jour",
@@ -2356,8 +2470,9 @@
    "date": "2026-12-09T21:38+00:00",
    "image": null,
    "vo": "ATP Tour cuts doubles prize money, reduces field sizes at tournaments",
-   "titre": "ATP Tour cuts doubles prize money, reduces field sizes at tournaments",
-   "blessure": false
+   "titre": "L'ATP Tour réduit les primes du double et le nombre de participants aux tournois",
+   "blessure": false,
+   "titre_fr": "L'ATP Tour réduit les primes du double et le nombre de participants aux tournois"
   },
   {
    "lien": "https://www.lequipe.fr/Tennis/Actualites/Programmation-repensee-moins-d-equipes-en-tournoi-la-nouvelle-formule-du-double-sur-l-atp-adoptee/1749711#at_medium=RSS_feeds",
@@ -2667,8 +2782,9 @@
    "date": "2026-12-09T05:01+00:00",
    "image": null,
    "vo": "Alex Eala brings a nation together to celebrate at Philippine Arena",
-   "titre": "Alex Eala brings a nation together to celebrate at Philippine Arena",
-   "blessure": false
+   "titre": "Alex Eala rassemble une nation pour célébrer à la Philippine Arena",
+   "blessure": false,
+   "titre_fr": "Alex Eala rassemble une nation pour célébrer à la Philippine Arena"
   },
   {
    "lien": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles",
@@ -2677,8 +2793,9 @@
    "date": "2026-12-09T01:41+00:00",
    "image": null,
    "vo": "Zverev, Alcaraz, Djokovic among Australian Open entries; no Sinner",
-   "titre": "Zverev, Alcaraz, Djokovic among Australian Open entries; no Sinner",
-   "blessure": false
+   "titre": "Zverev, Alcaraz et Djokovic parmi les participants à l’Open d’Australie ; Sinner absent",
+   "blessure": false,
+   "titre_fr": "Zverev, Alcaraz et Djokovic parmi les participants à l’Open d’Australie ; Sinner absent"
   },
   {
    "lien": "https://www.tennismajors.com/australian-open-news/december-9-1985-the-day-stefan-edberg-claimed-his-first-grand-slam-title-311613.html",
@@ -3665,116 +3782,6 @@
    "vo": "Australian Open 2027: dates, draw, tickets and Opening Week schedule",
    "titre": "Open d'Australie 2027 : dates, tirage au sort, billets et programme de la semaine d'ouverture",
    "titre_fr": "Open d'Australie 2027 : dates, tirage au sort, billets et programme de la semaine d'ouverture",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/roger-federer-avant-daffronter-une-pepite-du-circuit-dans-un-match-exhibition-cest-sans-aucun-doute-lun-des-joueurs-les-plus-passionnants-du-circuit",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T12:43+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/08/Federer-regard-1024x555.jpeg",
-   "titre": "Roger Federer avant d’affronter une pépite du circuit dans un match exhibition : « C’est sans aucun doute l’un des joueurs les plus passionnants du circuit »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/wta/la-dictature-des-joueuses-de-tennis-dans-le-classement-des-sportives-les-mieux-payees-de-lannee",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T12:13+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Coco-Gauff-1024x523.jpeg",
-   "titre": "La dictature des joueuses de tennis dans le classement des sportives les mieux payées de l’année",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/machac-met-fin-a-sept-ans-et-demi-de-collaboration-avec-daniel-vacek-et-engage-tillstrom-comme-entraineur-principal-811273.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-05T11:53+00:00",
-   "image": null,
-   "titre": "Machac met fin à sept ans et demi de collaboration avec Daniel Vacek et engage Tillstrom comme entraîneur principal",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/cobolli-se-separe-de-deux-membres-de-son-equipe-avant-2027-son-pere-stefano-reste-son-entraineur-811275.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-05T11:52+00:00",
-   "image": null,
-   "titre": "Cobolli se sépare de deux membres de son équipe avant 2027, son père Stefano reste son entraîneur",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-ancien-16e-mondial-sonne-le-glas-pour-novak-djokovic-il-lui-est-de-plus-en-plus-difficile-de-maintenir-un-niveau-de-performance-de-premier-plan-de-maniere-constante-pendant-deux-semaines-par-an",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T11:40+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1-1024x544.jpeg",
-   "titre": "Un ancien 16e mondial sonne le glas pour Novak Djokovic : « Il lui est de plus en plus difficile de maintenir un niveau de performance de premier plan de manière constante pendant deux semaines par an. C’est pourquoi je ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/sorana-cirstea-announces-u-turn-on-tennis-retirement/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-05T11:26+00:00",
-   "image": null,
-   "vo": "Sorana Cirstea Announces U-Turn On Tennis Retirement",
-   "titre": "Sorana Cirstea annonce son revirement de décision concernant sa retraite du tennis",
-   "titre_fr": "Sorana Cirstea annonce son revirement de décision concernant sa retraite du tennis",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/murray-sur-sa-rivalite-avec-federer-nadal-et-djokovic-a-certains-moments-de-ma-carriere-etre-3e-ou-4e-mondial-me-paraissait-insignifiant-atteindre-la-finale-de-lopen-daustralie-pour-la-cinq",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T11:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/01/Murray-conf-OA-2024-1024x560.jpeg",
-   "titre": "Murray sur sa rivalité avec Federer, Nadal et Djokovic : « À certains moments de ma carrière, être 3e ou 4e mondial me paraissait insignifiant. Atteindre la finale de l’Open d’Australie pour la cinquième fois pouvait me ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/masters-atp/5-decembre-1988-jour-ou-becker-remporte-son-premier-masters-311219.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-05T11:00+00:00",
-   "image": null,
-   "titre": "5 décembre 1988 : le jour où Boris Becker a remporté son premier Masters",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/sinner-craque-completement-et-narrive-plus-a-se-retenir",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T10:51+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-1024x536.jpeg",
-   "titre": "Sinner craque complétement et n’arrive plus à se retenir !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/A-36-ans-sorana-cirstea-renonce-a-prendre-sa-retraite/1748610#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-05T10:39+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/sorana-cirstea-sera-toujours-sur-le-circuit-wta-en-2027-a-martin-l-equipe/1500000002668576/0:0,2000:1333-828-552-75/cea43.jpg",
-   "titre": "À 36 ans, Sorana Cirstea renonce à prendre sa retraite",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/francisco-cerundolo-sur-son-premier-affrontement-face-a-rafael-nadal-il-sautait-et-courait-volontairement-pour-que-je-le-voie-il-marchait-juste-derriere-moi-a-me-respirer-dans-la-nuque",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T10:06+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/06/Cerundolo-wim-1024x468.jpeg",
-   "titre": "Francisco Cerundolo sur son premier affrontement face à Rafael Nadal : « Il sautait et courait volontairement pour que je le voie. Il marchait juste derrière moi, à me respirer dans la nuque »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-legende-bertolucci-defend-sinner-face-aux-critiques-il-a-encore-dix-ans-de-carriere-il-est-absurde-pour-lui-de-precipiter-les-choses",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T09:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-sourire-trophee-wim-1024x539.jpeg",
-   "titre": "La légende Bertolucci défend Sinner face aux critiques : « Il a encore dix ans de carrière. Il est absurde pour lui de précipiter les choses »",
    "blessure": false
   }
  ]
