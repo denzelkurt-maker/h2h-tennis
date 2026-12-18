@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T15:24+00:00",
+ "maj": "2026-12-18T20:49+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,10 +15,10 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 10425",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 15153",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 14 articles",
+  "We Love Tennis": "ok, 15 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 24 articles",
   "franceinfo": "ok, 18 articles",
@@ -28,6 +28,80 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.ubitennis.net/2026/12/matteo-berrettini-withdraws-from-australian-open-2027/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-18T18:53+00:00",
+   "image": null,
+   "vo": "Matteo Berrettini Withdraws From Australian Open 2027",
+   "titre": "Matteo Berrettini se retire de l’Open d’Australie 2027",
+   "titre_fr": "Matteo Berrettini se retire de l’Open d’Australie 2027",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/on-nous-pose-toujours-les-memes-questions-a-propos-de-djokovic-et-presque-chaque-annee-novak-arrive-et-nous-reduit-tous-au-silence-explique-un-ancien-2e-mondial",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T18:30+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Djokovic-public-OA-2025-1-1024x536.jpeg",
+   "titre": "« On nous pose toujours les mêmes questions à propos de Djokovic. Et presque chaque année, Novak arrive et nous réduit tous au silence », explique un ancien 2e mondial",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/open-australie/rarement-une-invitation-sur-un-tournoi-du-grand-chelem-naura-ete-aussi-meritee-ce-joueur-a-passe-sa-saison-a-jouer-et-il-a-termine-avec-un-palmares-hallucinant-de-111-victoires-en-147-matchs-disp",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T17:57+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Rod-Laver-Arena-court-central-ambiance-public-Open-Australie-2025-coucher-soleil-1024x561.jpeg",
+   "titre": "« Rarement une invitation sur un tournoi du Grand Chelem n’aura été aussi méritée. Ce joueur a passé sa saison à jouer et il a terminé avec un palmarès hallucinant de 111 victoires en 147 matchs disputés »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rublev-si-on-se-base-sur-les-chiffres-cest-lune-des-pires-saisons-de-ma-carriere-mais-je-suis-plutot-fier-de-moi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T17:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Rublev-5402-1024x552.jpg",
+   "titre": "Rublev : « Si on se base sur les chiffres, c’est l’une des pires saisons de ma carrière. Mais je suis plutôt fier de moi »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/une-jeune-pepite-du-circuit-previent-alcaraz-sinner-zverev-et-les-autres-je-veux-remporter-roland-garros-et-devenir-numero-1-mondial",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T16:57+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Alcaraz-Sinner-RG-2025-1024x494.jpeg",
+   "titre": "Une jeune pépite du circuit prévient Alcaraz, Sinner, Zverev et les autres : « Je veux remporter Roland-Garros et devenir numéro 1 mondial »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/daniil-medvedev-si-carlos-alcaraz-navait-pas-ete-blesse-alexander-zverev-serait-il-numero-un-aujourdhui-tres-probablement-pas-mais-dans-le-sport-il-ny-a-pas-de",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T16:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Alcaraz--1024x512.jpeg",
+   "titre": "Daniil Medvedev : « Si Carlos Alcaraz n’avait pas été blessé, Alexander Zverev serait-il numéro un aujourd’hui ? Très probablement pas. Mais dans le sport, il n’y a pas de… »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-reaction-dalcaraz-apres-avoir-devance-wawrinka-monfils-et-ruud-cest-un-trophee-incroyable-pour-moi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T15:46+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-sourire-presse-conf-1024x556.jpeg",
+   "titre": "La réaction d’Alcaraz après avoir devancé Wawrinka, Monfils et Ruud : « C’est un trophée incroyable pour moi »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/encore-un-trophee-pour-carlos-alcaraz",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-18T15:24+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Alcaraz-public-1024x455.jpeg",
+   "titre": "Encore un trophée pour Carlos Alcaraz",
+   "blessure": false
+  },
   {
    "lien": "https://www.ubitennis.net/2026/12/australian-open-awards-wildcards-for-2027-as-nick-kyrgios-missed-out/",
    "source": "Ubitennis",
@@ -43,7 +117,7 @@
    "lien": "https://www.welovetennis.fr/atp/alex-corretja-hallucine-sur-le-nouveau-phenomene-du-circuit-je-nai-jamais-rien-vu-de-tel-je-narrive-pas-a-comprendre-comment-il-a-pu-faire-cela-en-une-seule-saison",
    "source": "We Love Tennis",
    "langue": "fr",
-   "date": "2026-12-18T14:18+00:00",
+   "date": "2026-12-18T14:30+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2023/06/Corretja-1024x682.jpeg",
    "titre": "Alex Corretja hallucine sur le nouveau phénomène du circuit : « Je n’ai jamais rien vu de tel. Je n’arrive pas à comprendre comment il a pu faire cela en une seule saison »",
    "blessure": false
@@ -3708,80 +3782,6 @@
    "date": "2026-12-05T21:31+00:00",
    "image": "https://medias.lequipe.fr/img-photo-jpg/hugo-gaston-et-le-tcb-ont-decroche-un-deuxieme-titre-consecutif-p-lahalle-l-equipe/1500000002669064/0:0,2000:1333-828-552-75/6655e.jpg",
    "titre": "Boulogne-sur-Mer conserve son titre de champion de France face à Clermont, Boulogne-Billancourt sacré chez les femmes",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rublev-tranche-entre-federer-nadal-et-djokovic-cest-ladversaire-le-plus-redoutable-de-tous-cest-comme-sil-ne-faisait-rien-dextraordinaire-et-pourtant-il-parvient-toujours-a-re",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T18:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/09/Rublev-chaise--1024x512.jpeg",
-   "titre": "Rublev tranche entre Federer, Nadal et Djokovic : « C’est l’adversaire le plus redoutable de tous. C’est comme s’il ne faisait rien d’extraordinaire, et pourtant, il parvient toujours à réaliser quelque chose d’incroyabl",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-ancien-7e-mondial-recadre-vivement-carlos-alcaraz-il-a-la-memoire-courte",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T17:23+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-conf-presse-1-1024x528.jpeg",
-   "titre": "Un ancien 7e mondial recadre vivement Carlos Alcaraz : « Il a la mémoire courte »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jo-wilfried-tsonga-je-nai-jamais-vu-roger-federer-rafael-nadal-et-novak-djokovic-cramper-pendant-un-match",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T16:41+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Tsonga-Djokovic-Australie-2008-1024x421.jpg",
-   "titre": "Jo-Wilfried Tsonga : « Je n’ai jamais vu Roger Federer, Rafael Nadal et Novak Djokovic cramper pendant un match »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-classe-de-thiago-tirante-apres-la-plus-belle-victoire-de-sa-carriere-contre-novak-djokovic-jai-decide-de-ne-pas-celebrer-par-respect-pour-lui-pour-sa-carriere-et-pour-tout-ce-quil-a",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T15:30+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
-   "titre": "La classe de Thiago Tirante après la plus belle victoire de sa carrière contre Novak Djokovic : « J’ai décidé de ne pas célébrer par respect pour lui, pour sa carrière et pour tout ce qu’il accomplit »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/andrey-rublev-sur-une-fameuse-soiree-arrosee-avec-daniil-medvedev-cest-la-chose-la-plus-degoutante-quon-puisse-boire",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T14:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/12/Russie-coupe-davis-rublev-medvedev-karatsev-khachanov-donskoy-1024x683.jpeg",
-   "titre": "Andrey Rublev sur une fameuse soirée arrosée avec Daniil Medvedev : « C’est la chose la plus dégoûtante qu’on puisse boire »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/francisco-cerundolo-qui-sest-entraine-pendant-plusieurs-jours-avec-novak-djokovic-il-ne-ma-pas-vraiment-donne-de-conseils-et-cela-pour-une-raison",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T14:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/06/Cerundolo-RG-2024-1024x544.jpeg",
-   "titre": "Francisco Cerundolo, qui s’est entraîné pendant plusieurs jours avec Novak Djokovic : « Il ne m’a pas vraiment donné de conseils, et cela pour une raison »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/toni-nadal-sur-le-joueur-capable-de-rivaliser-avec-alcaraz-et-sinner-je-pense-quil-a-ses-chances-de-remporter-roland-garros",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-05T13:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/05/Toni-Nadal-1024x555.jpeg",
-   "titre": "Toni Nadal sur le joueur capable de rivaliser avec Alcaraz et Sinner : « Je pense qu’il a ses chances de remporter Roland-Garros »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/australian-open-news/australian-open-2027-dates-draw-tickets-and-opening-week-schedule-868098.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-05T13:44+00:00",
-   "image": null,
-   "vo": "Australian Open 2027: dates, draw, tickets and Opening Week schedule",
-   "titre": "Open d'Australie 2027 : dates, tirage au sort, billets et programme de la semaine d'ouverture",
-   "titre_fr": "Open d'Australie 2027 : dates, tirage au sort, billets et programme de la semaine d'ouverture",
    "blessure": false
   }
  ]
