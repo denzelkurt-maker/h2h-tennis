@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T18:51+00:00",
+ "maj": "2026-12-19T23:32+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,24 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/atp/pres-de-3-millions-d-euros-alexander-zverev-victime-d-une-vaste-escroquerie-impliquant-un-ancien-pilote-de-formule-1_AV-202612190346.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-19T19:19+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/LavG8PjsOXtlh0RjUDOJJsJVnQ4=/0x39:1792x1047/800x0/images/Alexander-Zverev-lors-de-la-finale-du-Masters-le-22-novembre-2026-2404861.jpg",
+   "titre": "Près de 3 millions d'euros: Alexander Zverev victime d'une vaste escroquerie impliquant un ancien pilote de Formule 1?",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/alexander-zverev_DN-202108310603.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-19T19:19+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Ro1b_ee7A8WZ2xsKr02jgkzHzCk=/0x40:768x472/800x0/images/Alexander-Zverev-oppose-a-Daniil-Medvedev-au-Masters-de-fin-de-saison-a-Turin-le-16-novembre-2021-1167815.jpg",
+   "titre": "Alexander Zverev",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/rafael-nadal-sur-carlos-alcaraz-si-lon-regarde-les-plus-grands-noms-de-lhistoire-des-tournois-du-grand-chelem-rares-sont-ceux-qui-en-ont-remporte-7-il-est-deja-une-legende",
    "source": "We Love Tennis",
@@ -3760,26 +3778,6 @@
    "date": "2026-12-06T17:53+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Kohlschreiber-RG-2021-e1655804821282-1024x525.jpeg",
    "titre": "Kohlschreiber (ex-16e mondial) sur la place de numéro 1 mondial de Zverev : « Le fait que Sinner et Alcaraz aient manqué une grande partie de la saison a évidemment joué en sa faveur. Mais d’une part, on ne peut pas le l",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/report-nick-kyrgios-accused-of-drunken-tirade-physical-altercation-at-charity-event/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-06T17:06+00:00",
-   "image": null,
-   "vo": "REPORT: Nick Kyrgios Accused Of Drunken Tirade, Physical Altercation At Charity Event",
-   "titre": "RÉVÉLATION : Nick Kyrgios accusé d'avoir proféré des insultes en état d'ébriété et d'avoir été impliqué dans une altercation physique lors d'un événement caritatif",
-   "titre_fr": "RÉVÉLATION : Nick Kyrgios accusé d'avoir proféré des insultes en état d'ébriété et d'avoir été impliqué dans une altercation physique lors d'un événement caritatif",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/ivan-ljubicic-ancien-coach-de-roger-federer-quand-jai-commence-a-travailler-avec-lui-mentalement-cetait-difficile-contre-rafa-nadal-parce-quil-avait-perdu-beaucoup-de-matchs-mais-apres",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T16:49+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/09/Federer-team-équipe-coach-Ljubicic-Luthi-1024x543.jpg",
-   "titre": "Ivan Ljubicic, ancien coach de Roger Federer : « Quand j’ai commencé à travailler avec lui, mentalement c’était difficile contre Rafa Nadal, parce qu’il avait perdu beaucoup de matchs. Mais après, quand il a trouvé la cl",
    "blessure": false
   }
  ]
