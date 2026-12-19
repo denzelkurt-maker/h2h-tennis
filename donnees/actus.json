@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T01:42+00:00",
+ "maj": "2026-12-19T08:37+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,12 +18,12 @@
   "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 15153",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 15 articles",
+  "We Love Tennis": "ok, 16 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 24 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 15 articles",
-  "ESPN": "erreur : no element found: line 1, column 0",
+  "ESPN": "ok, 19 articles",
   "Tennis Majors (EN)": "ok, 21 articles",
   "Ubitennis": "ok, 17 articles"
  },
@@ -46,6 +46,33 @@
    "date": "2026-12-19T08:36+00:00",
    "image": null,
    "titre": "19 décembre 1987 : Le jour où la Suède a arrêté l’improbable aventure de l’Inde en finale de la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/wawrinka-designe-son-meilleur-match-en-carriere-cetait-le-plus-complet-et-le-plus-haut-niveau-que-jaie-jamais-atteint",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T08:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/wawrinka.rvisual-4-1024x534.jpg",
+   "titre": "Wawrinka désigne son meilleur match en carrière : « C’était le plus complet et le plus haut niveau que j’aie jamais atteint »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lucas-pouille-sur-sa-longue-convalescence-ce-qui-me-genait-vraiment-cest-que-je-jouais-en-faisant-des-infiltrations-tous-les-jours-vers-le-15-20-aout-jai-toujours-tres-mal-au-poignet-donc",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T08:00+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Pouille-wim-2024-1024x541.jpeg",
+   "titre": "Lucas Pouille sur sa longue convalescence : « Ce qui me gênait vraiment, c’est que je jouais en faisant des infiltrations tous les jours. Vers le 15, 20 août, j’ai toujours très mal au poignet donc je me dis : « là c’est",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-folle-proposition-de-medvedev-qui-va-faire-parler-jai-developpe-une-autre-idee-il-faudrait-peut-etre-un-classement-pour-les-atp-finals-ne-prenant-en-compte-que-les-tournois-du-grand-c",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T07:30+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Daniil-Medvedev-conf-presse--1024x574.jpeg",
+   "titre": "La folle proposition de Medvedev qui va faire parler : « J’ai développé une autre idée il faudrait peut-être un classement pour les ATP Finals, ne prenant en compte que les tournois du Grand Chelem et les Masters 1000 »",
    "blessure": false
   },
   {
@@ -3755,33 +3782,6 @@
    "date": "2026-12-06T08:52+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Federer-Nadal-Djokovic-Murray-hommage-RG-2025-1024x555.jpeg",
    "titre": "Rafael Nadal dévoile son « Mont Rushmore » du tennis et ne s’oublie pas : « Rod Laver, Roger Federer, Novak Djokovic et moi même… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-devoile-son-mont-rushmore-du-tennis-et-ne-soublie-pas",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T08:52+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Nadal-1024x552.jpg",
-   "titre": "Rafael Nadal dévoile son « Mont Rushmore » du tennis et ne s’oublie pas…",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/bublik-rend-hommage-a-zverev-a-roland-garros-jannik-etait-present-tandis-qua-lus-open-cetait-carlos-il-ny-a-absolument-rien-a-lui-reprocher-lun-de",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T08:10+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Bublik-RG-2025-2-1024x534.jpeg",
-   "titre": "Bublik rend hommage à Zverev : « À Roland-Garros, Jannik était présent, tandis qu’à l’US Open, c’était Carlos. Il n’y a absolument rien à lui reprocher. L’un des deux était bel et bien présent à chaque fois, mais ils n’o",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/medvedev-tranche-entre-lui-meme-et-zverev-a-100-zverev-sasha-a-remporte-plus-de-tournois-du-grand-chelem-et-possede-une-medaille-dor-olympique-il-a-termine-lannee-a-la-premie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T07:51+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Medvedev-1024x535.jpeg",
-   "titre": "Medvedev tranche entre lui même et Zverev : « À 100 %, Zverev. Sasha a remporté plus de tournois du Grand Chelem et possède une médaille d’or olympique. Il a terminé l’année à la première place mondiale… »",
    "blessure": false
   }
  ]
