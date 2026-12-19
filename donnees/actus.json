@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T08:37+00:00",
+ "maj": "2026-12-19T18:51+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,138 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 15153",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 15777",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 16 articles",
+  "We Love Tennis": "ok, 17 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 24 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 15 articles",
-  "ESPN": "ok, 19 articles",
-  "Tennis Majors (EN)": "ok, 21 articles",
+  "ESPN": "erreur : no element found: line 1, column 0",
+  "Tennis Majors (EN)": "ok, 20 articles",
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-sur-carlos-alcaraz-si-lon-regarde-les-plus-grands-noms-de-lhistoire-des-tournois-du-grand-chelem-rares-sont-ceux-qui-en-ont-remporte-7-il-est-deja-une-legende",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T18:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/05/Nadal-Alcaraz-mad-2022-1024x465.jpeg",
+   "titre": "Rafael Nadal sur Carlos Alcaraz : « Si l’on regarde les plus grands noms de l’histoire des tournois du Grand Chelem, rares sont ceux qui en ont remporté 7. Il est déjà une légende »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alex-corretja-si-alexander-zverev-doit-affronter-carlos-alcaraz-jannik-sinner-ou-meme-novak-djokovic-en-finale-ou-en-demies-dun-grand-chelem-la-saison-prochaine-ses-chances-sont-bien-pl",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T17:42+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Zverev-RG-2025-1024x546.jpeg",
+   "titre": "Alex Corretja : « Si Alexander Zverev doit affronter Carlos Alcaraz, Jannik Sinner ou même Novak Djokovic en finale ou en demies d’un Grand Chelem la saison prochaine, ses chances sont bien plus grandes »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rennae-stubbs-tres-inquiete-pour-jannik-sinner-sa-situation-est-un-peu-differente-de-celle-de-carlos-alcaraz-qui-souffrait-dune-blessure-au-poignet",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T17:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-29-at-17.02.19-1024x548.jpeg",
+   "titre": "Rennae Stubbs très inquiète pour Jannik Sinner : « Sa situation est un peu différente de celle de Carlos Alcaraz, qui souffrait d’une blessure au poignet »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/nick-kyrgios-ce-qui-est-fou-chez-carlos-alcaraz-cest-quil-possede-en-quelque-sorte-ces-traits-de-caractere-de-chacun-des-trois-grands-roger-federer-rafael-nadal-et-novak-djoko",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T16:56+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Kyrgios-fatigue-banc-OA-2025-1024x517.jpeg",
+   "titre": "Nick Kyrgios : « Ce qui est fou chez Carlos Alcaraz, c’est qu’il possède en quelque sorte ces traits de caractère de chacun des trois grands, Roger Federer, Rafael Nadal et Novak Djokovic »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/comment-alexander-zverev-aurait-perdu-quasiment-3-millions-deuros-a-cause-dun-ancien-pilote-de-formule-1",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T16:26+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alexander-Zverev-1024x555.jpeg",
+   "titre": "Comment Alexander Zverev aurait perdu quasiment 3 millions d’euros à cause d’un ancien pilote de Formule 1",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rune-en-remet-une-couche-et-previent-alcaraz-sinner-et-zverev-nous-avons-discute-avec-mon-equipe-et-nous-sommes-daccord-pour-dire-quil-est-temps-de-remporter-un-titre-du-grand-chelem-l",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T15:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Rune-victoire-OA-2025-1024x515.jpeg",
+   "titre": "Rune en remet une couche et prévient Alcaraz, Sinner et Zverev : « Nous avons discuté avec mon équipe et nous sommes d’accord pour dire qu’il est temps de remporter un titre du Grand Chelem l’année prochaine »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-le-principal-probleme-du-tennis-a-toujours-ete-le-meme",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T15:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Suisse-Wawrinka-452-2-1024x534.jpg",
+   "titre": "Stan Wawrinka : « Le principal problème du tennis a toujours été le même »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/david-ferrer-nouveau-coach-dun-triple-finaliste-en-grand-chelem-le-fait-que-rafa-nadal-le-connaisse-ma-aide-je-lui-en-ai-parle-et-franchement-ca-a-ete-une-vraie-chance",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T14:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Ferrer-capitaine-Espagne-1024x560.jpeg",
+   "titre": "David Ferrer, nouveau coach d’un triple finaliste en Grand Chelem : « Le fait que Rafa Nadal le connaisse m’a aidé. Je lui en ai parlé et franchement, ça a été une vraie chance »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-nouveau-phenomene-du-circuit-apres-avoir-recu-un-trophee-bien-merite-cela-signifie-beaucoup-pour-moi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T14:27+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Jodar-victoire-1024x515.jpeg",
+   "titre": "Le nouveau phénomène du circuit, après avoir reçu un trophée bien mérité : « Cela signifie beaucoup pour moi »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-joueur-ultime-selon-lucas-pouille-avec-un-grand-absent-parmi-roger-federer-rafael-nadal-et-novak-djokovic",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T13:32+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Pouille-35-1024x571.jpg",
+   "titre": "Le joueur ultime selon Lucas Pouille avec un grand absent parmi Roger Federer, Rafael Nadal et Novak Djokovic",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/kyrgios-misses-out-as-dellavedova-schoolkate-inglis-and-micic-get-australian-open-2027-wildcards-868420.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-19T13:01+00:00",
+   "image": null,
+   "vo": "Kyrgios misses out as Dellavedova, Schoolkate, Inglis and Micic get Australian Open 2027 wildcards",
+   "titre": "Kyrgios passe à côté alors que Dellavedova, Schoolkate, Inglis et Micic obtiennent des wild-cards pour l'Open d'Australie 2027",
+   "titre_fr": "Kyrgios passe à côté alors que Dellavedova, Schoolkate, Inglis et Micic obtiennent des wild-cards pour l'Open d'Australie 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-sur-le-point-commun-entre-jannik-sinner-et-roger-federer-aucun-des-deux-na-fait-ce-choix-et-ils-sont-pourtant-devenus-les-meilleurs-au-monde",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T12:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/04/Mouratoglou-123-1024x535.jpg",
+   "titre": "Patrick Mouratoglou sur le point commun entre Jannik Sinner et Roger Federer : « Aucun des deux n’a fait ce choix et ils sont pourtant devenus les meilleurs au monde »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/gill-gross-analyste-tennis-sur-la-plus-grande-faiblesse-de-jannik-sinner-depuis-combien-dannees-est-ce-que-je-le-repete",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T11:59+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-RG-2026-1-1024x536.jpeg",
+   "titre": "Gill Gross, analyste tennis, sur la plus « grande faiblesse » de Jannik Sinner : « Depuis combien d’années est-ce que je le répète ? »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-19-1987-india-the-upstart-is-thwarted-by-sweden-in-unlikely-davis-cup-final-313121.html",
    "source": "Tennis Majors (EN)",
@@ -37,6 +156,51 @@
    "vo": "December 19, 1987: Sweden triumph over upstarts India in unlikely Davis Cup final",
    "titre": "19 décembre 1987 : la Suède triomphe des outsiders indiens lors d'une finale inattendue de la Coupe Davis",
    "titre_fr": "19 décembre 1987 : la Suède triomphe des outsiders indiens lors d'une finale inattendue de la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/les-choix-forts-de-carlos-alcaraz-avant-de-defendre-son-titre-a-lopen-daustralie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T11:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Carlos-Alcaraz-26-1024x555.jpeg",
+   "titre": "Les choix forts de Carlos Alcaraz avant de défendre son titre à l’Open d’Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/sam-querrey-ex-11e-mondial-je-ne-pretends-pas-que-ce-joueur-attire-plus-de-spectateurs-que-les-autres-mais-selon-les-regions-il-suscite-parfois-meme-davantage-dinteret-que-sinner-et-a",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T10:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Sinner-Alcaraz-1024x555.jpeg",
+   "titre": "Sam Querrey (ex-11e mondial) : « Je ne prétends pas que ce joueur attire plus de spectateurs que les autres, mais selon les régions, il suscite parfois même davantage d’intérêt que Sinner et Alcaraz »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/wilander-quand-on-devient-numero-un-mondial-a-29-ans-comme-zverev-cest-relativement-tard-je-ne-pense-pas-quil-puisse-faire-tout-ce-quil-faut-pour-la-defendre-je",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T09:59+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Wilander-1024x580.jpeg",
+   "titre": "Wilander : « Quand on devient numéro un mondial à 29 ans, comme Zverev, c’est relativement tard. Je ne pense pas qu’il puisse faire tout ce qu’il faut pour la défendre. Je ne pense pas qu’il restera numéro un »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/aujourdhui-sinner-ne-repart-evidemment-pas-de-zero-mais-presque-il-a-perdu-pres-dun-an-presque-une-saison-sil-ne-revient-pas-au-niveau-davant-tout-le-monde",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T09:31+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-1024x536.jpeg",
+   "titre": "« Aujourd’hui, Sinner ne repart évidemment pas de zéro, mais presque. Il a perdu près d’un an, presque une saison. S’il ne revient pas au niveau d’avant, tout le monde en fera les frais. Au début, il aura du mal à reveni",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/zverev-sans-detour-sur-alcaraz-et-sinner-ils-montrent-des-choses-que-lon-navait-jamais-vues-dans-le-tennis-de-haut-niveau-carlos-est-lun-des-joueurs-les-plus-spectaculaires-de",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-19T09:00+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-conf-presse-1-1024x530.jpeg",
+   "titre": "Zverev sans détour sur Alcaraz et Sinner : « Ils montrent des choses que l’on n’avait jamais vues dans le tennis de haut niveau. Carlos est l’un des joueurs les plus spectaculaires de tous les temps, Jannik est pratiquem",
    "blessure": false
   },
   {
@@ -396,6 +560,17 @@
    "date": "2026-12-17T13:14+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Djokovic-Tsitsipas-trophee-coupe-RG-2021-e1659183611621-1024x545.jpeg",
    "titre": "Stefanos Tsitsipas sur Novak Djokovic : « Il te donne l’opportunité d’attaquer et de faire des choses, mais plus le match avance et s’intensifie, plus on a l’impression que le court devient petit, parce qu’il repousse le",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/uts-news/humbert-puts-the-top-10-back-on-the-table-with-rusedski-as-his-new-ally-868402.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-17T13:05+00:00",
+   "image": null,
+   "vo": "Humbert puts the top 10 back on the table, with Rusedski as his new ally",
+   "titre": "Humbert revient dans le top 10, avec Rusedski comme nouvel allié",
+   "titre_fr": "Humbert revient dans le top 10, avec Rusedski comme nouvel allié",
    "blessure": false
   },
   {
@@ -3605,183 +3780,6 @@
    "date": "2026-12-06T16:49+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2022/09/Federer-team-équipe-coach-Ljubicic-Luthi-1024x543.jpg",
    "titre": "Ivan Ljubicic, ancien coach de Roger Federer : « Quand j’ai commencé à travailler avec lui, mentalement c’était difficile contre Rafa Nadal, parce qu’il avait perdu beaucoup de matchs. Mais après, quand il a trouvé la cl",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/julien-benneteau-previent-tout-le-monde-dans-les-deux-trois-ans-carlos-alcaraz-peut-faire-quelque-chose-que-personne-na-jamais-fait",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T16:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-coupe-trophee-Masters-1024x513.jpeg",
-   "titre": "Julien Benneteau prévient tout le monde : « Dans les deux-trois ans, Carlos Alcaraz peut faire quelque chose que personne n’a jamais fait »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/emerson-jones-sweeny-basavareddy-the-first-six-australian-open-2027-wildcards-868132.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-06T16:03+00:00",
-   "image": null,
-   "vo": "Emerson Jones, Sweeny, Basavareddy: the first six Australian Open 2027 wildcards",
-   "titre": "Emerson Jones, Sweeny, Basavareddy : les six premières wild-cards de l'Open d'Australie 2027",
-   "titre_fr": "Emerson Jones, Sweeny, Basavareddy : les six premières wild-cards de l'Open d'Australie 2027",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/there-would-be-no-coming-back-wawrinka-rules-out-a-return-from-retirement-868135.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-06T15:53+00:00",
-   "image": null,
-   "vo": "“There would be no coming back”: Wawrinka rules out a return from retirement",
-   "titre": "« Il n’y aurait pas de retour » : Wawrinka exclut un retour après sa retraite",
-   "titre_fr": "« Il n’y aurait pas de retour » : Wawrinka exclut un retour après sa retraite",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/cerundolo-apres-setre-entraine-avec-djokovic-novak-est-ultra-professionnel-il-entre-sur-le-court-se-transforme-en-tueur-puis-il-en-ressort-et-redevient-lui-meme",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T15:30+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Djokovic-RG-2026-1024x543.jpeg",
-   "titre": "Cerundolo, après s’être entraîné avec Djokovic : « Novak est ultra-professionnel. Il entre sur le court, se transforme en tueur, puis il en ressort et redevient lui-même »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/time-and-less-pressure-roger-federers-advice-for-fonseca/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-06T14:59+00:00",
-   "image": null,
-   "vo": "‘Time And Less Pressure’ – Roger Federer’s Advice For Fonseca",
-   "titre": "« Du temps et moins de pression » : les conseils de Roger Federer à Fonseca",
-   "titre_fr": "« Du temps et moins de pression » : les conseils de Roger Federer à Fonseca",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Thomas-faurel-devient-le-17e-francais-a-remporter-un-tournoi-challenger-en-2026/1748860#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-06T14:29+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/thomas-faurel-a-roland-garros-en-mai-dernier-s-mantey-l-equipe/1500000002669618/0:0,2000:1333-828-552-75/abe36.jpg",
-   "titre": "Thomas Faurel devient le 17e Français à remporter un tournoi Challenger en 2026",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-coach-mental-previent-jannik-sinner-sur-sa-blessure-il-ne-doit-pas-chercher-a-redevenir-celui-quil-etait-avant",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T14:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
-   "titre": "Un coach mental prévient Jannik Sinner sur sa blessure : « Il ne doit pas chercher à redevenir celui qu’il était avant »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/grosse-inquietude-pour-fonseca-apres-son-exhibition-avec-federer",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T13:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Fonseca-conf-RG-2025-2-1024x573.jpeg",
-   "titre": "Grosse inquiétude pour Fonseca après son exhibition avec Federer",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/karen-khachanov-mene-7-0-dans-les-confrontations-contre-carlos-alcaraz-cest-un-peu-frustrant-de-ne-pas-encore-avoir-reussi-a-le-battre-mais-il-y-a-une-chose-qui-prouve-que-jen-suis-ca",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T13:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Khachanov-1024x555.jpeg",
-   "titre": "Karen Khachanov, mené 7–0 dans les confrontations contre Carlos Alcaraz : « C’est un peu frustrant de ne pas encore avoir réussi à le battre, mais il y a une chose qui prouve que j’en suis capable »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/federer-pas-respecte-ce-nest-pas-vraiment-la-meilleure-facon-de-traiter-quelquun-comme-roger",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T12:33+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Federer-wim-1024x473.jpeg",
-   "titre": "Federer pas respecté ? « Ce n’est pas vraiment la meilleure façon de traiter quelqu’un comme Roger »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/andy-murray-sur-novak-djokovic-il-faisait-pratiquement-tout-un-peu-mieux-que-moi-mais-il-y-a-un-domaine-dans-lequel-jetais-superieur",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T11:37+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Murray-Djokovic-wim-2013-1024x526.jpg",
-   "titre": "Andy Murray sur Novak Djokovic : « Il faisait pratiquement tout un peu mieux que moi. Mais il y a un domaine dans lequel j’étais supérieur »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-apercu-pour-la-premiere-fois-en-bequilles",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T11:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-RG-1024x528.jpeg",
-   "titre": "Jannik Sinner aperçu pour la première fois en béquilles",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Apres-plus-de-huit-mois-loin-du-circuit-arthur-cazaux-reprend-avec-succes-la-competition-en-qualifications-du-challenger-de-copenhague/1748821#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-06T10:39+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Après plus de huit mois loin du circuit, Arthur Cazaux reprend avec succès la compétition en qualifications du Challenger de Copenhague",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rick-macci-est-categorique-je-nai-absolument-aucun-doute-sur-le-fait-quil-redeviendra-numero-un-mondial",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T10:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/12/Rick.jpg",
-   "titre": "Rick Macci est catégorique : « Je n’ai absolument aucun doute sur le fait qu’il redeviendra numéro un mondial »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/djokovic-revele-ladversaire-le-plus-sous-cote-de-sa-carriere-je-pense-que-les-gens-oublient-tres-souvent-quil-a-accompli-davantage-que-90-des-joueurs-dans-lhistoire-du-tennis",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T09:47+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Djokovic-conf-1024x529.jpg",
-   "titre": "Djokovic révèle l’adversaire le plus sous-côté de sa carrière : « Je pense que les gens oublient très souvent qu’il a accompli davantage que 90 % des joueurs dans l’histoire du tennis »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/6-decembre-1984-jour-sukova-empeche-navratilova-reussir-grand-chelem-311302.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-06T09:35+00:00",
-   "image": null,
-   "titre": "6 décembre 1984 : Le jour où Sukova a empêché Navratilova de réussir le Grand Chelem",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/actu/carlos-alcaraz-aurait-il-trouve-lamour",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T09:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
-   "titre": "Carlos Alcaraz aurait-il trouvé l’amour ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-aurait-il-trouve-lamour",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T09:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Masters-1024x513.jpeg",
-   "titre": "Carlos Alcaraz aurait-il trouvé l’amour ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-devoile-son-mont-rushmore-du-tennis-et-ne-soublie-pas-rod-laver-roger-federer-novak-djokovic-et-moi-meme",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T08:52+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Federer-Nadal-Djokovic-Murray-hommage-RG-2025-1024x555.jpeg",
-   "titre": "Rafael Nadal dévoile son « Mont Rushmore » du tennis et ne s’oublie pas : « Rod Laver, Roger Federer, Novak Djokovic et moi même… »",
    "blessure": false
   }
  ]
