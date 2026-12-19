@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T20:49+00:00",
+ "maj": "2026-12-19T01:42+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-19-1987-india-the-upstart-is-thwarted-by-sweden-in-unlikely-davis-cup-final-313121.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-19T11:36+00:00",
+   "image": null,
+   "vo": "December 19, 1987: Sweden triumph over upstarts India in unlikely Davis Cup final",
+   "titre": "19 décembre 1987 : la Suède triomphe des outsiders indiens lors d'une finale inattendue de la Coupe Davis",
+   "titre_fr": "19 décembre 1987 : la Suède triomphe des outsiders indiens lors d'une finale inattendue de la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/wilander-coupe-davis-atp-19-decembre-1987-le-jour-ou-la-suede-remporte-sa-troisieme-coupe-davis-contre-linde-313061.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-19T08:36+00:00",
+   "image": null,
+   "titre": "19 décembre 1987 : Le jour où la Suède a arrêté l’improbable aventure de l’Inde en finale de la Coupe Davis",
+   "blessure": false
+  },
   {
    "lien": "https://www.ubitennis.net/2026/12/matteo-berrettini-withdraws-from-australian-open-2027/",
    "source": "Ubitennis",
@@ -3762,26 +3782,6 @@
    "date": "2026-12-06T07:51+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Medvedev-1024x535.jpeg",
    "titre": "Medvedev tranche entre lui même et Zverev : « À 100 %, Zverev. Sasha a remporté plus de tournois du Grand Chelem et possède une médaille d’or olympique. Il a terminé l’année à la première place mondiale… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/australian-open-news/december-6-1984-the-day-when-sukova-prevented-navratilova-from-completing-the-calendar-year-grand-slam-311300.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-06T04:54+00:00",
-   "image": null,
-   "vo": "December 6, 1984: The day Sukova prevented Navratilova from completing the calendar-year Grand Slam",
-   "titre": "6 décembre 1984 : le jour où Suková a empêché Navrátilová de remporter le Grand Chelem de l'année civile",
-   "titre_fr": "6 décembre 1984 : le jour où Suková a empêché Navrátilová de remporter le Grand Chelem de l'année civile",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Boulogne-sur-mer-conserve-son-titre-de-champion-de-france-face-a-clermont-boulogne-billancourt-sacre-chez-les-femmes/1748742#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-05T21:31+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/hugo-gaston-et-le-tcb-ont-decroche-un-deuxieme-titre-consecutif-p-lahalle-l-equipe/1500000002669064/0:0,2000:1333-828-552-75/6655e.jpg",
-   "titre": "Boulogne-sur-Mer conserve son titre de champion de France face à Clermont, Boulogne-Billancourt sacré chez les femmes",
    "blessure": false
   }
  ]
