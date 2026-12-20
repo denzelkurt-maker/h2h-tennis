@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T05:40+00:00",
+ "maj": "2026-12-20T12:53+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 17298",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 17 articles",
+  "We Love Tennis": "ok, 19 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 24 articles",
   "franceinfo": "ok, 18 articles",
@@ -38,6 +38,42 @@
    "blessure": true
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/andy-murray-je-veux-adresser-a-stan-wawrinka-le-plus-grand-compliment-que-lon-puisse-faire-a-un-athlete",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T12:46+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/05/Murray-Wawrinka-RG-2024-1024x491.jpeg",
+   "titre": "Andy Murray : « Je veux adresser à Stan Wawrinka le plus grand compliment que l’on puisse faire à un athlète… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-annonce-la-couleur-pour-2027-ce-sera-mon-plus-grand-defi-en-esperant-que-carlos-alcaraz-et-jannik-sinner-soient-tous-les-deux-au-meilleur-de-leur-forme",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T12:08+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-presse-conf-1024x579.jpeg",
+   "titre": "Alexander Zverev annonce la couleur pour 2027 : « Ce sera mon plus grand défi, en espérant que Carlos Alcaraz et Jannik Sinner soient tous les deux au meilleur de leur forme »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/gael-monfils-sur-son-ami-stan-wawrinka-desormais-retraite-cest-une-legende-de-notre-sport-et-en-tant-que-personne-cest-un-mec-humain-drole-genereux",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T11:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/04/Monfils-Wawrinka-sourire-MC-2024-1024x535.jpg",
+   "titre": "Gaël Monfils sur son ami, Stan Wawrinka, désormais retraité : « C’est une légende de notre sport. Et en tant que personne, c’est un mec humain, drôle, généreux »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/roger-federer-a-stan-wawrinka-lors-de-sa-soiree-dadieu-jai-toujours-pu-tappeler-on-peut-vraiment-te-faire-confiance-tu-es-un-joueur-et-une-personne-incroyables",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T11:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2020/11/Wawrinka-1024x412.jpg",
+   "titre": "Roger Federer à Stan Wawrinka lors de sa soirée d’adieu : « J’ai toujours pu t’appeler, on peut vraiment te faire confiance. Tu es un joueur et une personne incroyables »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/atp/december-20-1994-lendl-bids-sombre-farewell-to-tennis-313213.html",
    "source": "Tennis Majors (EN)",
    "langue": "en",
@@ -46,6 +82,78 @@
    "vo": "December 20, 1994: Lendl bids sad farewell to tennis",
    "titre": "20 décembre 1994 : Lendl fait ses adieux au tennis avec tristesse",
    "titre_fr": "20 décembre 1994 : Lendl fait ses adieux au tennis avec tristesse",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/musetti-en-remet-une-couche-sur-sa-relation-avec-berrettini-nous-sommes-des-professionnels-linteret-de-lequipe-a-prime-sur-tout-le-reste",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T10:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Musetti-1024x610.jpeg",
+   "titre": "Musetti en remet une couche sur sa relation avec Berrettini : « Nous sommes des professionnels. L’intérêt de l’équipe a primé sur tout le reste »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lexhibition-de-wawrinka-fait-jaser-inviter-federer-a-la-ceremonie-dadieu-de-wawrinka-cest-une-idee-formidable-quant-a-la-couleur-choisie-pour-le-court-il-faudrait-denoncer-celui-qui-a-eu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T10:23+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/exhibition-Wawrinka.png",
+   "titre": "L’exhibition de Wawrinka fait jaser : « Inviter Federer à la cérémonie d’adieu de Wawrinka, c’est une idée formidable. Quant à la couleur choisie pour le court, il faudrait dénoncer celui qui a eu cette idée »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/kyrgios-dun-point-de-vue-esthetique-cest-le-meilleur-joueur-le-plus-talentueux-et-le-plus-gracieux-de-tous-les-temps",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T09:53+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Kyrgios-fatigue-banc-OA-2025-1024x517.jpeg",
+   "titre": "Kyrgios : « D’un point de vue esthétique, c’est le meilleur joueur, le plus talentueux et le plus gracieux de tous les temps »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-son-exhibition-si-javais-envie-de-faire-ca-cetait-aussi-pour-pouvoir-ramener-mes-potes-mes-amis-sur-le-terrain-et-forcement-la-premiere-personne-ca-a-ete-federer",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T09:21+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Wawrinka-Lyon-1024x553.jpg",
+   "titre": "Stan Wawrinka sur son exhibition : « Si j’avais envie de faire ça, c’était aussi pour pouvoir ramener mes potes, mes amis sur le terrain. Et forcément, la première personne, ça a été Federer »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/pres-dun-mois-apres-son-operation-de-bonnes-nouvelles-pour-sinner",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T08:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
+   "titre": "Près d’un mois après son opération, de bonnes nouvelles pour Sinner ?",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/zverev-au-debut-de-nos-carrieres-federer-nadal-et-djokovic-dominaient-totalement-puis-entre-2021-et-2022-il-y-a-eu-une-periode-ou-nous-aurions-pu-prendre-le-relais-mais",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T08:26+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-1-1024x544.jpeg",
+   "titre": "Zverev : « Au début de nos carrières, Federer, Nadal et Djokovic dominaient totalement. Puis, entre 2021 et 2022, il y a eu une période où nous aurions pu prendre le relais, mais… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/simone-tartarini-coach-de-musetti-tres-amer-au-sujet-de-la-saison-de-son-poulain-a-lopen-daustralie-il-menait-deux-sets-a-zero-contre-djokovic-lorenzo-a-lui-meme-evoque-cette-depressio",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T07:56+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Musetti-1-1024x550.jpeg",
+   "titre": "Simone Tartarini, coach de Musetti, très amer au sujet de la saison de son poulain : « À l’Open d’Australie, il menait deux sets à zéro contre Djokovic. Lorenzo a lui-même évoqué cette dépression. Il était vraiment à deu",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-magnifique-hommage-de-djokovic-pour-wawrinka-avec-son-statut-celui-dun-triple-vainqueur-en-grand-chelem-il-aurait-tres-bien-pu-ne-pas-le-faire-cela-temoigne-de-son-humilite-et-de-sa-passio",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T07:25+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Warwinka-Djokovic-Roland-Garros-2015-trophee-1024x536.jpg",
+   "titre": "Le magnifique hommage de Djokovic pour Wawrinka : « Avec son statut, celui d’un triple vainqueur en Grand Chelem, il aurait très bien pu ne pas le faire. Cela témoigne de son humilité et de sa passion pour le tennis »",
    "blessure": false
   },
   {
@@ -3666,120 +3774,6 @@
    "date": "2026-12-07T12:26+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-emotion-hommage-RG-2025-1024x552.jpeg",
    "titre": "Rafael Nadal : « Cette décision cruciale comporte des aspects positifs et négatifs, notamment pour mes fils »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/roger-federer-inquiet-pour-un-jeune-talent-du-circuit-il-ne-faut-pas-oublier-que-les-joueurs-ont-besoin-de-travailler-dans-le-calme",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T11:25+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Federer-wim-1024x473.jpeg",
-   "titre": "Roger Federer inquiet pour un jeune talent du circuit : « Il ne faut pas oublier que les joueurs ont besoin de travailler dans le calme »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/paige-lorenze-compagne-de-tommy-paul-sil-mavait-envoye-un-message-prive-jaurais-tout-de-suite-compris-ses-intentions-cest-lus-open-il-vient-pour-la",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T10:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Tommy-Paul-Queens-petite-amie-cherie-2024-1024x541.jpeg",
-   "titre": "Paige Lorenze, compagne de Tommy Paul : « S’il m’avait envoyé un message privé, j’aurais tout de suite compris ses intentions. C’est l’US Open, il vient pour la semaine, il veut coucher avec moi, puis il va passer au tou",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/december-7-1987-the-day-ivan-lendl-won-the-masters-cup-for-the-fifth-time-519586.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-07T10:30+00:00",
-   "image": null,
-   "vo": "December 7, 1987: The day Lendl won the Masters Grand Prix for the fifth time",
-   "titre": "7 décembre 1987 : le jour où Lendl a remporté le Masters Grand Prix pour la cinquième fois",
-   "titre_fr": "7 décembre 1987 : le jour où Lendl a remporté le Masters Grand Prix pour la cinquième fois",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/karen-khachanov-devoile-le-secret-dalcaraz-le-secret-de-carlos-alcaraz-reside-dans-son-instinct-et-dans-une-combinaison-de-plusieurs-facteurs-de-plus-il-nabordait-pas-la-fin-de-saiso",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T10:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Khachanov-1024x555.jpeg",
-   "titre": "Karen Khachanov dévoile le secret d’Alcaraz : « Le secret de Carlos Alcaraz réside dans son instinct et dans une combinaison de plusieurs facteurs…De plus, il n’abordait pas la fin de saison avec la même fatigue que les ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/karen-khachanov-devoile-le-secret-de-carlos-alcaraz-cela-reside-dans-son-instinct-et-dans-une-combinaison-de-facteurs",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T10:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Khachanov-1024x555.jpeg",
-   "titre": "Karen Khachanov dévoile le secret de Carlos Alcaraz : « Cela réside dans son instinct et dans une combinaison de facteurs »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/wta/potapova-essaie-de-sauver-les-meubles-cela-ne-change-en-rien-limportance-que-jaccorde-a-la-possibilite-de-representer-ce-pays-sur-la-scene-internationale",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T09:48+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Potapova-1065-1024x498.jpg",
-   "titre": "Potapova essaie de sauver les meubles : « Cela ne change en rien l’importance que j’accorde à la possibilité de représenter ce pays sur la scène internationale »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/nick-kyrgios-slams-pat-cash-as-he-rejects-claims-of-verbally-abusing-woman-whilst-drunk/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-07T09:38+00:00",
-   "image": null,
-   "vo": "Nick Kyrgios Slams Pat Cash As He Rejects Claims Of Verbally Abusing Woman Whilst Drunk",
-   "titre": "Nick Kyrgios critique Pat Cash, qui nie avoir proféré des insultes verbales à l'encontre d'une femme alors qu'il était ivre",
-   "titre_fr": "Nick Kyrgios critique Pat Cash, qui nie avoir proféré des insultes verbales à l'encontre d'une femme alors qu'il était ivre",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/ladversaire-de-carlos-alcaraz-pour-lexhibition-au-bresil-forfait",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T08:49+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Fonseca-defaite-RG-2026-1024x501.jpeg",
-   "titre": "L’adversaire de Carlos Alcaraz pour l’exhibition au Brésil forfait !",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/sergiy-stakhovsky-sen-mele-pat-cash-ou-kyrgios-je-pense-quil-ny-a-meme-pas-a-se-demander-auquel-des-deux-je-vais-faire-confiance",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T07:53+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/08/Serhiy-Stakhovsky.jpeg",
-   "titre": "Sergiy Stakhovsky s’en mêle : « Pat Cash ou Kyrgios ? Je pense qu’il n’y a même pas à se demander auquel des deux je vais faire confiance »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/kyrgios-repond-violemment-a-son-ami-du-pat-cash-tout-crache-qui-cherche-a-attirer-lattention-a-une-epoque-ou-tout-prend-des-proportions-demesurees-decevant",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T07:07+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Kyrgios-banc-OA-2025-1024x538.jpeg",
-   "titre": "Kyrgios répond violemment à son « ami » : « Du Pat Cash tout craché, qui cherche à attirer l’attention à une époque où tout prend des proportions démesurées. Décevant »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50711409/tennis-news-nick-kyrgios-claps-back-abuse-claim",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-12-07T05:06+00:00",
-   "image": null,
-   "vo": "Australian tennis player Nick Kyrgios claps back at 'misogynistic abuse' claim",
-   "titre": "Le joueur de tennis australien Nick Kyrgios réplique aux accusations de « comportement misogyne »",
-   "blessure": false,
-   "titre_fr": "Le joueur de tennis australien Nick Kyrgios réplique aux accusations de « comportement misogyne »"
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-constat-limpide-de-federer-sur-le-tennis-actuel-lorsque-je-participais-a-un-tournoi-junior-ou-que-je-gagnais-un-titre-en-debut-de-carriere-mes-amis-ne-savaient-meme-pas-si-javais-gagne-aujo",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T18:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Federer-1-1024x539.jpeg",
-   "titre": "Le constat limpide de Federer sur le tennis actuel : « Lorsque je participais à un tournoi junior ou que je gagnais un titre en début de carrière, mes amis ne savaient même pas si j’avais gagné. Aujourd’hui, on peut suiv",
    "blessure": false
   }
  ]
