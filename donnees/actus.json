@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T23:32+00:00",
+ "maj": "2026-12-20T05:40+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,7 +15,7 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 15777",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 17298",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 17 articles",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/atp-actualite/lendl-ivan-atp-20-decembre-1994-le-jour-ou-lendl-a-officiellement-pris-sa-retraite-313193.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-20T13:49+00:00",
+   "image": null,
+   "titre": "20 décembre 1994 : Le jour où Ivan Lendl a officiellement pris sa retraite",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/december-20-1994-lendl-bids-sombre-farewell-to-tennis-313213.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-20T10:58+00:00",
+   "image": null,
+   "vo": "December 20, 1994: Lendl bids sad farewell to tennis",
+   "titre": "20 décembre 1994 : Lendl fait ses adieux au tennis avec tristesse",
+   "titre_fr": "20 décembre 1994 : Lendl fait ses adieux au tennis avec tristesse",
+   "blessure": false
+  },
   {
    "lien": "https://rmcsport.bfmtv.com/tennis/atp/pres-de-3-millions-d-euros-alexander-zverev-victime-d-une-vaste-escroquerie-impliquant-un-ancien-pilote-de-formule-1_AV-202612190346.html",
    "source": "RMC Sport",
@@ -3760,24 +3780,6 @@
    "date": "2026-12-06T18:45+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Federer-1-1024x539.jpeg",
    "titre": "Le constat limpide de Federer sur le tennis actuel : « Lorsque je participais à un tournoi junior ou que je gagnais un titre en début de carrière, mes amis ne savaient même pas si j’avais gagné. Aujourd’hui, on peut suiv",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/pat-cash-temoigne-apres-le-nouveau-derapage-de-kyrgios-il-a-gache-ce-moment-pour-bon-nombre-de-joueurs-alors-que-nous-etions-tous-la-dans-la-bonne-humeur-pour-collecter-des-fonds-au-profit-dune",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T18:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Kyrgios-fatigue-banc-OA-2025-1024x517.jpeg",
-   "titre": "Pat Cash témoigne après le nouveau dérapage de Kyrgios : « il a gâché ce moment pour bon nombre de joueurs alors que nous étions tous là dans la bonne humeur pour collecter des fonds au profit d’une association caritativ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/kohlschreiber-ex-16e-mondial-sur-la-place-de-numero-1-mondial-de-zverev-le-fait-que-sinner-et-alcaraz-aient-manque-une-grande-partie-de-la-saison-a-evidemment-joue-en-sa-faveur-mais-dune-part",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-06T17:53+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Kohlschreiber-RG-2021-e1655804821282-1024x525.jpeg",
-   "titre": "Kohlschreiber (ex-16e mondial) sur la place de numéro 1 mondial de Zverev : « Le fait que Sinner et Alcaraz aient manqué une grande partie de la saison a évidemment joué en sa faveur. Mais d’une part, on ne peut pas le l",
    "blessure": false
   }
  ]
