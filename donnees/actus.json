@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T12:53+00:00",
+ "maj": "2026-12-20T18:51+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 17298",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 19 articles",
+  "We Love Tennis": "ok, 18 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 24 articles",
   "franceinfo": "ok, 18 articles",
@@ -29,6 +29,87 @@
  },
  "articles": [
   {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-roger-federer-je-nai-jamais-eu-la-moindre-raison-detre-jaloux-de-lui",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T18:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/02/Federer-Wawrinka-double-IW-2014-1024x568.jpg",
+   "titre": "Stan Wawrinka sur Roger Federer : « Je n’ai jamais eu la moindre raison d’être jaloux de lui »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/valentin-vacherot-si-je-devais-vivre-dans-la-peau-dun-autre-joueur-pendant-une-semaine-ce-serait-lui-meme-si-ca-ne-doit-pas-etre-si-facile-quon-le-pense",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T18:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Vacherot-MC-1024x555.jpeg",
+   "titre": "Valentin Vacherot : « Si je devais vivre dans la peau d’un autre joueur pendant une semaine, ce serait lui, même si ça ne doit pas être si facile qu’on le pense »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/martina-hingis-stan-wawrinka-na-pas-simplement-evolue-aux-cotes-de-roger-federer-rafael-nadal-et-novak-djokovic-les-meilleurs-joueurs-de-son-epoque-il-les-a-tous-battus-plusieurs-fois",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T17:43+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Suisse-Wawrinka-482-2-1024x513.jpg",
+   "titre": "Martina Hingis : « Stan Wawrinka n’a pas simplement évolué aux côtés de Roger Federer, Rafael Nadal et Novak Djokovic, les meilleurs joueurs de son époque, il les a tous battus plusieurs fois ! »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/nier-que-carlos-alcaraz-est-actuellement-et-depuis-longtemps-le-joueur-de-tennis-le-plus-captivant-a-regarder-sur-le-court-cest-faire-preuve-dune-grande-etroitesse-desprit-estime-le-jour",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T17:10+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-coup-droit-1-1024x544.jpeg",
+   "titre": "« Nier que Carlos Alcaraz est actuellement, et depuis longtemps, le joueur de tennis le plus captivant à regarder sur le court, c’est faire preuve d’une grande étroitesse d’esprit », estime le journaliste German Abril",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/daniil-medvedev-sur-son-probable-coach-en-2027-pour-linstant-japprecie-beaucoup-cette-collaboration",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T16:41+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-1024x512.jpeg",
+   "titre": "Daniil Medvedev sur son probable coach en 2027 : « Pour l’instant j’apprécie beaucoup cette collaboration »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-ce-joueur-a-battu-roger-federer-a-roland-garros-alors-quil-a-sans-doute-lun-des-coups-droits-les-plus-etranges-de-lhistoire-du-tennis",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T15:40+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Mouratoglou-1024x620.jpeg",
+   "titre": "Patrick Mouratoglou : « Ce joueur a battu Roger Federer à Roland-Garros alors qu’il a sans doute l’un des coups droits les plus étranges de l’histoire du tennis »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/mats-wilander-je-ne-mattendais-pas-a-ca-de-la-part-de-carlos-alcaraz-je-ne-pensais-pas-quil-changerait-aussi-tot-dans-sa-carriere",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T15:13+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-1024x552.jpeg",
+   "titre": "Mats Wilander : « Je ne m’attendais pas à ça de la part de Carlos Alcaraz. Je ne pensais pas qu’il changerait aussi tôt dans sa carrière »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/ben-shelton-sur-stan-wawrinka-quand-nous-sommes-entraines-ensemble-lannee-derniere-a-paris-il-ma-fait-une-remarque-qui-ma-fait-comprendre-pourquoi-il-etait-devenu-un-joueur-aussi-fort",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T14:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Shelton-1024x555.jpeg",
+   "titre": "Ben Shelton sur Stan Wawrinka : « Quand nous nous sommes entraînés ensemble l’année dernière à Paris, il m’a fait une remarque qui m’a fait comprendre pourquoi il était devenu un joueur aussi fort »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/boris-becker-sur-la-photo-reunissant-roger-federer-stan-wawrinka-andy-murray-et-gael-monfils-combien-de-titres-du-grand-chelem-sur-cette-image",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T14:06+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Boris-Becker-1024x521.jpeg",
+   "titre": "Boris Becker sur la photo réunissant Roger Federer, Stan Wawrinka, Andy Murray et Gaël Monfils : « Combien de titres du Grand Chelem sur cette image ? »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/fr/atp-actualite/lendl-ivan-atp-20-decembre-1994-le-jour-ou-lendl-a-officiellement-pris-sa-retraite-313193.html",
    "source": "Tennis Majors",
    "langue": "fr",
@@ -36,6 +117,24 @@
    "image": null,
    "titre": "20 décembre 1994 : Le jour où Ivan Lendl a officiellement pris sa retraite",
    "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/wta/la-grosse-prediction-de-brad-gilbert-pour-le-debut-de-saison-2027-croyez-moi-elle-deviendra-numero-1-mondiale-a-lissue-de-lopen-daustralie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T13:42+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Brad-Gilbert-1024x555.jpeg",
+   "titre": "La grosse prédiction de Brad Gilbert pour le début de saison 2027 : « Croyez-moi, elle deviendra numéro 1 mondiale à l’issue de l’Open d’Australie »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-coup-de-gueule-dadriano-panatta-sur-la-sinner-mania-il-faut-temoigner-davantage-de-respect-a-ces-joueurs-la",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-20T13:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-Panatta-1024x555.jpeg",
+   "titre": "Le coup de gueule d’Adriano Panatta sur la Sinner-mania : « Il faut témoigner davantage de respect à ces joueurs-là »",
+   "blessure": false
   },
   {
    "lien": "https://www.welovetennis.fr/atp/andy-murray-je-veux-adresser-a-stan-wawrinka-le-plus-grand-compliment-que-lon-puisse-faire-a-un-athlete",
@@ -3673,107 +3772,6 @@
    "date": "2026-12-07T17:14+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2024/09/Federer-lunettes-1024x555.jpeg",
    "titre": "« Je pensais que Roger Federer et moi étions amis, mais il ne m’a même pas dit bonjour, il a simplement continué son chemin, et j’ai fondu en larmes », raconte Pierluigi Basile, invité au Masters Next Gen",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/uts-news/griekspoor-remplace-tsitsipas-a-luts-gothenburg-et-affrontera-humbert-en-quarts-de-finale-811301.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-07T16:50+00:00",
-   "image": null,
-   "titre": "Griekspoor remplace Tsitsipas à l’UTS Göteborg et affrontera Humbert en quarts de finale",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/medvedev-previent-alcaraz-sinner-et-zverev-je-suis-parfaitement-capable-de-remporter-a-nouveau-un-grand-chelem",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T16:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-1-1024x551.jpeg",
-   "titre": "Medvedev prévient Alcaraz, Sinner et Zverev : « Je suis parfaitement capable de remporter à nouveau un Grand Chelem »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/moise-kouame-avant-le-tournoi-le-plus-special-de-lannee-comme-il-ny-a-que-huit-joueurs-on-peut-devenir-se-faire-des-amis",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T16:10+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-pres-1024x543.jpeg",
-   "titre": "Moïse Kouame, avant le tournoi le plus spécial de l’année : « Comme il n’y a que huit joueurs, on peut devenir se faire des amis »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/matteo-berrettini-annonce-la-couleur-pour-2027-cest-mon-objectif",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T15:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Matteo-Berrettini-1024x555.jpeg",
-   "titre": "Matteo Berrettini annonce la couleur pour 2027 : « C’est mon objectif »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/joao-fonseca-apres-avoir-fait-faux-bond-a-carlos-alcaraz-je-me-sens-un-peu-mal-mais-ce-nest-rien-dinquietant-ca-ne-va-pas-mempecher-daller-en-australie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T14:25+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Fonseca-RG-2026-1024x543.jpeg",
-   "titre": "Joao Fonseca, après avoir fait faux bond à Carlos Alcaraz : « Je me sens un peu mal, mais ce n’est rien d’inquiétant, ça ne va pas m’empêcher d’aller en Australie »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Finales-atp-next-gen-moise-kouame-connait-ses-adversaires-en-phase-de-groupes/1749091#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-07T14:09+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/moise-kouame-va-decouvrir-les-finales-atp-next-gen-p-lahalle-l-equipe/1500000002670462/0:0,2000:1333-828-552-75/12ce7.jpg",
-   "titre": "Finales ATP Next Gen : Moïse Kouame connaît ses adversaires en phase de groupes",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/atp/masters-next-gen-moise-kouame-candidat-au-titre-et-a-un-incroyable-jackpot_AV-202612070553.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-07T14:00+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/TTXZGc6UblfWfA6wNZNUt_D2LNo=/0x0:2048x1152/800x0/images/Moise-Kouame-lors-du-Rolex-Paris-Masters-le-3-novembre-2026-2377260.jpg",
-   "titre": "Masters Next Gen: Moïse Kouame candidat au titre et à un incroyable jackpot",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/wta/suspendue-quatre-ans-la-laureate-de-wimbledon-2023-na-pas-dit-son-dernier-mot",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T13:59+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/07/Vondrousova-finale-wim-2023-1024x503.jpeg",
-   "titre": "Suspendue quatre ans, la lauréate de Wimbledon 2023 n’a pas dit son dernier mot !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/griekspoor-replaces-tsitsipas-at-uts-gothenburg-will-face-humbert-in-the-quarterfinals-868154.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-07T13:35+00:00",
-   "image": null,
-   "vo": "Griekspoor replaces Tsitsipas at UTS Gothenburg, will face Humbert in the quarterfinals",
-   "titre": "Griekspoor remplace Tsitsipas à l'UTS de Göteborg et affrontera Humbert en quarts de finale",
-   "titre_fr": "Griekspoor remplace Tsitsipas à l'UTS de Göteborg et affrontera Humbert en quarts de finale",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/greg-rusedski-alcaraz-et-sinner-sont-certes-assez-bons-pour-remporter-20-titres-du-grand-chelem-mais-seront-ils-capables-de-tenir-aussi-longtemps-que-federer-nadal-et-djokovic-probablement-pas",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T12:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Carlos-Alcaraz-26-1024x555.jpeg",
-   "titre": "Greg Rusedski : « Alcaraz et Sinner sont certes assez bons pour remporter 20 titres du Grand Chelem mais seront-ils capables de tenir aussi longtemps que Federer, Nadal et Djokovic ? Probablement pas »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-cette-decision-cruciale-comporte-des-aspects-positifs-et-negatifs-notamment-pour-mes-fils",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T12:26+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-emotion-hommage-RG-2025-1024x552.jpeg",
-   "titre": "Rafael Nadal : « Cette décision cruciale comporte des aspects positifs et négatifs, notamment pour mes fils »",
    "blessure": false
   }
  ]
