@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T19:19+00:00",
+ "maj": "2026-12-21T23:16+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,24 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/rafael-nadal_DN-201503030237.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-21T22:18+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Rog98immO12YbnUTXSdxdaCvPF8=/0x86:1200x761/800x0/images/-873019.jpg",
+   "titre": "Rafael Nadal",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/tennis-nadal-bientot-de-retour-sur-les-courts-aux-etats-unis_AV-202612210739.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-21T22:18+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/bZiEBBqgrYJUeNaTbSn-aFxm9EI=/0x0:2048x1152/800x0/images/Rafael-Nadal-dans-les-tribunes-lors-d-un-match-du-Real-Madrid-en-novembre-2026-2405714.jpg",
+   "titre": "Tennis: Nadal bientôt de retour sur les courts aux États-Unis",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/la-folle-rumeur-sur-jannik-sinner-fait-reagir-avec-tout-le-respect-que-je-dois-a-toutes-les-sources-ce-quon-me-dit-cest-que-ce-nest-pas-le-cas",
    "source": "We Love Tennis",
@@ -1660,6 +1678,26 @@
    "vo": "Cruz Hewitt, Popyrin and Hunter get Australian Open 2027 wildcards, lifting the Australian count to 15",
    "titre": "Cruz Hewitt, Popyrin et Hunter obtiennent des wild-cards pour l'Open d'Australie 2027, portant le nombre d'Australiens à 15",
    "titre_fr": "Cruz Hewitt, Popyrin et Hunter obtiennent des wild-cards pour l'Open d'Australie 2027, portant le nombre d'Australiens à 15",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/uts-news/uts-goteborg-2026-resultats-classement-final-sacre-nakashima-811374.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-14T19:30+00:00",
+   "image": null,
+   "titre": "UTS Göteborg 2026 : résultats, classement final et sacre de Nakashima",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/uts-news/uts-gothenburg-2026-results-final-standings-nakashima-uts-champion-868224.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-14T19:30+00:00",
+   "image": null,
+   "vo": "UTS Gothenburg 2026: results, final standings and how Nakashima became UTS Champion",
+   "titre": "UTS Göteborg 2026 : résultats, classement final et comment Nakashima est devenu champion de l'UTS",
+   "titre_fr": "UTS Göteborg 2026 : résultats, classement final et comment Nakashima est devenu champion de l'UTS",
    "blessure": false
   },
   {
@@ -3737,42 +3775,6 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Djokovic-Nadal-1024x561.jpeg",
    "titre": "Rafael Nadal sur Novak Djokovic : « Il a été privilégié, très gâté par la nature car il a pu mener quasiment toute sa carrière sans subir de blessure grave »",
    "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/roland-garros-titre-en-challenger-next-gen-atp-finals-tout-ce-que-vous-avez-toujours-voulu-savoir-sur-federico-cina-sans-prendre-le-temps-de-chercher-811313.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-08T15:29+00:00",
-   "image": null,
-   "titre": "Roland-Garros, titre en Challenger, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Federico Cinà (sans prendre le temps de chercher)",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/next-gen-atp-finals-2026-dates-joueurs-groupes-format-dotation-et-palmares-811312.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-08T15:20+00:00",
-   "image": null,
-   "titre": "Next Gen ATP Finals 2026 : dates, joueurs, groupes, format, dotation et palmarès",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alexander-bublik-a-propos-de-jannik-sinner-jai-des-choses-bien-plus-interessantes-a-faire-que-de-passer-mes-journees-a-reflechir-a-la-maniere-de-le-battre",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T15:05+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Bublik-1024x555.jpeg",
-   "titre": "Alexander Bublik, à propos de Jannik Sinner : « J’ai des choses bien plus intéressantes à faire que de passer mes journées à réfléchir à la manière de le battre »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/bublik-jai-des-choses-bien-plus-interessantes-a-faire-que-de-passer-mes-journees-a-reflechir-a-la-maniere-de-battre-sinner",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T15:05+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Bublik-1024x555.jpeg",
-   "titre": "Bublik : « J’ai des choses bien plus intéressantes à faire que de passer mes journées à réfléchir à la manière de battre Sinner »",
-   "blessure": false
   }
  ]
 }
