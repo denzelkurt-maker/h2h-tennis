@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T06:20+00:00",
+ "maj": "2026-12-21T16:15+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,7 +15,7 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 17298",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 22334",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 18 articles",
@@ -25,9 +25,45 @@
   "20 Minutes": "ok, 15 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 20 articles",
-  "Ubitennis": "ok, 17 articles"
+  "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-a-roger-federer-merci-pour-tout-ce-que-tu-as-fait-pour-moi-a-bientot-papy",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T15:46+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2019/09/federer-14-0207-wimbledon-quarts-de-finale-wawrinka-e1661966955698.jpg",
+   "titre": "Stan Wawrinka à Roger Federer : « Merci pour tout ce que tu as fait pour moi. À bientôt, papy »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alors-que-roger-federer-etait-diminue-stan-wawrinka-savait-quil-devait-prendre-ses-responsabilites-et-il-sest-vraiment-surpasse-je-noublierai-jamais-ces-performances-explique-michael-lam",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T15:07+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Wawrinka-coup-droit-Suisse-1024x547.jpeg",
+   "titre": "« Alors que Roger Federer était diminué, Stan Wawrinka savait qu’il devait prendre ses responsabilités. Et il s’est vraiment surpassé. Je n’oublierai jamais ces performances », explique Michael Lammer",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-a-deux-doigts-de-craquer-lors-dune-ceremonie-tres-speciale",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T14:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-1-1024x544.jpeg",
+   "titre": "Alexander Zverev à deux doigts de craquer lors d’une cérémonie très spéciale",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-sublime-message-de-gael-monfils-pour-la-derniere-de-stan-wawrinka-tu-es-un-immense-champion-une-legende-de-notre-sport-mais-plus-que-tout-tu-es-une-personne-merveilleuse-et-cest-ce",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T14:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/04/Monfils-Wawrinka-sourire-MC-2024-1024x535.jpg",
+   "titre": "Le sublime message de Gaël Monfils pour la dernière de Stan Wawrinka : « Tu es un immense champion. Une légende de notre sport. Mais plus que tout, tu es une personne merveilleuse, et c’est ce dont je me souviendrai touj",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-21-1975-bjorn-borg-leads-sweden-to-davis-cup-glory-313099.html",
    "source": "Tennis Majors (EN)",
@@ -40,12 +76,133 @@
    "blessure": false
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-sur-un-jeune-talent-du-circuit-jaime-et-je-naime-pas-en-meme-temps-mais-il-jouerait-comme-roger-federer-sil-etait-capable-de-ca",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T12:57+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/04/Mouratoglou-123-1024x535.jpg",
+   "titre": "Patrick Mouratoglou sur un jeune talent du circuit : « J’aime et je n’aime pas en même temps, mais il jouerait comme Roger Federer s’il était capable de ça »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/daniil-medvedev-lors-de-la-poignee-de-main-apres-un-match-il-marrive-de-dire-ceci-a-mon-adversaire-meme-si-je-me-suis-bien-comporte",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T12:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Medvedev-1024x535.jpeg",
+   "titre": "Daniil Medvedev : « Lors de la poignée de main après un match, il m’arrive de dire ceci à mon adversaire, même si je me suis bien comporté »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/mats-wilander-sur-lun-des-hommes-forts-de-la-fin-de-saison-peut-on-etre-numero-1-mondial-avec-un-revers-a-une-main-cest-la-grande-question",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T11:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/09/Wilander-USO-2023-1024x604.jpeg",
+   "titre": "Mats Wilander sur l’un des hommes forts de la fin de saison : « Peut-on être numéro 1 mondial avec un revers à une main ? C’est la grande question »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-se-separe-de-son-coach-et-ami-de-longue-date",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T11:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
+   "titre": "Novak Djokovic se sépare de son coach et ami de longue date !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-classe-de-stan-wawrinka-qui-reconnait-sa-grosse-erreur-lors-de-la-soiree-dadieu-avec-federer-murray-et-monfils",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T10:59+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Suisse-Wawrinka-452-2-1024x534.jpg",
+   "titre": "La classe de Stan Wawrinka, qui reconnaît sa grosse erreur lors de la soirée d’adieu avec Federer, Murray et Monfils",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/confusion-and-speculation-intensify-over-jannik-sinners-return/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-21T10:09+00:00",
+   "image": null,
+   "vo": "Confusion And Speculation Intensify Over Jannik Sinner’s Return",
+   "titre": "La confusion et les spéculations s’intensifient autour du retour de Jannik Sinner",
+   "titre_fr": "La confusion et les spéculations s’intensifient autour du retour de Jannik Sinner",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/taylor-fritz-pulls-out-of-saudis-six-kings-slam-amid-reports-of-a-second-withdrawal/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-21T10:02+00:00",
+   "image": null,
+   "vo": "Taylor Fritz Pulls Out Of Saudi’s Six Kings Slam Amid Reports Of A Second Withdrawal",
+   "titre": "Taylor Fritz se retire du Six Kings Slam en Arabie saoudite, alors que des rumeurs évoquent un deuxième forfait",
+   "titre_fr": "Taylor Fritz se retire du Six Kings Slam en Arabie saoudite, alors que des rumeurs évoquent un deuxième forfait",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/ceux-qui-se-sont-entraines-avec-stan-wawrinka-le-savent-il-adorait-les-petits-jeux-et-les-paris-et-il-avait-toujours-une-idee-de-gage-pour-le-perdant-comme-traverser-tout-le-court-en-marchant-co",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T09:56+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Suisse-Wawrinka-512-2-1024x519.jpg",
+   "titre": "« Ceux qui se sont entraînés avec Stan Wawrinka le savent : il adorait les petits jeux et les paris. Et il avait toujours une idée de gage pour le perdant, comme traverser tout le court en marchant comme un canard », rac",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp-wta/eugenie-bouchard-je-suis-une-grande-fan-de-roger-federer-mais-je-dois-reconnaitre-que-le-plus-grand-de-tous-les-temps-est-sans-aucun-doute-novak-djokovic-que-japprecie-aussi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T09:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/02/Federer-Nadal-Djokovic.jpeg",
+   "titre": "Eugenie Bouchard : « Je suis une grande fan de Roger Federer mais je dois reconnaître que le plus grand de tous les temps est sans aucun doute Novak Djokovic, que j’apprécie aussi »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/21-decembre-1975-le-jour-ou-borg-a-offert-a-la-suede-sa-premiere-coupe-davis-313266.html",
    "source": "Tennis Majors",
    "langue": "fr",
    "date": "2026-12-21T09:00+00:00",
    "image": null,
    "titre": "21 décembre 1975 : le jour où Borg a offert à la Suède sa première Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-tournoi-vise-par-jannik-sinner-pour-son-grand-retour-sur-le-circuit",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T08:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Sinner-4854-1024x525.jpg",
+   "titre": "Le tournoi visé par Jannik Sinner pour son grand retour sur le circuit",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/ivan-ljubicic-ancien-coach-de-federer-quand-roger-affrontait-novak-djokovic-il-savait-que-le-match-ne-dependait-pratiquement-que-de-lui-sil-etait-capable-de-monter-le-niveau-tres-haut",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T08:25+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/03/Federer-Djokovic-Paris-2019-e1643795893148-1024x573.jpg",
+   "titre": "Ivan Ljubicic, ancien coach de Federer : « Quand Roger affrontait Novak Djokovic, il savait que le match ne dépendait pratiquement que de lui. S’il était capable de monter le niveau très haut, il avait la sensation de po",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/apres-sinner-un-autre-gros-forfait-dans-le-top-10-je-me-suis-blesse-a-lentrainement-cette-semaine-et-en-suivant-les-conseils-medicaux-je-ne-pourrai-pas-participer-a-ce-tournoi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T07:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/09/Fritz-victoire-1024x555.jpeg",
+   "titre": "Après Sinner, un autre gros forfait dans le Top 10 : « Je me suis blessé à l’entraînement cette semaine et, en suivant les conseils médicaux, je ne pourrai pas participer à ce tournoi »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/boris-becker-sur-stan-wawrinka-lorsque-jentrainais-novak-djokovic-jai-eu-loccasion-dorganiser-enormement-de-seances-avec-lui-et-je-peux-vous-le-dire-jai-rarement-vu-peut-etre-meme-jam",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T07:20+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Boris-Becker-1-1024x568.jpeg",
+   "titre": "Boris Becker sur Stan Wawrinka : « Lorsque j’entraînais Novak Djokovic, j’ai eu l’occasion d’organiser énormément de séances avec lui et je peux vous le dire, j’ai rarement vu, peut-être même jamais, de meilleurs entraîn",
    "blessure": false
   },
   {
@@ -3613,167 +3770,6 @@
    "date": "2026-12-08T10:56+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Etcheverry-1024x537.jpeg",
    "titre": "La déclaration osée d’un top 30 sur Alcaraz et Sinner : « Je pense même qu’ils ont amené le tennis à un niveau de vitesse supérieur à celui du Big Three »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-declaration-osee-dun-top-30-sur-alcaraz-et-sinner-je-pense-meme-quils-ont-amene-le-tennis-a-un-niveau-de-vitesse-superieur-a-celui-de-federer-nadal-et-djokovic",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T10:56+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Sinner-2.jpeg",
-   "titre": "La déclaration osée d’un joueur du top 30 sur Alcaraz et Sinner : « Je pense même qu’ils ont amené le tennis à un niveau de vitesse supérieur à celui de Federer, Nadal et Djokovic »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jimmy-connors-revele-son-pari-fou-durant-la-bataille-des-sexes-face-a-navratilova-combien-souhaitez-vous-miser-monsieur-connors-me-demande-t-il-un-million-de-dollars",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T10:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/11/Connors-Jimmy-1024x497.jpg",
-   "titre": "Jimmy Connors révèle son pari fou durant la bataille des sexes face à Navratilova : «Combien souhaitez-vous miser, Monsieur Connors ?”, me demande-t-il. “Un million de dollars”, je lui réponds »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals-2026-les-groupes-landaluce-tete-de-serie-du-groupe-rouge-kouame-dans-le-groupe-bleu-811305.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-08T10:04+00:00",
-   "image": null,
-   "titre": "Next Gen ATP Finals 2026, les groupes : Landaluce tête de série du groupe rouge, Kouame dans le groupe bleu",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/berrettini-a-propos-de-rafael-nadal-avant-le-match-il-commencait-a-faire-des-allers-retours-dans-les-couloirs-et-tu-commencais-a-entendre-ce-taureau-qui-courait-qui-sautait-qui-tapait-partout",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T09:25+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Matteo-Berrettini-victoire-1024x555.jpeg",
-   "titre": "Berrettini à propos de Rafael Nadal : « Avant le match, il commençait à faire des allers-retours dans les couloirs et tu commençais à entendre ce taureau qui courait, qui sautait, qui tapait partout »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/cruz-hewitt-dreaming-of-australian-open-wildcard-after-banking-junior-award/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-08T09:20+00:00",
-   "image": null,
-   "vo": "Cruz Hewitt ‘Dreaming’ Of Australian Open Wildcard After Banking Junior Award",
-   "titre": "Cruz Hewitt « rêve » d'une wild-card pour l'Open d'Australie après avoir remporté le prix des juniors",
-   "titre_fr": "Cruz Hewitt « rêve » d'une wild-card pour l'Open d'Australie après avoir remporté le prix des juniors",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals-2026-groups-landaluce-leads-the-red-group-kouame-heads-the-blue-group-868157.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-08T08:52+00:00",
-   "image": null,
-   "vo": "Next Gen ATP Finals 2026 groups: Landaluce top seed in the Red Group, Kouame in the Blue Group",
-   "titre": "Groupes des Next Gen ATP Finals 2026 : Landaluce tête de série du groupe Rouge, Kouame du groupe Bleu",
-   "titre_fr": "Groupes des Next Gen ATP Finals 2026 : Landaluce tête de série du groupe Rouge, Kouame du groupe Bleu",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-en-veut-a-certaines-personne-en-australie-je-faisais-partie-des-cinq-meilleurs-joueurs-des-ma-premiere-blessure-tout-le-monde-a-disparu",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T08:21+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-revers-1-1024x501.jpeg",
-   "titre": "Lorenzo Musetti en veut à certaines personne : « En Australie, je faisais partie des cinq meilleurs joueurs. Dès ma première blessure, tout le monde a disparu »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/adam-jones-salue-la-classe-dalcaraz-avant-la-finale-de-wimbledon-je-lui-montre-mes-parents-je-lui-dis-oh-mon-pere-et-ma-mere-sont-la-bas-et-sans-la-moindre-hesitation-il-est-alle-directe",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T07:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Alcaraz-trophee-Wimbledon-2025-1024x546.jpeg",
-   "titre": "Adam Jones, salue la classe d’Alcaraz : « Avant la finale de Wimbledon, je lui montre mes parents. Je lui dis : Oh, mon père et ma mère sont là-bas. Et sans la moindre hésitation, il est allé directement les voir, leur a",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/australian-open-news/december-8-1995-the-day-stefan-edberg-beat-ivan-lendl-to-reach-his-first-slam-final-311498.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-08T07:24+00:00",
-   "image": null,
-   "vo": "December 8, 1985: The day a teenager named Edberg reached his first Grand Slam final beating then world No 1 Lendl",
-   "titre": "8 décembre 1985 : le jour où un adolescent nommé Edberg a atteint sa première finale de Grand Chelem en battant Lendl, alors numéro 1 mondial",
-   "titre_fr": "8 décembre 1985 : le jour où un adolescent nommé Edberg a atteint sa première finale de Grand Chelem en battant Lendl, alors numéro 1 mondial",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/cerundolo-tombeur-de-sinner-a-roland-garros-devoile-qui-est-le-plus-dur-a-affronter-entre-litalien-et-alcaraz-les-gens-deviennent-completement-fous-de-lui-des-quil-entre-sur-le-court",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T07:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/03/cerundolo.jpg",
-   "titre": "Cerundolo, tombeur de Sinner à Roland-Garros dévoile qui est le plus dur à affronter entre l’Italien et Alcaraz : « Les gens deviennent complètement fous de lui. Dès qu’il entre sur le court, c’est… Waouh ! »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/juan-manuel-cerundolo-tombeur-de-jannik-sinner-a-roland-garros-interroge-sur-carlos-alcaraz-les-gens-deviennent-completement-fous-de-lui-des-quil-entre-sur-le-court-cest",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T07:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/03/cerundolo.jpg",
-   "titre": "Juan Manuel Cerundolo, tombeur de Jannik Sinner à Roland-Garros, interrogé sur Carlos Alcaraz : « Les gens deviennent complètement fous de lui. Dès qu’il entre sur le court, c’est… Waouh ! »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/coupe-davis/coupe-davis-caen-tient-la-corde-pour-accueillir-le-match-france-chili-plusieurs-incertitudes-a-lever-pour-monfils_AV-202612070933.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-07T21:38+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/mVUcdvAjjallkC0anogYiHtpPok=/0x0:2048x1152/800x0/images/Gael-Monfils-en-marge-du-Rolex-Masters-de-Paris-en-2026-2397474.jpg",
-   "titre": "Coupe Davis: Caen tient la corde pour accueillir le match France-Chili, plusieurs incertitudes à lever pour Monfils",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-07T21:38+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
-   "titre": "Gaël Monfils",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/three-things-learned-from-the-2026-atp-season/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-07T20:14+00:00",
-   "image": null,
-   "vo": "Three Things Learned From The 2026 ATP Season",
-   "titre": "Trois enseignements tirés de la saison 2026 de l’ATP",
-   "titre_fr": "Trois enseignements tirés de la saison 2026 de l’ATP",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Accuse-de-misogynie-par-pat-cash-nick-kyrgios-donne-sa-version-des-faits/1749191#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-07T19:52+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/encore-une-polemique-touchant-nick-kyrgios-p-lahalle-l-equipe/1500000002670728/0:0,2000:1333-828-552-75/5de3c.jpg",
-   "titre": "Accusé de misogynie par Pat Cash, Nick Kyrgios donne sa version des faits",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/nelson-monfort-sur-rafael-nadal-il-est-rarissime-quun-tel-champion-te-pose-ce-genre-de-questions-cest-certainement-le-sportif-le-plus-attachant-que-jaie-jamais-rencontre",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T18:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-conf-RG-2025-2-1024x568.jpeg",
-   "titre": "Nelson Monfort sur Rafael Nadal : « Il est rarissime qu’un tel champion te pose ce genre de questions. C’est certainement le sportif le plus attachant que j’aie jamais rencontré »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/wta-actualite/7-decembre-1985-le-jour-ou-martina-navratilova-a-battu-sa-plus-grande-rivale-en-finale-de-lopen-daustralie-311291.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-07T18:02+00:00",
-   "image": null,
-   "titre": "7 décembre 1985 : Le jour où Martina Navratilova a battu sa plus grande rivale en finale de l’Open d’Australie",
    "blessure": false
   }
  ]
