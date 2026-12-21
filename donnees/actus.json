@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T16:15+00:00",
+ "maj": "2026-12-21T19:19+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,7 +15,7 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 22334",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 23344",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 18 articles",
@@ -28,6 +28,71 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-folle-rumeur-sur-jannik-sinner-fait-reagir-avec-tout-le-respect-que-je-dois-a-toutes-les-sources-ce-quon-me-dit-cest-que-ce-nest-pas-le-cas",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T18:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Sinner-face-1024x543.jpeg",
+   "titre": "La folle rumeur sur Jannik Sinner fait réagir : « Avec tout le respect que je dois à toutes les sources, ce qu’on me dit, c’est que ce n’est pas le cas »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/corretja-on-ne-peut-tout-simplement-pas-dire-ca-a-propos-de-quelquun-comme-djokovic-car-on-risquerait-de-devoir-ravaler-ses-paroles-pour-le-reste-de-sa-vie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T18:09+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Djokovic-wim-3-1024x542.jpeg",
+   "titre": "Corretja : « On ne peut tout simplement pas dire ça à propos de quelqu’un comme Djokovic, car on risquerait de devoir ravaler ses paroles pour le reste de sa vie »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/valentin-vacherot-ambitieux-mais-realiste-je-ne-peux-pas-encore-me-dire-que-mon-objectif-est-de-gagner-un-grand-chelem",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T17:40+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Vacherot-1024x542.jpeg",
+   "titre": "Valentin Vacherot ambitieux mais réaliste : « Je ne peux pas encore me dire que mon objectif est de gagner un Grand Chelem »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-decision-surprenante-de-novak-djokovic-apres-lopen-daustralie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T17:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-coup-droit-1-1024x543.jpeg",
+   "titre": "La décision surprenante de Novak Djokovic après l’Open d’Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-si-je-pouvais-emprunter-un-coup-a-un-autre-joueur-je-choisirais-celui-ci-sans-hesiter-cest-une-arme-exceptionnelle",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T16:47+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Suisse-Wawrinka-452-2-1024x534.jpg",
+   "titre": "Stan Wawrinka : « Si je pouvais emprunter un coup à un autre joueur, je choisirais celui-ci sans hésiter. C’est une arme exceptionnelle »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/zangrillo-has-left-sinners-medical-team-and-a-return-is-not-expected-before-even-later-in-2027-report-868433.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-21T16:28+00:00",
+   "image": null,
+   "vo": "Zangrillo has left Sinner’s medical team and his return could come even later in 2027 (report)",
+   "titre": "Zangrillo a quitté l'équipe médicale de Sinner et son retour pourrait intervenir encore plus tard, en 2027 (article)",
+   "titre_fr": "Zangrillo a quitté l'équipe médicale de Sinner et son retour pourrait intervenir encore plus tard, en 2027 (article)",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/dapres-nos-informations-le-retour-de-sinner-est-prevu-pour-fin-2027-et-nous-le-soulignons-avec-certitude-affirme-un-journal-italien",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-21T16:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
+   "titre": "« D’après nos informations, le retour de Sinner est prévu pour fin 2027, et nous le soulignons avec certitude », affirme un journal italien",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-a-roger-federer-merci-pour-tout-ce-que-tu-as-fait-pour-moi-a-bientot-papy",
    "source": "We Love Tennis",
@@ -203,6 +268,17 @@
    "date": "2026-12-21T07:20+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Boris-Becker-1-1024x568.jpeg",
    "titre": "Boris Becker sur Stan Wawrinka : « Lorsque j’entraînais Novak Djokovic, j’ai eu l’occasion d’organiser énormément de séances avec lui et je peux vous le dire, j’ai rarement vu, peut-être même jamais, de meilleurs entraîn",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/wawrinka-bows-out-in-geneva-a-win-over-monfils-a-last-doubles-with-federer-and-a-standing-ovation-868432.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-20T22:35+00:00",
+   "image": null,
+   "vo": "Wawrinka bows out in Geneva: a win over Monfils, a last doubles with Federer and a standing ovation",
+   "titre": "Wawrinka s’incline à Genève : une victoire sur Monfils, un dernier double avec Federer et une ovation debout",
+   "titre_fr": "Wawrinka s’incline à Genève : une victoire sur Monfils, un dernier double avec Federer et une ovation debout",
    "blessure": false
   },
   {
@@ -431,6 +507,17 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Warwinka-Djokovic-Roland-Garros-2015-trophee-1024x536.jpg",
    "titre": "Le magnifique hommage de Djokovic pour Wawrinka : « Avec son statut, celui d’un triple vainqueur en Grand Chelem, il aurait très bien pu ne pas le faire. Cela témoigne de son humilité et de sa passion pour le tennis »",
    "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/berrettini-withdraws-from-the-2027-australian-open-the-elbow-injury-is-still-not-100-868430.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-19T23:52+00:00",
+   "image": null,
+   "vo": "Berrettini withdraws from the 2027 Australian Open: “The elbow injury is still not 100%”",
+   "titre": "Berrettini se retire de l’Open d’Australie 2027 : « La blessure au coude n’est toujours pas complètement guérie »",
+   "titre_fr": "Berrettini se retire de l’Open d’Australie 2027 : « La blessure au coude n’est toujours pas complètement guérie »",
+   "blessure": true
   },
   {
    "lien": "https://rmcsport.bfmtv.com/tennis/atp/pres-de-3-millions-d-euros-alexander-zverev-victime-d-une-vaste-escroquerie-impliquant-un-ancien-pilote-de-formule-1_AV-202612190346.html",
@@ -3685,91 +3772,6 @@
    "date": "2026-12-08T15:05+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Bublik-1024x555.jpeg",
    "titre": "Bublik : « J’ai des choses bien plus intéressantes à faire que de passer mes journées à réfléchir à la manière de battre Sinner »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/il-y-a-quelques-doutes-et-inquietudes-sur-le-fait-que-carlos-alcaraz-puisse-depasser-roger-federer-rafael-nadal-et-novak-djokovic-en-nombre-de-titres-du-grand-chelem-estime-steve-johnson",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T14:49+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
-   "titre": "« Il y a quelques doutes et inquiétudes sur le fait que Carlos Alcaraz puisse dépasser Roger Federer, Rafael Nadal et Novak Djokovic en nombre de titres du Grand Chelem », estime Steve Johnson",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/greg-rusedski-ancien-4e-mondial-et-finaliste-de-lus-open-dans-ma-generation-il-y-avait-un-joueur-appele-pete-sampras-qui-a-remporte-14-titres-du-grand-chelem-et-tout-le-monde-pensait-que-ce",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T14:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2020/07/Rusedski-1024x469.jpg",
-   "titre": "Greg Rusedski (ancien 4e mondial et finaliste de l’US Open) : « Dans ma génération, il y avait un joueur appelé Pete Sampras qui a remporté 14 titres du Grand Chelem, et tout le monde pensait que ce chiffre serait imbatt",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/players-schedule-format-saudi-arabia-everything-you-always-wanted-to-know-about-next-gen-atp-finals-2024-but-never-had-time-to-find-out-798882.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-08T14:00+00:00",
-   "image": null,
-   "vo": "Next Gen ATP Finals 2026: dates, players, groups, format, prize money and past winners",
-   "titre": "Next Gen ATP Finals 2026 : dates, joueurs, groupes, format, dotation et anciens vainqueurs",
-   "titre_fr": "Next Gen ATP Finals 2026 : dates, joueurs, groupes, format, dotation et anciens vainqueurs",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/max-sartori-le-recruteur-qui-a-decouvert-jannik-sinner-vous-nimaginez-pas-a-quel-point-il-a-pleure-pendant-les-premiers-mois-quand-il-est-arrive-a-lacademie-cetait-vraiment-dur",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T12:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2020/11/Sinner-et-Piatti-e1736266750117-1024x506.jpg",
-   "titre": "Max Sartori (le recruteur qui a découvert Jannik Sinner) : « Vous n’imaginez pas à quel point il a pleuré pendant les premiers mois quand il est arrivé à l’académie. C’était vraiment dur »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/the-same-level-as-the-big-three-tomas-martin-etcheverry-heaps-praise-on-alcaraz-and-sinner/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-08T12:22+00:00",
-   "image": null,
-   "vo": "“The Same Level As The Big Three”- Tomas Martin Etcheverry Heaps Praise On Alcaraz And Sinner",
-   "titre": "« Au même niveau que les trois grands » : Tomas Martin Etcheverry fait l'éloge d'Alcaraz et de Sinner",
-   "titre_fr": "« Au même niveau que les trois grands » : Tomas Martin Etcheverry fait l'éloge d'Alcaraz et de Sinner",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-ancien-top-20-previent-alcaraz-et-sinner-si-ce-joueur-continue-sa-progression-son-jeu-pourrait-representer-une-menace-serieuse-pour-carlos-et-jannik",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T12:13+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/07/Alcaraz-Sinner-wim-2025-1024x503.jpeg",
-   "titre": "Un ancien Top 20 prévient Alcaraz et Sinner : « Si ce joueur continue sa progression, son jeu pourrait représenter une menace sérieuse pour Carlos et Jannik »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/arthur-fils-devoile-deja-son-objectif-pour-2027-jaimerais-bien-y-retourner",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T11:40+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Fils-regard-smash-1024x540.jpeg",
-   "titre": "Arthur Fils dévoile déjà son objectif pour 2027 : « J’aimerais bien y retourner »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/8-decembre-1985-le-jour-ou-edberg-a-pris-le-dessus-sur-lendl-311490.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-08T11:27+00:00",
-   "image": null,
-   "titre": "8 décembre 1985 : Le jour où Edberg, 19 ans, s’est révélé au grand public en se payant le n°1 mondial, Lendl",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-declaration-osee-dun-top-30-sur-alcaraz-et-sinner-je-pense-meme-quils-ont-amene-le-tennis-a-un-niveau-de-vitesse-superieur-a-celui-du-big-three",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T10:56+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Etcheverry-1024x537.jpeg",
-   "titre": "La déclaration osée d’un top 30 sur Alcaraz et Sinner : « Je pense même qu’ils ont amené le tennis à un niveau de vitesse supérieur à celui du Big Three »",
    "blessure": false
   }
  ]
