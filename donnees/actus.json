@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T23:51+00:00",
+ "maj": "2026-12-21T06:20+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-21-1975-bjorn-borg-leads-sweden-to-davis-cup-glory-313099.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-21T14:11+00:00",
+   "image": null,
+   "vo": "December 21, 1975: Bjorn Borg leads Sweden to first ever Davis Cup title",
+   "titre": "21 décembre 1975 : Björn Borg mène la Suède à son tout premier titre en Coupe Davis",
+   "titre_fr": "21 décembre 1975 : Björn Borg mène la Suède à son tout premier titre en Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/21-decembre-1975-le-jour-ou-borg-a-offert-a-la-suede-sa-premiere-coupe-davis-313266.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-21T09:00+00:00",
+   "image": null,
+   "titre": "21 décembre 1975 : le jour où Borg a offert à la Suède sa première Coupe Davis",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-roger-federer-je-nai-jamais-eu-la-moindre-raison-detre-jaloux-de-lui",
    "source": "We Love Tennis",
@@ -3754,24 +3774,6 @@
    "date": "2026-12-07T18:02+00:00",
    "image": null,
    "titre": "7 décembre 1985 : Le jour où Martina Navratilova a battu sa plus grande rivale en finale de l’Open d’Australie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/francisco-cerundolo-quand-jai-battu-carlos-alcaraz-il-y-a-sept-ans-je-savais-quil-allait-devenir-exceptionnel",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T17:48+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/06/Cerundolo-RG-2024-1024x544.jpeg",
-   "titre": "Francisco Cerundolo : « Quand j’ai battu Carlos Alcaraz il y a sept ans, je savais qu’il allait devenir exceptionnel »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/je-pensais-que-roger-federer-et-moi-etions-amis-mais-il-ne-ma-meme-pas-dit-bonjour-il-a-simplement-continue-son-chemin-et-jai-fondu-en-larmes-raconte-pierluigi-basile-invite-au-mas",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-07T17:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/09/Federer-lunettes-1024x555.jpeg",
-   "titre": "« Je pensais que Roger Federer et moi étions amis, mais il ne m’a même pas dit bonjour, il a simplement continué son chemin, et j’ai fondu en larmes », raconte Pierluigi Basile, invité au Masters Next Gen",
    "blessure": false
   }
  ]
