@@ -1,6 +1,6 @@
 # Contrôle de l'appli
 
-- Date (UTC) : 2026-12-22T14:30:41.274Z
+- Date (UTC) : 2026-12-22T15:49:39.482Z
 - Version de l'appli : 0.11.0
 - État : **OK**
 
@@ -14,7 +14,7 @@
 ```json
 {
  "public": {
-  "duree_chargement_s": 3.399,
+  "duree_chargement_s": 2.631,
   "chiffres": {
    "version_appli": "0.11.0",
    "matchs": 359798,
@@ -86,7 +86,7 @@
   }
  },
  "complet": {
-  "duree_chargement_s": 2.645,
+  "duree_chargement_s": 2.185,
   "chiffres": {
    "version_appli": "0.11.0",
    "matchs": 360371,
