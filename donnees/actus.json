@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-21T23:16+00:00",
+ "maj": "2026-12-22T07:03+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,15 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/22-decembre-1977-le-jour-ou-roscoe-tanner-tenant-du-titre-sest-incline-au-premier-tour-de-lopen-daustralie-313347.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-22T09:20+00:00",
+   "image": null,
+   "titre": "22 décembre 1977 : Le jour où Roscoe Tanner est devenu le premier tenant du titre à s’incliner au premier tour de l’Open d’Australie",
+   "blessure": false
+  },
   {
    "lien": "https://rmcsport.bfmtv.com/tennis/rafael-nadal_DN-201503030237.html",
    "source": "RMC Sport",
@@ -3766,15 +3775,6 @@
    "image": null,
    "titre": "Miami, Rome, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Martín Landaluce (sans prendre le temps de chercher)",
    "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-sur-novak-djokovic-il-a-ete-privilegie-tres-gate-par-la-nature-car-il-a-pu-mener-quasiment-toute-sa-carriere-sans-subir-de-blessure-grave",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T15:36+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Djokovic-Nadal-1024x561.jpeg",
-   "titre": "Rafael Nadal sur Novak Djokovic : « Il a été privilégié, très gâté par la nature car il a pu mener quasiment toute sa carrière sans subir de blessure grave »",
-   "blessure": true
   }
  ]
 }
