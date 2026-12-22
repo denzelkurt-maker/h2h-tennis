@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T16:10+00:00",
+ "maj": "2026-12-22T21:42+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,139 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 32040",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 32130",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 13 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
-  "RMC Sport": "ok, 23 articles",
+  "RMC Sport": "ok, 24 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 20 articles",
+  "Tennis Majors (EN)": "ok, 19 articles",
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/atp/alcaraz-the-davis-cup-and-olympic-gold-are-the-two-titles-he-wants-most-868493.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-22T21:14+00:00",
+   "image": null,
+   "vo": "Alcaraz: the Davis Cup and Olympic gold are the two titles he wants most",
+   "titre": "Alcaraz : la Coupe Davis et l'or olympique sont les deux titres qu'il veut le plus remporter",
+   "titre_fr": "Alcaraz : la Coupe Davis et l'or olympique sont les deux titres qu'il veut le plus remporter",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/rafael-nadal-gets-back-on-court-to-face-ben-shelton-at-mgm-slam-2027/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-22T20:53+00:00",
+   "image": null,
+   "vo": "Rafael Nadal Gets Back On Court to Face Ben Shelton At MGM Slam 2027",
+   "titre": "Rafael Nadal retourne sur le court pour affronter Ben Shelton lors du MGM Slam 2027",
+   "titre_fr": "Rafael Nadal retourne sur le court pour affronter Ben Shelton lors du MGM Slam 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/ruud-replaces-fritz-at-the-six-kings-slam-the-full-riyadh-field-and-schedule-868472.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-22T20:38+00:00",
+   "image": null,
+   "vo": "Ruud replaces Fritz at the Six Kings Slam: the full Riyadh field and schedule",
+   "titre": "Ruud remplace Fritz au Six Kings Slam : le tableau complet et le programme de Riyad",
+   "titre_fr": "Ruud remplace Fritz au Six Kings Slam : le tableau complet et le programme de Riyad",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp-actualite/novak-djokovic-sampras-ivanisevic-femme-11-questions-que-vous-vous-posez-sur-le-serbe-79747.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-22T19:40+00:00",
+   "image": null,
+   "titre": "25e Grand Chelem, retraite, Djoker : Tout ce que vous avez toujours voulu savoir sur Novak Djokovic (sans prendre le temps de chercher) – mis à jour après la séparation avec Troicki, rapportée par la presse serbe",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/novak-djokovic-who-he-really-is-79752.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-22T19:40+00:00",
+   "image": null,
+   "vo": "25th Slam, retirement, Djoker: Everything you always wanted to know about Novak Djokovic (but never had time to find out) – updated after the reported Troicki split",
+   "titre": "25e tournoi du Grand Chelem, retraite, Djoker : tout ce que vous avez toujours voulu savoir sur Novak Djokovic (mais que vous n’avez jamais eu le temps de découvrir) – mis à jour après la séparation annoncée avec Troicki",
+   "titre_fr": "25e tournoi du Grand Chelem, retraite, Djoker : tout ce que vous avez toujours voulu savoir sur Novak Djokovic (mais que vous n’avez jamais eu le temps de découvrir) – mis à jour après la séparation annoncée avec Troicki",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/shelton-will-be-nadals-opponent-in-las-vegas-with-jodar-and-tien-in-a-spain-v-usa-mgm-slam-868474.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-22T19:31+00:00",
+   "image": null,
+   "vo": "Shelton will be Nadal’s opponent in Las Vegas, with Jodar and Tien in a Spain v USA MGM Slam",
+   "titre": "Shelton sera l'adversaire de Nadal à Las Vegas, avec Jodar et Tien dans un MGM Slam Espagne-États-Unis",
+   "titre_fr": "Shelton sera l'adversaire de Nadal à Las Vegas, avec Jodar et Tien dans un MGM Slam Espagne-États-Unis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp-actualite/nick-kyrgios-fondation-compagne-djokovic-federer-nadal-wimbledon-juniors-age-taille-prize-money-twitte-instagram-basket-kobe-bryant-461517.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-22T19:30+00:00",
+   "image": null,
+   "titre": "Fondation, esport, Wimbledon 2022 : tout ce que vous avez toujours voulu savoir sur Nick Kyrgios (sans prendre le temps de chercher) – mis à jour : absent du simple à l’Open d’Australie 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/australian-foundation-big-3-10-questions-about-nick-kyrgios-334699.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-22T19:30+00:00",
+   "image": null,
+   "vo": "Australian, Wimbledon, Big 3, Foundation: Everything you always wanted to know about Nick Kyrgios (but never had time to find out) – updated: not in the Australian Open 2027 singles",
+   "titre": "Open d’Australie, Wimbledon, Big 3, Fondation : tout ce que vous avez toujours voulu savoir sur Nick Kyrgios (mais que vous n’avez jamais eu le temps de découvrir) – mis à jour : il ne participera pas au simple de l’Open d’Australie 2027",
+   "titre_fr": "Open d’Australie, Wimbledon, Big 3, Fondation : tout ce que vous avez toujours voulu savoir sur Nick Kyrgios (mais que vous n’avez jamais eu le temps de découvrir) – mis à jour : il ne participera pas au simple de l’Open d’Australie 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/roddick-met-les-pieds-dans-le-plat-a-propos-dalcaraz-les-gens-vont-etre-tellement-furieux-que-je-pose-cette-question",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T17:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
+   "titre": "Roddick met les pieds dans le plat à propos d’Alcaraz : « Les gens vont être tellement furieux que je pose cette question »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lenorme-bourde-du-six-kings-slam-a-propos-de-lorenzo-musetti",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T17:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-revers-1-1024x501.jpeg",
+   "titre": "L’énorme bourde du Six Kings Slam à propos de Lorenzo Musetti",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/gael-monfils-fixe-pour-sa-premiere-en-tant-que-capitaine-de-lequipe-de-france",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T16:51+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Gael-Monfils-1024x447.jpeg",
+   "titre": "Gaël Monfils fixé pour sa première en tant que capitaine de l’équipe de France",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/musetti-et-ruud-heureux-elus-pour-affronter-alcaraz-djokovic-zverev-et-medvedev",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T16:21+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Alcaraz-Sinner--1024x555.jpeg",
+   "titre": "Musetti et Ruud heureux élus pour affronter Alcaraz, Djokovic, Zverev et Medvedev",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/gasquet-tranche-clairement-entre-federer-nadal-et-djokovic-plus-encore-que-de-jouer-novak-sur-dur-ou-roger-sur-gazon-affronter-rafa-sur-terre-cest-certainement-le-plus-grand-defi-tenni",
    "source": "We Love Tennis",
@@ -83,15 +203,6 @@
    "blessure": false
   },
   {
-   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-22T11:06+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
-   "titre": "Gaël Monfils",
-   "blessure": false
-  },
-  {
    "lien": "https://www.welovetennis.fr/atp/alcaraz-vous-pouvez-etre-un-immense-fan-de-nadal-ou-de-djokovic-mais-je-pense-que-tout-le-monde-a-ete-ebloui-par-la-facon-de-jouer-de-federer",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -139,6 +250,15 @@
    "blessure": false
   },
   {
+   "lien": "https://www.tennismajors.com/fr/tennis-info-tennis-actu/tennis-universitaire-americain-congres-plafond-20-joueurs-etrangers-2029-811706.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-22T08:51+00:00",
+   "image": null,
+   "titre": "Tennis universitaire américain : le Congrès vote un plafond de 20 % de joueurs étrangers par équipe à partir de 2029",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/rune-soffre-un-ancien-du-clan-murray-l-a-travaille-avec-andy-pendant-de-nombreuses-annees-et-il-cherche-lui-aussi-constamment-a-sameliorer-cest-ce-que-jaime-avoir-aut",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -171,10 +291,10 @@
    "langue": "en",
    "date": "2026-12-22T07:50+00:00",
    "image": null,
-   "vo": "Fritz pulls out of the Six Kings Slam with a practice injury",
-   "titre": "Fritz se retire du Six Kings Slam en raison d’une blessure subie à l’entraînement",
-   "titre_fr": "Fritz se retire du Six Kings Slam en raison d’une blessure subie à l’entraînement",
-   "blessure": true
+   "vo": "Fritz pulls out of the Six Kings Slam with a practice injury, Ruud takes his place",
+   "titre": "Fritz se retire du Six Kings Slam en raison d’une blessure subie à l’entraînement, Ruud prend sa place",
+   "blessure": true,
+   "titre_fr": "Fritz se retire du Six Kings Slam en raison d’une blessure subie à l’entraînement, Ruud prend sa place"
   },
   {
    "lien": "https://www.tennismajors.com/atp/novak-djokovic-and-viktor-troicki-part-ways-after-the-paris-masters-report-868453.html",
@@ -3658,114 +3778,6 @@
    "date": "2026-12-09T12:28+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-presse-conf-1024x579.jpeg",
    "titre": "Alexander Zverev : « C’est à ce moment-là de ma carrière que je me suis senti comme l’un des meilleurs joueurs du monde »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-sortie-de-nadal-qui-pourrait-surmotiver-djokovic-il-ne-remportera-de-25e-titre-en-grand-chelem",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T11:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Djokovic-RG-2026-1024x543.jpeg",
-   "titre": "La sortie de Nadal qui pourrait surmotiver Djokovic : « Il ne remportera de 25e titre en Grand Chelem »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-sortie-de-nadal-qui-pourrait-surmotiver-djokovic-il-ne-remportera-pas-de-25e-titre-en-grand-chelem",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T11:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Djokovic-RG-2026-1024x543.jpeg",
-   "titre": "La sortie de Nadal qui pourrait surmotiver Djokovic : « Il ne remportera pas de 25e titre en Grand Chelem »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.20minutes.fr/sport/tennis/open_d_australie/4268865-20261209-open-australie-novak-djokovic-present-liste-engages-record-federer-ligne-mire?at_medium=display&at_campaign=149",
-   "source": "20 Minutes",
-   "langue": "fr",
-   "date": "2026-12-09T11:17+00:00",
-   "image": "https://img.20mn.fr/VOJGMuifRE60ZYHlGPIlAyk/1200x768_1er-fevrier-2026-la-4e-tete-de-serie-novak-djokovic-de-serbie-en-action-contre-l-espagnol-carlos-alcaraz-tete-de-serie-numero-1-au-rod-laver-arena-lors-de-la-finale-du-simple-masculin-lors-de-la-15e-journee-de-l-open-d-australie-2026-a-melbourne-en-australie-sydney-low-cal-sport-media-sipa-etats-unis-image-de-credit-sydney-low-cal-sport-media-sipa-etats-unis-67351474-zeus-2602030437",
-   "titre": "Open d’Australie : Novak Djokovic présent sur la liste des engagés, avec un record de Federer en ligne de mire",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/arthur-fils-sentraine-dans-un-lieu-paradisiaque-je-suis-ici-avec-mon-equipe-et-nous-effectuons-notre-preparation-physique-dans-des-conditions-assez-difficiles-il-fait-tres-humide-mais-ce-sont",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T10:49+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Arthur-Fils-conf-presse-sourire-1024x568.jpeg",
-   "titre": "Arthur Fils s’entraîne dans un lieu paradisiaque : « Je suis ici avec mon équipe et nous effectuons notre préparation physique dans des conditions assez difficiles. Il fait très humide, mais ce sont aussi des conditions ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/berrettini-revele-le-tournoi-le-plus-couteux-pour-les-joueurs-nous-pouvons-depenser-jusqua-100-000-dollars-en-dix-jour",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T10:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Matteo-Berrettini-2026-1024x555.jpeg",
-   "titre": "Berrettini révèle le tournoi le plus couteux pour les joueurs : « Nous pouvons dépenser jusqu’à 100 000 dollars en dix jour »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/berrettini-revele-le-tournoi-le-plus-couteux-pour-les-joueurs-nous-pouvons-depenser-jusqua-100-000-dollars-en-dix-jours",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T10:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Matteo-Berrettini-2026-1024x555.jpeg",
-   "titre": "Berrettini révèle le tournoi le plus couteux pour les joueurs : « Nous pouvons dépenser jusqu’à 100 000 dollars en dix jours »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/9-decembre-1985-le-jour-ou-stefan-edberg-a-remporte-son-premier-grand-chelem-a-lopen-daustralie-311602.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-09T09:45+00:00",
-   "image": null,
-   "titre": "9 décembre 1985 : Le jour où Edberg a remporté son premier Grand Chelem, à l’Open d’Australie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-record-de-plus-pour-djokovic-qui-depasse-encore-federer",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T09:05+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-victoire-1024x567.jpeg",
-   "titre": "Un record de plus pour Djokovic qui dépasse encore Federer !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/-il-n-atteindra-pas-les-25-rafael-nadal-ne-voit-pas-novak-djokovic-remporter-un-nouveau-grand-chelem/1749499#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-09T08:53+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/rafael-nadal-lors-d-une-conference-de-presse-en-2025-f-faugere-l-equipe/1500000002671723/0:0,1999:1333-828-552-75/5079f.jpg",
-   "titre": "« Il n'atteindra pas les 25 » : Rafael Nadal ne voit pas Novak Djokovic remporter un nouveau Grand Chelem",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/nadal-explique-pourquoi-djokovic-la-depasse-en-titres-du-grand-chelem-cest-aussi-quelquun-de-privilegie-que-mere-nature-a-particulierement-gate-et-qui-a-pu-disputer-toute-sa-c",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T08:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-conf-RG-2025-1-1024x540.jpeg",
-   "titre": "Nadal explique pourquoi Djokovic l’a dépassé en titres du Grand Chelem : « C’est aussi quelqu’un de privilégié, que mère Nature a particulièrement gâté et qui a pu disputer toute sa carrière en étant plus ou moins épargn",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-desole-pour-fonseca-javais-vraiment-hate-de-jouer-avec-lui-et-je-lui-souhaite-un-bon-et-rapide-retablissement-afin-quil-puisse-aborder-lannee-2027-en-plei",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T08:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
-   "titre": "Carlos Alcaraz désolé pour Fonseca : « J’avais vraiment hâte de jouer avec lui et je lui souhaite un bon et rapide rétablissement afin qu’il puisse aborder l’année 2027 en pleine forme »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/novak-djokovic_DN-201503030236.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-09T07:39+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5Kgaf5d8UB9gUvAUZje4yFfOSys=/9x0:1961x1098/800x0/images/-876052.jpg",
-   "titre": "Novak Djokovic",
    "blessure": false
   }
  ]
