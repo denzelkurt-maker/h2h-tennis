@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T07:03+00:00",
+ "maj": "2026-12-22T16:10+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,100 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 23344",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 32040",
   "Tennis Majors": "ok, 21 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 18 articles",
+  "We Love Tennis": "ok, 13 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
-  "RMC Sport": "ok, 24 articles",
+  "RMC Sport": "ok, 23 articles",
   "franceinfo": "ok, 18 articles",
-  "20 Minutes": "ok, 15 articles",
+  "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 20 articles",
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/gasquet-tranche-clairement-entre-federer-nadal-et-djokovic-plus-encore-que-de-jouer-novak-sur-dur-ou-roger-sur-gazon-affronter-rafa-sur-terre-cest-certainement-le-plus-grand-defi-tenni",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T15:54+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Gasquet-Nadal-filet-RG-2021-1024x682.jpeg",
+   "titre": "Gasquet tranche clairement entre Federer, Nadal et Djokovic : « Plus encore que de jouer Novak sur dur ou Roger sur gazon, affronter Rafa sur terre, c’est certainement le plus grand défi tennistique de tous les temps »",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/un-joueur-japonais-ecope-de-la-plus-lourde-sanction-pour-dopage-dans-l-histoire-du-tennis_AN-202612220473.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-22T15:29+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/9i-Z7BX8IIZAALBxVbkt1nDcXXg=/0x106:2048x1258/800x0/images/Akira-Santillan-en-2023-2406053.jpg",
+   "titre": "Un joueur japonais écope de la plus lourde sanction pour dopage dans l'histoire du tennis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/daniil-medvedev-cest-a-la-fois-le-charme-et-lhorreur-du-tennis-je-crois-comprendre-pourquoi-certains-peuvent-sombrer-dans-la-depression-en-jouant-au-tennis",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T14:30+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-5433-1024x544.jpg",
+   "titre": "Daniil Medvedev : « C’est à la fois le charme et l’horreur du tennis. Je crois comprendre pourquoi certains peuvent sombrer dans la dépression en jouant au tennis »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-cest-le-plus-grand-changement-depuis-que-jai-pris-ma-retraite",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T13:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Wawrinka-1024x643.jpeg",
+   "titre": "Stan Wawrinka : « C’est le plus grand changement depuis que j’ai pris ma retraite »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-roddick-senerve-a-propos-de-novak-djokovic-faites-en-autant-putain",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T12:53+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/09/Roddick-Djokovic-US-Open-2023-ceremonie-trophee-1024x546.jpeg",
+   "titre": "Andy Roddick s’énerve à propos de Novak Djokovic : « Faites-en autant, putain ! »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/les-heures-passent-et-les-publications-qui-speculent-sur-labsence-de-sinner-jusquen-2028-atteignent-le-million-de-vues-vous-savez-ce-qui-se-passe-cest-le-catastrophisme-qui-marche-que-ce-s",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T11:12+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-pres-wim-1024x546.jpeg",
+   "titre": "« Les heures passent et les publications qui spéculent sur l’absence de Sinner jusqu’en 2028 atteignent le million de vues. Vous savez ce qui se passe ? C’est le catastrophisme qui marche. Que ce soit vrai ou non, les ge",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-22T11:06+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
+   "titre": "Gaël Monfils",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alcaraz-vous-pouvez-etre-un-immense-fan-de-nadal-ou-de-djokovic-mais-je-pense-que-tout-le-monde-a-ete-ebloui-par-la-facon-de-jouer-de-federer",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T10:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-entrainement-1024x544.jpeg",
+   "titre": "Alcaraz : « Vous pouvez être un immense fan de Nadal ou de Djokovic, mais je pense que tout le monde a été ébloui par la façon de jouer de Federer »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alcaraz-revele-le-coup-qui-a-enerve-tous-ses-entraineurs-a-de-nombreuses-reprises-surtout-quand-jetais-plus-jeune-mon-entraineur-me-disait-ca-suffit",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T09:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1-1024x529.jpeg",
+   "titre": "Alcaraz révèle le coup qui a énervé tous ses entraineurs : « À de nombreuses reprises, surtout quand j’étais plus jeune, mon entraîneur me disait : “Ça suffit !” »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/fr/open-australie-actualite/22-decembre-1977-le-jour-ou-roscoe-tanner-tenant-du-titre-sest-incline-au-premier-tour-de-lopen-daustralie-313347.html",
    "source": "Tennis Majors",
@@ -35,6 +116,75 @@
    "date": "2026-12-22T09:20+00:00",
    "image": null,
    "titre": "22 décembre 1977 : Le jour où Roscoe Tanner est devenu le premier tenant du titre à s’incliner au premier tour de l’Open d’Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/sinner-evoque-le-pire-souvenir-de-sa-vie-la-douleur-de-dire-au-revoir-a-mon-pere-a-treize-ans-et-demi-a-milan-parce-que-nos-chemins-se-separaient",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T09:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
+   "titre": "Sinner évoque le pire souvenir de sa vie : « La douleur de dire au revoir à mon père, à treize ans et demi, à Milan, parce que nos chemins se séparaient »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/us-college-tennis-congress-20-percent-cap-international-players-2029-868459.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-22T08:51+00:00",
+   "image": null,
+   "vo": "US college tennis: Congress votes to cap international players at 20% of each team from 2029",
+   "titre": "Tennis universitaire américain : le Congrès vote pour limiter le nombre de joueurs internationaux à 20 % de chaque équipe à partir de 2029",
+   "titre_fr": "Tennis universitaire américain : le Congrès vote pour limiter le nombre de joueurs internationaux à 20 % de chaque équipe à partir de 2029",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rune-soffre-un-ancien-du-clan-murray-l-a-travaille-avec-andy-pendant-de-nombreuses-annees-et-il-cherche-lui-aussi-constamment-a-sameliorer-cest-ce-que-jaime-avoir-aut",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T08:43+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/08/Rune-victoire-USO-2025-1024x544.jpeg",
+   "titre": "Rune s’offre un ancien du clan Murray : « Il a travaillé avec Andy pendant de nombreuses années et il cherche lui aussi constamment à s’améliorer. C’est ce que j’aime avoir autour de moi »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/nadal-connait-son-adversaire-pour-son-retour-sur-les-courts",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T08:12+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/11/Nadal-rage-retraite-espagne--1024x554.jpeg",
+   "titre": "Nadal connait son adversaire pour son retour sur les courts !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/tsonga-sur-ce-match-mythique-entre-nadal-et-djokovic-a-la-fin-il-dechire-son-t-shirt-il-a-encore-la-force-de-contracter-tous-les-muscles-et-la-je-me-suis-dit-ok-le-mec-n",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-22T07:51+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Tsonga-1024x507.jpeg",
+   "titre": "Tsonga sur ce match mythique entre Nadal et Djokovic : « À la fin, il déchire son t‑shirt, il a encore la force de contracter tous les muscles, et là je me suis dit : “OK, le mec n’est pas comme moi” »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/fritz-pulls-out-of-the-six-kings-slam-with-a-practice-injury-868449.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-22T07:50+00:00",
+   "image": null,
+   "vo": "Fritz pulls out of the Six Kings Slam with a practice injury",
+   "titre": "Fritz se retire du Six Kings Slam en raison d’une blessure subie à l’entraînement",
+   "titre_fr": "Fritz se retire du Six Kings Slam en raison d’une blessure subie à l’entraînement",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/novak-djokovic-and-viktor-troicki-part-ways-after-the-paris-masters-report-868453.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-22T07:43+00:00",
+   "image": null,
+   "vo": "Novak Djokovic and Viktor Troicki part ways after the Paris Masters (report)",
+   "titre": "Novak Djokovic et Viktor Troicki se séparent après le Masters de Paris (article)",
+   "titre_fr": "Novak Djokovic et Viktor Troicki se séparent après le Masters de Paris (article)",
    "blessure": false
   },
   {
@@ -277,6 +427,15 @@
    "date": "2026-12-21T08:25+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2021/03/Federer-Djokovic-Paris-2019-e1643795893148-1024x573.jpg",
    "titre": "Ivan Ljubicic, ancien coach de Federer : « Quand Roger affrontait Novak Djokovic, il savait que le match ne dépendait pratiquement que de lui. S’il était capable de monter le niveau très haut, il avait la sensation de po",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.20minutes.fr/sport/diaporama-4270137-images-montage-hideux-redaction-sports-merite-paint-or-2026?at_medium=display&at_campaign=149",
+   "source": "20 Minutes",
+   "langue": "fr",
+   "date": "2026-12-21T08:02+00:00",
+   "image": null,
+   "titre": "En images. Quel montage hideux de la rédaction des sports mérite le Paint d’Or 2026 ?",
    "blessure": false
   },
   {
@@ -3607,173 +3766,6 @@
    "date": "2026-12-09T07:39+00:00",
    "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/5Kgaf5d8UB9gUvAUZje4yFfOSys=/9x0:1961x1098/800x0/images/-876052.jpg",
    "titre": "Novak Djokovic",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/open-australie/open-d-australie-novak-djokovic-inscrit-pour-une-22e-participation-record_AV-202612090251.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-09T07:39+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/anahedybvnyg1X8GV9xRIJENBWI=/0x29:2048x1181/800x0/images/Novak-Djokovic-au-Masters-1000-de-Paris-le-4-novembre-2026-2398379.jpg",
-   "titre": "Open d'Australie: Novak Djokovic inscrit pour une 22e participation record",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-cador-italien-inquiet-pour-sa-sante-mon-medecin-me-dit-toujours-que-jai-les-resultats-danalyses-dune-personne-de-80-ans",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T07:20+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/01/Team-italie-Sinner-Berrettini-Fognini-Sonego-ATP-Cup-e1668966234653-1024x527.jpeg",
-   "titre": "Un cador Italien inquiet pour sa santé : « Mon médecin me dit toujours que j’ai les résultats d’analyses d’une personne de 80 ans »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50726532/alex-eala-brings-nation-together-philippine-arena",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-12-09T05:01+00:00",
-   "image": null,
-   "vo": "Alex Eala brings a nation together to celebrate at Philippine Arena",
-   "titre": "Alex Eala rassemble une nation pour célébrer à la Philippine Arena",
-   "blessure": false,
-   "titre_fr": "Alex Eala rassemble une nation pour célébrer à la Philippine Arena"
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-12-09T01:41+00:00",
-   "image": null,
-   "vo": "Zverev, Alcaraz, Djokovic among Australian Open entries; no Sinner",
-   "titre": "Zverev, Alcaraz et Djokovic parmi les participants à l’Open d’Australie ; Sinner absent",
-   "blessure": false,
-   "titre_fr": "Zverev, Alcaraz et Djokovic parmi les participants à l’Open d’Australie ; Sinner absent"
-  },
-  {
-   "lien": "https://www.tennismajors.com/australian-open-news/december-9-1985-the-day-stefan-edberg-claimed-his-first-grand-slam-title-311613.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-08T23:32+00:00",
-   "image": null,
-   "vo": "December 9, 1985: The day Stefan Edberg claimed his first Grand Slam title",
-   "titre": "9 décembre 1985 : le jour où Stefan Edberg a remporté son premier titre du Grand Chelem",
-   "titre_fr": "9 décembre 1985 : le jour où Stefan Edberg a remporté son premier titre du Grand Chelem",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Les-finales-atp-next-gen-par-ceux-qui-y-ont-participe-c-est-la-premiere-fois-qu-on-a-vraiment-les-projecteurs-braques-sur-nous/1748692#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-08T21:58+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Les Finales ATP Next Gen, un tremplin pour Kouame et les jeunes générations",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/gasquet-est-categorique-quand-je-perdais-contre-federer-nadal-et-djokovic-ce-netait-pas-une-histoire-de-mental",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T18:09+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Nadal-Gasquet-filet-RG-2021-e1653587494766-1024x471.jpeg",
-   "titre": "Gasquet est catégorique : « Quand je perdais contre Federer, Nadal et Djokovic, ce n’était pas une histoire de mental »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/ljubicic-ex-entraineur-de-federer-jouer-contre-djokovic-cetait-linverse-que-face-a-nadal-tactiquement-roger-savait-quoi-faire-mentalement-il-se-sentait-toujours-capable-de-battre-novak-s",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T17:48+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/10/Djokovic-Federer-Wim-2014-1024x550.jpg",
-   "titre": "Ljubicic, ex-entraîneur de Federer : « Jouer contre Djokovic, c’était l’inverse que face à Nadal. Tactiquement Roger savait quoi faire. Mentalement, il se sentait toujours capable de battre Novak, s’il pouvait faire les ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-message-fort-de-jannik-sinner-deux-semaines-apres-son-operation",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T17:05+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Sinner-323-1024x543.jpg",
-   "titre": "Le message fort de Jannik Sinner, deux semaines après son opération",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nothing-to-worry-about-fonseca-pulls-out-of-sao-paulo-exhibition-against-alcaraz-with-left-knee-problem-868169.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-08T16:25+00:00",
-   "image": null,
-   "vo": "“Nothing to worry about”: Fonseca pulls out of São Paulo exhibition against Alcaraz with left knee problem",
-   "titre": "« Rien d’inquiétant » : Fonseca se retire de l’exhibition de São Paulo contre Alcaraz en raison d’un problème au genou gauche",
-   "blessure": true,
-   "titre_fr": "« Rien d’inquiétant » : Fonseca se retire de l’exhibition de São Paulo contre Alcaraz en raison d’un problème au genou gauche"
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/roland-garros-brest-next-gen-atp-finals-everything-you-always-wanted-to-know-about-moise-kouame-but-never-had-time-to-find-out-865195.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-08T16:23+00:00",
-   "image": null,
-   "vo": "Roland-Garros, Brest, Next Gen ATP Finals: Everything you always wanted to know about Moise Kouame (but never had time to find out)",
-   "titre": "Roland-Garros, Brest, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Moïse Kouamé (mais que vous n'avez jamais eu le temps de découvrir)",
-   "blessure": false,
-   "titre_fr": "Roland-Garros, Brest, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Moïse Kouamé (mais que vous n'avez jamais eu le temps de découvrir)"
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/andy-murray-si-novak-djokovic-met-fin-a-sa-carriere-et-ne-souhaite-pas-que-jassiste-a-son-hommage-cela-me-convient-je-ne-vais-pas-essayer-dimposer-ma-presence-dans-une-situation-ou-l",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-08T16:18+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-Djokovic-Federer-Murray-hommage-RG-2025-1024x476.jpeg",
-   "titre": "Andy Murray : « Si Novak Djokovic met fin à sa carrière et ne souhaite pas que j’assiste à son hommage, cela me convient. Je ne vais pas essayer d’imposer ma présence dans une situation où l’on ne veut pas de moi »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/miami-rome-next-gen-atp-finals-everything-you-always-wanted-to-know-about-martin-landaluce-but-never-had-time-to-find-out-868166.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-08T16:18+00:00",
-   "image": null,
-   "vo": "Miami, Rome, Next Gen ATP Finals: Everything you always wanted to know about Martin Landaluce (but never had time to find out)",
-   "titre": "Miami, Rome, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Martin Landaluce (mais que vous n'avez jamais eu le temps de découvrir)",
-   "blessure": false,
-   "titre_fr": "Miami, Rome, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Martin Landaluce (mais que vous n'avez jamais eu le temps de découvrir)"
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/roland-garros-challenger-title-next-gen-atp-finals-everything-you-always-wanted-to-know-about-federico-cina-but-never-had-time-to-find-out-868165.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-08T16:15+00:00",
-   "image": null,
-   "vo": "Roland-Garros, Challenger title, Next Gen ATP Finals: Everything you always wanted to know about Federico Cina (but never had time to find out)",
-   "titre": "Roland-Garros, titre Challenger, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Federico Cina (mais que vous n'avez jamais eu le temps de découvrir)",
-   "blessure": false,
-   "titre_fr": "Roland-Garros, titre Challenger, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Federico Cina (mais que vous n'avez jamais eu le temps de découvrir)"
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/rien-dinquietant-fonseca-declare-forfait-pour-lexhibition-contre-alcaraz-a-sao-paulo-a-cause-du-genou-gauche-811316.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-08T15:45+00:00",
-   "image": null,
-   "titre": "« Rien d’inquiétant » : Fonseca déclare forfait pour l’exhibition contre Alcaraz à São Paulo à cause du genou gauche",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/roland-garros-brest-next-gen-atp-finals-tout-ce-que-vous-avez-toujours-voulu-savoir-sur-moise-kouame-sans-prendre-le-temps-de-chercher-811315.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-08T15:43+00:00",
-   "image": null,
-   "titre": "Roland-Garros, Brest, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Moïse Kouamé (sans prendre le temps de chercher)",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/miami-rome-next-gen-atp-finals-tout-ce-que-vous-avez-toujours-voulu-savoir-sur-martin-landaluce-sans-prendre-le-temps-de-chercher-811314.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-08T15:38+00:00",
-   "image": null,
-   "titre": "Miami, Rome, Next Gen ATP Finals : tout ce que vous avez toujours voulu savoir sur Martín Landaluce (sans prendre le temps de chercher)",
    "blessure": false
   }
  ]
