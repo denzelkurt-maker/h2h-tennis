@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22T21:42+00:00",
+ "maj": "2026-12-23T02:56+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -16,15 +16,15 @@
  ],
  "flux": {
   "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 32130",
-  "Tennis Majors": "ok, 21 articles",
+  "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 13 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
-  "RMC Sport": "ok, 24 articles",
+  "RMC Sport": "ok, 23 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 19 articles",
+  "Tennis Majors (EN)": "ok, 18 articles",
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
@@ -200,6 +200,15 @@
    "date": "2026-12-22T11:12+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-pres-wim-1024x546.jpeg",
    "titre": "« Les heures passent et les publications qui spéculent sur l’absence de Sinner jusqu’en 2028 atteignent le million de vues. Vous savez ce qui se passe ? C’est le catastrophisme qui marche. Que ce soit vrai ou non, les ge",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-22T11:06+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
+   "titre": "Gaël Monfils",
    "blessure": false
   },
   {
@@ -3769,15 +3778,6 @@
    "date": "2026-12-09T12:59+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/07/Rublev-pres-wim-2025-1024x543.jpeg",
    "titre": "Le gros aveu d’Andrey Rublev, aujourd’hui 23e mondial : « C’était horrible. Ça ne me manque pas »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-cest-a-ce-moment-la-de-ma-carriere-que-je-me-suis-senti-comme-lun-des-meilleurs-joueurs-du-monde",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T12:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-presse-conf-1024x579.jpeg",
-   "titre": "Alexander Zverev : « C’est à ce moment-là de ma carrière que je me suis senti comme l’un des meilleurs joueurs du monde »",
    "blessure": false
   }
  ]
