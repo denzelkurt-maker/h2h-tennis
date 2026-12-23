@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T02:56+00:00",
+ "maj": "2026-12-23T11:51+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,10 +15,10 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 32130",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 34750",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 13 articles",
+  "We Love Tennis": "ok, 15 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 23 articles",
   "franceinfo": "ok, 18 articles",
@@ -28,6 +28,78 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-ami-de-stan-wawrinka-a-federer-lors-de-sa-soiree-dadieu-franchement-roger-fais-un-effort-insulte-un-serveur-gare-toi-sur-une-place-handicapes-trompe-ta-femme-fais-un-truc-qui-fait-qu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T11:05+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Federer-1-1024x539.jpeg",
+   "titre": "Un ami de Stan Wawrinka à Federer lors de sa soirée d’adieu : « Franchement, Roger, fais un effort. Insulte un serveur, gare-toi sur une place handicapés, trompe ta femme, fais un truc qui fait qu’on puisse s’identifier ",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-jeune-fan-britnanique-appelle-les-participants-du-six-king-slms-a-laide-ce-sera-le-dixieme-noel-que-ma-famille-passera-sans-mon-pere-et-son-dixieme-noel-retenu-contre-sa-volonte-en-arabie-sa",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T10:52+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Sinner-Arabie-Saoudite-6-Kings-Slam-1024x546.jpeg",
+   "titre": "Un jeune fan Britnanique appelle les participants du Six King Slms à l’aide : « Ce sera le dixième Noël que ma famille passera sans mon père, et son dixième Noël retenu contre sa volonté en Arabie saoudite »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/wta/la-surprise-de-lannee-2024-compte-bien-revenir-a-son-meilleur-niveau-mon-objectif-est-de-retrouver-le-top-10",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T10:04+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/06/Evert-Paolini-Swiatek-Navratilova-1024x555.jpeg",
+   "titre": "La surprise de l’année 2024 compte bien revenir à son meilleur niveau « Mon objectif est de retrouver le Top 10 »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-ancien-numero-4-mondial-annonce-la-couleur-pour-2027-je-me-sens-capable-de-battre-nimporte-qui-je-serai-dans-le-coup-et-je-leur-donnerai-a-tous-du-fil-a-retordre",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T09:37+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Djokovic-Auger-Aliassime-wim-1024x471.jpeg",
+   "titre": "Un ancien numéro 4 mondial annonce la couleur pour 2027 : « Je me sens capable de battre n’importe qui… Je serai dans le coup et je leur donnerai à tous du fil à retordre »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-joueur-du-top-60-tranche-entre-sinner-et-alcaraz-en-termes-de-vitesse-de-balle-on-est-vraiment-dans-une-autre-dimension",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T08:42+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Sinner-2.jpeg",
+   "titre": "Un joueur du top 60 tranche entre Sinner et Alcaraz : « En termes de vitesse de balle, on est vraiment dans une autre dimension. »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/tsitsipas-devoile-une-addiction-pas-comme-les-autres-laddiction-la-plus-effrayante-de-notre-generation-la-dose-de",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T08:09+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Tsitsipas-1024x555.jpeg",
+   "titre": "Tsitsipas dévoile une addiction pas comme les autres : « L’addiction la plus effrayante de notre génération ? La dose de… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/nishikori-tranche-parmi-les-membres-du-big-four-federer-etait-le-seul-a-avoir-un-point-faible-evident",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T07:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Nishikori-Federer-1024x509.jpg",
+   "titre": "Nishikori tranche : « Parmi les membres du Big Four, Federer était le seul à avoir un point faible évident… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alcaraz-choisit-entre-federer-nadal-et-djokovic-mon-idole-a-toujours-ete-rafa-en-tant-quespagnol-jai-grandi-en-revant-de-devenir-ce-quetait-rafa",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T07:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Nadal-Alcaraz-JO-Paris-Espagne-1024x511.jpeg",
+   "titre": "Alcaraz choisit entre Federer, Nadal et Djokovic : « Mon idole a toujours été Rafa. En tant qu’Espagnol, j’ai grandi en rêvant de devenir ce qu’était Rafa… »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/atp/alcaraz-the-davis-cup-and-olympic-gold-are-the-two-titles-he-wants-most-868493.html",
    "source": "Tennis Majors (EN)",
@@ -3706,78 +3778,6 @@
    "date": "2026-12-09T16:58+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Arthur-Fils-Turin-1024x555.jpeg",
    "titre": "Arthur Fils : « Si je devais résumer ma saison 2026 en un seul mot, ce serait celui-ci »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp-wta/apres-jannik-sinner-nouveau-forfait-de-poids-pour-lopen-daustralie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T16:30+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/03/Keys-Sabalenka-Open-Australie-trophee-finale-2025-1024x543.jpg",
-   "titre": "Après Jannik Sinner, nouveau forfait de poids pour l’Open d’Australie !",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/next-gen-atp-finals/moise-kouame-apres-avoir-sauve-huit-balles-de-match-je-crois-que-cest-la-premiere-fois-de-ma-vie-que-ca-marrive",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T15:57+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-pres-1024x543.jpeg",
-   "titre": "Moïse Kouame, après avoir sauvé huit balles de match : « Je crois que c’est la première fois de ma vie que ça m’arrive »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Pour-sa-premiere-rencontre-aux-finales-next-gen-moise-kouame-s-en-sort-face-a-pierluigi-basile-apres-avoir-sauve-huit-balles-de-match/1749605#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-09T15:53+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/moise-kouame-a-remporte-son-premier-match-des-finales-next-gen-r4924-italyphotopress-ipp/1500000002672130/0:0,1849:1232-828-552-75/c6e34.jpg",
-   "titre": "Pour sa première rencontre aux Finales Next Gen, Moïse Kouame s'en sort face à Pierluigi Basile après avoir sauvé huit balles de match",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/next-gen-atp-finals/boris-becker-sur-le-premier-match-de-moise-kouame-cest-ce-quon-appelle-un-stade-vide",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T15:27+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Boris-Becker-1-1024x568.jpeg",
-   "titre": "Boris Becker, sur le premier match de Moïse Kouame : « C’est ce qu’on appelle un stade vide… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/je-suis-surpris-par-les-propos-de-rafael-nadal-sur-novak-djokovic-je-ne-me-prononcerais-pas-personnellement-sur-ce-sujet-affirme-jose-moron",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T14:29+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/09/Nadal-Djokovic-rires-Laver-Cup-1024x539.jpeg",
-   "titre": "« Je suis surpris par les propos de Rafael Nadal sur Novak Djokovic. Je ne me prononcerais pas personnellement sur ce sujet », affirme José Moron",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/flavio-cobolli-sur-sa-finale-perdue-contre-alexander-zverev-a-roland-garros-ca-reste-tres-douloureux-den-parler-meme-si-cest-lun-des-plus-beaux-jours-de-ma-vie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T13:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Zverev-Cobolli-finale-RG-2026-trophees-1024x532.jpeg",
-   "titre": "Flavio Cobolli sur sa finale perdue contre Alexander Zverev à Roland-Garros : « Ça reste très douloureux d’en parler même si c’est l’un des plus beaux jours de ma vie »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/next-gen-atp-finals/federico-cina-142e-mondial-nhesite-pas-entre-federer-nadal-et-djokovic-cest-mon-joueur-prefere-jaime-beaucoup-son-attitude-sur-le-court",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T13:24+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/02/Federer-Nadal-Djokovic.jpeg",
-   "titre": "Federico Cina, 142e mondial, n’hésite pas entre Federer, Nadal et Djokovic : « C’est mon joueur préféré. J’aime beaucoup son attitude sur le court »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-gros-aveu-dandrey-rublev-aujourdhui-23e-mondial-cetait-horrible-ca-ne-me-manque-pas",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T12:59+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/07/Rublev-pres-wim-2025-1024x543.jpeg",
-   "titre": "Le gros aveu d’Andrey Rublev, aujourd’hui 23e mondial : « C’était horrible. Ça ne me manque pas »",
    "blessure": false
   }
  ]
