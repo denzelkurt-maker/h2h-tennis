@@ -1,11 +1,11 @@
 {
  "actus.json": {
-  "octets": 228099,
-  "empreinte": "b31da10221be"
+  "octets": 227470,
+  "empreinte": "725118447419"
  },
  "cito-2026.json": {
-  "octets": 615158,
-  "empreinte": "34ad7915da05"
+  "octets": 615270,
+  "empreinte": "f0c79e3fa536"
  },
  "classement.json": {
   "octets": 135086,
@@ -97,11 +97,11 @@
  },
  "photos.json": {
   "octets": 525638,
-  "empreinte": "28d571fc9892"
+  "empreinte": "be448be28c8e"
  },
  "programme.json": {
   "octets": 37332,
-  "empreinte": "1621125af011"
+  "empreinte": "49ae69dabe34"
  },
  "simple-2011.json": {
   "octets": 492691,
@@ -180,36 +180,36 @@
   "empreinte": "9fc0d20955c9"
  },
  "simple-2026-05.json": {
-  "octets": 158825,
-  "empreinte": "25bad312d2a9"
+  "octets": 158954,
+  "empreinte": "6e9cfbd10915"
  },
  "simple-2026-06.json": {
-  "octets": 234510,
-  "empreinte": "10a0d4c342af"
+  "octets": 236279,
+  "empreinte": "2b680aa1b519"
  },
  "simple-2026-07.json": {
-  "octets": 198193,
-  "empreinte": "21456e60820d"
+  "octets": 196433,
+  "empreinte": "d6d4602ebe74"
  },
  "simple-2026-08.json": {
-  "octets": 206261,
-  "empreinte": "ad31617cabaf"
+  "octets": 206237,
+  "empreinte": "f51acab4e20f"
  },
  "simple-2026-09.json": {
-  "octets": 197544,
-  "empreinte": "52eda3ab512f"
+  "octets": 197538,
+  "empreinte": "c1f30b501df8"
  },
  "simple-2026-10.json": {
-  "octets": 188274,
-  "empreinte": "ecf2f777fd39"
+  "octets": 188208,
+  "empreinte": "26469d2099b9"
  },
  "simple-2026-11.json": {
-  "octets": 200665,
-  "empreinte": "88145fba4ad1"
+  "octets": 200635,
+  "empreinte": "b285e3e8b70c"
  },
  "simple-2026-12.json": {
-  "octets": 89306,
-  "empreinte": "b147f8f9d525"
+  "octets": 89917,
+  "empreinte": "cebe2c856892"
  },
  "stats-simple-2011.json": {
   "octets": 650600,
@@ -288,12 +288,12 @@
   "empreinte": "b9905f1ca4d7"
  },
  "stats-simple-2026-05.json": {
-  "octets": 203776,
-  "empreinte": "58158b0ad697"
+  "octets": 203786,
+  "empreinte": "da3d4e09478d"
  },
  "stats-simple-2026-06.json": {
-  "octets": 60809,
-  "empreinte": "49d9ee7f6444"
+  "octets": 60944,
+  "empreinte": "63a43b014589"
  },
  "tml-2026.json": {
   "octets": 300614,
