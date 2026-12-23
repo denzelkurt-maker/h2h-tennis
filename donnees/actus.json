@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T11:51+00:00",
+ "maj": "2026-12-23T19:19+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,10 +15,10 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 34750",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 36202",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 15 articles",
+  "We Love Tennis": "ok, 16 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 23 articles",
   "franceinfo": "ok, 18 articles",
@@ -28,6 +28,123 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-je-ne-veux-pas-dire-que-je-lai-copie-mais-je-pense-que-lun-des-aspects-fondamentaux-du-metier-de-joueur-de-tennis-cest-de-donner-envie-aux-gens-de-regarder-ce-sport",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T18:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-revers--1024x541.jpeg",
+   "titre": "Carlos Alcaraz : « Je ne veux pas dire que je l’ai copié, mais je pense que l’un des aspects fondamentaux du métier de joueur de tennis, c’est de donner envie aux gens de regarder ce sport »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stefanos-tsitsipas-je-qualifierais-novak-djokovic-de-biohacker-du-tennis",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T18:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Djokovic-Tsitsipas-trophee-coupe-RG-2021-e1659183611621-1024x545.jpeg",
+   "titre": "Stefanos Tsitsipas : « Je qualifierais Novak Djokovic de ‘biohacker’ du tennis »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/australian-open-news/open-daustralie-2027-18-francais-en-qualifications-dont-moutet-et-mpetshi-perricard-avec-dimitrov-et-draper-811713.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-23T17:58+00:00",
+   "image": null,
+   "titre": "Open d’Australie 2027 : 18 Français en qualifications, dont Moutet et Mpetshi Perricard, avec Dimitrov et Draper",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-roddick-previent-le-nouveau-phenomene-du-circuit-il-va-devoir-changer-un-peu-car-il-ne-prendra-plus-personne-par-surprise-lannee-prochaine",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T17:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Jodar-1341-2-1024x541.jpg",
+   "titre": "Andy Roddick prévient le nouveau phénomène du circuit : « Il va devoir changer un peu car il ne prendra plus personne par surprise l’année prochaine »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-la-presence-de-roger-federer-ce-jour-la-a-rendu-ce-moment-inoubliable",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T16:46+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Nadal-1024x552.jpg",
+   "titre": "Rafael Nadal : « La présence de Roger Federer ce jour-là a rendu ce moment inoubliable »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jaime-faria-56e-mondial-sur-novak-djokovic-je-vais-vous-avouer-une-chose-il-nest-pas-le-joueur-qui-ma-le-plus-impressionne-en-termes-de-vitesse-de-balle",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T16:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Djokovic-Faria-filet-OA-2025-1024x521.jpeg",
+   "titre": "Jaime Faria, 56e mondial, sur Novak Djokovic : « Je vais vous avouer une chose : il n’est pas le joueur qui m’a le plus impressionné en termes de vitesse de balle »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-phenomene-rafael-jodar-10e-mondial-si-je-devais-retenir-une-seule-qualite-de-rafael-nadal-ce-serait-celle-ci",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T15:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Jodar-pres-RG-2026-1024x546.jpeg",
+   "titre": "Le phénomène Rafael Jodar, 10e mondial : « Si je devais retenir une seule qualité de Rafael Nadal, ce serait celle-ci »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/boris-becker-sur-son-apparence-inquietante-jai-lair-davoir-fait-douze-rounds-de-boxe-contre-mike-tyson",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T15:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Boris-Becker-1-1024x568.jpeg",
+   "titre": "Boris Becker sur son apparence inquiétante : « J’ai l’air d’avoir fait douze rounds de boxe contre Mike Tyson ! »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-possede-des-qualites-de-rafael-nadal-et-roger-federer-mais-ressemble-un-peu-plus-a-lun-des-deux-affirme-jose-moron",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T14:41+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-6380-1024x509.jpg",
+   "titre": "« Carlos Alcaraz possède des qualités de Rafael Nadal et Roger Federer mais ressemble un peu plus à l’un des deux », affirme José Moron",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-joueur-du-circuit-suspendu-7-ans-une-sanction-historique",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T13:38+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2019/12/AMBIANCE-529-1024x683.jpeg",
+   "titre": "Un joueur du circuit suspendu 7 ans, une sanction historique !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/wta/rennae-stubbs-sur-la-disparition-dune-ancienne-numero-1-mondiale-cest-une-enigme-peut-etre-quelle-a-simplement-decide-quelle-avait-besoin-dune-annee-ou-deux-de",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T13:13+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/01/Azarenka-coup-droit-OA-2024-1024x541.jpeg",
+   "titre": "Rennae Stubbs sur la « disparition » d’une ancienne numéro 1 mondiale : « C’est une énigme. Peut-être qu’elle a simplement décidé qu’elle avait besoin d’une année ou deux de pause pour échapper au rythme effréné du circu",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-annonce-la-couleur-jaimerais-par-dessus-tout-remporter-ces-deux-grands-titres-pour-la-premiere-fois",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T12:43+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Carlos-Alcaraz-26-1024x555.jpeg",
+   "titre": "Carlos Alcaraz annonce la couleur : « J’aimerais par-dessus tout remporter ces deux grands titres pour la première fois »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-roddick-sur-alexander-zverev-est-ce-que-je-suis-daccord-avec-tout-ce-quil-fait-ou-dit-non-et-je-ne-vais-pas-le-defendre-ou-vous-dire-de-laimer-mais-je-veux-juste-un-peu-de-coherence",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-23T12:08+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Roddick-1-1024x515.jpg",
+   "titre": "Andy Roddick sur Alexander Zverev : « Est-ce que je suis d’accord avec tout ce qu’il fait ou dit ? Non, et je ne vais pas le défendre ou vous dire de l’aimer, mais je veux juste un peu de cohérence »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/un-ami-de-stan-wawrinka-a-federer-lors-de-sa-soiree-dadieu-franchement-roger-fais-un-effort-insulte-un-serveur-gare-toi-sur-une-place-handicapes-trompe-ta-femme-fais-un-truc-qui-fait-qu",
    "source": "We Love Tennis",
@@ -43,7 +160,7 @@
    "langue": "fr",
    "date": "2026-12-23T10:52+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Sinner-Arabie-Saoudite-6-Kings-Slam-1024x546.jpeg",
-   "titre": "Un jeune fan Britnanique appelle les participants du Six King Slms à l’aide : « Ce sera le dixième Noël que ma famille passera sans mon père, et son dixième Noël retenu contre sa volonté en Arabie saoudite »",
+   "titre": "Un jeune fan Britannique appelle les participants du Six Kings Slam à l’aide : « Ce sera le dixième Noël que ma famille passera sans mon père, et son dixième Noël retenu contre sa volonté en Arabie saoudite »",
    "blessure": false
   },
   {
@@ -89,6 +206,17 @@
    "date": "2026-12-23T07:55+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Nishikori-Federer-1024x509.jpg",
    "titre": "Nishikori tranche : « Parmi les membres du Big Four, Federer était le seul à avoir un point faible évident… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/james-trotman-succeeds-leon-smith-as-great-britain-davis-cup-captain-868469.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-23T07:43+00:00",
+   "image": null,
+   "vo": "James Trotman succeeds Leon Smith as Great Britain Davis Cup captain",
+   "titre": "James Trotman succède à Leon Smith au poste de capitaine de l'équipe de Grande-Bretagne de Coupe Davis",
+   "titre_fr": "James Trotman succède à Leon Smith au poste de capitaine de l'équipe de Grande-Bretagne de Coupe Davis",
    "blessure": false
   },
   {
@@ -3640,144 +3768,6 @@
    "date": "2026-12-10T09:00+00:00",
    "image": null,
    "titre": "10 décembre 1978 : le jour où McEnroe, 19 ans, a offert la Coupe Davis aux Etats-Unis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/greg-rusedski-to-coach-ugo-humbert-at-uts-gothenburg-868194.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-09T22:33+00:00",
-   "image": null,
-   "vo": "Greg Rusedski to coach Ugo Humbert at UTS Gothenburg",
-   "titre": "Greg Rusedski va entraîner Ugo Humbert à l'UTS de Göteborg",
-   "titre_fr": "Greg Rusedski va entraîner Ugo Humbert à l'UTS de Göteborg",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/atp-cuts-doubles-share-of-prize-money-and-draw-sizes-from-2028-868195.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-09T22:25+00:00",
-   "image": null,
-   "vo": "ATP cuts doubles share of prize money and draw sizes from 2028",
-   "titre": "L'ATP réduit de moitié la part des primes et la taille des tableaux en double à partir de 2028",
-   "titre_fr": "L'ATP réduit de moitié la part des primes et la taille des tableaux en double à partir de 2028",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/blanch-comes-back-from-a-set-and-a-3-0-deficit-to-beat-cina-at-next-gen-atp-finals-868196.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-09T22:18+00:00",
-   "image": null,
-   "vo": "Blanch comes back from a set and a 3-0 deficit to beat Cina at Next Gen ATP Finals",
-   "titre": "Blanch revient d'un set et d'un déficit de 3-0 pour battre Cina aux Next Gen ATP Finals",
-   "titre_fr": "Blanch revient d'un set et d'un déficit de 3-0 pour battre Cina aux Next Gen ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50734863/atp-tour-cuts-doubles-prize-money-reduces-field-sizes-masters-1000-events",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-12-09T21:38+00:00",
-   "image": null,
-   "vo": "ATP Tour cuts doubles prize money, reduces field sizes at tournaments",
-   "titre": "L'ATP Tour réduit les primes du double et le nombre de participants aux tournois",
-   "blessure": false,
-   "titre_fr": "L'ATP Tour réduit les primes du double et le nombre de participants aux tournois"
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Programmation-repensee-moins-d-equipes-en-tournoi-la-nouvelle-formule-du-double-sur-l-atp-adoptee/1749711#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-09T21:12+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/la-paire-francaise-albano-olivetti-et-theo-arribage-ont-remporte-cette-annee-les-finales-atp-a-turin-en-double-f-faugere-l-equipe/1500000002672327/0:0,2000:1333-828-552-75/63111.jpg",
-   "titre": "Programmation repensée, moins d'équipes en tournoi : la nouvelle formule du double sur l'ATP adoptée",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Ancien-n-4-mondial-greg-rusedski-est-le-nouveau-coach-de-ugo-humbert/1749708#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-09T21:08+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/greg-rusedski-au-centre-en-tribunes-lors-de-roland-garros-2026-s-mantey-l-equipe/1500000002672323/91:141,1868:1326-828-552-75/26f52.jpg",
-   "titre": "Ancien n°4 mondial, Greg Rusedski est le nouveau coach de Ugo Humbert",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-tranche-entre-andy-murray-et-stan-wawrinka-il-evoluait-a-un-niveau-different-cest-dommage-quil-nait-remporte-que-trois-titres-du-grand-chelem",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T18:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-conf-RG-2025-2-1024x568.jpeg",
-   "titre": "Rafael Nadal tranche entre Andy Murray et Stan Wawrinka : « Il évoluait à un niveau différent. C’est dommage qu’il n’ait remporté que trois titres du Grand Chelem »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-beats-sakamoto-in-50-minutes-at-next-gen-atp-finals-868185.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-09T18:22+00:00",
-   "image": null,
-   "vo": "Kumstat beats Sakamoto in 48 minutes at Next Gen ATP Finals",
-   "titre": "Kumstat bat Sakamoto en 48 minutes lors des Next Gen ATP Finals",
-   "blessure": false,
-   "titre_fr": "Kumstat bat Sakamoto en 48 minutes lors des Next Gen ATP Finals"
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/kouame-saves-eight-match-points-to-beat-basile-at-next-gen-atp-finals-868184.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-09T18:17+00:00",
-   "image": null,
-   "vo": "Kouame saves eight match points to beat Basile at Next Gen ATP Finals",
-   "titre": "Kouamé sauve huit balles de match pour battre Basile lors des Next Gen ATP Finals",
-   "titre_fr": "Kouamé sauve huit balles de match pour battre Basile lors des Next Gen ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/wta/la-laureate-de-ledition-2025-apres-son-forfait-je-ne-suis-pas-enceinte",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T18:16+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Keys-trophee-1024x512.jpeg",
-   "titre": "La lauréate de l’édition 2025 après son forfait : « Je ne suis pas enceinte »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/stefanos-tsitsipas-roger-federer-rafael-nadal-et-novak-djokovic-nacceptent-pas-ca-quoi-quils-fassent-et-cest-ce-qui-les-rend-si-speciaux",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T17:51+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/11/Tsitsipas-conf-presse-Paris-2024-1024x575.jpeg",
-   "titre": "Stefanos Tsitsipas : « Roger Federer, Rafael Nadal et Novak Djokovic n’acceptent pas ça, quoi qu’ils fassent, et c’est ce qui les rend si spéciaux »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/roger-federer-je-ne-sais-pas-si-je-revais-de-remporter-un-tournoi-du-grand-chelem-ou-meme-dentrer-dans-le-top-10-alors-faire-partie-des-plus-grands-joueurs-de-tous-les-temps-est-incroyab",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T17:25+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Federer-1-1024x539.jpeg",
-   "titre": "Roger Federer : « Je ne sais pas si je rêvais de remporter un tournoi du Grand Chelem ou même d’entrer dans le top 10, alors faire partie des plus grands joueurs de tous les temps est incroyable »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/masters-next-gen-avec-huit-balles-de-match-sauvees-kouame-signe-une-belle-remontada_AV-202612090714.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-09T17:24+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SmW9H1QZuIB4Kz7V8WpdThQ-Zy4=/0x106:2048x1258/800x0/images/Moise-Kouame-lors-de-sa-victoire-face-a-Pierluigi-Basile-au-Masters-NextGen-le-9-decembre-2026-2398726.jpg",
-   "titre": "Masters NextGen: avec huit balles de match sauvées, Kouame signe une belle \"remontada\"",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/arthur-fils-si-je-devais-resumer-ma-saison-2026-en-un-seul-mot-ce-serait-celui-ci",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-09T16:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Arthur-Fils-Turin-1024x555.jpeg",
-   "titre": "Arthur Fils : « Si je devais résumer ma saison 2026 en un seul mot, ce serait celui-ci »",
    "blessure": false
   }
  ]
