@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T17:28+00:00",
+ "maj": "2026-12-24T23:21+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -23,11 +23,30 @@
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
-  "ESPN": "erreur : no element found: line 1, column 0",
+  "ESPN": "ok, 18 articles",
   "Tennis Majors (EN)": "ok, 18 articles",
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.espn.com/tennis/story/_/id/50874497/jack-draper-australian-open-injury-grand-slam",
+   "source": "ESPN",
+   "langue": "en",
+   "date": "2026-12-24T18:44+00:00",
+   "image": null,
+   "vo": "Draper out of Australian Open, to miss fifth grand slam in a row",
+   "titre": "Draper out of Australian Open, to miss fifth grand slam in a row",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-inquiete-tout-le-monde-cette-blessure-ne-me-semble-pas-grave-mais-plutot-tres-grave",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T17:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Jannik-Sinner-chute-1024x555.jpeg",
+   "titre": "Jannik Sinner inquiète tout le monde : « Cette blessure ne me semble pas grave, mais plutôt très grave »",
+   "blessure": true
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/alex-corretja-au-soutien-de-rafael-nadal-apres-ses-propos-sur-novak-djokovic-je-le-crois",
    "source": "We Love Tennis",
@@ -152,6 +171,16 @@
    "date": "2026-12-24T08:22+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Auger-Aliassime-pres-wim-1024x555.jpeg",
    "titre": "Auger-Aliassime : « Remporter 50 millions de dollars ou deux Grands Chelems ? Là, je dois en parler à ma femme »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.espn.com/tennis/story/_/id/50870172/john-peers-paris-olympics-doubles-gold-medalist-retire",
+   "source": "ESPN",
+   "langue": "en",
+   "date": "2026-12-24T01:41+00:00",
+   "image": null,
+   "vo": "Paris Olympics doubles gold medalist Peers to retire after Aussie Open",
+   "titre": "Paris Olympics doubles gold medalist Peers to retire after Aussie Open",
    "blessure": false
   },
   {
@@ -483,6 +512,16 @@
    "date": "2026-12-22T16:21+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Alcaraz-Sinner--1024x555.jpeg",
    "titre": "Musetti et Ruud heureux élus pour affronter Alcaraz, Djokovic, Zverev et Medvedev",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.espn.com/tennis/story/_/id/50858547/santillan-banned-7-years-doping-false-medical-evidence",
+   "source": "ESPN",
+   "langue": "en",
+   "date": "2026-12-22T15:57+00:00",
+   "image": null,
+   "vo": "Santillan banned 7 years for doping, providing false medical evidence",
+   "titre": "Santillan banned 7 years for doping, providing false medical evidence",
    "blessure": false
   },
   {
@@ -1170,6 +1209,16 @@
    "titre": "Berrettini se retire de l’Open d’Australie 2027 : « La blessure au coude n’est toujours pas complètement guérie »",
    "titre_fr": "Berrettini se retire de l’Open d’Australie 2027 : « La blessure au coude n’est toujours pas complètement guérie »",
    "blessure": true
+  },
+  {
+   "lien": "https://www.espn.com/tennis/story/_/id/50831531/roger-federer-stan-wawrinka-team-one-last-doubles-win",
+   "source": "ESPN",
+   "langue": "en",
+   "date": "2026-12-19T23:29+00:00",
+   "image": null,
+   "vo": "Federer reunites with retiring Wawrinka for winning send-off in Geneva",
+   "titre": "Federer reunites with retiring Wawrinka for winning send-off in Geneva",
+   "blessure": false
   },
   {
    "lien": "https://rmcsport.bfmtv.com/tennis/atp/pres-de-3-millions-d-euros-alexander-zverev-victime-d-une-vaste-escroquerie-impliquant-un-ancien-pilote-de-formule-1_AV-202612190346.html",
@@ -3719,53 +3768,6 @@
    "date": "2026-12-10T16:35+00:00",
    "image": null,
    "titre": "Humbert choisit Rusedski pour viser le top 10 : « Je voulais vraiment un gaucher »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/humbert-picks-rusedski-to-chase-the-top-10-i-really-wanted-a-left-hander-868227.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-10T16:35+00:00",
-   "image": null,
-   "vo": "Humbert picks Rusedski to chase the top 10: “I really wanted a left-hander”",
-   "titre": "Humbert choisit Rusedski pour tenter d'entrer dans le top 10 : « Je voulais vraiment un gaucher »",
-   "titre_fr": "Humbert choisit Rusedski pour tenter d'entrer dans le top 10 : « Je voulais vraiment un gaucher »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/guto-miguel-qui-sapprete-a-affronter-carlos-alcaraz-ce-qui-est-le-plus-impressionnant-chez-lui-ce-sont-ses-qualites-humaines-la-maniere-dont-il-nous-traite",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T16:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-entrainement-1024x544.jpeg",
-   "titre": "Guto Miguel qui s’apprête à affronter Carlos Alcaraz : « Ce qui est le plus impressionnant chez lui, ce sont ses qualités humaines, la manière dont il nous traite »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/atp/un-compromis-apres-le-bras-de-fer-l-atp-adopte-sa-reforme-du-double-moins-radicale-qu-initialement-prevu_AV-202612100648.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-10T16:03+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/WhOel-5HSh6xG41okYc0DSEEe14=/170x276:1850x1221/800x0/images/Theo-Arribage-et-Albano-Olivetti-contre-Marcelo-Arevalo-et-Mate-Pavic-en-finale-du-Masters-de-double-le-22-novembre-2026-2399392.jpg",
-   "titre": "Un compromis après le bras de fer: l'ATP adopte sa réforme du double, moins radicale qu'initialement prévu",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Moise-kouame-n-a-pas-existe-face-a-jan-kumstat-sa-qualification-en-demies-des-finales-next-gen-en-jeu-vendredi/1749864#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-10T15:56+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Moïse Kouame n'a pas existé face à Jan Kumstat, sa qualification en demies des Finales Next Gen en jeu vendredi",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/casper-ruud-fait-appel-a-son-vieil-ami-rafael-nadal-pour-preparer-la-saison-2027",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T15:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/06/Ruud-Nadal-1024x555.jpeg",
-   "titre": "Casper Ruud fait appel à son vieil ami Rafael Nadal pour préparer la saison 2027 !",
    "blessure": false
   }
  ]
