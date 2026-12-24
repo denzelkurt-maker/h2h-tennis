@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-23T19:19+00:00",
+ "maj": "2026-12-24T00:50+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,17 @@
   "Ubitennis": "ok, 18 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.ubitennis.net/2026/12/best-of-3-betting-set-handicaps-vs-total-games-in-the-atp/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-23T20:32+00:00",
+   "image": null,
+   "vo": "Best of 3 betting: Set handicaps vs total games in the ATP",
+   "titre": "Paris au meilleur des 3 sets : handicaps de sets vs nombre total de jeux dans l'ATP",
+   "titre_fr": "Paris au meilleur des 3 sets : handicaps de sets vs nombre total de jeux dans l'ATP",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-je-ne-veux-pas-dire-que-je-lai-copie-mais-je-pense-que-lun-des-aspects-fondamentaux-du-metier-de-joueur-de-tennis-cest-de-donner-envie-aux-gens-de-regarder-ce-sport",
    "source": "We Love Tennis",
@@ -3759,15 +3770,6 @@
    "date": "2026-12-10T09:30+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2024/05/Nadal-main-service-Rome-2024-1024x546.jpeg",
    "titre": "Toni Nadal : « Contre la plupart des autres joueurs, quand tu es Rafa et que tu es bien préparé, tu sais que l’issue du match va dépendre de toi. Mais quand tu joues contre ces deux-là, tu n’as plus toutes les cartes en ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/10-decembre-1978-jour-ou-mcenroe-19-ans-a-offert-coupe-davis-aux-etats-unis-311731.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-10T09:00+00:00",
-   "image": null,
-   "titre": "10 décembre 1978 : le jour où McEnroe, 19 ans, a offert la Coupe Davis aux Etats-Unis",
    "blessure": false
   }
  ]
