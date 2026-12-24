@@ -1,14 +1,14 @@
 {
- "date": "2026-12-23T15:52:30.687Z",
+ "date": "2026-12-24T11:39:53.363Z",
  "version_appli": "0.11.0",
  "passages": {
   "public": {
-   "duree_chargement_s": 2.431,
+   "duree_chargement_s": 3.751,
    "chiffres": {
     "version_appli": "0.11.0",
-    "matchs": 359808,
-    "joueurs": 11980,
-    "tournois": 10586,
+    "matchs": 359841,
+    "joueurs": 11982,
+    "tournois": 10587,
     "doublons": 0,
     "complements_dechiffres": false,
     "classement": {
@@ -54,8 +54,8 @@
       "score_complet_pct": 59.7
      },
      "ITF": {
-      "matchs": 10886,
-      "score_complet": 6295,
+      "matchs": 10919,
+      "score_complet": 6311,
       "stats": 0,
       "score_complet_pct": 57.8
      },
@@ -75,12 +75,12 @@
    }
   },
   "complet": {
-   "duree_chargement_s": 2.009,
+   "duree_chargement_s": 3.752,
    "chiffres": {
     "version_appli": "0.11.0",
-    "matchs": 360381,
-    "joueurs": 12001,
-    "tournois": 10588,
+    "matchs": 360416,
+    "joueurs": 12003,
+    "tournois": 10589,
     "doublons": 0,
     "complements_dechiffres": true,
     "classement": {
@@ -126,10 +126,10 @@
       "score_complet_pct": 99.8
      },
      "ITF": {
-      "matchs": 11146,
-      "score_complet": 11109,
+      "matchs": 11181,
+      "score_complet": 11139,
       "stats": 4234,
-      "score_complet_pct": 99.7
+      "score_complet_pct": 99.6
      },
      "ATP qualifications": {
       "matchs": 777,
