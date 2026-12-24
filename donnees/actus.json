@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T00:50+00:00",
+ "maj": "2026-12-24T17:28+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,145 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 36202",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 37528",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 16 articles",
+  "We Love Tennis": "ok, 13 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
-  "RMC Sport": "ok, 23 articles",
+  "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 18 articles",
-  "Ubitennis": "ok, 18 articles"
+  "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/alex-corretja-au-soutien-de-rafael-nadal-apres-ses-propos-sur-novak-djokovic-je-le-crois",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T16:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
+   "titre": "Alex Corretja au soutien de Rafael Nadal après ses propos sur Novak Djokovic : « Je le crois »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/absent-depuis-cinq-mois-jannik-sinner-repond-aux-rumeurs-avant-le-debut-de-saison-2027",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T15:32+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Sinner-323-1024x543.jpg",
+   "titre": "Absent depuis cinq mois, Jannik Sinner répond aux rumeurs avant le début de saison 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-roddick-sur-ben-shelton-4e-mondial-on-ne-peut-pas-se-laisser-influencer-par-son-statut-de-star-ou-par-sa-finale-difficile-contre-alexander-zverev-a-lus-open",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T14:41+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Ben-Shelton-1024x555.jpeg",
+   "titre": "Andy Roddick sur Ben Shelton, 4e mondial : « On ne peut pas se laisser influencer par son statut de star ou par sa finale difficile contre Alexander Zverev à l’US Open »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-je-dirais-que-cest-la-plus-grande-difference-entre-le-debut-de-ma-carriere-et-aujourdhui",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T14:05+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Suisse-Wawrinka-452-2-1024x534.jpg",
+   "titre": "Stan Wawrinka : « Je dirais que c’est la plus grande différence entre le début de ma carrière et aujourd’hui »",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/tennis-assez-parle-de-roger-l-hommage-hilarant-de-kev-adams-a-stan-wawrinka-lors-de-son-jubile_AV-202612240366.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-24T13:34+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/RI1FuSbc34q7xZ_nWBwZAi2ZOCs=/0x183:2048x1335/800x0/images/Stan-Wawrinka-a-Bale-le-26-octobre-2026-2373318.jpg",
+   "titre": "Tennis: \"Assez parlé de Roger\", l'hommage hilarant de Kev Adams à Stan Wawrinka lors de son jubilé",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/ce-joueur-du-top-10-avait-lair-dun-junior-contre-carlos-alcaraz-je-nai-jamais-vu-une-telle-demonstration-de-tennis-temoigne-karl-hale-directeur-du-masters-1000-canadien",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T13:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-public-1-1024x510.jpeg",
+   "titre": "« Ce joueur du Top 10 avait l’air d’un junior contre Carlos Alcaraz. Je n’ai jamais vu une telle démonstration de tennis », témoigne Karl Hale, directeur du Masters 1000 canadien",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/nishikori-categorique-entre-federer-nadal-et-djokovic-cetait-ladversaire-le-plus-difficile-face-auquel-jai-du-me-battre-pour-marquer-ne-serait-ce-quun-seul-point",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T12:40+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2019/10/Nishikori-8045-e1659438070222-1024x545.jpg",
+   "titre": "Nishikori catégorique entre Federer, Nadal et Djokovic : « C’était l’adversaire le plus difficile face auquel j’ai dû me battre pour marquer ne serait-ce qu’un seul point »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp-wta/la-chinoise-qinwen-zheng-sur-djokovic-il-y-a-vraiment-une-chose-que-jai-envie-de-demander-a-novak",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T12:13+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Qinwen-Zheng-1024x555.jpeg",
+   "titre": "La Chinoise Qinwen Zheng sur Djokovic : « Il y a vraiment une chose que j’ai envie de demander à Novak »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-si-mon-pere-me-dit-quil-veut-prendre-sa-retraite-partir-en-bateau-et-pecher-je-lui-repondrais-daccord-et-merci-beaucoup-pour-ces-25-annees",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T11:42+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-coupe-trophee-numero-1-pere-coach-1024x500.jpeg",
+   "titre": "Alexander Zverev : « Si mon père me dit qu’il veut prendre sa retraite, partir en bateau et pêcher, je lui répondrai : ‘D’accord, et merci beaucoup pour ces 25 années’ »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/adriano-panatta-pique-jannik-sinner-lavez-vous-deja-entendu-tenir-un-discours-different-ses-declarations-sont-toujours-les-memes",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T11:05+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-Panatta-1024x555.jpeg",
+   "titre": "Adriano Panatta pique Jannik Sinner : « L’avez-vous déjà entendu tenir un discours différent ? Ses déclarations sont toujours les mêmes »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-choix-surprenant-de-gael-monfils-sur-son-meilleur-souvenir-de-wawrinka-en-carriere",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T10:46+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Gael-Monfils-1024x447.jpeg",
+   "titre": "Le choix surprenant de Gaël Monfils sur son meilleur souvenir de Wawrinka en carrière",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/tsitsipas-je-nai-jamais-subi-la-pression-de-devoir-gagner-de-largent-mon-plus-grand-reve-etait-de-jouer-un-jour-contre-nadal-federer-et-djokovic",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T09:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Tsitsipas-1024x555.jpeg",
+   "titre": "Tsitsipas : « Je n’ai jamais subi la pression de devoir gagner de l’argent. Mon plus grand rêve était de jouer un jour contre Nadal, Federer et Djokovic »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/roddick-dithyrambique-sur-jannik-sinner-que-ce-soit-merite-ou-non-je-suis-au-hall-of-fame-et-lui-en-six-mois-a-pratiquement-fait-ce-que-jai-fait-pendant-toute-ma-carriere",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T09:21+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Roddick-1024x504.jpeg",
+   "titre": "Roddick dithyrambique sur Jannik Sinner : « Que ce soit mérité ou non, je suis au Hall of Fame, et lui, en six mois, a pratiquement fait ce que j’ai fait pendant toute ma carrière ! »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/auger-aliassime-remporter-50-millions-de-dollars-ou-deux-grands-chelems-la-je-dois-en-parler-a-ma-femme",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-24T08:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Auger-Aliassime-pres-wim-1024x555.jpeg",
+   "titre": "Auger-Aliassime : « Remporter 50 millions de dollars ou deux Grands Chelems ? Là, je dois en parler à ma femme »",
+   "blessure": false
+  },
   {
    "lien": "https://www.ubitennis.net/2026/12/best-of-3-betting-set-handicaps-vs-total-games-in-the-atp/",
    "source": "Ubitennis",
@@ -3640,136 +3766,6 @@
    "date": "2026-12-10T15:44+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2022/06/Ruud-Nadal-1024x555.jpeg",
    "titre": "Casper Ruud fait appel à son vieil ami Rafael Nadal pour préparer la saison 2027 !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-declaration-choquante-de-marat-safin-je-nai-jamais-aime-jouer-au-tennis-ma-carriere-a-ete-un-miracle-je-nai-jamais-pris-de-plaisir-a-etre-sur-un-court",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T15:09+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Safin-Marat-1024x562.jpeg",
-   "titre": "La déclaration choquante de Marat Safin : « Je n’ai jamais aimé jouer au tennis. Ma carrière a été un miracle. Je n’ai jamais pris de plaisir à être sur un court »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/carlos-moya-si-carlos-alcaraz-prenait-sa-retraite-des-maintenant-avec-sept-titres-du-grand-chelem-a-son-palmares-il-serait-comme-un-mcenroe-un-connors-ou-un-becker",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T14:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Alcaraz-trophee-2-1024x536.jpeg",
-   "titre": "Carlos Moya : « Si Carlos Alcaraz prenait sa retraite dès maintenant, avec sept titres du Grand Chelem à son palmarès, il serait comme un McEnroe, un Connors ou un Becker »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/steve-johnson-ex-21-sur-alexander-zverev-senior-pere-et-coach-de-sascha-pour-ceux-qui-ne-suivent-pas-le-tennis-et-qui-le-regardent-a-la-television-il-peut-paraitre-un-peu-bourru-sur-le-bord-du",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T14:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Zverev-Senior-pere-papa-coach-box-1024x538.jpeg",
-   "titre": "Steve Johnson (ex-21) sur Alexander Zverev Senior, père et coach de Sascha : « Pour ceux qui ne suivent pas le tennis et qui le regardent à la télévision, il peut paraître un peu bourru sur le bord du court, et il a cett",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/blockx-replaces-bublik-at-uts-gothenburg-will-face-rune-in-the-quarterfinals-868222.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-10T13:24+00:00",
-   "image": null,
-   "vo": "Blockx replaces Bublik at UTS Gothenburg, will face Rune in the quarterfinals",
-   "titre": "Blockx remplace Bublik à l'UTS de Göteborg et affrontera Rune en quarts de finale",
-   "titre_fr": "Blockx remplace Bublik à l'UTS de Göteborg et affrontera Rune en quarts de finale",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-ancien-4e-mondial-et-finaliste-de-lus-open-nouveau-coach-dugo-humbert",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T13:04+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Humbert-1024x543.jpeg",
-   "titre": "Un ancien 4e mondial et finaliste de l’US Open nouveau coach d’Ugo Humbert",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alexander-bublik-je-ne-suis-pas-un-prodige-hors-du-commun-comme-carlos-alcaraz-qui-fait-une-pause-et-a-son-retour-son-niveau-de-base-est-superieur-a-celui-dun-joueur-du-top-10-mon-prop",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T12:30+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Bublik-1820-1024x556.jpg",
-   "titre": "Alexander Bublik : « Je ne suis pas un prodige hors du commun comme Carlos Alcaraz qui fait une pause, et à son retour, son niveau de base est supérieur à celui d’un joueur du top 10. Mon propre niveau de base est loin d",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/andy-murray-avant-la-ceremonie-pour-lhommage-a-rafa-nadal-a-roland-garros-jetais-avec-roger-federer-dans-une-salle-et-nous-avons-discute-de-tennis-de-matchs-et-de-letat-actuel-du-j",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T11:40+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Federer-Nadal-Djokovic-Murray-hommage-RG-2025-1024x555.jpeg",
-   "titre": "Andy Murray : « Avant la cérémonie pour l’hommage à Rafa Nadal à Roland-Garros, j’étais avec Roger Federer dans une salle. Et nous avons discuté de tennis, de matchs et de l’état actuel du jeu. C’était sympa »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lincroyable-anecdote-de-max-sartori-le-recruteur-qui-a-decouvert-sinner-vous-savez-ce-que-ma-repondu-son-pere-cest-la-que-jai-compris-pourquoi-jannik-etait-deja-si-fort",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T11:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/11/Sinner-famille-mere-pere-frere-maman-papa-Masters-Turin-2024-1024x535.jpeg",
-   "titre": "L’incroyable anecdote de Max Sartori, le recruteur qui a découvert Sinner : « Vous savez ce que m’a répondu son père ? C’est là que j’ai compris pourquoi Jannik était déjà si fort »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/cest-confirme-novak-djokovic-est-encore-pret-a-tout",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T10:46+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-coup-droit-1024x546.jpeg",
-   "titre": "C’est confirmé, Novak Djokovic est encore prêt à tout",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/mouratoglou-persiste-et-signe-contrairement-a-federer-nadal-et-djokovic-alcaraz-et-sinner-nont-aucune-faiblesse-ils-sont-les-joueurs-les-plus-complets-de-lhistoire",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T10:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/07/Mouratoglou-wim-1024x527.jpeg",
-   "titre": "Mouratoglou persiste et signe : « Contrairement à Federer, Nadal et Djokovic, Alcaraz et Sinner n’ont aucune faiblesse. Ils sont les joueurs les plus complets de l’histoire »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.20minutes.fr/tv/sport/tennis/4268726-20261210-psg-mondial-rugby-tour-france-roland-garros-paris-annee-sportive-2027?at_medium=display&at_campaign=149",
-   "source": "20 Minutes",
-   "langue": "fr",
-   "date": "2026-12-10T10:09+00:00",
-   "image": "https://img.20mn.fr/C7h8LzXmSC2QZCYCpBYuEik/1200x768_chroniqueurs-emission-20-minutes-arena-livrent-paris-annee-2027-va-bientot-ouvrir-tout-moins-aimeraient-voir-nouvelle-annee-sport-sequence-laquelle-pa",
-   "titre": "PSG, Mondial de rugby, Tour de France, Roland-Garros… Nos paris pour l’année sportive 2027",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.20minutes.fr/tv/videos/4268830-20261210-droits-tv-paris-2027-grand-quiz-20-minutes-arena-30?at_medium=display&at_campaign=149",
-   "source": "20 Minutes",
-   "langue": "fr",
-   "date": "2026-12-10T10:02+00:00",
-   "image": "https://img.20mn.fr/xHnBUEG9R-C0KewwwYXDFCk/1200x768_20-minutes-arena-emission-plonge-coeur-actualite-sportive-programme-debats-jeux-actu-allez-transpirer-plaisir",
-   "titre": "Droits TV, paris sur 2027 et grand quiz : 20 minutes Arena #30",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/teenage-mcenroe-crushed-great-britain-davis-cup-final-311746.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-10T09:55+00:00",
-   "image": null,
-   "vo": "December 10, 1978: The day 19-year-old John McEnroe single-handedly crushed Great Britain in the Davis Cup final",
-   "titre": "10 décembre 1978 : le jour où John McEnroe, âgé de 19 ans, a écrasé à lui seul la Grande-Bretagne en finale de la Coupe Davis",
-   "titre_fr": "10 décembre 1978 : le jour où John McEnroe, âgé de 19 ans, a écrasé à lui seul la Grande-Bretagne en finale de la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/toni-nadal-contre-la-plupart-des-autres-joueurs-quand-tu-es-rafa-et-que-tu-es-bien-prepare-tu-sais-que-lissue-du-match-va-dependre-de-toi-mais-quand-tu-joues-contre-ces-deux-la-tu-n",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T09:30+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/05/Nadal-main-service-Rome-2024-1024x546.jpeg",
-   "titre": "Toni Nadal : « Contre la plupart des autres joueurs, quand tu es Rafa et que tu es bien préparé, tu sais que l’issue du match va dépendre de toi. Mais quand tu joues contre ces deux-là, tu n’as plus toutes les cartes en ",
    "blessure": false
   }
  ]
