@@ -1,6 +1,6 @@
 # Contrôle de l'appli
 
-- Date (UTC) : 2026-12-24T15:39:43.058Z
+- Date (UTC) : 2026-12-25T11:39:38.355Z
 - Version de l'appli : 0.11.0
 - État : **OK**
 
@@ -14,11 +14,11 @@
 ```json
 {
  "public": {
-  "duree_chargement_s": 3.513,
+  "duree_chargement_s": 2.616,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 359841,
-   "joueurs": 11982,
+   "matchs": 359872,
+   "joueurs": 11985,
    "tournois": 10587,
    "doublons": 0,
    "complements_dechiffres": false,
@@ -44,7 +44,7 @@
      ]
     ]
    },
-   "photos": 1196,
+   "photos": 1197,
    "joueurs_avec_poids": 782,
    "sinner": {
     "nom": "Jannik Sinner",
@@ -65,8 +65,8 @@
      "score_complet_pct": 59.7
     },
     "ITF": {
-     "matchs": 10919,
-     "score_complet": 6311,
+     "matchs": 10950,
+     "score_complet": 6327,
      "stats": 0,
      "score_complet_pct": 57.8
     },
@@ -86,11 +86,11 @@
   }
  },
  "complet": {
-  "duree_chargement_s": 3.173,
+  "duree_chargement_s": 2.282,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 360416,
-   "joueurs": 12003,
+   "matchs": 360449,
+   "joueurs": 12006,
    "tournois": 10589,
    "doublons": 0,
    "complements_dechiffres": true,
@@ -116,7 +116,7 @@
      ]
     ]
    },
-   "photos": 1196,
+   "photos": 1197,
    "joueurs_avec_poids": 782,
    "sinner": {
     "nom": "Jannik Sinner",
@@ -127,20 +127,20 @@
     "Challenger tableau": {
      "matchs": 4412,
      "score_complet": 4406,
-     "stats": 4127,
+     "stats": 4132,
      "score_complet_pct": 99.9
     },
     "Challenger qualifications": {
      "matchs": 3488,
      "score_complet": 3481,
-     "stats": 2966,
+     "stats": 2967,
      "score_complet_pct": 99.8
     },
     "ITF": {
-     "matchs": 11181,
-     "score_complet": 11139,
+     "matchs": 11214,
+     "score_complet": 11177,
      "stats": 4234,
-     "score_complet_pct": 99.6
+     "score_complet_pct": 99.7
     },
     "ATP qualifications": {
      "matchs": 777,
