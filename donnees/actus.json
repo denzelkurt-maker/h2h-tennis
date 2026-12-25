@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T15:59+00:00",
+ "maj": "2026-12-25T21:37+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,7 +15,7 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 40830",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 41968",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 14 articles",
@@ -28,6 +28,24 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-superbe-declaration-de-daniil-medvedev-a-carlos-alcaraz-il-est-toujours-si-joyeux-et-sympathique-cest-vraiment-un-rayon-de-soleil-il-degage-toujours-une-energie-positive-ce",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-25T18:19+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Medvedev-filet-1024x503.jpeg",
+   "titre": "La superbe déclaration de Daniil Medvedev à Carlos Alcaraz : « Il est toujours si joyeux et sympathique. C’est vraiment un rayon de soleil. Il dégage toujours une énergie positive. C’est génial qu’il y ait quelqu’un comm",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/corrado-barazzutti-ex-7e-mondial-si-jannik-sinner-avait-annonce-son-forfait-des-la-fin-du-mois-daout-cela-aurait-entraine-des-pertes-financieres-pour-tout-le-monde-personne-navait-i",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-25T17:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Sinner-323-1024x543.jpg",
+   "titre": "Corrado Barazzutti (ex-7e mondial) : « Si Jannik Sinner avait annoncé son forfait dès la fin du mois d’août, cela aurait entraîné des pertes financières pour tout le monde. Personne n’avait intérêt à dévoiler son jeu »",
+   "blessure": true
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/stefanos-tsitsipas-qui-ne-parle-ni-de-son-coach-ni-de-son-pere-cest-la-personne-que-je-cherche-toujours-du-regard-dans-les-moments-difficiles-dun-match",
    "source": "We Love Tennis",
@@ -3750,24 +3768,6 @@
    "vo": "Landaluce beats Blanch to reach Next Gen ATP Finals semi-finals as Schwaerzler knocks out Cina",
    "titre": "Landaluce bat Blanch et atteint les demi-finales des Next Gen ATP Finals, tandis que Schwaerzler élimine Cina",
    "titre_fr": "Landaluce bat Blanch et atteint les demi-finales des Next Gen ATP Finals, tandis que Schwaerzler élimine Cina",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/mouratoglou-enterre-totalement-federer-nadal-et-djokovic-sinner-et-alcaraz-sont-les-joueurs-les-plus-complets-de-lhistoire-ils-nont-aucun-point-faible-contrairement-au-big-3",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T18:46+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/4bcf6f6a-3532-4cb7-9e93-12426fa26fe1-1024x682.jpg",
-   "titre": "Mouratoglou enterre totalement Federer, Nadal et Djokovic : « Sinner et Alcaraz sont les joueurs les plus complets de l’histoire. Ils n’ont aucun point faible, contrairement au Big 3 »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/bublik-mon-niveau-de-base-est-loin-detre-celui-dun-joueur-du-top-10-811391.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-10T18:20+00:00",
-   "image": null,
-   "titre": "Bublik : « Mon niveau de base est loin d’être celui d’un joueur du top 10 »",
    "blessure": false
   }
  ]
