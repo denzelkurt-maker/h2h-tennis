@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T23:21+00:00",
+ "maj": "2026-12-25T15:59+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,138 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 37528",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 40830",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 13 articles",
+  "We Love Tennis": "ok, 14 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
-  "ESPN": "ok, 18 articles",
+  "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 18 articles",
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/stefanos-tsitsipas-qui-ne-parle-ni-de-son-coach-ni-de-son-pere-cest-la-personne-que-je-cherche-toujours-du-regard-dans-les-moments-difficiles-dun-match",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-25T15:20+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Tsitsipas-1024x555.jpeg",
+   "titre": "Stefanos Tsitsipas, qui ne parle ni de son coach ni de son père : « C’est la personne que je cherche toujours du regard dans les moments difficiles d’un match »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-cameraman-raconte-son-aventure-avec-djokovic-jetais-sur-la-camera-portable-je-rangeais-le-cable-et-je-lai-heurte-il-ma-regarde-en-etant-un-peu-enerve-donc-je-me-suis-recul",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-25T14:34+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/03/Djokovic-cri-OA-2025-1024x530.jpeg",
+   "titre": "Un caméraman raconte son aventure avec Djokovic : « J’étais sur la caméra portable, je rangeais le câble et je l’ai heurté. Il m’a regardé en étant un peu énervé donc je me suis reculé… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-avec-un-joueur-comme-roger-federer-qui-gagnait-absolument-tout-jai-forcement-recu-moins-dattention-et-il-y-a-autre-chose-qui-a-joue-un-role",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-25T13:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2019/09/federer-14-0207-wimbledon-quarts-de-finale-wawrinka-e1661966955698.jpg",
+   "titre": "Stan Wawrinka : « Avec un joueur comme Roger Federer, qui gagnait absolument tout, j’ai forcément reçu moins d’attention et il y a autre chose qui a joué un rôle »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/murray-designe-le-meilleur-match-de-sa-carriere-et-cest-assez-surprenant-jai-perdu-cette-partie-en-cinq-sets-contre-novak-djokovic",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-25T12:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/11/Murray-Djokovic-Laver-Cup-2022-1024x540.jpeg",
+   "titre": "Murray désigne le meilleur match de sa carrière et c’est assez surprenant : « J’ai perdu cette partie en cinq sets contre Novak Djokovic »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-ancien-31eme-mondial-prive-daustralian-open-son-agent-etranger-a-oublie-de-linscrire-cest-une-enorme-faute",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-25T11:21+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/05/Zhang-mad-2023-1024x529.jpeg",
+   "titre": "Un ancien 31e mondial privé d’Open d’Australie : « Son agent étranger a oublié de l’inscrire. C’est une énorme faute »",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/open-australie/tennis-l-enorme-boulette-de-l-agent-d-un-joueur-chinois-lui-coute-sa-participation-a-l-open-d-australie_AV-202612250164.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-25T11:07+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Qpu2RQe_gkUJ8UP9FajQtG3GO6E=/0x68:2048x1220/800x0/images/Zhang-Zhizhen-au-Masters-1000-de-Shanghai-le-7-octobre-2026-2407229.jpg",
+   "titre": "Tennis: l'énorme boulette de l'agent d'un joueur chinois lui coûte sa participation à l'Open d'Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/open-australie/un-cinquieme-forfait-de-suite-en-grand-chelem-jack-draper-fait-l-impasse-sur-l-open-d-australie_AV-202612250161.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-25T11:04+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/St_jhxiO-tJ3Zx-TSggq8SJo2W0=/83x45:1875x1053/800x0/images/Jack-Draper-a-Eastbourne-le-26-juin-2026-2407230.jpg",
+   "titre": "Un cinquième forfait de suite en Grand Chelem: Jack Draper fait l'impasse sur l'Open d'Australie",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/wta-actualite/le-25-decembre-1942-le-jour-ou-francoise-durr-est-nee-313546.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-25T11:00+00:00",
+   "image": null,
+   "titre": "Le 25 décembre 1942 : le jour où Françoise Dürr est née",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/taylor-fritz-a-un-amateur-je-ne-dis-pas-que-tu-battrais-ce-joueur-du-top-10-mais-il-pourrait-perdre-sa-concentration-et-lever-le-pied",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-25T10:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Fritz-sourire-conf-presse-1024x563.jpeg",
+   "titre": "Taylor Fritz à un amateur : « Je ne dis pas que tu battrais ce joueur du top 10, mais il pourrait perdre sa concentration et lever le pied »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/greg-rusedski-si-ces-informations-sur-jannik-sinner-sont-vraies-cest-tres-inquietant",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-25T09:24+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-29-at-17.02.19-1024x548.jpeg",
+   "titre": "Greg Rusedski : « Si ces informations sur Jannik Sinner sont vraies, c’est très inquiétant… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/les-choses-deviendraient-serieuses-entre-carlos-alcaraz-et-une-celebre-mannequin-americaine",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-25T08:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-conf-presse-1-1024x528.jpeg",
+   "titre": "Accusé d’entretenir une liaison avec Brooks Nader, Alcaraz répond par un « like » qui ne passe pas inaperçu",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/nouveau-forfait-notable-pour-lopen-daustralie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-25T07:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/08/Draper-USO-2025-1024x510.jpeg",
+   "titre": "Nouveau forfait notable pour l’Open d’Australie !",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/wta-tour-news/december-25-1942-the-day-francoise-durr-was-born-313600.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-25T07:00+00:00",
+   "image": null,
+   "vo": "December 25, 1942: The day Francoise Durr was born",
+   "titre": "25 décembre 1942 : le jour de la naissance de Françoise Durr",
+   "titre_fr": "25 décembre 1942 : le jour de la naissance de Françoise Durr",
+   "blessure": false
+  },
   {
    "lien": "https://www.espn.com/tennis/story/_/id/50874497/jack-draper-australian-open-injury-grand-slam",
    "source": "ESPN",
@@ -35,8 +154,9 @@
    "date": "2026-12-24T18:44+00:00",
    "image": null,
    "vo": "Draper out of Australian Open, to miss fifth grand slam in a row",
-   "titre": "Draper out of Australian Open, to miss fifth grand slam in a row",
-   "blessure": false
+   "titre": "Draper éliminé de l'Open d'Australie, manquera son cinquième tournoi du Grand Chelem d'affilée",
+   "blessure": false,
+   "titre_fr": "Draper éliminé de l'Open d'Australie, manquera son cinquième tournoi du Grand Chelem d'affilée"
   },
   {
    "lien": "https://www.welovetennis.fr/atp/jannik-sinner-inquiete-tout-le-monde-cette-blessure-ne-me-semble-pas-grave-mais-plutot-tres-grave",
@@ -180,8 +300,9 @@
    "date": "2026-12-24T01:41+00:00",
    "image": null,
    "vo": "Paris Olympics doubles gold medalist Peers to retire after Aussie Open",
-   "titre": "Paris Olympics doubles gold medalist Peers to retire after Aussie Open",
-   "blessure": false
+   "titre": "Peers, médaillé d'or en double aux Jeux olympiques de Paris, prendra sa retraite après l'Open d'Australie",
+   "blessure": true,
+   "titre_fr": "Peers, médaillé d'or en double aux Jeux olympiques de Paris, prendra sa retraite après l'Open d'Australie"
   },
   {
    "lien": "https://www.ubitennis.net/2026/12/best-of-3-betting-set-handicaps-vs-total-games-in-the-atp/",
@@ -521,8 +642,9 @@
    "date": "2026-12-22T15:57+00:00",
    "image": null,
    "vo": "Santillan banned 7 years for doping, providing false medical evidence",
-   "titre": "Santillan banned 7 years for doping, providing false medical evidence",
-   "blessure": false
+   "titre": "Santillan suspendu 7 ans pour dopage et présentation de faux certificats médicaux",
+   "blessure": false,
+   "titre_fr": "Santillan suspendu 7 ans pour dopage et présentation de faux certificats médicaux"
   },
   {
    "lien": "https://www.welovetennis.fr/atp/gasquet-tranche-clairement-entre-federer-nadal-et-djokovic-plus-encore-que-de-jouer-novak-sur-dur-ou-roger-sur-gazon-affronter-rafa-sur-terre-cest-certainement-le-plus-grand-defi-tenni",
@@ -1217,8 +1339,9 @@
    "date": "2026-12-19T23:29+00:00",
    "image": null,
    "vo": "Federer reunites with retiring Wawrinka for winning send-off in Geneva",
-   "titre": "Federer reunites with retiring Wawrinka for winning send-off in Geneva",
-   "blessure": false
+   "titre": "Federer retrouve Wawrinka, qui prend sa retraite, pour lui offrir un départ gagnant à Genève",
+   "blessure": true,
+   "titre_fr": "Federer retrouve Wawrinka, qui prend sa retraite, pour lui offrir un départ gagnant à Genève"
   },
   {
    "lien": "https://rmcsport.bfmtv.com/tennis/atp/pres-de-3-millions-d-euros-alexander-zverev-victime-d-une-vaste-escroquerie-impliquant-un-ancien-pilote-de-formule-1_AV-202612190346.html",
@@ -3645,129 +3768,6 @@
    "date": "2026-12-10T18:20+00:00",
    "image": null,
    "titre": "Bublik : « Mon niveau de base est loin d’être celui d’un joueur du top 10 »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-met-les-choses-au-clair-je-nai-jamais-dit-que-djokovic-natteindrait-pas-les-25-titres-du-grand-chelem-je-ne-me-permettrais-jamais-de-manquer-de-respect-a-un-autre-j",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T18:20+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Djokovic-Nadal-1024x561.jpeg",
-   "titre": "Rafael Nadal met les choses au clair : « Je n’ai jamais dit que Djokovic n’atteindrait pas les 25 titres du Grand Chelem. Je ne me permettrais jamais de manquer de respect à un autre joueur professionnel »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/wta-actualite/31-128-spectateurs-pour-eala-face-a-tjen-en-exhibition-un-record-pour-le-tennis-aux-philippines-811388.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-10T18:17+00:00",
-   "image": null,
-   "titre": "31 128 spectateurs pour Eala face à Tjen en exhibition, un record pour le tennis aux Philippines",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/wta-actualite/pavlyuchenkova-et-cirstea-repoussent-la-fin-toutes-deux-joueront-en-2027-811368.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-10T18:14+00:00",
-   "image": null,
-   "titre": "Pavlyuchenkova et Cirstea repoussent la fin : toutes deux joueront en 2027",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/on-ne-peut-pas-lui-couper-les-ailes-moya-defend-alcaraz-sur-ses-nuits-a-ibiza-jetais-bien-pire-811392.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-10T18:07+00:00",
-   "image": null,
-   "titre": "« On ne peut pas lui couper les ailes » : Moyá défend Alcaraz sur ses nuits à Ibiza, « j’étais bien pire »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/kumstat-ecrase-kouame-en-58-minutes-et-se-qualifie-le-premier-pour-les-demi-finales-des-next-gen-atp-finals-811394.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-10T18:02+00:00",
-   "image": null,
-   "titre": "Kumstat écrase Kouame en 58 minutes et se qualifie le premier pour les demi-finales des Next Gen ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/atp-board-confirms-major-doubles-reforms-from-2028/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-10T18:01+00:00",
-   "image": null,
-   "vo": "ATP Board Confirms Major Doubles Reforms From 2028",
-   "titre": "Le conseil d'administration de l'ATP confirme d'importantes réformes concernant le double à partir de 2028",
-   "titre_fr": "Le conseil d'administration de l'ATP confirme d'importantes réformes concernant le double à partir de 2028",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/dopage/arthur-rinderknech-livre-sa-version-des-faits-il-tencourage-a-partir-pour-prendre-ton-train",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T17:42+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Arthur-Rinderknech-tete-basse-1024x555.jpeg",
-   "titre": "Arthur Rinderknech livre sa version des faits : « Il t’encourage à partir pour prendre ton train »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/holger-rune-a-de-grandes-ambitions-pour-2027-je-pense-donc-quil-est-temps-pour-moi-de-remporter-mon-premier-titre-du-grand-chelem-lannee-prochaine",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T17:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Rune-mou-OA-2025-1024x544.jpeg",
-   "titre": "Holger Rune a de grandes ambitions pour 2027 : « Je pense donc qu’il est temps pour moi de remporter mon premier titre du Grand Chelem l’année prochaine »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/atp/masters-next-gen-desillusion-pour-kouame-qui-encaisse-une-lourde-defaite-en-moins-d-une-heure_AV-202612100689.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-10T16:58+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/kysFmTCeJvmUe3dijVkmnTLE04Y=/0x106:2048x1258/800x0/images/Moise-Kouame-lors-de-sa-defaite-face-a-Jan-Kumstat-au-Masters-NextGen-le-10-decembre-2026-2399433.jpg",
-   "titre": "Masters NextGen: désillusion pour Kouame qui encaisse une lourde défaite en moins d'une heure",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50741636/frances-tiafoe-face-tommy-paul-pickleball-tournament",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-12-10T16:54+00:00",
-   "image": null,
-   "vo": "Frances Tiafoe to face Tommy Paul in California pickleball tournament",
-   "titre": "Frances Tiafoe affrontera Tommy Paul lors du tournoi de pickleball en Californie",
-   "blessure": false,
-   "titre_fr": "Frances Tiafoe affrontera Tommy Paul lors du tournoi de pickleball en Californie"
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/cobolli-explique-que-sa-vie-a-change-depuis-sa-finale-a-roland-garros-depuis-cette-finalejai-beaucoup-plus-de-supporters-et-je-fais-beaucoup-plus-de-choses-chaque-jour",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-10T16:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Morretton-Zverev-Cobolli-Panatta-1024x555.jpeg",
-   "titre": "Cobolli explique que sa vie a changé depuis sa finale à Roland-Garros : « Depuis cette finale…j’ai beaucoup plus de supporters et je fais beaucoup plus de choses chaque jour »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-crushes-kouame-in-58-minutes-and-is-first-into-the-next-gen-atp-finals-semi-finals-868240.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-10T16:46+00:00",
-   "image": null,
-   "vo": "Kumstat crushes Kouame in 58 minutes and is first into the Next Gen ATP Finals semi-finals",
-   "titre": "Kumstat écrase Kouame en 58 minutes et se qualifie en premier pour les demi-finales des Next Gen ATP Finals",
-   "titre_fr": "Kumstat écrase Kouame en 58 minutes et se qualifie en premier pour les demi-finales des Next Gen ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/humbert-choisit-rusedski-pour-viser-le-top-10-je-voulais-vraiment-un-gaucher-811378.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-10T16:35+00:00",
-   "image": null,
-   "titre": "Humbert choisit Rusedski pour viser le top 10 : « Je voulais vraiment un gaucher »",
    "blessure": false
   }
  ]
