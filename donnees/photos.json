@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24",
+ "maj": "2026-12-25",
  "sources": "Wikidata (CC0) ; photos Wikimedia Commons, licence et auteur propres à chaque photo, à afficher sous la photo",
  "colonnes": [
   "wikidata",
@@ -14675,6 +14675,17 @@
    null,
    null,
    "W0C4"
+  ],
+  "s210412": [
+   "Q139827427",
+   "Juan Manuel La Serna at Road to Australia 26 - BugWarp.jpg",
+   "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Juan_Manuel_La_Serna_at_Road_to_Australia_26_-_BugWarp.jpg/330px-Juan_Manuel_La_Serna_at_Road_to_Australia_26_-_BugWarp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "BugWarp",
+   "CC BY-SA 4.0",
+   "https://creativecommons.org/licenses/by-sa/4.0",
+   null,
+   null,
+   "L0GR"
   ],
   "s210460": [
    "Q113889275",
