@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T09:05+00:00",
+ "maj": "2026-12-26T16:40+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,17 +15,17 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 41968",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 43030",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 15 articles",
+  "We Love Tennis": "ok, 13 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 18 articles",
-  "Ubitennis": "ok, 17 articles"
+  "Ubitennis": "ok, 16 articles"
  },
  "articles": [
   {
@@ -49,6 +49,134 @@
    "blessure": false
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/prive-dopen-daustralie-a-cause-dune-grossiere-erreur-de-son-agent-le-chinois-zhizhen-zhang-prend-la-parole-ce-nest-pas-quelque-chose-de-normal-mais-je-sais-que-ca-pourrait-marriver",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T16:33+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/10/Zhang-USO-2023-1024x528.jpg",
+   "titre": "Privé d’Open d’Australie à cause d’une grossière erreur de son agent, le Chinois Zhizhen Zhang prend la parole : « Ce n’est pas quelque chose de normal, mais je sais que ça pourrait m’arriver »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/roddick-voici-ce-qui-fait-la-difference-entre-un-joueur-qui-figure-regulierement-dans-le-top-5-et-quelquun-qui-grimpe-dans-le-top-10-puis-retombe-a-la-25e-ou-30e-place",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T15:46+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Roddick-1-1024x515.jpg",
+   "titre": "Roddick : « Voici ce qui fait la différence entre un joueur qui figure régulièrement dans le top 5 et quelqu’un qui grimpe dans le top 10 puis retombe à la 25e ou 30e place »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/paul-annacone-ex-coach-de-federer-jai-eu-la-chance-dentrainer-roger-pendant-quatre-ans-et-il-y-a-une-phrase-que-jai-gardee-en-memoire-pendant-longtemps-et-que-jutilise-constamment-mainten",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T15:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2020/08/Annacone.jpg",
+   "titre": "Paul Annacone, ex-coach de Federer : « J’ai eu la chance d’entraîner Roger pendant quatre ans et il y a une phrase que j’ai gardée en mémoire pendant longtemps et que j’utilise constamment maintenant »",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/tennis-medvedev-gaucher-revers-a-deux-mains-de-musetti-quand-le-six-kings-slam-se-loupe-totalement-avec-l-ia_AV-202612260161.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-26T14:20+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/8-ZQ19kKEI_tpLddcH0xpog6mDA=/0x102:2048x1254/800x0/images/Le-joueur-de-tennis-russe-Daniil-Medvedev-en-quart-de-finale-du-Masters-1000-de-Paris-31-octobre-2025-2164842.jpg",
+   "titre": "Tennis: Medvedev gaucher, revers à deux mains de Musetti... Quand le Six Kings Slam se loupe totalement avec l'IA",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/quand-alcaraz-ou-sinner-est-absent-tout-le-monde-en-souffre-le-circuit-a-besoin-de-cette-confrontation-tout-comme-il-sest-nourri-par-le-passe-des-rivalites-entre-federer-nadal-djokovic",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T13:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Sinner-2.jpeg",
+   "titre": "« Quand Alcaraz ou Sinner est absent, tout le monde en souffre. Le circuit a besoin de cette confrontation, tout comme il s’est nourri par le passé des rivalités entre Federer, Nadal, Djokovic et Murray », estime Corrado",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/atp/il-lui-manque-une-etape-pourquoi-julien-benneteau-ne-voit-pas-arthur-fils-gagner-un-grand-chelem-en-2027_AV-202612260142.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-26T12:29+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/vH6GDIqhqJqROuP91wtp7QlJPms=/0x89:2048x1241/800x0/images/Arthur-Fils-lors-du-Masters-1000-de-Paris-5-novembre-2026-2382798.jpg",
+   "titre": "\"Il lui manque une étape\": pourquoi Julien Benneteau ne voit pas Arthur Fils gagner un Grand Chelem en 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/julien-benneteau-sur-arthur-fils-je-pense-quil-lui-manque-encore-une-etape-dans-sa-progression-pour-pouvoir-remporter-un-grand-chelem-en-2027",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T12:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Arthur-Fils-Turin-1024x555.jpeg",
+   "titre": "Julien Benneteau sur Arthur Fils : « Je pense qu’il lui manque encore une étape dans sa progression pour pouvoir remporter un Grand Chelem en 2027 »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-coup-de-gueule-de-daniil-medvedev-carlos-alcaraz-et-alexander-zverev-ont-du-faire-un-choix-absurde-en-fin-de-saison-ce-nest-pas-normal",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T11:51+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-5433-1024x544.jpg",
+   "titre": "Le coup de gueule de Daniil Medvedev : « Carlos Alcaraz et Alexander Zverev ont dû faire un choix absurde en fin de saison. Ce n’est pas normal »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/kei-nishikori-andy-murray-navait-pas-beaucoup-de-puissance-mais-cetait-le-plus-intelligent-ma-tactique-contre-lui-etait-la-suivante-lattaquer-sans-cesse-sur-ce-coup",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T11:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/05/Nishikori-Madrid-e1690623916290-1024x548.jpeg",
+   "titre": "Kei Nishikori : « Andy Murray n’avait pas beaucoup de puissance, mais c’était le plus intelligent. Ma tactique contre lui était la suivante : l’attaquer sans cesse sur ce coup »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-lorsque-jai-du-abandonner-contre-novak-djokovic-en-quarts-de-finale-de-lopen-daustralie-alors-que-je-menais-deux-sets-a-zero-jai-ressenti-une-amertume-et-une-frust",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T10:47+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-Musetti-filet-1024x509.jpeg",
+   "titre": "Lorenzo Musetti : « Lorsque j’ai dû abandonner contre Novak Djokovic en quarts de finale de l’Open d’Australie, alors que je menais deux sets à zéro, j’ai ressenti une amertume et une frustration que je n’avais jamais co",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/australias-saville-gets-united-cup-call-up-nine-months-after-giving-birth/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-26T10:24+00:00",
+   "image": null,
+   "vo": "Australia’s Saville Gets United Cup Call-Up Nine Months After Giving Birth",
+   "titre": "L'Australienne Saville est convoquée pour la United Cup neuf mois après son accouchement",
+   "titre_fr": "L'Australienne Saville est convoquée pour la United Cup neuf mois après son accouchement",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-chinois-zhizhen-zhang-sur-lincroyable-bourde-de-son-agent-cest-peut-etre-la-seule-grosse-erreur-quil-ait-commise-en-un-plus-de-trois-ans",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T10:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/10/Zhang-USO-2023-1024x528.jpg",
+   "titre": "Le Chinois Zhizhen Zhang sur l’incroyable bourde de son agent : « C’est peut-être la seule grosse erreur qu’il ait commise en un plus de trois ans »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-je-metais-fait-cette-promesse-quand-jai-commence-et-cest-ce-qui-a-ete-le-plus-important-dans-ma-carriere",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T09:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Wawrinka-Lyon-1024x553.jpg",
+   "titre": "Stan Wawrinka : « Je m’étais fait cette promesse quand j’ai commencé, et c’est ce qui a été le plus important dans ma carrière »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stefanos-tsitsipas-annonce-la-couleur-pour-2027-battre-un-adversaire-lors-des-premiers-tours-dun-tournoi-peut-etre-relativement-simple-pour-moi-ce-qui-compte-vraiment-cest-la",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T08:57+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Tsitsipas-1024x555.jpeg",
+   "titre": "Stefanos Tsitsipas annonce la couleur pour 2027 : « Battre un adversaire lors des premiers tours d’un tournoi peut être relativement simple. Pour moi, ce qui compte vraiment, c’est la façon dont on aborde les quarts ou l",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/andy-murray-avant-certains-tournois-du-grand-chelem-jallais-avec-roger-federer-rafael-nadal-et-novak-djokovic-voir-les-organisateurs-pour-exprimer-nos-revendications-nous-le-faisions-c",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -61,7 +189,7 @@
    "lien": "https://www.welovetennis.fr/atp/cette-information-sur-novak-djokovic-nest-pas-correcte-il-ny-a-aucune-confirmation-officielle-tempere-la-journaliste-jelena-medic",
    "source": "We Love Tennis",
    "langue": "fr",
-   "date": "2026-12-26T07:58+00:00",
+   "date": "2026-12-26T07:55+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Novak-Djokovic-RG-1024x555.jpeg",
    "titre": "« Cette information sur Novak Djokovic n’est pas correcte. Il n’y a aucune confirmation officielle », tempère la journaliste Jelena Medic",
    "blessure": false
@@ -3640,138 +3768,6 @@
    "date": "2026-12-11T15:44+00:00",
    "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
    "titre": "Battu par le Japonais Rei Sakamoto, Moïse Kouame s'arrête aux portes des demies aux Finales ATP Next Gen",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/tarpischev-si-medvedev-avait-mene-ce-travail-a-son-terme-il-aurait-pu-redevenir-numero-1-mondial",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T15:42+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-rale-1024x530.jpeg",
-   "titre": "Tarpischev : « Si Medvedev avait mené ce travail à son terme, il aurait pu redevenir numéro 1 mondial »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-sur-la-blessure-de-jannik-sinner-roger-federer-a-remporte-un-open-daustralie-en-partant-de-zero-meme-novak-djokovic-semblait-fini-et-a-recommence-a-gagner",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T15:16+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
-   "titre": "Patrick Mouratoglou sur la blessure de Jannik Sinner : « Roger Federer a remporté un Open d’Australie en partant de zéro, même Novak Djokovic semblait fini et a recommencé à gagner »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/david-ferrer-nouveau-coach-de-casper-ruud-la-premiere-personne-que-jai-appelee-cest-rafael-nadal-et-voici-ce-quil-ma-dit",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T14:31+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/06/Nadal-Ruud-trophee-Roland-Garros-2022-e1663504625522-1024x535.jpeg",
-   "titre": "David Ferrer, nouveau coach de Casper Ruud : « La première personne que j’ai appelée, c’est Rafael Nadal. Et voici ce qu’il m’a dit… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/zverev-a-toujours-une-excuse-arrete-sascha-tu-ne-seras-jamais-devant-alcaraz-et-sinner-ils-ont-un-truc-en-plus-que-toi-je-suis-desole-de-te-le-dire-lache-eric-salliot",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T14:16+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-1-1024x544.jpeg",
-   "titre": "« Zverev a toujours une excuse. Arrête Sascha ! Tu ne seras jamais devant Alcaraz et Sinner, ils ont un truc en plus que toi. Je suis désolé de te le dire », lâche Eric Salliot",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-tres-mauvaise-idee-de-pam-shriver-pour-revolutionner-le-tennis-novak-djokovic-roger-federer-et-rafael-nadal-sen-sont-sortis-mais-ont-quand-meme-eu-enormement-de-blessures",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T12:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-Djokovic-Federer-Murray-hommage-RG-2025-1024x476.jpeg",
-   "titre": "La très mauvaise idée de Pam Shriver pour révolutionner le tennis : « Novak Djokovic, Roger Federer et Rafael Nadal s’en sont sortis mais ont quand même eu énormément de blessures »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/auger-aliassime-sur-son-nouvel-entraineur-ancien-coach-de-roger-federer-cest-la-premiere-fois-que-ca-marrive",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T12:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Auger-Aliassime-pres-wim-1024x555.jpeg",
-   "titre": "Auger-Aliassime sur son nouvel entraîneur, ancien coach de Roger Federer : « C’est la première fois que ça m’arrive »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/matteo-berrettini-quand-jai-affronte-roger-federer-sur-le-centre-court-de-wimbledon-je-nai-absolument-rien-compris-a-ce-qui-marrivait-je-narrivais-pas-a-y-voi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T11:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Matteo-Berrettini-1024x512.jpeg",
-   "titre": "Matteo Berrettini : « Quand j’ai affronté Roger Federer sur le Centre Court de Wimbledon, je n’ai absolument rien compris à ce qui m’arrivait. Je n’arrivais pas à y voir clair »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/anastasia-potapova-agrees-to-play-no-more-events-in-russia-belarus-until-war-ends/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-11T10:30+00:00",
-   "image": null,
-   "vo": "Anastasia Potapova Agrees To Play No More Events In Russia, Belarus Until War Ends",
-   "titre": "Anastasia Potapova accepte de ne plus participer à des tournois en Russie et en Biélorussie jusqu'à la fin de la guerre",
-   "titre_fr": "Anastasia Potapova accepte de ne plus participer à des tournois en Russie et en Biélorussie jusqu'à la fin de la guerre",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/juanjo-moreno-kinesitherapeute-dalcaraz-voici-tout-ce-que-nous-allons-faire-avec-carlos-au-cours-des-prochaines-semaines",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T10:29+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
-   "titre": "Juanjo Moreno, kinésithérapeute d’Alcaraz : « Voici tout ce que nous allons faire avec Carlos au cours des prochaines semaines »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/holger-rune-eyes-grand-slam-breakthrough-in-2027/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-11T10:25+00:00",
-   "image": null,
-   "vo": "Holger Rune Eyes Grand Slam Breakthrough In 2027",
-   "titre": "Holger Rune vise une percée en Grand Chelem en 2027",
-   "titre_fr": "Holger Rune vise une percée en Grand Chelem en 2027",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/rafael-nadal-denies-dismissing-djokovics-chances-of-winning-another-grand-slam/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-11T10:20+00:00",
-   "image": null,
-   "vo": "Rafael Nadal Denies Dismissing Djokovic’s Chances Of Winning Another Grand Slam",
-   "titre": "Rafael Nadal nie avoir écarté les chances de Djokovic de remporter un autre tournoi du Grand Chelem",
-   "titre_fr": "Rafael Nadal nie avoir écarté les chances de Djokovic de remporter un autre tournoi du Grand Chelem",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/landaluce-domine-blanch-et-file-en-demi-finales-des-next-gen-atp-finals-schwaerzler-elimine-cina-811413.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-11T10:08+00:00",
-   "image": null,
-   "titre": "Landaluce domine Blanch et file en demi-finales des Next Gen ATP Finals, Schwaerzler élimine Cina",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/rune-vise-le-grand-chelem-en-2027-je-sens-que-cest-le-moment-811389.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-11T10:03+00:00",
-   "image": null,
-   "titre": "Rune vise le Grand Chelem en 2027 : « Je sens que c’est le moment »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/les-propos-de-rafael-nadal-ont-ete-deformes-mais-dire-que-djokovic-natteindra-jamais-les-25-grands-chelems-naurait-ete-en-rien-irrespectueux-envers-novak",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T09:46+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
-   "titre": "« Les propos de Rafael Nadal ont été déformés mais dire que Djokovic n’atteindra jamais les 25 Grands Chelems n’aurait été en rien irrespectueux envers Novak »",
    "blessure": false
   }
  ]
