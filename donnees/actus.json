@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T21:37+00:00",
+ "maj": "2026-12-26T09:05+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 41968",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 14 articles",
+  "We Love Tennis": "ok, 15 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
@@ -28,6 +28,77 @@
   "Ubitennis": "ok, 17 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/atp/26-december-1947-on-this-day-jack-kramer-played-his-first-proffesional-match-313607.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-26T17:32+00:00",
+   "image": null,
+   "vo": "December 26, 1947: The day reigning Wimbledon and US Nationals champ Jack Kramer played his first professional match",
+   "titre": "26 décembre 1947 : le jour où Jack Kramer, alors champion en titre de Wimbledon et des Internationaux des États-Unis, a disputé son premier match professionnel",
+   "titre_fr": "26 décembre 1947 : le jour où Jack Kramer, alors champion en titre de Wimbledon et des Internationaux des États-Unis, a disputé son premier match professionnel",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/tennis-actu/26-decembre-1947-jour-jack-kramer-joue-premier-match-professionnel-313586.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-26T16:54+00:00",
+   "image": null,
+   "titre": "26 décembre 1947 : le jour où Jack Kramer a joué son premier match professionnel",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-murray-avant-certains-tournois-du-grand-chelem-jallais-avec-roger-federer-rafael-nadal-et-novak-djokovic-voir-les-organisateurs-pour-exprimer-nos-revendications-nous-le-faisions-c",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T08:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/09/Federer-Nadal-Djokovic-Murray-Laver-Cup-1024x539.jpeg",
+   "titre": "Andy Murray : « Avant certains tournois du Grand Chelem, j’allais avec Roger Federer, Rafael Nadal et Novak Djokovic voir les organisateurs pour exprimer nos revendications. Nous le faisions car nous estimions que c’étai",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/cette-information-sur-novak-djokovic-nest-pas-correcte-il-ny-a-aucune-confirmation-officielle-tempere-la-journaliste-jelena-medic",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T07:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Novak-Djokovic-RG-1024x555.jpeg",
+   "titre": "« Cette information sur Novak Djokovic n’est pas correcte. Il n’y a aucune confirmation officielle », tempère la journaliste Jelena Medic",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/i-will-miss-australia-draper-delays-his-comeback-and-will-miss-a-fifth-grand-slam-in-a-row-868516.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-25T22:08+00:00",
+   "image": null,
+   "vo": "“I will miss Australia”: Draper delays his comeback and will miss a fifth Grand Slam in a row",
+   "titre": "« L’Australie va me manquer » : Draper reporte son retour et manquera un cinquième tournoi du Grand Chelem d’affilée",
+   "titre_fr": "« L’Australie va me manquer » : Draper reporte son retour et manquera un cinquième tournoi du Grand Chelem d’affilée",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/my-knee-still-isnt-at-100-fonseca-pulls-out-of-brisbane-to-protect-his-australian-open-chances-868517.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-25T22:05+00:00",
+   "image": null,
+   "vo": "“My knee still isn’t at 100%”: Fonseca pulls out of Brisbane to protect his Australian Open chances",
+   "titre": "« Mon genou n'est toujours pas à 100 % » : Fonseca se retire de Brisbane pour préserver ses chances à l'Open d'Australie",
+   "titre_fr": "« Mon genou n'est toujours pas à 100 % » : Fonseca se retire de Brisbane pour préserver ses chances à l'Open d'Australie",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/wta-tour-news/i-still-havent-had-full-night-sleeps-saville-returns-for-australia-at-the-united-cup-nine-months-after-giving-birth-868512.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-25T21:58+00:00",
+   "image": null,
+   "vo": "“I still haven’t had full night sleeps”: Saville returns for Australia at the United Cup, nine months after giving birth",
+   "titre": "« Je n'ai toujours pas dormi une nuit complète » : Saville fait son retour pour l'Australie à l'United Cup, neuf mois après son accouchement",
+   "titre_fr": "« Je n'ai toujours pas dormi une nuit complète » : Saville fait son retour pour l'Australie à l'United Cup, neuf mois après son accouchement",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/la-superbe-declaration-de-daniil-medvedev-a-carlos-alcaraz-il-est-toujours-si-joyeux-et-sympathique-cest-vraiment-un-rayon-de-soleil-il-degage-toujours-une-energie-positive-ce",
    "source": "We Love Tennis",
@@ -3701,73 +3772,6 @@
    "date": "2026-12-11T09:46+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
    "titre": "« Les propos de Rafael Nadal ont été déformés mais dire que Djokovic n’atteindra jamais les 25 Grands Chelems n’aurait été en rien irrespectueux envers Novak »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/australian-open-news/december-11-1983-the-day-mats-wilander-triumphed-on-the-australian-open-grass-311805.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-11T09:22+00:00",
-   "image": null,
-   "vo": "December 11, 1983: The day clay-court star Wilander won the Australian Open on grass",
-   "titre": "11 décembre 1983 : le jour où Wilander, la star des courts en terre battue, a remporté l’Open d’Australie sur gazon",
-   "titre_fr": "11 décembre 1983 : le jour où Wilander, la star des courts en terre battue, a remporté l’Open d’Australie sur gazon",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/A-quelle-heure-et-sur-quelle-chaine-voir-le-dernier-match-de-groupe-de-moise-kouame/1750034#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-11T09:20+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "À quelle heure et sur quelle chaîne voir le dernier match de la phase de groupes de Moïse Kouame ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/11-decembre-1983-le-jour-ou-wilander-sest-impose-sur-le-gazon-de-lopen-daustralie-311799.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-11T09:00+00:00",
-   "image": null,
-   "titre": "11 décembre 1983 : le jour où Wilander, spécialiste de la terre battue, s’est imposé sur le gazon de l’Open d’Australie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp-wta/une-ancienne-numero-1-mondiale-sur-nick-kyrgios-si-une-femme-doit-vous-remettre-a-votre-place-cest-que-vous-avez-probablement-dit-des-choses-inappropriees",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T08:38+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Kyrgios-fatigue-banc-OA-2025-1024x517.jpeg",
-   "titre": "Une ancienne numéro 1 mondiale sur Nick Kyrgios : « Si une femme doit vous remettre à votre place, c’est que vous avez probablement dit des choses inappropriées »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/exhibition/open-de-bourg-de-peage/open-marques-avenue-place-au-spectacle-des-ce-vendredi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T08:20+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/Capture-decran-2026-12-11-a-09.18.02-1024x848.png",
-   "titre": "Open Marques Avenue : place au spectacle dès ce vendredi !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-reve-de-patrick-mouratoglou-pour-tsitsipas-meme-si-jannik-sinner-et-carlos-alcaraz-ont-releve-le-niveau-du-jeu-et-que-cela-ne-sera-facile-pour-personne-je-veux-aider-stefanos-a-remporter-un-to",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T07:52+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Mouratoglou-1024x620.jpeg",
-   "titre": "Le rêve de Patrick Mouratoglou pour Tsitsipas : « Même si Jannik Sinner et Carlos Alcaraz ont relevé le niveau du jeu et que cela ne sera facile pour personne, je veux aider Stefanos à remporter un tournoi du Grand Chele",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/landaluce-beats-blanch-to-reach-next-gen-atp-finals-semi-finals-as-schwaerzler-knocks-out-cina-868246.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-10T22:32+00:00",
-   "image": null,
-   "vo": "Landaluce beats Blanch to reach Next Gen ATP Finals semi-finals as Schwaerzler knocks out Cina",
-   "titre": "Landaluce bat Blanch et atteint les demi-finales des Next Gen ATP Finals, tandis que Schwaerzler élimine Cina",
-   "titre_fr": "Landaluce bat Blanch et atteint les demi-finales des Next Gen ATP Finals, tandis que Schwaerzler élimine Cina",
    "blessure": false
   }
  ]
