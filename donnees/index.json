@@ -1,11 +1,11 @@
 {
  "actus.json": {
-  "octets": 226093,
-  "empreinte": "876565bf1087"
+  "octets": 227742,
+  "empreinte": "873e9e285679"
  },
  "cito-2026.json": {
   "octets": 616258,
-  "empreinte": "ed83cbe68e67"
+  "empreinte": "56eaa6832434"
  },
  "classement.json": {
   "octets": 135086,
@@ -97,11 +97,11 @@
  },
  "photos.json": {
   "octets": 526119,
-  "empreinte": "77810a21c541"
+  "empreinte": "cab9e4d8d13c"
  },
  "programme.json": {
   "octets": 37332,
-  "empreinte": "0ebb635fde70"
+  "empreinte": "7bb6221acfa6"
  },
  "simple-2011.json": {
   "octets": 492691,
