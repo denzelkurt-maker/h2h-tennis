@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T16:40+00:00",
+ "maj": "2026-12-26T20:28+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,10 +15,10 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 43030",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 45664",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 13 articles",
+  "We Love Tennis": "ok, 12 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
@@ -29,6 +29,24 @@
  },
  "articles": [
   {
+   "lien": "https://www.welovetennis.fr/atp/rafael-jodar-grande-revelation-de-la-saison-si-je-devais-choisir-un-seul-aspect-du-jeu-de-nadal-ce-serait-celui-ci-cest-lune-des-cles-de-sa-brillante-carriere",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T18:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Jodar-poing-1024x463.jpeg",
+   "titre": "Rafael Jodar, grande révélation de la saison : « Si je devais choisir un seul aspect du jeu de Nadal, ce serait celui-ci. C’est l’une des clés de sa brillante carrière »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-nen-pouvait-plus-meme-si-jai-adore-voyager-pendant-deux-decennies-jetais-un-peu-fatigue-de-faire-tout-ca-sans-arret-ces-dernieres-annees",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T17:38+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Stan-Wawrinka-1024x555.jpeg",
+   "titre": "Stan Wawrinka n’en pouvait plus : « Même si j’ai adoré voyager pendant deux décennies, j’étais un peu fatigué de faire tout ça sans arrêt ces dernières années »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/atp/26-december-1947-on-this-day-jack-kramer-played-his-first-proffesional-match-313607.html",
    "source": "Tennis Majors (EN)",
    "langue": "en",
@@ -37,6 +55,15 @@
    "vo": "December 26, 1947: The day reigning Wimbledon and US Nationals champ Jack Kramer played his first professional match",
    "titre": "26 décembre 1947 : le jour où Jack Kramer, alors champion en titre de Wimbledon et des Internationaux des États-Unis, a disputé son premier match professionnel",
    "titre_fr": "26 décembre 1947 : le jour où Jack Kramer, alors champion en titre de Wimbledon et des Internationaux des États-Unis, a disputé son premier match professionnel",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-ancien-18e-mondial-sagace-au-sujet-de-jannik-sinner-jai-lu-des-choses-absurdes-cela-me-semble-exagere",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-26T17:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
+   "titre": "Un ancien 18e mondial s’agace au sujet de Jannik Sinner : « J’ai lu des choses absurdes, cela me semble exagéré »",
    "blessure": false
   },
   {
@@ -3741,33 +3768,6 @@
    "vo": "How tennis handicap markets go beyond the match result",
    "titre": "Comment les marchés de paris à handicap au tennis vont au-delà du résultat du match",
    "titre_fr": "Comment les marchés de paris à handicap au tennis vont au-delà du résultat du match",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/max-sartori-ex-coach-de-jannik-sinner-si-on-utilisait-cette-methode-dentrainement-aujourdhui-on-nous-arreterait",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T16:37+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Sinner-sourire--1024x547.jpeg",
-   "titre": "Max Sartori, ex-coach de Jannik Sinner : « Si on utilisait cette méthode d’entraînement aujourd’hui, on nous arrêterait »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/next-gen-atp-finals/le-grand-espoir-du-tennis-francais-moise-kouame-deja-elimine",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T16:20+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-decu-1024x537.jpeg",
-   "titre": "Le grand espoir du tennis français, Moïse Kouamé, déjà éliminé",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Battu-par-le-japonais-rei-sakamoto-moise-kouame-s-arrete-aux-portes-des-demies-aux-finales-atp-next-gen/1750139#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-11T15:44+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Battu par le Japonais Rei Sakamoto, Moïse Kouame s'arrête aux portes des demies aux Finales ATP Next Gen",
    "blessure": false
   }
  ]
