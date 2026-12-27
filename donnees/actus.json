@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T13:59+00:00",
+ "maj": "2026-12-27T19:10+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,16 +18,52 @@
   "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 47698",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 14 articles",
+  "We Love Tennis": "ok, 11 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 18 articles",
-  "Ubitennis": "ok, 16 articles"
+  "Ubitennis": "ok, 15 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-sur-son-adversaire-avant-le-dernier-tournoi-de-lannee-en-plus-detre-un-excellent-joueur-cest-un-type-formidable",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T17:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-revers-1024x507.jpeg",
+   "titre": "Alexander Zverev sur son adversaire avant le dernier tournoi de l’année : « En plus d’être un excellent joueur, c’est un type formidable »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-roddick-tres-honnete-avec-felix-auger-aliassime-jai-simplement-limpression-que-les-jours-ou-tout-ne-se-passe-pas-comme-prevu-sur-le-court-il-lui-faudrait-faire-preuve-dun-peu-plus-da",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T15:16+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Auger-Aliassime-wim-decu-1024x530.jpeg",
+   "titre": "Andy Roddick très honnête avec Félix Auger-Aliassime : « J’ai simplement l’impression que les jours où tout ne se passe pas comme prévu sur le court, il lui faudrait faire preuve d’un peu plus d’audace et de déterminatio",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/corrado-barazzutti-sur-le-mystere-jannik-sinner-on-sait-tres-peu-de-choses-de-lui-ses-communiques-sont-tres-laconiques-il-se-contente-de-dire-a-bientot-merci-pour-votre-soutien",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T14:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-pres-wim-1024x546.jpeg",
+   "titre": "Corrado Barazzutti sur le mystère Jannik Sinner : « On sait très peu de choses de lui : ses communiqués sont très laconiques, il se contente de dire « à bientôt, merci pour votre soutien », avant de devoir annoncer ses f",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-oppose-a-daniil-medvedev-pour-le-dernier-tournoi-de-lannee-je-vais-tout-donner-pour-gagner",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T14:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-revers-1024x522.jpeg",
+   "titre": "Lorenzo Musetti, opposé à Daniil Medvedev pour le dernier tournoi de l’année : « Je vais tout donner pour gagner »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/daniil-medvedev-joue-cartes-sur-table-avant-daffronter-lorenzo-musetti-je-souhaite-affronter-novak-djokovic",
    "source": "We Love Tennis",
@@ -3720,46 +3756,6 @@
    "date": "2026-12-12T10:48+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-conf-1024x555.jpeg",
    "titre": "Paolo Bertolucci sur Jannik Sinner : « Je pense qu’il fera son grand retour lors de ce tournoi »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-ex-16e-mondial-tranche-clairement-entre-alcaraz-sinner-et-zverev-pour-moi-cest-le-meilleur-joueur-du-monde-en-matiere-de-tennis-pur-cest-lui-qui-captive-le-plus-les-spectateurs",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-12T10:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Alcaraz--1024x512.jpeg",
-   "titre": "Un ex-16e mondial tranche clairement entre Alcaraz, Sinner et Zverev : « Pour moi, c’est le meilleur joueur du monde. En matière de tennis pur, c’est lui qui captive le plus les spectateurs »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/nitto-atp-finals-atp/on-this-day-december-12-1993-korda-stich-tennis-grand-slam-cup-311828.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-12T09:50+00:00",
-   "image": null,
-   "vo": "December 12, 1993: Korda edges home favourite Stich to win Grand Slam Cup in Germany",
-   "titre": "12 décembre 1993 : Korda bat de justesse Stich, le favori local, pour remporter la Grand Slam Cup en Allemagne",
-   "titre_fr": "12 décembre 1993 : Korda bat de justesse Stich, le favori local, pour remporter la Grand Slam Cup en Allemagne",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/uts-news/auger-aliassime-mon-meilleur-niveau-doit-devenir-ma-norme-811421.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-12T09:42+00:00",
-   "image": null,
-   "titre": "Auger-Aliassime : « Mon meilleur niveau doit devenir ma norme »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/auger-aliassime-im-trying-that-my-peak-becomes-my-consistent-level-868251.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-12T09:42+00:00",
-   "image": null,
-   "vo": "Auger-Aliassime: “I’m trying that my peak becomes my consistent level”",
-   "titre": "Auger-Aliassime : « J'essaie de faire en sorte que mon meilleur niveau devienne mon niveau constant »",
-   "titre_fr": "Auger-Aliassime : « J'essaie de faire en sorte que mon meilleur niveau devienne mon niveau constant »",
    "blessure": false
   }
  ]
