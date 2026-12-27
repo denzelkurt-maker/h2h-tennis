@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T00:04+00:00",
+ "maj": "2026-12-27T13:59+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,10 +15,10 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 45866",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 47698",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 12 articles",
+  "We Love Tennis": "ok, 14 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
@@ -28,6 +28,116 @@
   "Ubitennis": "ok, 16 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/daniil-medvedev-joue-cartes-sur-table-avant-daffronter-lorenzo-musetti-je-souhaite-affronter-novak-djokovic",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T13:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/09/Djokovic-Medvedev-US-Open-2023-ceremonie--1024x496.jpeg",
+   "titre": "Daniil Medvedev joue cartes sur table avant d’affronter Lorenzo Musetti : « Je souhaite affronter Novak Djokovic »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-decision-forte-de-juan-carlos-ferrero-ex-coach-dalcaraz-apres-ses-debuts-avec-shelton",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T12:52+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Ferrero-1-1024x565.jpeg",
+   "titre": "La décision forte de Juan Carlos Ferrero, ex-coach d’Alcaraz, après ses débuts avec Shelton",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-cest-mon-objectif-pour-2027",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T12:06+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-conf-presse-1024x521.jpeg",
+   "titre": "Alexander Zverev : « C’est mon objectif pour 2027 »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-nouveau-tatouage-enorme-du-7e-mondial-flavio-cobolli-pret-pour-la-saison-2027",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T11:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Cobolli-celebration-1024x512.jpeg",
+   "titre": "Le nouveau tatouage énorme du 7e mondial, Flavio Cobolli, prêt pour la saison 2027 !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-et-novak-djokovic-connaissent-leurs-adversaires-potentiels-pour-leur-reprise",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T10:41+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Alcaraz-Djokovic-1-1024x435.jpg",
+   "titre": "Carlos Alcaraz et Novak Djokovic connaissent leurs adversaires potentiels pour leur reprise !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/wta-tour-news/december-27-2007-evonne-goolagong-finally-granted-world-no-1-status-313698.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-27T10:10+00:00",
+   "image": null,
+   "vo": "December 27, 2007: The day Evonne Goolagong was granted world No 1 status after a 31-year wait",
+   "titre": "27 décembre 2007 : le jour où Evonne Goolagong a obtenu le statut de numéro 1 mondiale après 31 ans d'attente",
+   "titre_fr": "27 décembre 2007 : le jour où Evonne Goolagong a obtenu le statut de numéro 1 mondiale après 31 ans d'attente",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/john-newcombe-je-ne-vois-pas-comment-ce-joueur-pourrait-ne-pas-se-hisser-dans-le-top-4",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T09:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/De-Minaur-coup-droit-1024x494.jpeg",
+   "titre": "John Newcombe : « Je ne vois pas comment ce joueur pourrait ne pas se hisser dans le Top 4 »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/julien-benneteau-novak-djokovic-qui-se-battait-pour-avoir-la-meme-notoriete-que-roger-federer-et-rafael-nadal-fait-comme-eux-en-passant-dix-a-quinze-minutes-apres-chaque-entrainement-pour-signer",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T09:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/02/Federer-Nadal-Djokovic.jpeg",
+   "titre": "Julien Benneteau : « Novak Djokovic, qui se battait pour avoir la même notoriété que Roger Federer et Rafael Nadal, fait comme eux en passant dix à quinze minutes après chaque entraînement pour signer des autographes »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/27-decembre-1985-le-jour-ou-est-mort-le-legendaire-entraineur-australien-harry-hopman-523238.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-27T09:00+00:00",
+   "image": null,
+   "titre": "27 décembre 1985 : le jour où est mort le légendaire entraîneur australien Harry Hopman",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alex-corretja-carlos-alcaraz-est-tres-different-de-tous-les-autres-joueurs-si-on-lui-enleve-ceci-il-ne-remportera-pas-tous-les-titres-quil-souhaite",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T08:26+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
+   "titre": "Alex Corretja : « Carlos Alcaraz est très différent de tous les autres joueurs. Si on lui enlève ceci, il ne remportera pas tous les titres qu’il souhaite »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/mats-wilander-novak-djokovic-na-sans-doute-jamais-fait-ca-auparavant",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T07:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
+   "titre": "Mats Wilander : « Novak Djokovic n’a sans doute jamais fait ça auparavant »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/andy-murray-carlos-alcaraz-ne-doit-pas-pouvoir-tout-au-long-de-sa-carriere-ne-pas-disputer-les-masters-1000-qui-ne-linteressent-pas-sans-encourir-aucune-sanction",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T07:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Murray-concentre-1024x531.jpeg",
+   "titre": "Andy Murray : « Carlos Alcaraz ne doit pas pouvoir, tout au long de sa carrière, ne pas disputer les Masters 1000 qui ne l’intéressent pas sans encourir aucune sanction »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/rafael-jodar-grande-revelation-de-la-saison-si-je-devais-choisir-un-seul-aspect-du-jeu-de-nadal-ce-serait-celui-ci-cest-lune-des-cles-de-sa-brillante-carriere",
    "source": "We Love Tennis",
@@ -3650,124 +3760,6 @@
    "vo": "Auger-Aliassime: “I’m trying that my peak becomes my consistent level”",
    "titre": "Auger-Aliassime : « J'essaie de faire en sorte que mon meilleur niveau devienne mon niveau constant »",
    "titre_fr": "Auger-Aliassime : « J'essaie de faire en sorte que mon meilleur niveau devienne mon niveau constant »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/12-decembre-1981-le-jour-ou-john-mcenroe-sest-embrouille-avec-son-propre-capitaine-de-coupe-davis-520587.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-12T09:00+00:00",
-   "image": null,
-   "titre": "12 décembre 1981 : le jour où John McEnroe s’est embrouillé avec son propre capitaine de Coupe Davis, Arthur Ashe",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/blanch-survives-a-nervy-battle-with-schwaerzler-to-take-the-last-next-gen-atp-finals-semi-final-spot-868264.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-11T21:37+00:00",
-   "image": null,
-   "vo": "Blanch survives a nervy battle with Schwaerzler to take the last Next Gen ATP Finals semi-final spot",
-   "titre": "Blanch sort vainqueur d’un match tendu contre Schwaerzler et décroche la dernière place en demi-finale des Next Gen ATP Finals",
-   "titre_fr": "Blanch sort vainqueur d’un match tendu contre Schwaerzler et décroche la dernière place en demi-finale des Next Gen ATP Finals",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/holger-rune-every-time-i-step-on-the-court-now-i-appreciate-it-so-much-more-868250.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-11T20:13+00:00",
-   "image": null,
-   "vo": "Holger Rune: “Every time I step on the court now, I appreciate it so much more”",
-   "titre": "Holger Rune : « Chaque fois que je foule le court maintenant, j'apprécie cela tellement plus »",
-   "titre_fr": "Holger Rune : « Chaque fois que je foule le court maintenant, j'apprécie cela tellement plus »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/kumstat-beats-basile-and-becomes-the-first-to-win-his-next-gen-atp-finals-group-without-losing-a-set-868256.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-11T19:58+00:00",
-   "image": null,
-   "vo": "Kumstat beats Basile and becomes the first to win his Next Gen ATP Finals group without losing a set",
-   "titre": "Kumstat bat Basile et devient le premier à remporter son groupe des Next Gen ATP Finals sans perdre un set",
-   "titre_fr": "Kumstat bat Basile et devient le premier à remporter son groupe des Next Gen ATP Finals sans perdre un set",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp/next-gen-atp-finals/next-gen-atp-finals-sakamoto-elimine-kouame-et-retrouvera-landaluce-en-demi-finales-811439.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-11T19:49+00:00",
-   "image": null,
-   "titre": "Next Gen ATP Finals : Sakamoto élimine Kouamé et retrouvera Landaluce en demi-finales",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/sakamoto-beats-kouame-to-reach-next-gen-atp-finals-semi-finals-will-face-landaluce-868255.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-11T19:48+00:00",
-   "image": null,
-   "vo": "Sakamoto beats Kouame to reach Next Gen ATP Finals semi-finals, will face Landaluce",
-   "titre": "Sakamoto bat Kouame et accède aux demi-finales des Next Gen ATP Finals ; il affrontera Landaluce",
-   "titre_fr": "Sakamoto bat Kouame et accède aux demi-finales des Next Gen ATP Finals ; il affrontera Landaluce",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/ugo-humbert-desormais-coache-par-un-ex-4e-mondial-et-finaliste-de-lus-open-je-voulais-vraiment-un-gaucher-qui-a-ete-tout-en-haut-du-classement-et-qui-a-joue-les-tres-gros-matchs",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T18:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Humbert-coup-droit-1024x538.jpeg",
-   "titre": "Ugo Humbert, désormais coaché par un ex-4e mondial et finaliste de l’US Open : « Je voulais vraiment un gaucher, qui a été tout en haut du classement et qui a joué les très gros matchs »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/philipp-kohlschreiber-ancien-16e-mondial-sur-alexander-zverev-ce-jour-la-on-avait-tous-le-meme-sentiment-ce-gamin-allait-devenir-un-joueur-exceptionnel",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T18:10+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Kohlschreiber-RG-2021-e1655804821282-1024x525.jpeg",
-   "titre": "Philipp Kohlschreiber (ancien 16e mondial) sur Alexander Zverev : « Ce jour-là, on avait tous le même sentiment : ce gamin allait devenir un joueur exceptionnel »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-declaration-forte-de-rafael-nadal-sur-sa-rivalite-avec-roger-federer-et-novak-djokovic-si-nous-netions-pas-trois-a-nous-battre-pour-ces-chiffres-on-se-serait-un-peu-relache-mais-il-n",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T17:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/09/Federer-Nadal-Djokovic-Murray-Laver-Cup-1024x539.jpeg",
-   "titre": "La déclaration forte de Rafael Nadal sur sa rivalité avec Roger Federer et Novak Djokovic : « Si nous n’étions pas trois à nous battre pour ces chiffres, on se serait un peu relâché. Mais il n’y avait pas de place pour l",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/steve-johnson-sur-le-pere-et-coach-de-zverev-alexander-senior-quand-sascha-avait-13-ou-14-ans-cetait-comme-si-je-pouvais-mentrainer-avec-lui-quand-je-le-voulais-je-me-souviens",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-11T17:18+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-coupe-trophee-numero-1-pere-coach-1024x500.jpeg",
-   "titre": "Steve Johnson sur le père et coach de Zverev, Alexander Senior : « Quand Sascha avait 13 ou 14 ans, c’était comme si je pouvais m’entraîner avec lui quand je le voulais. Je me souviens que son père était venu me voir pou",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/uts-news/holger-rune-chaque-moment-sur-le-court-je-le-savoure-davantage-desormais-811419.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-11T17:04+00:00",
-   "image": null,
-   "titre": "Holger Rune : « Chaque moment sur le court, je le savoure davantage désormais »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/how-tennis-handicap-markets-go-beyond-the-match-result/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-11T17:03+00:00",
-   "image": null,
-   "vo": "How tennis handicap markets go beyond the match result",
-   "titre": "Comment les marchés de paris à handicap au tennis vont au-delà du résultat du match",
-   "titre_fr": "Comment les marchés de paris à handicap au tennis vont au-delà du résultat du match",
    "blessure": false
   }
  ]
