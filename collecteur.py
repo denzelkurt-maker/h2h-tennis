@@ -47,7 +47,7 @@ import urllib.request
 import zipfile
 from collections import Counter, defaultdict
 
-VERSION = "1.11.1"
+VERSION = "1.11.2"
 CITO_VUS = {}   # indice de match de l'archive -> True si Cito donne un score complet (diagnostic des trous)
 VERSION_COPIE = 2   # copie compacte de l'archive : 2 = avec statistiques et classements
 PARSEUR_WIKI = 2   # une page lue par une version antérieure du lecteur est relue
@@ -3009,6 +3009,29 @@ def sa_trous(base, fin_sackmann, resultats):
     return trous
 
 
+def fusionner_sa365(complements, resultat_cito):
+    """Ajoute au complément chiffré de Cito (même format, l'appli le lit déjà) les scores acquis par SportsAPI365.
+    Le complément Cito est reconstruit à chaque collecte : sans cette fusion, ces scores disparaîtraient."""
+    ajoutes = 0
+    for annee, liste in complements.items():
+        contenu = resultat_cito.setdefault(int(annee) if str(annee).isdigit() else annee, {
+            "tournois": {}, "joueurs": {}, "complements": [], "matchs": [], "classements": {}})
+        existants = {(c[0], c[1], c[2]) for c in contenu["complements"] if c[4]}
+        for c in liste:
+            if (c[0], c[1], c[2]) not in existants:
+                contenu["complements"].append(c)
+                existants.add((c[0], c[1], c[2]))
+                ajoutes += 1
+    return ajoutes
+
+
+def reinjecter_sa365(code, resultat_cito):
+    """Sans aucun appel : réapplique les scores SportsAPI365 déjà mémorisés (clé absente, accès coupé, erreur)."""
+    etat = lire_chiffre(SA_ETAT, code, {}) or {}
+    complements = {a: [list(c) for c in l] for a, l in (etat.get("complements") or {}).items()}
+    return fusionner_sa365(complements, resultat_cito)
+
+
 def integrer_sa365(base, fin_sackmann, cle, code, resultats, resultat_cito):
     stats = Counter()
     rap = Rapprocheur(base, fin_sackmann, stats, "s")
@@ -3028,6 +3051,7 @@ def integrer_sa365(base, fin_sackmann, cle, code, resultats, resultat_cito):
     jours = {j for j in jours if j <= aujourdhui}
     sortie = {"trous_avant": len(trous), "jours_avec_trous": len(jours)}
     if not jours:
+        sortie["scores_reinjectes"] = fusionner_sa365(complements, resultat_cito)
         return sortie
     # uniquement les jours qui ont encore au moins un trou ; deux jours à trous séparés d'un seul jour sans trou
     # sont demandés ensemble (le jour intercalé coûte moins qu'une requête de plus)
@@ -3064,6 +3088,10 @@ def integrer_sa365(base, fin_sackmann, cle, code, resultats, resultat_cito):
             quota = int(q) if q and str(q).isdigit() else quota
             if st == 429:
                 stop = "429"
+                ok = False
+                break
+            if st in (401, 403):   # offre terminée ou clé refusée : inutile d'insister
+                stop = f"acces_refuse_{st}"
                 ok = False
                 break
             if st != 200 or not isinstance(d, dict):
@@ -3173,13 +3201,7 @@ def integrer_sa365(base, fin_sackmann, cle, code, resultats, resultat_cito):
     sortie["scores_appliques"] = appliques
     sortie.update(stats)
     # fusion dans le complément chiffré de Cito (même format, l'appli le lit déjà)
-    for annee, liste in complements.items():
-        contenu = resultat_cito.setdefault(int(annee) if str(annee).isdigit() else annee, {
-            "tournois": {}, "joueurs": {}, "complements": [], "matchs": [], "classements": {}})
-        existants = {(c[0], c[1], c[2]) for c in contenu["complements"] if c[4]}
-        for c in liste:
-            if (c[0], c[1], c[2]) not in existants:
-                contenu["complements"].append(c)
+    sortie["scores_reinjectes"] = fusionner_sa365(complements, resultat_cito)
     ecrire_chiffre(SA_ETAT, {"jours_faits": sorted(faits), "complements": complements, "range_ok": range_ok}, code)
     sortie["jours_restants_apres"] = sum(1 for j in a_faire if j not in faits)
     return sortie
@@ -3544,6 +3566,7 @@ def main():
                 J.alerte(f"TennisMyLife : {e}\n{traceback.format_exc(limit=3)}")
         cle_cito = os.environ.get("CITO_API_KEY", "").strip()
         resultat_cito = {}
+        cito_ok = False
         if not cle_cito:
             J.info("Cito : secret CITO_API_KEY absent, étape sautée")
         elif not code:
@@ -3553,21 +3576,41 @@ def main():
                 mois, meta_cito = collecter_cito(cle_cito, code, fin)
                 resultat_cito = integrer_cito(base, mois, meta_cito, fin, resultat)
                 garder = sorted(set(garder) | set(ecrire_tml(resultat_cito, code, "cito")))
+                cito_ok = True
             except Exception as e:  # noqa: BLE001
                 J.alerte(f"Cito : {type(e).__name__} {e}\n{traceback.format_exc(limit=4)}".replace(cle_cito, "***"))
         cle_sa = os.environ.get("SPORTSAPI365_KEY", "").strip()
-        if not cle_sa:
-            J.info("sportsapi365 : secret SPORTSAPI365_KEY absent, étape sautée")
-        elif not code:
+        if not code:
             J.alerte("sportsapi365 : secret CODE_TML absent, étape sautée")
         else:
-            try:
-                J.chiffres["sa365"] = integrer_sa365(base, fin, cle_sa, code, [resultat, resultat_cito], resultat_cito)
-                J.info("sportsapi365 : " + json.dumps({k: v for k, v in J.chiffres["sa365"].items() if k != "differences"},
-                                                      ensure_ascii=False))
+            # les scores déjà acquis sont réappliqués dans tous les cas, même sans clé ou si l'accès est coupé
+            sa_fait = False
+            if cle_sa:
+                try:
+                    J.chiffres["sa365"] = integrer_sa365(base, fin, cle_sa, code, [resultat, resultat_cito], resultat_cito)
+                    J.info("sportsapi365 : " + json.dumps({k: v for k, v in J.chiffres["sa365"].items() if k != "differences"},
+                                                          ensure_ascii=False))
+                    if str(J.chiffres["sa365"].get("arret") or "").startswith("acces_refuse"):
+                        J.info("sportsapi365 : accès refusé par l'API (offre terminée ou clé refusée) ; "
+                               "aucun nouveau score, les scores déjà acquis restent appliqués")
+                    sa_fait = True
+                except Exception as e:  # noqa: BLE001
+                    J.alerte(f"sportsapi365 : {type(e).__name__} {e}\n{traceback.format_exc(limit=4)}".replace(cle_sa, "***"))
+            else:
+                J.info("sportsapi365 : secret SPORTSAPI365_KEY absent, aucun appel")
+            if not sa_fait:
+                try:
+                    n = reinjecter_sa365(code, resultat_cito)
+                    J.chiffres["sa365"] = dict(J.chiffres.get("sa365") or {}, appels=0, scores_reinjectes=n)
+                    J.info(f"sportsapi365 : {n} scores déjà acquis réappliqués sans appel")
+                    sa_fait = True
+                except Exception as e:  # noqa: BLE001
+                    J.alerte(f"sportsapi365 : réinjection impossible : {type(e).__name__} {e}")
+            # si Cito a échoué, on n'écrase pas les fichiers cito-*.json de la veille (ils contiennent déjà ces scores)
+            if sa_fait and cito_ok:
                 garder = sorted(set(garder) | set(ecrire_tml(resultat_cito, code, "cito")))
-            except Exception as e:  # noqa: BLE001
-                J.alerte(f"sportsapi365 : {type(e).__name__} {e}\n{traceback.format_exc(limit=4)}".replace(cle_sa, "***"))
+            elif sa_fait:
+                J.info("sportsapi365 : Cito indisponible cette nuit, fichiers cito-*.json précédents conservés")
         try:
             compter_trous(base, fin, [resultat, resultat_cito])
         except Exception as e:  # noqa: BLE001
