@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T19:10+00:00",
+ "maj": "2026-12-28T00:17+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,79 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 47698",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 49078",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 11 articles",
+  "We Love Tennis": "ok, 12 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 18 articles",
+  "Tennis Majors (EN)": "ok, 16 articles",
   "Ubitennis": "ok, 15 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/atp/zverev-beats-ruud-and-sets-up-six-kings-slam-semi-final-with-djokovic-868544.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-27T21:28+00:00",
+   "image": null,
+   "vo": "Zverev beats Ruud and sets up Six Kings Slam semi-final with Djokovic",
+   "titre": "Zverev bat Ruud et se qualifie pour la demi-finale du Six Kings Slam contre Djokovic",
+   "titre_fr": "Zverev bat Ruud et se qualifie pour la demi-finale du Six Kings Slam contre Djokovic",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp-actualite/programme-diffusion-prize-money-tout-sur-le-six-kings-slam-lexhibition-pharaonique-qui-debute-ce-mercredi-en-arabie-saoudite-747476.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-27T21:20+00:00",
+   "image": null,
+   "titre": "Résultats, prize-money, records : tout ce que vous avez toujours voulu savoir sur le Six Kings Slam (sans prendre le temps de chercher) – mis à jour pendant l’édition 2026",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/nadal-prize-money-saudi-arabia-everything-you-always-wanted-to-know-about-the-six-kings-slam-but-never-had-time-to-find-out-790399.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-27T21:20+00:00",
+   "image": null,
+   "vo": "Results, prize money, records: Everything you always wanted to know about the Six Kings Slam (but never had time to find out) – updated during the 2026 edition",
+   "titre": "Résultats, dotations, records : tout ce que vous avez toujours voulu savoir sur le Six Kings Slam (mais que vous n’avez jamais eu le temps de découvrir) – mis à jour lors de l’édition 2026",
+   "titre_fr": "Résultats, dotations, records : tout ce que vous avez toujours voulu savoir sur le Six Kings Slam (mais que vous n’avez jamais eu le temps de découvrir) – mis à jour lors de l’édition 2026",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/late-call-up-musetti-saves-a-set-point-beats-medvedev-and-sets-up-six-kings-slam-semi-final-with-alcaraz-868530.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-27T19:46+00:00",
+   "image": null,
+   "vo": "Late call-up Musetti saves a set point, beats Medvedev and sets up Six Kings Slam semi-final with Alcaraz",
+   "titre": "Appelé tardivement, Musetti sauve une balle de set, bat Medvedev et se qualifie pour la demi-finale du Six Kings Slam contre Alcaraz",
+   "titre_fr": "Appelé tardivement, Musetti sauve une balle de set, bat Medvedev et se qualifie pour la demi-finale du Six Kings Slam contre Alcaraz",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-avant-daffronter-carlos-alcaraz-cest-toujours-un-plaisir-de-jouer-contre-une-legende",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T18:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Alcaraz-Musetti-trophees-1024x555.jpeg",
+   "titre": "Lorenzo Musetti, avant d’affronter Carlos Alcaraz : « C’est toujours un plaisir de jouer contre une légende »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/mischa-zverev-frere-et-manager-dalexander-contrairement-a-novak-djokovic-ou-jannik-sinner-qui-jouent-parfois-sans-preparation-sascha-adopte-une-approche-differente",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-27T18:19+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-1-1024x544.jpeg",
+   "titre": "Mischa Zverev, frère et manager d’Alexander : « Contrairement à Novak Djokovic ou Jannik Sinner, qui jouent parfois sans préparation, Sascha adopte une approche différente »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/alexander-zverev-sur-son-adversaire-avant-le-dernier-tournoi-de-lannee-en-plus-detre-un-excellent-joueur-cest-un-type-formidable",
    "source": "We Love Tennis",
@@ -3700,62 +3760,6 @@
    "date": "2026-12-12T13:12+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2022/02/Nakashima-AO-2022-revers-1024x536.png",
    "titre": "Un joueur du Top 20 prévient Alcaraz et Sinner : « Il va gagner en 2027 son premier titre en Grand Chelem »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/leo-borg-a-family-affair-at-uts-gothenburg-its-a-time-to-shine-868268.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-12T12:55+00:00",
-   "image": null,
-   "vo": "Leo Borg, a family affair at UTS Gothenburg: “It’s a time to shine”",
-   "titre": "Leo Borg, une affaire de famille à l'UTS de Göteborg : « C'est le moment de briller »",
-   "titre_fr": "Leo Borg, une affaire de famille à l'UTS de Göteborg : « C'est le moment de briller »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/david-ferrer-departage-zverev-sinner-et-alcaraz-cest-le-meilleur-cette-annee-comme-federer-nadal-et-djokovic-jannik-et-carlos-peuvent-avoir-de-mauvais-jours-ou-se-blesser-et-c",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-12T12:43+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Ferrer-capitaine-Espagne-1024x560.jpeg",
-   "titre": "David Ferrer départage Zverev, Sinner et Alcaraz : « C’est le meilleur cette année. Comme Federer, Nadal et Djokovic, Jannik et Carlos peuvent avoir de mauvais jours ou se blesser, et c’est dans cette brèche que les autr",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-constat-revelateur-dandy-murray-sur-roger-federer-je-ressentais-du-stress-et-de-la-pression-lorsque-jentrais-sur-le-court-contre-lui-il-degageait-une-aura-particuliere-on-le-decriv",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-12T12:13+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2019/09/federer-14-2201-win-murray-melbourne-e1654702679514.jpg",
-   "titre": "Le constat révélateur d’Andy Murray sur Roger Federer : « Je ressentais du stress et de la pression lorsque j’entrais sur le court contre lui. Il dégageait une aura particulière. On le décrivait toujours comme le meilleu",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/felix-auger-aliassime-encore-choque-novak-djokovic-je-ne-sais-pas-comment-il-a-fait-cest-fou",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-12T11:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Djokovic-Auger-Aliassime-wim-1024x471.jpeg",
-   "titre": "Felix Auger-Aliassime encore choqué Novak Djokovic : « Je ne sais pas comment il a fait. C’est fou »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/carlos-moya-sur-les-betises-quil-faisait-avec-rafael-nadal-dans-les-hotels-cetait-une-autre-epoque-ou-il-ny-avait-pas-de-portables",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-12T11:10+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/01/Nadal-Moya-entrainement-OA-2023-1024x507.jpeg",
-   "titre": "Carlos Moya sur les « bêtises » qu’il faisait avec Rafael Nadal dans les hôtels : « C’était une autre époque, où il n’y avait pas de portables… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/paolo-bertolucci-sur-jannik-sinner-je-pense-quil-fera-son-grand-retour-lors-de-ce-tournoi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-12T10:48+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-conf-1024x555.jpeg",
-   "titre": "Paolo Bertolucci sur Jannik Sinner : « Je pense qu’il fera son grand retour lors de ce tournoi »",
    "blessure": false
   }
  ]
