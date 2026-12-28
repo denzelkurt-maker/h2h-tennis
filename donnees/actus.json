@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T00:17+00:00",
+ "maj": "2026-12-28T07:25+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 15 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-28-1983-the-day-18-year-old-pat-cash-won-the-davis-cup-for-australia-2-524680.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-28T12:07+00:00",
+   "image": null,
+   "vo": "December 28, 1983: The day 18-year-old Pat Cash won the pivotal match to win the Davis Cup for Australia",
+   "titre": "28 décembre 1983 : le jour où Pat Cash, âgé de 18 ans, a remporté le match décisif qui a permis à l'Australie de remporter la Coupe Davis",
+   "titre_fr": "28 décembre 1983 : le jour où Pat Cash, âgé de 18 ans, a remporté le match décisif qui a permis à l'Australie de remporter la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/28-decembre-1983-le-jour-ou-pat-cash-a-offert-a-laustralie-sa-25e-coupe-davis-313800.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-28T08:58+00:00",
+   "image": null,
+   "titre": "28 décembre 1983 : le jour où Pat Cash a offert à l’Australie sa 25e Coupe Davis",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/atp/zverev-beats-ruud-and-sets-up-six-kings-slam-semi-final-with-djokovic-868544.html",
    "source": "Tennis Majors (EN)",
@@ -3742,24 +3762,6 @@
    "date": "2026-12-12T14:05+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-revers-1024x469.jpeg",
    "titre": "Le gros changement envisagé par Djokovic pour concurrencer Alcaraz et Sinner en 2027",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/sam-querrey-ex-11e-mondial-enrage-tout-le-monde-se-demande-pourquoi-mis-a-part-jannik-sinner-carlos-alcaraz-et-alexander-zverev-les-americains-narrivent-ils-pas-a-gagner-un-grand-chelem",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-12T13:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Zverev-Shelton-trophee-US-1024x536.jpeg",
-   "titre": "Sam Querrey (ex-11e mondial) enrage : « Tout le monde se demande : ‘Pourquoi, mis à part Jannik Sinner, Carlos Alcaraz et Alexander Zverev, les Américains n’arrivent-ils pas à gagner un Grand Chelem ?’ Ça m’agace telleme",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-joueur-du-top-20-previent-alcaraz-et-sinner-il-va-gagner-en-2027-son-premier-titre-en-grand-chelem",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-12T13:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/02/Nakashima-AO-2022-revers-1024x536.png",
-   "titre": "Un joueur du Top 20 prévient Alcaraz et Sinner : « Il va gagner en 2027 son premier titre en Grand Chelem »",
    "blessure": false
   }
  ]
