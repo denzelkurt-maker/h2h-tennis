@@ -1,11 +1,11 @@
 {
  "actus.json": {
-  "octets": 228533,
-  "empreinte": "9a6f1571ea68"
+  "octets": 229717,
+  "empreinte": "165e71da2cf7"
  },
  "cito-2026.json": {
-  "octets": 616466,
-  "empreinte": "2038e3e1ab25"
+  "octets": 616670,
+  "empreinte": "5eab0736623e"
  },
  "classement.json": {
   "octets": 135086,
@@ -97,11 +97,11 @@
  },
  "photos.json": {
   "octets": 526405,
-  "empreinte": "702b02257d3a"
+  "empreinte": "96e599042f05"
  },
  "programme.json": {
-  "octets": 37332,
-  "empreinte": "0f1a380dcb34"
+  "octets": 37437,
+  "empreinte": "68dfe003821b"
  },
  "simple-2011.json": {
   "octets": 492691,
@@ -208,8 +208,8 @@
   "empreinte": "b285e3e8b70c"
  },
  "simple-2026-12.json": {
-  "octets": 94443,
-  "empreinte": "de1da7cd8d01"
+  "octets": 94802,
+  "empreinte": "7a5024b8db8b"
  },
  "stats-simple-2011.json": {
   "octets": 650600,
@@ -296,7 +296,7 @@
   "empreinte": "63a43b014589"
  },
  "tml-2026.json": {
-  "octets": 304858,
-  "empreinte": "7412fa99f3d9"
+  "octets": 305726,
+  "empreinte": "6aa9b0d1d8b9"
  }
 }
