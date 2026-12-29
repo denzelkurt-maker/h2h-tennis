@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T19:32+00:00",
+ "maj": "2026-12-29T03:14+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,68 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 51945",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 54750",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 15 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 22 articles",
-  "franceinfo": "erreur : téléchargement impossible : https://www.francetvinfo.fr/sports/tennis.rss (HTTP Error 403: Forbidden",
+  "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
-  "ESPN": "ok, 18 articles",
+  "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 17 articles",
   "Ubitennis": "ok, 15 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/29-decembre-1958-le-jour-ou-le-peruvien-alex-olmedo-a-joue-pour-les-etats-unis-lors-de-la-finale-de-la-coupe-davis-313926.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-29T06:17+00:00",
+   "image": null,
+   "titre": "29 décembre 1958 : le jour où le Péruvien Alex Olmedo a joué pour les États-Unis lors de la finale de la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-29-1958-perus-olmedo-represents-usa-in-davis-cup-313933.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-29T05:30+00:00",
+   "image": null,
+   "vo": "December 29, 1958: The day Peru’s Alex Olmedo played for USA in the Davis Cup",
+   "titre": "29 décembre 1958 : le jour où le Péruvien Alex Olmedo a joué pour les États-Unis en Coupe Davis",
+   "titre_fr": "29 décembre 1958 : le jour où le Péruvien Alex Olmedo a joué pour les États-Unis en Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/six-kings-slam/zverev-sincline-encore-face-a-djokovic-le-serbe-bat-le-numero-1-mondial-et-retrouve-musetti-en-finale-du-six-kings-slam-811818.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-28T20:56+00:00",
+   "image": null,
+   "titre": "Zverev s’incline encore face à Djokovic : le Serbe bat le numéro 1 mondial et retrouve Musetti en finale du Six Kings Slam",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-apres-avoir-domine-alexander-zverev-il-est-numero-1-mondial-pour-une-raison-alors-honnetement-je-me-fiche-du-lieu-ou-du-format-cest-un-grosse-victoire-pour-moi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-28T20:54+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Novak-Djokovic-RG-1024x555.jpeg",
+   "titre": "Novak Djokovic, après avoir dominé Alexander Zverev : « Il est numéro 1 mondial pour une raison, alors honnêtement, je me fiche du lieu ou du format, c’est un grosse victoire pour moi »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/zverev-loses-to-djokovic-again-the-serbian-beats-the-world-no-1-and-meets-musetti-in-the-six-kings-slam-final-868563.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-28T20:37+00:00",
+   "image": null,
+   "vo": "Zverev falls to Djokovic again: the Serbian beats the world No. 1 and meets Musetti in the Six Kings Slam final",
+   "titre": "Zverev s’incline à nouveau face à Djokovic : le Serbe bat le numéro 1 mondial et affrontera Musetti en finale du Six Kings Slam",
+   "titre_fr": "Zverev s’incline à nouveau face à Djokovic : le Serbe bat le numéro 1 mondial et affrontera Musetti en finale du Six Kings Slam",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-apres-sa-victoire-contre-carlos-alcaraz-quand-je-joue-contre-lui-jai-limpression-de-voir-de-lautre-cote-du-filet-quelquun-avec-une-certaine-aura",
    "source": "We Love Tennis",
@@ -62,8 +111,9 @@
    "date": "2026-12-28T18:46+00:00",
    "image": null,
    "vo": "No break point conceded and still in dazzling form: Musetti beats Alcaraz and reaches the Six Kings Slam final",
-   "titre": "No break point conceded and still in dazzling form: Musetti beats Alcaraz and reaches the Six Kings Slam final",
-   "blessure": false
+   "titre": "Aucun point de break concédé et toujours dans une forme éblouissante : Musetti bat Alcaraz et atteint la finale du Six Kings Slam",
+   "blessure": false,
+   "titre_fr": "Aucun point de break concédé et toujours dans une forme éblouissante : Musetti bat Alcaraz et atteint la finale du Six Kings Slam"
   },
   {
    "lien": "https://www.welovetennis.fr/atp/toujours-pas-de-jackpot-pour-carlos-alcaraz-en-grande-difficulte-pour-sa-reprise",
@@ -135,8 +185,9 @@
    "date": "2026-12-28T13:56+00:00",
    "image": null,
    "vo": "“We Are Simply Father And Son”- Stefanos Tsitsipas Revisits His Relationship With His Father",
-   "titre": "“We Are Simply Father And Son”- Stefanos Tsitsipas Revisits His Relationship With His Father",
-   "blessure": false
+   "titre": "« Nous sommes tout simplement père et fils » : Stefanos Tsitsipas revient sur sa relation avec son père",
+   "blessure": false,
+   "titre_fr": "« Nous sommes tout simplement père et fils » : Stefanos Tsitsipas revient sur sa relation avec son père"
   },
   {
    "lien": "https://www.welovetennis.fr/atp/la-tenue-de-carlos-alcaraz-pour-lopen-daustralie-devoilee",
@@ -210,8 +261,9 @@
    "date": "2026-12-28T09:01+00:00",
    "image": null,
    "vo": "Casper Rudd Makes Stark Admission After Losing Six Kings Match To No.1 Zverev",
-   "titre": "Casper Rudd Makes Stark Admission After Losing Six Kings Match To No.1 Zverev",
-   "blessure": false
+   "titre": "Casper Ruud fait une confession brutale après avoir perdu son match du Six Kings Slam contre le numéro 1 Zverev",
+   "blessure": false,
+   "titre_fr": "Casper Ruud fait une confession brutale après avoir perdu son match du Six Kings Slam contre le numéro 1 Zverev"
   },
   {
    "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/28-decembre-1983-le-jour-ou-pat-cash-a-offert-a-laustralie-sa-25e-coupe-davis-313800.html",
@@ -343,8 +395,9 @@
    "date": "2026-12-27T12:25+00:00",
    "image": null,
    "vo": "Draper out of Australian Open, to miss fifth Grand Slam in a row",
-   "titre": "Draper out of Australian Open, to miss fifth Grand Slam in a row",
-   "blessure": false
+   "titre": "Draper hors de l'Open d'Australie, manquera un cinquième tournoi du Grand Chelem d'affilée",
+   "blessure": false,
+   "titre_fr": "Draper hors de l'Open d'Australie, manquera un cinquième tournoi du Grand Chelem d'affilée"
   },
   {
    "lien": "https://www.welovetennis.fr/atp/alexander-zverev-cest-mon-objectif-pour-2027",
@@ -660,8 +713,9 @@
    "date": "2026-12-25T22:04+00:00",
    "image": null,
    "vo": "Alex Eala raises bar for Philippine tennis with historic 2026 season",
-   "titre": "Alex Eala raises bar for Philippine tennis with historic 2026 season",
-   "blessure": false
+   "titre": "Alex Eala place la barre plus haut pour le tennis philippin avec une saison 2026 historique",
+   "blessure": false,
+   "titre_fr": "Alex Eala place la barre plus haut pour le tennis philippin avec une saison 2026 historique"
   },
   {
    "lien": "https://www.tennismajors.com/wta-tour-news/i-still-havent-had-full-night-sleeps-saville-returns-for-australia-at-the-united-cup-nine-months-after-giving-birth-868512.html",
@@ -3709,53 +3763,6 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2024/03/Alcaraz-Sinner-filet-IW-2024-1024x542.jpeg",
    "titre": "Un expert alerte tout le monde après les blessures d’Alcaraz et Sinner : « Cela devient un véritable fléau pour ce sport. Je ne suis pas sûr que le monde du tennis puisse continuer à survivre comme nous le souhaitons »",
    "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-suis-je-satisfait-de-mes-22-titres-en-grand-chelem-pour-moi-cetait-un-miracle-datteindre-ce-chiffre-mais-je-vais-vous-dire-ce-qui-me-procure-la-veritable-satisfaction",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T08:09+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Nadal-oly-1024x519.jpg",
-   "titre": "Rafael Nadal : « Suis-je satisfait de mes 22 titres en Grand Chelem ? Pour moi, c’était un miracle d’atteindre ce chiffre. Mais je vais vous dire ce qui me procure la véritable satisfaction… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/australian-open-news/december-13-1982-kriek-achieves-unique-double-at-australian-open-311860.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-13T08:00+00:00",
-   "image": null,
-   "vo": "December 13, 1982: The day Johan Kriek achieved an unprecedented Australian Open double",
-   "titre": "13 décembre 1982 : le jour où Johan Kriek a réalisé un doublé sans précédent à l'Open d'Australie",
-   "titre_fr": "13 décembre 1982 : le jour où Johan Kriek a réalisé un doublé sans précédent à l'Open d'Australie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-apres-sa-victoire-face-a-un-futur-talent-jarrive-a-peine-a-masseoir-il-ma-fait-courir-comme-un-fou",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T07:42+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
-   "titre": "Carlos Alcaraz, après sa victoire face à un futur talent : « J’arrive à peine à m’asseoir, il m’a fait courir comme un fou »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-bouleverse-cest-une-immense-tragedie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T07:16+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-profil-1024x604.jpeg",
-   "titre": "Novak Djokovic bouleversé : « C’est une immense tragédie »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/La-finale-des-next-gen-atp-finals-opposera-martin-landaluce-a-darwin-blanch/1750547#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-12T22:03+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "La finale des Next Gen ATP Finals opposera Martin Landaluce à Darwin Blanch",
-   "blessure": false
   }
  ]
 }
