@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T13:06+00:00",
+ "maj": "2026-12-29T21:35+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,10 +15,10 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 54750",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 58855",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 17 articles",
+  "We Love Tennis": "ok, 18 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
@@ -28,6 +28,125 @@
   "Ubitennis": "ok, 16 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-grande-classe-de-novak-djokovic-envers-un-ramasseur-de-balle-blesse",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T18:30+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/Capture-decran-2026-12-29-a-19.59.38-1024x651.png",
+   "titre": "La grande classe de Novak Djokovic envers un ramasseur de balle blessé",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/arthur-fils-quand-jai-commence-a-jouer-tsonga-monfils-gasquet-et-simon-jouaient-toujours-ou-etaient-au-sein-de-la-federation-je-les-connais-depuis-longtemps-et-ils-sont-tous-tres-gent",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T17:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Arthur-Fils-1-1024x562.jpeg",
+   "titre": "Arthur Fils : « Quand j’ai commencé à jouer, Tsonga, Monfils, Gasquet et Simon jouaient toujours ou étaient au sein de la fédération. Je les connais depuis longtemps et ils sont tous très gentils »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/djokovic-sur-le-retour-dun-homme-determinant-dans-son-staff-nous-avons-remporte-12-titres-du-grand-chelem-ensemble-il-sait-ce-qui-fonctionne-et-ce-qui-ne-fonctionne-pas",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T17:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/11/Team-equipe-Djokovic-Masters-2023-1024x507.jpeg",
+   "titre": "Djokovic, sur le retour d’un homme déterminant dans son staff : « Nous avons remporté 12 titres du Grand Chelem ensemble. Il sait ce qui fonctionne et ce qui ne fonctionne pas »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-previent-les-dirigeants-du-tennis-je-nhesiterai-pas-a-prendre-un-peu-de-recul-par-rapport-au-tennis-et-a-faire-limpasse-sur-certains-tournois",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T16:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-conf-presse-1-1024x528.jpeg",
+   "titre": "Carlos Alcaraz prévient les dirigeants du tennis : « Je n’hésiterai pas à prendre un peu de recul par rapport au tennis et à faire l’impasse sur certains tournois »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-devoile-clairement-ses-intentions-avant-daffronter-novak-djokovic-en-finale-jaimerais-vraiment-prendre-ma-revanche",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T16:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-Musetti-filet-1024x509.jpeg",
+   "titre": "Lorenzo Musetti dévoile clairement ses intentions avant d’affronter Novak Djokovic en finale : « J’aimerais vraiment prendre ma revanche »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-previent-jannik-sinner-son-retour-sannonce-tres-difficile",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T15:46+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Sinner-Djokovic-1024x512.jpeg",
+   "titre": "Novak Djokovic prévient Jannik Sinner : « Son retour s’annonce très difficile »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/musetti-mon-reve-est-de-remporter-ce-tournoi-jai-deja-atteint-les-demi-finales-mais-jai-perdu-contre-djokovic",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T14:56+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Musetti-wim-2024-1-1024x519.jpeg",
+   "titre": "Musetti : « Mon rêve est de remporter ce tournoi. J’ai déjà atteint les demi-finales mais j’ai perdu contre Djokovic »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/six-kings-slam/lerreur-na-pas-sa-place-pourquoi-ce-nest-pas-un-hasard-si-djokovic-continue-de-battre-les-n1-mondiaux-811837.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-29T14:30+00:00",
+   "image": null,
+   "titre": "« L’erreur n’a pas sa place » : pourquoi ce n’est pas un hasard si Djokovic continue de battre les n°1 mondiaux",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/djokovic-evite-habilement-la-polemique-avec-nadal-je-nai-pas-entendu-tout-ce-quil-a-dit-seulement-cette-partie-la",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T14:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Djokovic-Nadal-1024x561.jpeg",
+   "titre": "Djokovic évite habilement la polémique avec Nadal : « Je n’ai pas entendu tout ce qu’il a dit, seulement cette partie-là »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/daniil-medvedev-tres-honnete-suis-je-le-quatrieme-meilleur-joueur-du-monde-en-labsence-de-jannik-sinner-nous-savons-que-lorsquil-joue-il-gagne-je-ne-sais-pas-quatre-tournois-sur-ci",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T13:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-5437-1024x605.jpg",
+   "titre": "Daniil Medvedev très honnête : « Suis-je le quatrième meilleur joueur du monde en l’absence de Jannik Sinner ? Nous savons que lorsqu’il joue, il gagne, je ne sais pas, quatre tournois sur cinq auxquels il participe »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/six-kings-slam/mon-genou-droit-minquiete-un-petit-peu-alcaraz-revele-avoir-recu-des-soins-au-genou-a-trois-semaines-de-lopen-daustralie-811834.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-29T13:27+00:00",
+   "image": null,
+   "titre": "« Mon genou droit m’inquiète un petit peu » : Alcaraz révèle avoir reçu des soins au genou, à trois semaines de l’Open d’Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/no-room-for-mistake-djokovic-explains-the-obsession-with-detail-that-still-has-him-beating-world-no-1s-868572.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-29T13:20+00:00",
+   "image": null,
+   "vo": "“No room for mistake”: why it is no accident that Djokovic keeps beating world No. 1s",
+   "titre": "« Aucune place à l'erreur » : pourquoi ce n'est pas un hasard si Djokovic continue de battre les numéros 1 mondiaux",
+   "titre_fr": "« Aucune place à l'erreur » : pourquoi ce n'est pas un hasard si Djokovic continue de battre les numéros 1 mondiaux",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/wta/une-double-laureate-en-grand-chelem-bientot-de-retour-sur-le-circuit-je-nai-pas-officiellement-pris-ma-retraite",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T13:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/Kuznetsova-8171-1024x534.jpg",
+   "titre": "Une double lauréate en Grand Chelem bientôt de retour sur le circuit ? « Je n’ai pas officiellement pris ma retraite »",
+   "blessure": true
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-coach-de-tsitsipas-pour-moi-stefanos-est-lun-des-trois-meilleurs-voire-le-meilleur-joueur-au-monde-dans-ce-domaine",
    "source": "We Love Tennis",
@@ -70,10 +189,10 @@
    "langue": "en",
    "date": "2026-12-29T10:59+00:00",
    "image": null,
-   "vo": "“The right knee concerns me a little bit”: Alcaraz reveals knee treatment ahead of his Australian Open title defence",
-   "titre": "« Le genou droit m’inquiète un peu » : Alcaraz révèle qu’il suit un traitement pour son genou avant de défendre son titre à l’Open d’Australie",
-   "titre_fr": "« Le genou droit m’inquiète un peu » : Alcaraz révèle qu’il suit un traitement pour son genou avant de défendre son titre à l’Open d’Australie",
-   "blessure": false
+   "vo": "“The right knee concerns me a little bit”: Alcaraz reveals knee treatment three weeks before the Australian Open",
+   "titre": "« Le genou droit m'inquiète un peu » : Alcaraz révèle qu'il suit un traitement pour son genou trois semaines avant l'Open d'Australie",
+   "blessure": false,
+   "titre_fr": "« Le genou droit m'inquiète un peu » : Alcaraz révèle qu'il suit un traitement pour son genou trois semaines avant l'Open d'Australie"
   },
   {
    "lien": "https://www.welovetennis.fr/atp/fernando-vicente-coach-dandrey-rublev-on-entend-des-commentaires-comme-celui-de-carlos-alcaraz-qui-dit-quil-a-besoin-de-plus-de-repos-ou-dautres-qui-disent-quils-son",
@@ -3639,131 +3758,6 @@
    "date": "2026-12-13T17:02+00:00",
    "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
    "titre": "Arthur Cazaux remporte un Challenger pour son retour après son opération du coude droit",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/frances-tiafoe-semballe-pour-un-joueur-du-circuit-il-va-avoir-une-carriere-de-dingue-sil-continue-sur-cette-lancee",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T16:52+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Tien-Sinner-1024x512.jpeg",
-   "titre": "Frances Tiafoe s’emballe pour un joueur du circuit : « Il va avoir une carrière de dingue s’il continue sur cette lancée »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/rublev-beats-leo-borg-to-finish-fifth-at-uts-gothenburg-868346.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-13T16:41+00:00",
-   "image": null,
-   "vo": "Rublev beats Leo Borg to finish fifth at UTS Gothenburg",
-   "titre": "Rublev bat Leo Borg et termine cinquième à l'UTS de Göteborg",
-   "titre_fr": "Rublev bat Leo Borg et termine cinquième à l'UTS de Göteborg",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/uts-news/rublev-dompte-leo-borg-et-termine-cinquieme-de-luts-goteborg-811576.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-13T16:39+00:00",
-   "image": null,
-   "titre": "Rublev dompte Leo Borg et termine cinquième de l’UTS Göteborg",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/nakashima-edges-rune-in-sudden-death-to-reach-uts-gothenburg-final-868345.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-13T16:35+00:00",
-   "image": null,
-   "vo": "Nakashima edges Rune in sudden death to reach UTS Gothenburg final",
-   "titre": "Nakashima bat Rune en mort subite et accède à la finale de l'UTS de Göteborg",
-   "titre_fr": "Nakashima bat Rune en mort subite et accède à la finale de l'UTS de Göteborg",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp-wta/un-nouveau-couple-sur-le-circuit-entre-deux-joueurs-du-top-100",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T16:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/Ruse-186-1024x517.jpg",
-   "titre": "Un nouveau couple sur le circuit entre deux joueurs du Top 100 !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/uts-news/nakashima-ecarte-rune-a-la-mort-subite-et-rejoint-humbert-en-finale-de-luts-goteborg-811572.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-13T15:47+00:00",
-   "image": null,
-   "titre": "Nakashima écarte Rune à la mort subite et rejoint Humbert en finale de l’UTS Göteborg",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-sur-un-nouveau-duo-du-circuit-cest-une-collaboration-inattendue-elle-ma-surpris",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T15:40+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Mouratoglou-1024x620.jpeg",
-   "titre": "Patrick Mouratoglou sur un nouveau duo du circuit : « C’est une collaboration inattendue. Elle m’a surpris »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/nick-kyrgios-annonce-clairement-la-couleur-pour-la-suite-de-sa-carriere-je-ne-suis-plus-que-lombre-de-moi-meme",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T15:11+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/08/Kyrgios-1024x513.jpeg",
-   "titre": "Nick Kyrgios annonce clairement la couleur pour la suite de sa carrière : « Je ne suis plus que l’ombre de moi-même »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/uts-news/humbert-balaie-auger-aliassime-et-file-en-finale-de-luts-goteborg-nakashima-sacre-n1-mondial-uts-de-fin-dannee-811563.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-13T14:44+00:00",
-   "image": null,
-   "titre": "Humbert balaie Auger-Aliassime et file en finale de l’UTS Göteborg, Nakashima sacré n°1 mondial UTS de fin d’année",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/exhibition/open-de-bourg-de-peage/malgre-une-folle-remontee-de-jacquemot-cirstea-lemporte",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T14:33+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/10/Cirstea-OA-2022-1024x518.jpg",
-   "titre": "Malgré une folle remontée de Jacquemot, Cirstea l’emporte",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/humbert-crushes-auger-aliassime-to-reach-uts-gothenburg-final-nakashima-crowned-year-end-no-1-868337.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-13T14:31+00:00",
-   "image": null,
-   "vo": "Humbert crushes Auger-Aliassime to reach UTS Gothenburg final, Nakashima crowned Year-End No. 1",
-   "titre": "Humbert écrase Auger-Aliassime pour accéder à la finale de l'UTS de Göteborg, Nakashima sacré n° 1 en fin d'année",
-   "titre_fr": "Humbert écrase Auger-Aliassime pour accéder à la finale de l'UTS de Göteborg, Nakashima sacré n° 1 en fin d'année",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-sinvite-dans-le-debat-sur-la-suppression-des-matchs-en-cinq-sets-il-faut-etre-prudent-lorsquon-envisage-de-changer-les-regles",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T14:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Sinner-regard-wim-1024x544.jpeg",
-   "titre": "Jannik Sinner s’invite dans le débat sur la suppression des matchs en cinq sets : « Il faut être prudent lorsqu’on envisage de changer les règles »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/blockx-bounces-back-to-claim-first-uts-win-against-griekspoor-in-gothenburg-868325.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-13T14:08+00:00",
-   "image": null,
-   "vo": "Blockx bounces back to claim first UTS win against Griekspoor in Gothenburg",
-   "titre": "Blockx rebondit et remporte sa première victoire en UTS contre Griekspoor à Göteborg",
-   "titre_fr": "Blockx rebondit et remporte sa première victoire en UTS contre Griekspoor à Göteborg",
    "blessure": false
   }
  ]
