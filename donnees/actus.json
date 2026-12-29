@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T03:14+00:00",
+ "maj": "2026-12-29T07:31+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -23,11 +23,20 @@
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
-  "ESPN": "erreur : no element found: line 1, column 0",
+  "ESPN": "ok, 18 articles",
   "Tennis Majors (EN)": "ok, 17 articles",
-  "Ubitennis": "ok, 15 articles"
+  "Ubitennis": "erreur : téléchargement impossible : https://www.ubitennis.net/feed/ (<urlopen error timed out>)"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/fabrice-santoro-apres-la-victoire-de-djokovic-on-a-encore-vu-un-zverev-qui-malgre-son-statut-de-numero-1-mondial-est-quand-meme-en-difficulte-contre-des-joueurs-qui-prennent-le-dessus-dans-la",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T07:01+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Zverev-8941-1024x545.jpg",
+   "titre": "Fabrice Santoro, après la victoire de Djokovic : « On a encore vu un Zverev, qui, malgré son statut de numéro 1 mondial, est quand même en difficulté contre des joueurs qui prennent le dessus dans la diagonale de revers ",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/29-decembre-1958-le-jour-ou-le-peruvien-alex-olmedo-a-joue-pour-les-etats-unis-lors-de-la-finale-de-la-coupe-davis-313926.html",
    "source": "Tennis Majors",
@@ -63,7 +72,7 @@
    "langue": "fr",
    "date": "2026-12-28T20:54+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Novak-Djokovic-RG-1024x555.jpeg",
-   "titre": "Novak Djokovic, après avoir dominé Alexander Zverev : « Il est numéro 1 mondial pour une raison, alors honnêtement, je me fiche du lieu ou du format, c’est un grosse victoire pour moi »",
+   "titre": "Novak Djokovic, après avoir dominé Alexander Zverev : « Il est numéro 1 mondial pour une raison, alors honnêtement, je me fiche du lieu ou du format, c’est une grosse victoire pour moi »",
    "blessure": false
   },
   {
@@ -3754,15 +3763,6 @@
    "titre": "Blanch surprend Kumstat et se qualifie pour la finale des Next Gen ATP Finals, où Landaluce l'attend",
    "titre_fr": "Blanch surprend Kumstat et se qualifie pour la finale des Next Gen ATP Finals, où Landaluce l'attend",
    "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-expert-alerte-tout-le-monde-apres-les-blessures-dalcaraz-et-sinner-cela-devient-un-veritable-fleau-pour-ce-sport-je-ne-suis-pas-sur-que-le-monde-du-tennis-puisse-continuer-a-survivre-comme-n",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T08:41+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/03/Alcaraz-Sinner-filet-IW-2024-1024x542.jpeg",
-   "titre": "Un expert alerte tout le monde après les blessures d’Alcaraz et Sinner : « Cela devient un véritable fléau pour ce sport. Je ne suis pas sûr que le monde du tennis puisse continuer à survivre comme nous le souhaitons »",
-   "blessure": true
   }
  ]
 }
