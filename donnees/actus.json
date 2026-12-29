@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T07:31+00:00",
+ "maj": "2026-12-29T13:06+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,16 +18,148 @@
   "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 54750",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 15 articles",
+  "We Love Tennis": "ok, 17 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
-  "ESPN": "ok, 18 articles",
+  "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 17 articles",
-  "Ubitennis": "erreur : téléchargement impossible : https://www.ubitennis.net/feed/ (<urlopen error timed out>)"
+  "Ubitennis": "ok, 16 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-coach-de-tsitsipas-pour-moi-stefanos-est-lun-des-trois-meilleurs-voire-le-meilleur-joueur-au-monde-dans-ce-domaine",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T12:57+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/04/Mouratoglou-123-1024x535.jpg",
+   "titre": "Patrick Mouratoglou, coach de Tsitsipas : « Pour moi, Stefanos est l’un des trois meilleurs, voire le meilleur, joueur au monde dans ce domaine »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-si-je-pouvais-obtenir-un-super-pouvoir-je-choisirais-celui-ci",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T12:28+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
+   "titre": "Jannik Sinner : « Si je pouvais obtenir un super-pouvoir, je choisirais celui-ci »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-battu-par-lorenzo-musetti-pendant-mes-vacances-je-nai-pratiquement-pas-touche-a-ma-raquette-je-me-suis-completement-deconnecte",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T11:54+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
+   "titre": "Carlos Alcaraz, battu par Lorenzo Musetti : « Pendant mes vacances, je n’ai pratiquement pas touché à ma raquette, je me suis complètement déconnecté »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-tape-du-poing-sur-la-table-les-gars-sil-vous-plait-mettez-fin-a-ce-debat",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T11:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
+   "titre": "Novak Djokovic tape du poing sur la table : « Les gars, s’il vous plaît, mettez fin à ce débat »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/the-right-knee-concerns-me-a-little-bit-alcaraz-reveals-knee-treatment-ahead-of-his-australian-open-title-defence-868573.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-29T10:59+00:00",
+   "image": null,
+   "vo": "“The right knee concerns me a little bit”: Alcaraz reveals knee treatment ahead of his Australian Open title defence",
+   "titre": "« Le genou droit m’inquiète un peu » : Alcaraz révèle qu’il suit un traitement pour son genou avant de défendre son titre à l’Open d’Australie",
+   "titre_fr": "« Le genou droit m’inquiète un peu » : Alcaraz révèle qu’il suit un traitement pour son genou avant de défendre son titre à l’Open d’Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/fernando-vicente-coach-dandrey-rublev-on-entend-des-commentaires-comme-celui-de-carlos-alcaraz-qui-dit-quil-a-besoin-de-plus-de-repos-ou-dautres-qui-disent-quils-son",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T10:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-1024x552.jpeg",
+   "titre": "Fernando Vicente, coach d’Andrey Rublev : « On entend des commentaires comme celui de Carlos Alcaraz qui dit qu’il a besoin de plus de repos, ou d’autres qui disent qu’ils sont à bout »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-sur-la-longue-absence-de-jannik-sinner-meme-sil-me-bat-souvent-je-pense-que-notre-rivalite-est-speciale-et-importante-pour-le-tennis-carlos-alcaraz-et-moi-esperons-quil-revi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T10:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-Zverev-accolade--1024x555.jpeg",
+   "titre": "Alexander Zverev sur la longue absence de Jannik Sinner : « Même s’il me bat souvent, je pense que notre rivalité est spéciale et importante pour le tennis. Carlos Alcaraz et moi espérons qu’il revienne »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/alexander-zverev-deserves-no-1-status-says-djokovic/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-29T09:52+00:00",
+   "image": null,
+   "vo": "Alexander Zverev ‘Deserves’ No.1 Status, Says Djokovic",
+   "titre": "Selon Djokovic, Alexander Zverev « mérite » d'être numéro 1",
+   "titre_fr": "Selon Djokovic, Alexander Zverev « mérite » d'être numéro 1",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/paolo-bertolucci-apres-la-victoire-de-musetti-contre-alcaraz-que-lorenzo-soit-un-joueur-de-tennis-capable-de-figurer-dans-le-top-10-me-semble-tout-a-fait-naturel-il-merite-dy-etre",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T09:46+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Musetti-victoire-1024x536.jpeg",
+   "titre": "Paolo Bertolucci, après la victoire de Musetti contre Alcaraz : « Que Lorenzo soit un joueur de tennis capable de figurer dans le Top 10 me semble tout à fait naturel. Il mérite d’y être »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/carlos-alcaraz-raises-knee-concerns-ahead-of-new-season/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-29T09:45+00:00",
+   "image": null,
+   "vo": "Carlos Alcaraz Raises Knee Concerns Ahead Of New Season",
+   "titre": "Carlos Alcaraz s'inquiète pour son genou avant la nouvelle saison",
+   "titre_fr": "Carlos Alcaraz s'inquiète pour son genou avant la nouvelle saison",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-a-battu-alexander-zverev-lors-dun-match-dexhibition-et-de-pre-saison-certes-et-il-faut-prendre-ce-resultat-avec-des-pincettes-mais-il-faudra-compter-sur-lui-a-lopen-daustra",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T09:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-service-yeux-balle-1024x573.jpeg",
+   "titre": "« Novak Djokovic a battu Alexander Zverev lors d’un match d’exhibition et de pré-saison, certes, et il faut prendre ce résultat avec des pincettes, mais il faudra compter sur lui à l’Open d’Australie », affirme José Moro",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-apres-setre-offert-carlos-alcaraz-jai-du-modifier-mon-planning-et-je-nai-pas-pu-passer-noel-avec-ma-famille-mais-mes-proches-comprennent-quon-ne-peut-pas-ig",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T08:42+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-victoire-1024x512.jpeg",
+   "titre": "Lorenzo Musetti, après s’être offert Carlos Alcaraz : « J’ai dû modifier mon planning et je n’ai pas pu passer Noël avec ma famille, mais mes proches comprennent qu’on ne peut pas ignorer l’appel du devoir »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/tombeur-de-zverev-djokovic-confirme-un-changement-important-je-suis-un-jeune-joueur-un-bel-espoir-alors-il-me-reste-encore-beaucoup-de-temps-pour-mameliorer",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T08:02+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-revers-1024x469.jpeg",
+   "titre": "Tombeur de Zverev, Djokovic confirme un changement important : « Je suis un jeune joueur, un bel espoir, alors il me reste encore beaucoup de temps pour m’améliorer »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-apres-sa-defaite-contre-lorenzo-musetti-jai-ressenti-un-peu-dinquietude-pour-mon-genou-droit-et-jai-suivi-des-soins-en-rentrant-de-vacances-mais-ce-ne",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-29T07:31+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-presse-conf-2-1024x519.jpeg",
+   "titre": "Carlos Alcaraz, après sa défaite contre Lorenzo Musetti : « J’ai ressenti un peu d’inquiétude pour mon genou droit et j’ai suivi des soins en rentrant de vacances, mais ce n’est pas pour ça que j’ai perdu »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/fabrice-santoro-apres-la-victoire-de-djokovic-on-a-encore-vu-un-zverev-qui-malgre-son-statut-de-numero-1-mondial-est-quand-meme-en-difficulte-contre-des-joueurs-qui-prennent-le-dessus-dans-la",
    "source": "We Love Tennis",
@@ -3632,136 +3764,6 @@
    "vo": "Blockx bounces back to claim first UTS win against Griekspoor in Gothenburg",
    "titre": "Blockx rebondit et remporte sa première victoire en UTS contre Griekspoor à Göteborg",
    "titre_fr": "Blockx rebondit et remporte sa première victoire en UTS contre Griekspoor à Göteborg",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/uts-news/blockx-se-reprend-et-decroche-sa-premiere-victoire-uts-face-a-griekspoor-a-goteborg-811549.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-13T14:04+00:00",
-   "image": null,
-   "titre": "Blockx se reprend et décroche sa première victoire UTS face à Griekspoor à Göteborg",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-principal-souhait-de-carlos-alcaraz-pour-2027-cest-ce-que-je-veux-avant-tout",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T13:52+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
-   "titre": "Le principal souhait de Carlos Alcaraz pour 2027 : « C’est ce que je veux avant tout »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Balshaw-remporte-le-challenger-de-monastir/1750632#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-13T13:25+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/deuxieme-titre-de-l-annee-pour-felix-balshaw-p-lahalle-l-equipe/1500000002675729/0:0,1999:1333-828-552-75/76032.jpg",
-   "titre": "Le Français Félix Balshaw remporte le Challenger de Monastir",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-prediction-dholger-rune-a-propos-de-novak-djokovic-je-pense-quil-a-ses-meilleures-chances-sur-ces-deux-tournois",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T13:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/09/Djokovic-3-1024x436.jpg",
-   "titre": "La prédiction d’Holger Rune à propos de Novak Djokovic : « Je pense qu’il a ses meilleures chances sur ces deux tournois »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/uts-news/deux-borg-un-scandinavium-un-pere-comble-de-fierte-et-un-fils-qui-a-pousse-auger-aliassime-jusqua-la-mort-subite-811539.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-13T12:40+00:00",
-   "image": null,
-   "titre": "Deux Borg, un Scandinavium : un père comblé de fierté et un fils qui a poussé Auger-Aliassime jusqu’à la mort subite",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/valentin-vacherot-devoile-ses-trois-grands-objectifs-pour-2026",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T12:40+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Vacherot-MC-1024x555.jpeg",
-   "titre": "Valentin Vacherot dévoile ses trois grands objectifs pour 2027 !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/uts-news/auger-aliassime-nakashima-humbert-rune-que-des-specialistes-de-luts-au-final-four-de-goteborg-811529.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-13T12:37+00:00",
-   "image": null,
-   "titre": "Auger-Aliassime, Nakashima, Humbert, Rune : que des spécialistes de l’UTS au Final Four de Göteborg",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/two-borgs-one-scandinavium-a-proud-father-and-a-son-who-pushed-auger-aliassime-to-sudden-death-868319.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-13T12:22+00:00",
-   "image": null,
-   "vo": "Two Borgs, one Scandinavium: a proud father, and a son who pushed Auger-Aliassime to sudden death",
-   "titre": "Deux Borg, un Scandinavium : un père fier et un fils qui a poussé Auger-Aliassime au jeu décisif",
-   "titre_fr": "Deux Borg, un Scandinavium : un père fier et un fils qui a poussé Auger-Aliassime au jeu décisif",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/moise-kouame-jai-discute-avec-mon-entourage-et-ils-mont-dit-regarde-carlos-alcaraz-il-est-si-bon-pour-trois-raisons",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T11:48+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-pres-1024x543.jpeg",
-   "titre": "Moïse Kouame : « J’ai discuté avec mon entourage et ils m’ont dit : Regarde Carlos Alcaraz. Il est si bon pour trois raisons »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/mouratoglou-previent-sinner-impuissant-devant-alcaraz-ce-sera-une-periode-longue-et-compliquee",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T10:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-pres-wim-1024x546.jpeg",
-   "titre": "Mouratoglou prévient Sinner, impuissant devant Alcaraz : « Ce sera une période longue et compliquée »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-en-remet-une-couche-sur-novak-djokovic-jai-dit-que-si-je-devais-parier-ma-vie-il-ne-gagnera-pas-un-25e-grand-chelem-car-a-39-ans-je-trouve-ca-complique",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T10:20+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Djokovic-Nadal-1024x561.jpeg",
-   "titre": "Rafael Nadal en remet une couche sur Novak Djokovic : « J’ai dit que si je devais parier ma vie, il ne gagnera pas un 25e Grand Chelem, car à 39 ans, je trouve ça compliqué »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/ce-que-dit-holger-rune-sur-alcaraz-et-sinner-na-rien-detonnant-je-pense-quil-est-plus-facile-de-jouer-contre-carlos-que-contre-jannik-estime-jose-moron",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T09:46+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Sinner-2.jpeg",
-   "titre": "« Ce que dit Holger Rune sur Alcaraz et Sinner n’a rien d’étonnant. Je pense qu’il est plus facile de jouer contre Carlos que contre Jannik », estime José Moron",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/kriek-victoire-open-australie-double-annee-312031.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-13T09:00+00:00",
-   "image": null,
-   "titre": "13 décembre 1982 : Le jour où Kriek a gagné l’Open d’Australie pour la deuxième fois… dans la même année",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/blanch-stuns-kumstat-to-reach-the-next-gen-atp-finals-final-where-landaluce-awaits-868314.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-13T08:45+00:00",
-   "image": null,
-   "vo": "Blanch stuns Kumstat to reach the Next Gen ATP Finals final, where Landaluce awaits",
-   "titre": "Blanch surprend Kumstat et se qualifie pour la finale des Next Gen ATP Finals, où Landaluce l'attend",
-   "titre_fr": "Blanch surprend Kumstat et se qualifie pour la finale des Next Gen ATP Finals, où Landaluce l'attend",
    "blessure": false
   }
  ]
