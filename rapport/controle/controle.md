@@ -1,6 +1,6 @@
 # Contrôle de l'appli
 
-- Date (UTC) : 2026-12-29T16:29:58.822Z
+- Date (UTC) : 2026-12-30T11:59:52.549Z
 - Version de l'appli : 0.11.0
 - État : **OK**
 
@@ -14,12 +14,12 @@
 ```json
 {
  "public": {
-  "duree_chargement_s": 4.327,
+  "duree_chargement_s": 3.449,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 359885,
-   "joueurs": 11985,
-   "tournois": 10588,
+   "matchs": 359818,
+   "joueurs": 11982,
+   "tournois": 10586,
    "doublons": 0,
    "complements_dechiffres": false,
    "classement": {
@@ -45,7 +45,7 @@
     ]
    },
    "photos": 1197,
-   "joueurs_avec_poids": 782,
+   "joueurs_avec_poids": 783,
    "sinner": {
     "nom": "Jannik Sinner",
     "matchs": 565,
@@ -65,10 +65,10 @@
      "score_complet_pct": 59.7
     },
     "ITF": {
-     "matchs": 10963,
-     "score_complet": 6331,
+     "matchs": 10896,
+     "score_complet": 6300,
      "stats": 0,
-     "score_complet_pct": 57.7
+     "score_complet_pct": 57.8
     },
     "ATP qualifications": {
      "matchs": 746,
@@ -86,12 +86,12 @@
   }
  },
  "complet": {
-  "duree_chargement_s": 3.68,
+  "duree_chargement_s": 2.442,
   "chiffres": {
    "version_appli": "0.11.0",
-   "matchs": 360461,
+   "matchs": 360458,
    "joueurs": 12006,
-   "tournois": 10590,
+   "tournois": 10591,
    "doublons": 0,
    "complements_dechiffres": true,
    "classement": {
@@ -117,7 +117,7 @@
     ]
    },
    "photos": 1197,
-   "joueurs_avec_poids": 782,
+   "joueurs_avec_poids": 783,
    "sinner": {
     "nom": "Jannik Sinner",
     "matchs": 565,
@@ -137,21 +137,21 @@
      "score_complet_pct": 99.8
     },
     "ITF": {
-     "matchs": 11230,
-     "score_complet": 11191,
+     "matchs": 11227,
+     "score_complet": 11190,
      "stats": 4234,
      "score_complet_pct": 99.7
     },
     "ATP qualifications": {
      "matchs": 777,
      "score_complet": 775,
-     "stats": 755,
+     "stats": 754,
      "score_complet_pct": 99.7
     },
     "ATP tableau": {
      "matchs": 1225,
      "score_complet": 1210,
-     "stats": 1197,
+     "stats": 1196,
      "score_complet_pct": 98.8
     }
    }
