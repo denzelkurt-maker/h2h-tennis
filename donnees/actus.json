@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T03:01+00:00",
+ "maj": "2026-12-30T12:18+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,14 +18,14 @@
   "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 61323",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 18 articles",
+  "We Love Tennis": "ok, 16 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 17 articles",
-  "Ubitennis": "ok, 16 articles"
+  "Ubitennis": "ok, 15 articles"
  },
  "articles": [
   {
@@ -40,12 +40,84 @@
    "blessure": false
   },
   {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-jaimerais-pouvoir-le-considerer-comme-un-ami",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T11:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-presse-conf-1-1024x562.jpeg",
+   "titre": "Carlos Alcaraz : « J’aimerais pouvoir le considérer comme un ami… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/wta/rick-macci-designe-la-prochaine-numero-1-mondiale-elle-a-le-potentiel-pour-remporter-plus-de-dix-titres-du-grand-chelem",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T11:19+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/03/Andreeva-IW-2025-service-1024x550.jpeg",
+   "titre": "Rick Macci désigne la prochaine numéro 1 mondiale : « Elle a le potentiel pour remporter plus de dix titres du Grand Chelem »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/arthur-fils-avant-la-soiree-du-nouvel-an-cest-la-raison-principale-pour-laquelle-je-suis-venue-ici",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T10:57+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Arthur-Fils-Masters-1024x556.jpeg",
+   "titre": "Arthur Fils, avant la soirée du Nouvel An : « C’est la raison principale pour laquelle je suis venue ici »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/inquietude-pour-alcaraz-avant-son-match-contre-zverev",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T10:29+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
+   "titre": "Inquiétude pour Alcaraz avant son match contre Zverev !",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/fr/open-australie-actualite/30-decembre-1977-jour-lloyd-devenu-dernier-britannique-avant-murray-atteindre-finale-grand-chelem-314056.html",
    "source": "Tennis Majors",
    "langue": "fr",
    "date": "2026-12-30T09:36+00:00",
    "image": null,
    "titre": "30 décembre 1977 : le jour où Lloyd est devenu le dernier Britannique, avant Murray, à atteindre une finale de Grand Chelem",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-a-un-match-du-jackpot-pour-battre-novak-djokovic-en-finale-je-vais-devoir-etre-exceptionnel-dans-cet-aspect-du-jeu",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T09:26+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Musetti-presse-conf-1-1024x553.jpeg",
+   "titre": "Lorenzo Musetti, à un match du jackpot : « Pour battre Novak Djokovic en finale, je vais devoir être exceptionnel dans cet aspect du jeu »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alex-corretja-sur-carlos-alcaraz-contrairement-a-ce-que-pensent-beaucoup-de-personnes-je-trouve-son-approche-tres-saine",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T08:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Paris-2026-1024x512.jpeg",
+   "titre": "Alex Corretja sur Carlos Alcaraz : « Contrairement à ce que pensent beaucoup de personnes, je trouve son approche très saine »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-avant-sa-finale-a-45-millions-de-dollars-contre-lorenzo-musetti-de-tous-les-joueurs-presents-a-ce-tournoi-je-pense-que-cest-moi-qui-ai-eu-la-plus-longue-intersaison",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T07:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
+   "titre": "Novak Djokovic, avant sa finale à 4,5 millions de dollars contre Lorenzo Musetti : « De tous les joueurs présents à ce tournoi, je pense que c’est moi qui ai eu la plus longue intersaison »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/absent-depuis-un-an-benoit-paire-annonce-la-couleur-pour-la-suite-de-sa-carriere-je-veux-revenir-jouer-ce-tournoi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T07:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/04/Paire-MC-2022-e1707493745852-1024x490.jpeg",
+   "titre": "Absent depuis un an, Benoît Paire annonce la couleur pour la suite de sa carrière : « Je veux revenir jouer ce tournoi »",
    "blessure": false
   },
   {
@@ -3682,84 +3754,6 @@
    "date": "2026-12-14T09:29+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Humbert-entree-1024x534.jpeg",
    "titre": "Le nouveau coach d’Ugo Humbert, ancien Top 5 et finaliste en Grand Chelem : « L’objectif ultime sera d’aller loin dans les tournois majeurs »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/14-decembre-1988-jour-steeb-battu-wilander-numero-1-mondial-finale-coupe-davis-312173.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-14T09:20+00:00",
-   "image": null,
-   "titre": "14 décembre 1988 : le jour où Steeb a réalisé l’exploit de battre Wilander, n°1 mondial, en finale de Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-14-1988-unheralded-steeb-reverses-two-set-deficit-saves-match-point-to-shock-wilander-in-davis-cup-final-312193.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-14T08:00+00:00",
-   "image": null,
-   "vo": "December 14, 1988: The day unheralded Carl Uwe Steeb shocked world No 1 Wilander in the Davis Cup final",
-   "titre": "14 décembre 1988 : le jour où Carl Uwe Steeb, inconnu, a surpris Wilander, numéro 1 mondial, en finale de la Coupe Davis",
-   "titre_fr": "14 décembre 1988 : le jour où Carl Uwe Steeb, inconnu, a surpris Wilander, numéro 1 mondial, en finale de la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/next-gen-atp-finals/landaluce-saves-three-set-points-to-beat-sakamoto-and-reach-the-next-gen-atp-finals-final-against-blanch-868313.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-13T20:31+00:00",
-   "image": null,
-   "vo": "Landaluce saves three set points to beat Sakamoto and reach the Next Gen ATP Finals final against Blanch",
-   "titre": "Landaluce sauve trois balles de set pour battre Sakamoto et accéder à la finale des Next Gen ATP Finals contre Blanch",
-   "titre_fr": "Landaluce sauve trois balles de set pour battre Sakamoto et accéder à la finale des Next Gen ATP Finals contre Blanch",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/exhibition/open-de-bourg-de-peage/machac-a-le-dernier-mot-face-a-vacherot-la-team-monde-sacree",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T18:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/PHOTO-2026-12-13-19-11-59-1024x768.jpg",
-   "titre": "Machac a le dernier mot face à Vacherot, la Team Monde sacrée !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/brad-gilbert-tres-honnete-avec-alexander-zverev-si-jannik-sinner-et-carlos-alcaraz-avaient-ete-en-bonne-sante-toute-lannee-je-pense-que-nous-parlerions-de-douze-titres-du-grand-chelem-co",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T18:18+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alexander-Zverev-1024x555.jpeg",
-   "titre": "Brad Gilbert très honnête avec Alexander Zverev : « Si Jannik Sinner et Carlos Alcaraz avaient été en bonne santé toute l’année, je pense que nous parlerions de douze titres du Grand Chelem consécutifs »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Invaincu-durant-le-tournoi-martin-landaluce-remporte-les-finales-atp-next-gen/1750710#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-13T18:04+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Invaincu durant le tournoi, Martin Landaluce remporte les Finales ATP Next Gen",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/nakashima-beats-humbert-in-uts-gothenburg-final-on-the-day-he-is-crowned-2026-uts-champion-868350.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-13T17:46+00:00",
-   "image": null,
-   "vo": "Nakashima beats Humbert in UTS Gothenburg final, on the day he is crowned 2026 UTS Champion",
-   "titre": "Nakashima bat Humbert en finale de l'UTS de Göteborg, le jour où il est sacré champion de l'UTS 2024",
-   "titre_fr": "Nakashima bat Humbert en finale de l'UTS de Göteborg, le jour où il est sacré champion de l'UTS 2024",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/uts-news/nakashima-plus-fort-que-humbert-en-finale-duts-goteborg-le-jour-de-son-sacre-de-champion-uts-2026-811587.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-13T17:43+00:00",
-   "image": null,
-   "titre": "Nakashima plus fort que Humbert en finale d’UTS Göteborg, le jour de son sacre de champion UTS 2026",
    "blessure": false
   }
  ]
