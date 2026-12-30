@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29",
+ "maj": "2026-12-30",
  "sources": "Wikidata (CC0) ; photos Wikimedia Commons, licence et auteur propres à chaque photo, à afficher sous la photo",
  "colonnes": [
   "wikidata",
@@ -14919,7 +14919,7 @@
    "F0FV"
   ],
   "s211768": [
-   "Q116186767",
+   "Q115979724",
    null,
    null,
    null,
@@ -15225,6 +15225,17 @@
    null,
    193,
    "CF88"
+  ],
+  "wdhamne_manas_manoj": [
+   "Q115979724",
+   null,
+   null,
+   null,
+   null,
+   null,
+   74,
+   188,
+   "D0JI"
   ],
   "wdiego_forlan": [
    "Q261534",
