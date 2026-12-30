@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T12:18+00:00",
+ "maj": "2026-12-30T19:55+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,169 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 61323",
+  "L'Équipe": "ok, 41 articles",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 16 articles",
+  "We Love Tennis": "ok, 13 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 17 articles",
+  "Tennis Majors (EN)": "ok, 18 articles",
   "Ubitennis": "ok, 15 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-ecrase-alexander-zverev-et-envoie-un-serieux-message-au-reste-du-circuit-je-suis-un-meilleur-joueur-quavant-ma-blessure",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T18:49+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-poing-hargne-victoire-1024x573.jpeg",
+   "titre": "Carlos Alcaraz écrase Alexander Zverev et envoie un sérieux message au reste du circuit : « Je suis un meilleur joueur qu’avant ma blessure »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/four-breaks-and-a-stroke-of-genius-alcaraz-crushes-zverev-to-take-third-place-at-the-six-kings-slam-868602.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-30T18:33+00:00",
+   "image": null,
+   "vo": "Four breaks and a stroke of genius: Alcaraz crushes Zverev to take third place at the Six Kings Slam",
+   "titre": "Quatre breaks et un coup de génie : Alcaraz écrase Zverev pour s’emparer de la troisième place au Six Kings Slam",
+   "titre_fr": "Quatre breaks et un coup de génie : Alcaraz écrase Zverev pour s’emparer de la troisième place au Six Kings Slam",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Carlos-alcaraz-remporte-la-petite-finale-du-six-kings-slam-face-a-alexander-zverev/1753895#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-30T17:59+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Carlos Alcaraz remporte la petite finale du Six Kings Slam face à Alexander Zverev",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alcaraz-se-prend-pour-federer-et-fait-joujou-avec-zverev",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T17:52+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-sourire--1024x505.jpeg",
+   "titre": "Alcaraz se prend pour Federer et fait joujou avec Zverev",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Ces-joueurs-qu-on-n-attendait-pas-en-2026-marco-trungelliti-le-plus-age-depuis-50-ans-a-integrer-le-top-100-vingt-ans-pour-y-arriver-quel-cretin/1752310#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-30T16:49+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/marco-trungelliti-a-roland-garros-en-mai-2026-f-faugere-l-equipe/1500000002693212/0:267,997:932-828-552-75/def9a.jpg",
+   "titre": "Ces joueurs qu'on n'attendait pas en 2026 - Marco Trungelliti, le plus âgé à intégrer le top 100 depuis cinquante ans : « Vingt ans pour y arriver, quel crétin ! »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/casper-ruud-meme-si-je-me-sens-moins-proche-de-remporter-un-grand-chelem-aujourdhui-je-continue-de-croire-que-jai-encore-de-belles-annees-devant-moi-et-que-jai-la-possibilite-de-me-mettre-e",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T16:37+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Ruud-e1798647754585-1024x496.jpeg",
+   "titre": "Casper Ruud : « Même si je me sens moins proche de remporter un Grand Chelem aujourd’hui, je continue de croire que j’ai encore de belles années devant moi et que j’ai la possibilité de me mettre en position de me battre",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Tests-en-tournoi-deux-groupes-quelles-sont-les-nouvelles-regles-antidopage-en-vigueur-en-2027/1753870#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-30T16:26+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/durant-l-open-d-australie-certains-joueurs-et-joueuses-devront-renseigner-un-creneau-d-une-heure-chaque-jour-p-lahalle-l-equipe/1500000002693177/24:11,1965:1306-828-552-75/73689.jpg",
+   "titre": "Tests en tournoi, deux groupes... Quelles sont les nouvelles règles antidopage en vigueur en 2027 ?",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/fernando-vicente-ex-29e-mondial-et-actuel-coach-de-rublev-quand-andrey-remporte-un-tournoi-il-boit-tout-au-plus-trois-coca-cola-mais-cest-tout-pas-question-de-sortir-faire-la-fete-c",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T16:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/05/Rublev-trophee-Madrid-2024-1024x542.jpeg",
+   "titre": "Fernando Vicente, ex-29e mondial et actuel coach de Rublev : « Quand Andrey remporte un tournoi, il boit tout au plus trois Coca-Cola, mais c’est tout, pas question de sortir faire la fête. C’est comme s’il n’y avait rie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-repond-au-discours-de-rafael-nadal-je-naime-pas-cette-mentalite-qui-consiste-a-dire-pensez-positif-soyez-toujours-positifs-il-ny-a-personne-sur-cette-plane",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T15:13+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2020/10/Nadal-Djokovic-1024x503.jpg",
+   "titre": "Novak Djokovic répond au discours de Rafael Nadal : « Je n’aime pas cette mentalité qui consiste à dire : ‘Pensez positif, soyez toujours positifs’. Il n’y a personne sur cette planète qui soit toujours très positif. C’e",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/tennis-des-tests-en-tournoi-deux-groupes-de-joueurs-comment-le-reglement-antidopage-va-changer-a-partir-du-1er-janvier-2027_AV-202612300346.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-30T14:01+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/k9nB0_Q5Gro4hSLBU29kollrfJw=/0x106:2048x1258/800x0/images/Illustration-tennis-1385758.jpg",
+   "titre": "Tennis: des tests en tournoi, deux groupes de joueurs... comment le réglement antidopage va changer à partir du 1er janvier 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-coach-de-stefanos-tsitsipas-je-me-souviens-que-son-niveau-physique-etait-tres-faible-il-y-avait-enormement-de-choses-sur-lesquelles-nous-devions-travailler",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T13:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Tsitsipas-wim-1024x530.jpeg",
+   "titre": "Patrick Mouratoglou, coach de Stefanos Tsitsipas : « Je me souviens que son niveau physique était très faible. Il y avait énormément de choses sur lesquelles nous devions travailler »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/i-would-love-to-have-revenge-with-novak-musetti-has-melbourne-in-mind-ahead-of-the-six-kings-slam-final-868574.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-30T13:22+00:00",
+   "image": null,
+   "vo": "“I would love to have revenge with Novak”: Musetti has Melbourne in mind ahead of the Six Kings Slam final",
+   "titre": "« J’aimerais bien me venger de Novak » : Musetti a Melbourne en tête avant la finale du Six Kings Slam",
+   "titre_fr": "« J’aimerais bien me venger de Novak » : Musetti a Melbourne en tête avant la finale du Six Kings Slam",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-mefiant-avant-daffronter-lorenzo-musetti-en-finale-je-lai-bien-observe-et-je-mattends-a-ce-quil-aborde-ce-match-avec-un-certain-etat-desprit",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T13:14+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/03/Musetti-Djokovic-Mia-2025-filet-1024x534.jpeg",
+   "titre": "Novak Djokovic méfiant avant d’affronter Lorenzo Musetti en finale : « Je l’ai bien observé et je m’attends à ce qu’il aborde ce match avec un certain état d’esprit »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/his-return-will-certainly-be-a-great-challenge-djokovic-worried-about-sinners-knee-calls-for-a-calendar-review-868586.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-30T13:13+00:00",
+   "image": null,
+   "vo": "“His return will certainly be a great challenge”: Djokovic worried about Sinner’s knee, calls for a calendar review",
+   "titre": "« Son retour sera certainement un grand défi » : Djokovic s’inquiète pour le genou de Sinner et appelle à une révision du calendrier",
+   "titre_fr": "« Son retour sera certainement un grand défi » : Djokovic s’inquiète pour le genou de Sinner et appelle à une révision du calendrier",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/benoit-paire-repond-a-un-detracteur-apres-son-annonce-je-fais-ca-car-je-suis-blesse-depuis-quasiment-2-ans-et-que-je-nai-pas-envie-darreter-comme-ca-mais-le-bilan-financier-est-negatif",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T12:58+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/03/Paire-Miami-2022-1-1024x544.jpeg",
+   "titre": "Benoît Paire répond à un détracteur après son annonce : « Je fais ça car je suis blessé depuis quasiment 2 ans et que je n’ai pas envie d’arrêter comme ça, mais le bilan financier est négatif »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-ce-que-je-me-dis-dans-les-moments-cruciaux-dun-match-quand-la-pression-est-tres-forte-je-me-rappelle-que-jai-travaille-tres-dur-et-je-me-sens-donc-tres-sur-de-moi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-30T12:24+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-service-RG-1024x555.jpeg",
+   "titre": "Jannik Sinner : « Ce que je me dis dans les moments cruciaux d’un match, quand la pression est très forte ? Je me rappelle que j’ai travaillé très dur et je me sens donc très sûr de moi »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/australian-open-news/december-30-1977-the-day-john-lloyd-ended-a-40-year-british-mens-drought-314082.html",
    "source": "Tennis Majors (EN)",
@@ -112,12 +262,30 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Faut-il-s-inquieter-apres-la-declaration-de-carlos-alcaraz-qui-veut-faire-moins-de-tournois-en-2027/1753775#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-30T07:43+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Faut-il s'inquiéter après la déclaration de Carlos Alcaraz, qui veut faire moins de tournois en 2027 ?",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/absent-depuis-un-an-benoit-paire-annonce-la-couleur-pour-la-suite-de-sa-carriere-je-veux-revenir-jouer-ce-tournoi",
    "source": "We Love Tennis",
    "langue": "fr",
    "date": "2026-12-30T07:14+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2022/04/Paire-MC-2022-e1707493745852-1024x490.jpeg",
    "titre": "Absent depuis un an, Benoît Paire annonce la couleur pour la suite de sa carrière : « Je veux revenir jouer ce tournoi »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Sorti-d-une-saison-quasi-blanche-jack-draper-est-inscrit-au-challenger-de-lyon-pour-son-potentiel-retour-a-la-competition/1753787#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-29T23:10+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Sorti d'une saison quasi-blanche, Jack Draper est inscrit au Challenger de Lyon pour son potentiel retour à la compétition",
    "blessure": false
   },
   {
@@ -139,6 +307,15 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Novak-djokovic-se-prononce-sur-alexander-zverev-arretez-ce-debat-il-est-numero-1-mondial-pour-une-raison/1753739#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-29T17:48+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Novak Djokovic se prononce sur Alexander Zverev : « Arrêtez ce débat, il est numéro 1 mondial pour une raison »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/djokovic-sur-le-retour-dun-homme-determinant-dans-son-staff-nous-avons-remporte-12-titres-du-grand-chelem-ensemble-il-sait-ce-qui-fonctionne-et-ce-qui-ne-fonctionne-pas",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -154,6 +331,24 @@
    "date": "2026-12-29T16:55+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-conf-presse-1-1024x528.jpeg",
    "titre": "Carlos Alcaraz prévient les dirigeants du tennis : « Je n’hésiterai pas à prendre un peu de recul par rapport au tennis et à faire l’impasse sur certains tournois »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Des-changements-dans-son-staff-en-2027-novak-djokovic-reembauche-marco-panichi-son-preparateur-physique-notamment-de-2019-a-2024/1753727#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-29T16:52+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/novak-djokovic-et-marco-panichi-lors-du-rolex-paris-masters-en-2022-a-reau-l-equipe/1500000002692773/100:88,1775:1205-828-552-75/41a58.jpg",
+   "titre": "Des changements dans son staff en 2027 : Novak Djokovic réembauche Marco Panichi, son préparateur physique notamment de 2019 à 2024",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Le-nouveau-monde-de-maja-chwalinska-finaliste-surprise-a-roland-garros-ce-n-est-pas-mal-d-etre-le-personnage-principal-dans-cendrillon-non/1753700#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-29T16:50+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/maja-chwalinska-s-est-revelee-cette-annee-a-roland-garros-en-atteignant-la-finale-f-faugere-l-equipe/1500000002692668/0:0,1998:1332-828-552-75/e1275.jpg",
+   "titre": "Le nouveau monde de Maja Chwalinska, finaliste surprise à Roland-Garros : « Ce n'est pas mal d'être le personnage principal dans Cendrillon, non ? »",
    "blessure": false
   },
   {
@@ -401,6 +596,15 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Carlos-alcaraz-apres-sa-defaite-a-l-exhibition-six-kings-slam-de-riyad-il-se-peut-que-je-doive-manquer-certains-tournois/1753635#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-28T23:10+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/carlos-alcaraz-pendant-le-masters-a-turin-en-novembre-tournoi-qu-il-a-remporte-f-faugere-l-equipe/1500000002692458/48:134,1674:1218-828-552-75/b51f0.jpg",
+   "titre": "Carlos Alcaraz après sa défaite à l'exhibition Six Kings Slam de Riyad : « Il se peut que je doive manquer certains tournois »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.tennismajors.com/fr/six-kings-slam/zverev-sincline-encore-face-a-djokovic-le-serbe-bat-le-numero-1-mondial-et-retrouve-musetti-en-finale-du-six-kings-slam-811818.html",
    "source": "Tennis Majors",
    "langue": "fr",
@@ -430,6 +634,15 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Novak-djokovic-rejoint-lorenzo-musetti-en-finale-du-six-kings-slam/1753609#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-28T20:31+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/novak-djokovic-s-est-qualifie-lundi-soir-pour-la-finale-du-six-kings-slam-p-lahalle-l-equipe/1500000002692399/0:0,2000:1333-828-552-75/524e1.jpg",
+   "titre": "Novak Djokovic rejoint Lorenzo Musetti en finale du Six Kings Slam",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-apres-sa-victoire-contre-carlos-alcaraz-quand-je-joue-contre-lui-jai-limpression-de-voir-de-lautre-cote-du-filet-quelquun-avec-une-certaine-aura",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -445,6 +658,15 @@
    "date": "2026-12-28T19:01+00:00",
    "image": null,
    "titre": "Aucune balle de break concédée et une forme toujours étincelante : Musetti bat Alcaraz et file en finale du Six Kings Slam",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Carlos-alcaraz-battu-par-lorenzo-musetti-en-demi-finales-du-six-kings-slam/1753595#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-28T18:49+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/carlos-alcaraz-lors-des-finales-atp-2026-mi-novembre-f-faugere-l-equipe/1500000002692361/52:11,1994:1305-828-552-75/cfc1d.jpg",
+   "titre": "Carlos Alcaraz battu par Lorenzo Musetti en demi-finales du Six Kings Slam",
    "blessure": false
   },
   {
@@ -589,6 +811,15 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Respire/Message-personnel/Actualites/-je-suis-le-goat-des-futures-la-saison-surrealiste-du-tennisman-matthew-dellavedova-vainqueur-de-111-matches-en-2026-dont-11-titres/1753207#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-28T10:56+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/matthew-dellavedova-a-remporte-111-matches-sur-le-circuit-challenger-et-futures-en-2026-dr/1500000002691260/0:0,1500:1000-828-552-75/a05ba.jpg",
+   "titre": "« Je suis le GOAT des Futures » : la saison surréaliste du tennisman Matthew Dellavedova, vainqueur de 111 matches en 2026, dont 11 titres",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/alcaraz-avant-daffronter-musetti-avec-son-revers-a-une-main-ses-slices-et-son-toucher-de-balle-il-a-un-jeu-vraiment-elegant",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -624,6 +855,15 @@
    "date": "2026-12-28T08:58+00:00",
    "image": null,
    "titre": "28 décembre 1983 : le jour où Pat Cash a offert à l’Australie sa 25e Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Alexander-zverev-et-lorenzo-musetti-qualifies-en-demi-finales-du-six-kings-slam/1753452#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-27T22:29+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/alexander-zverev-s-est-qualifie-dimanche-soir-pour-les-demi-finales-du-six-kings-slam-franck-faugere-l-equipe/1500000002691998/0:0,2000:1333-828-552-75/ef6b7.jpg",
+   "titre": "Alexander Zverev et Lorenzo Musetti qualifiés en demi-finales du Six Kings Slam",
    "blessure": false
   },
   {
@@ -853,6 +1093,15 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Contexte-instable-casting-chamboule-et-joli-pactole-a-la-cle-le-six-kings-slam-fait-toujours-recette/1753284#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-26T18:35+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/alexander-zverev-carlos-alcaraz-et-novak-djokovic-sont-les-tetes-d-affiche-de-la-troisieme-edition-du-six-kings-slam-qui-debute-ce-dimanche-a-riyad-arabie-saoudite-f-faugere-p-lahalle-l-equipe/1500000002691499/0:0,1597:1065-828-552-75/536ae.jpg",
+   "titre": "Contexte instable, casting chamboulé... et joli pactole à la clé : le Six Kings Slam fait toujours recette",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-nen-pouvait-plus-meme-si-jai-adore-voyager-pendant-deux-decennies-jetais-un-peu-fatigue-de-faire-tout-ca-sans-arret-ces-dernieres-annees",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -897,6 +1146,15 @@
    "date": "2026-12-26T16:33+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2023/10/Zhang-USO-2023-1024x528.jpg",
    "titre": "Privé d’Open d’Australie à cause d’une grossière erreur de son agent, le Chinois Zhizhen Zhang prend la parole : « Ce n’est pas quelque chose de normal, mais je sais que ça pourrait m’arriver »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Medias/Actualites/Alize-lim-a-tourne-dans-la-quatrieme-saison-de-the-white-lotus/1753280#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-26T16:28+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Alizé Lim a joué dans la quatrième saison de « The White Lotus »",
    "blessure": false
   },
   {
@@ -1108,6 +1366,15 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Djokovic-fils-andreeva-sabalenka-les-10-questions-qui-se-posent-pour-la-saison-2027-de-tennis/1752618#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-25T14:43+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Les 10 questions qui se posent pour 2027",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/un-cameraman-raconte-son-aventure-avec-djokovic-jetais-sur-la-camera-portable-je-rangeais-le-cable-et-je-lai-heurte-il-ma-regarde-en-etant-un-peu-enerve-donc-je-me-suis-recul",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -1133,6 +1400,24 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2024/11/Murray-Djokovic-Laver-Cup-2022-1024x540.jpeg",
    "titre": "Murray désigne le meilleur match de sa carrière et c’est assez surprenant : « J’ai perdu cette partie en cinq sets contre Novak Djokovic »",
    "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/A-cause-d-une-bourde-de-son-agent-zhizhen-zhang-prive-des-qualifications-de-l-open-d-australie/1753148#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-25T11:45+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/pas-d-open-d-australie-pour-zhizhen-zhang-p-lahalle-l-equipe/1500000002691169/0:0,2000:1333-828-552-75/cf899.jpg",
+   "titre": "À cause d'une bourde de son agent, Zhizhen Zhang privé des qualifications de l'Open d'Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Jack-draper-declare-forfait-pour-l-open-d-australie/1753146#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-25T11:25+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/retour-a-la-competition-repousse-pour-jack-draper-a-reau-l-equipe/1500000002691167/0:0,2000:1333-828-552-75/d3ad1.jpg",
+   "titre": "Jack Draper déclare forfait pour l'Open d'Australie",
+   "blessure": true
   },
   {
    "lien": "https://www.welovetennis.fr/atp/un-ancien-31eme-mondial-prive-daustralian-open-son-agent-etranger-a-oublie-de-linscrire-cest-une-enorme-faute",
@@ -1251,6 +1536,15 @@
    "date": "2026-12-24T14:41+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Ben-Shelton-1024x555.jpeg",
    "titre": "Andy Roddick sur Ben Shelton, 4e mondial : « On ne peut pas se laisser influencer par son statut de star ou par sa finale difficile contre Alexander Zverev à l’US Open »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Ces-autres-pros-du-circuit-4-4-trebor-norab-cadreur-je-prefere-etre-a-fort-boyard-qu-a-roland-garros/1749150#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-24T14:16+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/des-cadreurs-a-roland-garros-p-lahalle-l-equipe/1500000002670631/0:0,2000:1333-828-552-75/6b804.jpg",
+   "titre": "Ces autres pros du circuit (4/4) -Trebor Norab, cadreur : « Je préfère être à Fort Boyard qu'à Roland-Garros »",
    "blessure": false
   },
   {
@@ -1373,6 +1667,15 @@
    "titre": "Paris au meilleur des 3 sets : handicaps de sets vs nombre total de jeux dans l'ATP",
    "titre_fr": "Paris au meilleur des 3 sets : handicaps de sets vs nombre total de jeux dans l'ATP",
    "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Pas-encore-remis-de-sa-blessure-au-genou-gauche-joao-fonseca-annonce-son-forfait-pour-le-tournoi-de-brisbane/1752954#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-23T19:01+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/joao-fonseca-vise-un-retour-pour-l-open-d-australie-qui-debute-le-17-janvier-2027-alexis-reau-l-equipe/1500000002690736/0:0,2000:1333-828-552-75/f2b9c.jpg",
+   "titre": "Pas encore remis de sa blessure au genou gauche, Joao Fonseca annonce son forfait pour le tournoi de Brisbane",
+   "blessure": true
   },
   {
    "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-je-ne-veux-pas-dire-que-je-lai-copie-mais-je-pense-que-lun-des-aspects-fondamentaux-du-metier-de-joueur-de-tennis-cest-de-donner-envie-aux-gens-de-regarder-ce-sport",
@@ -1507,6 +1810,15 @@
    "date": "2026-12-23T10:52+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Sinner-Arabie-Saoudite-6-Kings-Slam-1024x546.jpeg",
    "titre": "Un jeune fan Britannique appelle les participants du Six Kings Slam à l’aide : « Ce sera le dixième Noël que ma famille passera sans mon père, et son dixième Noël retenu contre sa volonté en Arabie saoudite »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Adrien-andurand-cordeur-les-mecs-aujourd-hui-sont-des-formule-1/1749059#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-23T10:11+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/adrien-andurand-cordeur-prive-y-compris-en-appartement-a-reau-l-equipe/1500000002670395/0:0,2000:1333-828-552-75/01060.jpg",
+   "titre": "Ces autres pro du circuit (3/4)- Adrien Andurand, cordeur : « Les mecs aujourd'hui sont des Formule 1 »",
    "blessure": false
   },
   {
@@ -1659,6 +1971,15 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Ces-autres-pros-du-circuit-3-4-stephanie-natal-chargee-des-relations-publiques-et-presse-a-l-atp-maradona-avait-grille-tout-le-monde-pour-feliciter-roger/1749139#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-22T18:39+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/stephanie-natal-chargee-des-relations-publiques-et-presse-a-l-atp-p-lahalle-l-equipe/1500000002670609/0:0,2000:1333-828-552-75/c9020.jpg",
+   "titre": "Ces autres pros du circuit (2/4) - Stéphanie Natal, chargée des relations publiques et presse à l'ATP : « Maradona avait grillé tout le monde pour féliciter Roger »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/roddick-met-les-pieds-dans-le-plat-a-propos-dalcaraz-les-gens-vont-etre-tellement-furieux-que-je-pose-cette-question",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -1724,12 +2045,30 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Wawrinka-nishikori-monfils-goffin-bautista-agut-ils-ont-mis-un-terme-a-leur-carriere-en-2026/1752704#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-22T14:42+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/stan-wawrinka-kei-nishikori-gael-monfils-et-david-goffin-l-equipe/1500000002690148/0:0,1500:1000-828-552-75/15238.jpg",
+   "titre": "Wawrinka, Nishikori, Monfils, Goffin, Bautista Agut : ils ont mis un terme à leur carrière en 2026",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/daniil-medvedev-cest-a-la-fois-le-charme-et-lhorreur-du-tennis-je-crois-comprendre-pourquoi-certains-peuvent-sombrer-dans-la-depression-en-jouant-au-tennis",
    "source": "We Love Tennis",
    "langue": "fr",
    "date": "2026-12-22T14:30+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-5433-1024x544.jpg",
    "titre": "Daniil Medvedev : « C’est à la fois le charme et l’horreur du tennis. Je crois comprendre pourquoi certains peuvent sombrer dans la dépression en jouant au tennis »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Perfusions-intraveineuses-au-dessus-de-la-limite-manipulation-du-processus-de-controle-tests-positifs-au-clenbuterol-akira-santillan-ecope-de-la-plus-lourde-sanction-prononcee-pour-dopage-dans-le-tennis/1752697#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-22T14:06+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Perfusions intraveineuses au-dessus de la limite, manipulation du processus de contrôle, tests positifs au clenbutérol... Akira Santillan écope de la plus lourde sanction prononcée pour dopage dans le tennis",
    "blessure": false
   },
   {
@@ -1740,6 +2079,15 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Wawrinka-1024x643.jpeg",
    "titre": "Stan Wawrinka : « C’est le plus grand changement depuis que j’ai pris ma retraite »",
    "blessure": true
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Quotas-d-etrangers-encadrement-financier-ce-que-le-protect-college-sports-act-change-dans-le-tennis-universitaire/1752695#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-22T13:37+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/des-balles-de-tennis-aux-couleurs-des-universites-americaines-couvercelle-antoine-l-equipe/1500000002690111/0:0,2000:1333-828-552-75/1e64b.jpg",
+   "titre": "Quotas d'étrangers, encadrement financier... Ce que le Protect College Sports Act change dans le tennis universitaire",
+   "blessure": false
   },
   {
    "lien": "https://www.welovetennis.fr/atp/andy-roddick-senerve-a-propos-de-novak-djokovic-faites-en-autant-putain",
@@ -1775,6 +2123,15 @@
    "date": "2026-12-22T10:55+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-entrainement-1024x544.jpeg",
    "titre": "Alcaraz : « Vous pouvez être un immense fan de Nadal ou de Djokovic, mais je pense que tout le monde a été ébloui par la façon de jouer de Federer »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/France-chili-premiere-rencontre-de-gael-monfils-comme-capitaine-aura-lieu-a-caen/1752655#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-22T10:16+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/gael-monfils-est-le-nouveau-capitaine-de-l-equipe-de-france-de-coupe-davis-p-lahalle-l-equipe/1500000002690044/96:87,1873:1272-828-552-75/890ea.jpg",
+   "titre": "France-Chili, première rencontre de Gaël Monfils comme capitaine, aura lieu à Caen",
    "blessure": false
   },
   {
@@ -1910,6 +2267,15 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Une-exhibition-avec-rafael-nadal-et-ben-shelton-organisee-fin-fevrier-a-las-vegas/1752552#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-21T17:49+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Une exhibition avec Rafael Nadal et Ben Shelton organisée fin février à Las Vegas",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/valentin-vacherot-ambitieux-mais-realiste-je-ne-peux-pas-encore-me-dire-que-mon-objectif-est-de-gagner-un-grand-chelem",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -1925,6 +2291,15 @@
    "date": "2026-12-21T17:18+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-coup-droit-1-1024x543.jpeg",
    "titre": "La décision surprenante de Novak Djokovic après l’Open d’Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Podcast-air-open-stan-wawrinka-le-jubile-d-une-legende-du-tennis/1751823#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-21T16:49+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/l-equipe/1500000002679043/0:0,1500:1000-828-552-75/cae4d.jpg",
+   "titre": "Podcast « Air Open » - Stan Wawrinka : le jubilé d'une légende du tennis ?",
    "blessure": false
   },
   {
@@ -2004,6 +2379,24 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Novak-djokovic-se-separe-de-son-entraineur-viktor-troicki/1752501#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-21T14:08+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/viktor-troicki-et-novak-djokovic-lors-du-rolex-paris-masters-leur-dernier-tournoi-en-commun-p-lahalle-l-equipe/1500000002689653/0:0,2000:1333-828-552-75/21cd3.jpg",
+   "titre": "Novak Djokovic se sépare de son entraîneur Viktor Troicki",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Des-riverains-opposes-a-l-extension-du-site-de-wimbledon-deboutes-par-la-cour-d-appel/1752497#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-21T13:55+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/le-site-de-wimbledon-en-2026-a-reau-l-equipe/1500000002689638/0:0,2000:1333-828-552-75/5a9e6.jpg",
+   "titre": "Des riverains opposés à l'extension du site de Wimbledon déboutés par la Cour d'appel",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-sur-un-jeune-talent-du-circuit-jaime-et-je-naime-pas-en-meme-temps-mais-il-jouerait-comme-roger-federer-sil-etait-capable-de-ca",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -2046,6 +2439,15 @@
    "date": "2026-12-21T10:59+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Suisse-Wawrinka-452-2-1024x534.jpg",
    "titre": "La classe de Stan Wawrinka, qui reconnaît sa grosse erreur lors de la soirée d’adieu avec Federer, Murray et Monfils",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Regis-caputo-qui-sonorise-les-conferences-de-presse-du-circuit-je-crie-vamos-quand-je-marque-un-point/1749079#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-21T10:12+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/regis-caputo-le-monsieur-son-des-conferences-de-presse-p-lahalle-l-equipe/1500000002670424/0:0,2000:1333-828-552-75/d0780.jpg",
+   "titre": "Ces autres pro du circuit (1/4) -Régis Caputo, qui sonorise les conférences de presse : « Je crie ''Vamos'' quand je marque un point »",
    "blessure": false
   },
   {
@@ -2403,6 +2805,15 @@
    "titre_fr": "Federer retrouve Wawrinka, qui prend sa retraite, pour lui offrir un départ gagnant à Genève"
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Un-match-contre-gael-monfils-un-double-avec-roger-federer-stan-wawrinka-a-fete-ses-adieux-au-tennis-avec-un-gros-casting/1752203#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-19T23:24+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/stan-wawrinka-a-definitivement-mis-un-terme-a-sa-carriere-a-la-suite-d-une-soiree-d-adieux-ce-samedi-soir-f-faugere-l-equipe/1500000002679980/0:0,2000:1333-828-552-75/c0f05.jpg",
+   "titre": "Un match contre Gaël Monfils, un double avec Roger Federer : Stan Wawrinka a fêté ses adieux au tennis avec un gros casting",
+   "blessure": false
+  },
+  {
    "lien": "https://rmcsport.bfmtv.com/tennis/atp/pres-de-3-millions-d-euros-alexander-zverev-victime-d-une-vaste-escroquerie-impliquant-un-ancien-pilote-de-formule-1_AV-202612190346.html",
    "source": "RMC Sport",
    "langue": "fr",
@@ -2446,6 +2857,15 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-29-at-17.02.19-1024x548.jpeg",
    "titre": "Rennae Stubbs très inquiète pour Jannik Sinner : « Sa situation est un peu différente de celle de Carlos Alcaraz, qui souffrait d’une blessure au poignet »",
    "blessure": true
+  },
+  {
+   "lien": "https://www.lequipe.fr/collection/podcasts/serie/air-open/#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-19T17:08+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Wawrinka, grand de son époque ou légende du tennis ?",
+   "blessure": false
   },
   {
    "lien": "https://www.welovetennis.fr/atp/nick-kyrgios-ce-qui-est-fou-chez-carlos-alcaraz-cest-quil-possede-en-quelque-sorte-ces-traits-de-caractere-de-chacun-des-trois-grands-roger-federer-rafael-nadal-et-novak-djoko",
@@ -2661,6 +3081,15 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Video/Atp-pouille-j-avais-toujours-l-espoir-de-pouvoir-rejouer/20247952#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-18T17:19+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Pouille : « J'avais toujours l'espoir de pouvoir rejouer »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/rublev-si-on-se-base-sur-les-chiffres-cest-lune-des-pires-saisons-de-ma-carriere-mais-je-suis-plutot-fier-de-moi",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -2686,6 +3115,24 @@
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Alcaraz--1024x512.jpeg",
    "titre": "Daniil Medvedev : « Si Carlos Alcaraz n’avait pas été blessé, Alexander Zverev serait-il numéro un aujourd’hui ? Très probablement pas. Mais dans le sport, il n’y a pas de… »",
    "blessure": true
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Toujours-blesse-a-un-coude-matteo-berrettini-declare-forfait-pour-l-open-d-australie/1751860#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-18T16:10+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/matteo-berrettini-ne-disputera-pas-l-open-d-australie-en-janvier-prochain-a-reau-l-equipe/1500000002679121/0:0,1999:1333-828-552-75/eeb50.jpg",
+   "titre": "Toujours blessé à un coude, Matteo Berrettini déclare forfait pour l'Open d'Australie",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Carlos-alcaraz-jannik-sinner-rafael-jodar-l-atp-revele-a-qui-reviennent-ses-awards-pour-2026/1751851#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-18T15:51+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/avant-cette-annee-rafael-jodar-n-avait-jamais-joue-sur-le-circuit-principal-le-voila-10e-mondial-et-logiquement-elu-revelation-de-l-annee-f-faugere-l-equipe/1500000002679107/0:0,2000:1333-828-552-75/af96f.jpg",
+   "titre": "Carlos Alcaraz, Jannik Sinner, Rafael Jodar... : l'ATP révèle à qui reviennent ses awards pour 2026",
+   "blessure": false
   },
   {
    "lien": "https://www.welovetennis.fr/atp/la-reaction-dalcaraz-apres-avoir-devance-wawrinka-monfils-et-ruud-cest-un-trophee-incroyable-pour-moi",
@@ -2798,6 +3245,15 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Pas-d-invitation-a-l-open-d-australie-pour-nick-kyrgios/1751742#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-18T08:39+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/nick-kyrgios-a-fait-sa-derniere-apparition-a-l-open-d-australie-en-2025-p-lahalle-l-equipe/1500000002678806/432:105,1753:986-828-552-75/90bc6.jpg",
+   "titre": "Pas d'invitation à l'Open d'Australie pour Nick Kyrgios",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/lincroyable-anecdote-de-toni-nadal-a-propos-de-rafa-je-lui-ai-demande-comment-il-avait-pu-ne-pas-se-rendre-compte-que-sa-raquette-etait-cassee-il-ma-repondu-jai-tel",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -2836,6 +3292,15 @@
    "blessure": false
   },
   {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/De-la-168e-a-la-10e-place-sans-surprise-rafael-jodar-est-elu-percee-de-l-annee-par-l-atp/1751643#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-17T19:04+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/rafael-jodar-lors-des-finales-atp-f-faugere-l-equipe/1500000002678566/77:53,1854:1237-828-552-75/693be.jpg",
+   "titre": "De la 168e à la 10e place : sans surprise, Rafael Jodar est élu « percée de l'année » par l'ATP",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-lhomme-le-plus-important-de-sa-carriere-je-crois-quil-ny-a-pas-eu-un-seul-jour-ou-je-nai-pas-eu-envie-de-mentrainer-avec-lui",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -2851,6 +3316,15 @@
    "date": "2026-12-17T18:25+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/08/Rublev-1024x549.jpeg",
    "titre": "Andrey Rublev sur la nouvelle réalité du circuit : « Le tennis a beaucoup changé ces cinq dernières années. La technique n’a plus d’importance »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Jean-pierre-dartevelle-ancien-vice-president-de-la-fft-rejuge-en-janvier-pour-viols/1751625#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-17T18:07+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/jean-pierre-dartevelle-va-etre-rejuge-en-appel-p-lahalle-l-equipe/1500000002678535/54:62,1936:1317-828-552-75/c5eb1.jpg",
+   "titre": "Jean-Pierre Dartevelle, ancien vice-président de la FFT, rejugé en janvier pour viols",
    "blessure": false
   },
   {
@@ -3008,6 +3482,15 @@
    "date": "2026-12-17T11:00+00:00",
    "image": null,
    "titre": "17 décembre 1989 : Le jour où Becker a écrasé Wilander en finale de la Coupe Davis",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Video/Les-moments-forts-de-2026-tennis-l-exploit-de-djokovic-face-a-sinner-en-demi-finales-de-l-open-d-australie/20247804#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-17T10:30+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "L'exploit de Djokovic face à Sinner en demi-finales de l'Open d'Australie",
    "blessure": false
   },
   {
@@ -3259,501 +3742,6 @@
    "date": "2026-12-16T08:25+00:00",
    "image": null,
    "titre": "Champion UTS, Next Gen ATP Finals, finale de Masters 1000 : tout ce que vous avez toujours voulu savoir sur Brandon Nakashima (sans prendre le temps de chercher)",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/b-nak-virginia-federer-11-questions-about-brandon-nakashima-442643.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-16T08:25+00:00",
-   "image": null,
-   "vo": "UTS champion, Next Gen ATP Finals, Masters 1000 final: Everything you always wanted to know about Brandon Nakashima (but never had time to find out)",
-   "titre": "Champion de l’UTS, Next Gen ATP Finals, finale des Masters 1000 : tout ce que vous avez toujours voulu savoir sur Brandon Nakashima (mais que vous n’avez jamais eu le temps de découvrir)",
-   "titre_fr": "Champion de l’UTS, Next Gen ATP Finals, finale des Masters 1000 : tout ce que vous avez toujours voulu savoir sur Brandon Nakashima (mais que vous n’avez jamais eu le temps de découvrir)",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/when-every-point-counts-the-fascinating-mathematics-of-tennis-tie-breaks-and-betting-odds-867682.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-15T22:06+00:00",
-   "image": null,
-   "vo": "When every point counts: The fascinating mathematics of tennis, tie-breaks and betting odds",
-   "titre": "Quand chaque point compte : les mathématiques fascinantes du tennis, des tie-breaks et des cotes de paris",
-   "titre_fr": "Quand chaque point compte : les mathématiques fascinantes du tennis, des tie-breaks et des cotes de paris",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lucas-pouille-ce-qui-me-laisse-penser-que-sinner-et-alcaraz-ne-sont-pas-au-meme-niveau-que-federer-nadal-et-djokovic-cest-quils-ont-encore-du-mal-contre-un-djokovic-de-38-ans",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T18:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Sinner-Alcaraz-1024x555.jpeg",
-   "titre": "Lucas Pouille : « Ce qui me laisse penser que Sinner et Alcaraz ne sont pas au même niveau que Federer, Nadal et Djokovic, c’est qu’ils ont encore du mal contre un Djokovic de 38 ans »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-incapable-de-choisir-cest-comme-demander-a-un-parent-quel-est-son-enfant-prefere",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T18:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Sinner-conf-presse--1024x535.jpeg",
-   "titre": "Jannik Sinner, incapable de choisir : « C’est comme demander à un parent quel est son enfant préféré »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-apres-avoir-pris-une-decision-importante-pour-le-debut-de-saison-cest-une-preparation-ideale-avant-lopen-daustralie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T17:48+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-coup-droit-1024x546.jpeg",
-   "titre": "Novak Djokovic, après avoir pris une décision importante pour le début de saison : « C’est une préparation idéale avant l’Open d’Australie »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-tenue-de-novak-djokovic-pour-lopen-daustralie-devoilee-3",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T16:41+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-service-1024x573.jpeg",
-   "titre": "La tenue de Novak Djokovic pour l’Open d’Australie dévoilée",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/mats-wilander-sur-le-gros-probleme-de-novak-djokovic-pour-remporter-un-nouveau-grand-chelem-il-a-besoin-de-ca",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T15:56+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-profil-1024x604.jpeg",
-   "titre": "Mats Wilander sur le gros problème de Novak Djokovic : « Pour remporter un nouveau Grand Chelem, il a besoin de ça »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/tennis-actu/coupe-du-grand-chelem/15-decembre-1990-le-jour-ou-brad-gilbert-se-qualifie-pour-la-finale-de-la-coupe-du-grand-chelem-dispute-wheaton-312351.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-15T15:46+00:00",
-   "image": null,
-   "titre": "15 décembre 1990 : Le jour où Brad Gilbert a failli en venir aux mains avec David Wheaton",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alcaraz-pret-a-sacrifier-un-tournoi-mythique-du-calendrier-a-sa-place-je-nhesiterais-pas-une-seconde-cest-trop-risque",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T15:16+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Carlitos-1024x653.jpg",
-   "titre": "Alcaraz prêt à sacrifier un tournoi mythique du calendrier ? « À sa place, je n’hésiterais pas une seconde. C’est trop risqué »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/grace-a-ce-coup-carlos-alcaraz-a-revolutionne-ce-sport-plus-que-nimporte-quel-autre-joueur-de-toute-son-histoire-il-a-ouvert-la-voie-a-tous-les-entraineurs-et-joueurs-pour-quils-lintegrent-a",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T14:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/05/Alcaraz-amortie-mad-2023-1024x545.jpeg",
-   "titre": "« Grâce à ce coup, Carlos Alcaraz a révolutionné ce sport plus que n’importe quel autre joueur de toute son histoire. Il a ouvert la voie à tous les entraîneurs et joueurs pour qu’ils l’intégrent à leur répertoire », est",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-de-retour-sur-un-lieu-traumatisant-cest-un-tournoi-tres-special-pour-moi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T14:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-1-1024x537.jpeg",
-   "titre": "Carlos Alcaraz de retour sur un lieu traumatisant : « C’est un tournoi très spécial pour moi »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-si-jetais-pilote-de-formule-1-et-que-je-devais-choisir-un-joueur-du-circuit-comme-coequipier-je-le-choisirais-peut-etre-lui-parce-quon-sentend-tres-bien",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T13:33+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Sinner-conf-1024x582.jpeg",
-   "titre": "Jannik Sinner : « Si j’étais pilote de Formule 1 et que je devais choisir un joueur du circuit comme coéquipier, je le choisirais peut-être lui parce qu’on s’entend très bien »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/december-15-1990-the-day-brad-gilbert-squared-up-to-david-wheaton-312361.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-15T13:30+00:00",
-   "image": null,
-   "vo": "December 15, 1990: The day Gilbert and Wheaton had to be separated by an official in the midst of a heated match",
-   "titre": "15 décembre 1990 : le jour où Gilbert et Wheaton ont dû être séparés par un arbitre au milieu d'un match animé",
-   "titre_fr": "15 décembre 1990 : le jour où Gilbert et Wheaton ont dû être séparés par un arbitre au milieu d'un match animé",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/wawrinka-si-je-devais-choisir-entre-federer-nadal-et-djokovic-pour-passer-20-heures-en-voiture-sans-mennuyer-je-le-choisirais-lui-parce-quon-a-tellement-de-moments-a-partager",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T12:43+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Wawrinka-victoire-1024x532.jpeg",
-   "titre": "Wawrinka : « Si je devais choisir entre Federer, Nadal et Djokovic pour passer 20 heures en voiture sans m’ennuyer, je le choisirais lui parce qu’on a tellement de moments à partager »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-sur-le-moment-ou-tout-a-bascule-pour-jannik-sinner-cest-a-cause-de-cette-chute-quil-sest-blesse-meme-sil-a-ensuite-remporte-le-tournoi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T12:21+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Jannik-Sinner-chute-1024x555.jpeg",
-   "titre": "Patrick Mouratoglou sur le moment où tout a basculé pour Jannik Sinner : « C’est à cause de cette chute qu’il s’est blessé, même s’il a ensuite remporté le tournoi »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/magnus-norman-ex-coach-de-wawrinka-avant-la-finale-de-lus-open-contre-djokovic-imaginez-un-peu-la-scene-nous-etions-assis-lun-a-cote-de-lautre-dans-les-vestiaires-en-train-de-pleurer-qu",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T11:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/04/Wawrinka-S-3393-e1649599570990-1024x550.jpg",
-   "titre": "Magnus Norman, ex-coach de Wawrinka, avant la finale de l’US Open contre Djokovic : « Imaginez un peu la scène : nous étions assis l’un à côté de l’autre dans les vestiaires en train de pleurer. Quelques instants plus ta",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-confirme-sa-presence-sur-un-tournoi-mythique-et-un-peu-maudit",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T11:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-6-1024x578.jpeg",
-   "titre": "Carlos Alcaraz confirme sa présence sur un tournoi mythique et un peu maudit",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jose-moron-sur-novak-djokovic-cette-decision-me-surprend-car-on-pourrait-penser-que-la-fatigue-est-son-pire-ennemi-a-ce-stade-juste-avant-un-grand-chelem",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T10:27+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Djokovic-discours-trophees-Australie-1024x499.jpg",
-   "titre": "José Moron sur Novak Djokovic : « Cette décision me surprend, car on pourrait penser que la fatigue est son pire ennemi à ce stade, juste avant un Grand Chelem. »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/a-dream-come-true-cruise-hewitt-to-make-australian-open-debut-at-18/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-15T10:27+00:00",
-   "image": null,
-   "vo": "‘A Dream Come True’ – Cruise Hewitt To Make Australian Open Debut At 18",
-   "titre": "« Un rêve devenu réalité » : Cruise Hewitt fera ses débuts à l'Open d'Australie à 18 ans",
-   "titre_fr": "« Un rêve devenu réalité » : Cruise Hewitt fera ses débuts à l'Open d'Australie à 18 ans",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/novak-djokovic-set-to-start-2027-season-in-adelaide/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-15T10:21+00:00",
-   "image": null,
-   "vo": "Novak Djokovic Set To Start 2027 Season in Adelaide",
-   "titre": "Novak Djokovic s'apprête à débuter la saison 2027 à Adélaïde",
-   "titre_fr": "Novak Djokovic s'apprête à débuter la saison 2027 à Adélaïde",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/mats-wilander-sur-la-separation-entre-alcaraz-et-ferrero-je-ne-pense-pas-que-carlos-ait-encore-besoin-dautant-de-conseils",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T09:46+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Wilander-micro--1024x593.jpeg",
-   "titre": "Mats Wilander sur la séparation entre Alcaraz et Ferrero : « Je ne pense pas que Carlos ait encore besoin d’autant de conseils »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/steve-flink-a-propos-de-djokovic-il-sera-interessant-de-voir-comment-il-parviendra-a-conserver-sa-motivation-jusquaux-jeux-olympiques-de-los-angeles-en-2028-cela-semble-etre-son-principa",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T09:16+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/08/Djokovic-JO-Paris-Serbie-medaille-or-1024x546.jpeg",
-   "titre": "Steve Flink à propos de Djokovic : « Il sera intéressant de voir comment il parviendra à conserver sa motivation jusqu’aux Jeux olympiques de Los Angeles en 2028. Cela semble être son principal objectif. Même si, personn",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/zverev-est-libere-depuis-roland-garros-cela-faisait-dix-ans-que-je-jouais-a-ce-niveau-mais-ce-netait-jamais-suffisant-pour-remporter-un-titre-du-grand-chelem-a-paris-j",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T08:39+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-conf-presse-1-1024x530.jpeg",
-   "titre": "Zverev est libéré depuis Roland-Garros : « Cela faisait dix ans que je jouais à ce niveau, mais ce n’était jamais suffisant pour remporter un titre du Grand Chelem… À Paris, j’ai eu le sentiment qu’un poids énorme venait",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Novak-djokovic-debutera-sa-saison-a-adelaide-avant-l-open-d-australie/1751040#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-15T08:36+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/novak-djokovic-lors-du-rolex-paris-masters-p-lahalle-l-equipe/1500000002677021/0:0,2000:1333-828-552-75/9253c.jpg",
-   "titre": "Novak Djokovic débutera sa saison à Adélaïde avant l'Open d'Australie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-routine-de-jannik-sinner-pendant-sa-convalescence-jaime-me-lever-tard-profiter-de-chaque-minute-de-la-journee-avec-ma-famille-et-mes-amis-jai-lhabitude-dal",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T08:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-pres-wim-1024x546.jpeg",
-   "titre": "La routine de Jannik Sinner pendant sa convalescence : « J’aime me lever tard, profiter de chaque minute de la journée avec ma famille et mes amis. J’ai l’habitude d’aller jouer au golf, de passer du temps à la campagne,",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/djokovic-a-choisi-son-premier-tournoi-de-la-saison",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T07:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-coup-droit-1024x546.jpeg",
-   "titre": "Djokovic a choisi son premier tournoi de la saison !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/wawrinka-tranche-entre-federer-nadal-et-djokovic-cest-le-defi-le-plus-difficile-qui-soit-pour-un-joueur-de-tennis",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-15T07:18+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/STAN_WAWRINKA-8-1024x581.jpg",
-   "titre": "Wawrinka tranche entre Federer, Nadal et Djokovic : « C’est le défi le plus difficile qui soit pour un joueur de tennis »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/australian-open-news/cruz-hewitt-popyrin-et-hunter-recoivent-une-wild-card-pour-laustralian-open-2027-811627.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-14T21:55+00:00",
-   "image": null,
-   "titre": "Cruz Hewitt, Popyrin et Hunter reçoivent une wild card pour l’Australian Open 2027",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50783107/cruz-hewitt-son-lleyton-gets-australian-open-wild-card",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-12-14T21:35+00:00",
-   "image": null,
-   "vo": "Cruz Hewitt, son of Lleyton, gets Australian Open wild card",
-   "titre": "Cruz Hewitt, fils de Lleyton, obtient une wild card pour l'Open d'Australie",
-   "blessure": false,
-   "titre_fr": "Cruz Hewitt, fils de Lleyton, obtient une wild card pour l'Open d'Australie"
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/cruz-hewitt-popyrin-and-hunter-get-australian-open-2027-wildcards-lifting-the-australian-count-to-15-868386.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-14T20:00+00:00",
-   "image": null,
-   "vo": "Cruz Hewitt, Popyrin and Hunter get Australian Open 2027 wildcards, lifting the Australian count to 15",
-   "titre": "Cruz Hewitt, Popyrin et Hunter obtiennent des wild-cards pour l'Open d'Australie 2027, portant le nombre d'Australiens à 15",
-   "titre_fr": "Cruz Hewitt, Popyrin et Hunter obtiennent des wild-cards pour l'Open d'Australie 2027, portant le nombre d'Australiens à 15",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/uts-news/uts-goteborg-2026-resultats-classement-final-sacre-nakashima-811374.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-14T19:30+00:00",
-   "image": null,
-   "titre": "UTS Göteborg 2026 : résultats, classement final et sacre de Nakashima",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/uts-gothenburg-2026-results-final-standings-nakashima-uts-champion-868224.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-14T19:30+00:00",
-   "image": null,
-   "vo": "UTS Gothenburg 2026: results, final standings and how Nakashima became UTS Champion",
-   "titre": "UTS Göteborg 2026 : résultats, classement final et comment Nakashima est devenu champion de l'UTS",
-   "titre_fr": "UTS Göteborg 2026 : résultats, classement final et comment Nakashima est devenu champion de l'UTS",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/magnus-norman-ancien-coach-de-wawrinka-desormais-avec-jannik-sinner-stan-ma-dit-je-pense-que-tu-fais-une-grosse-erreur",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T18:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Suisse-Wawrinka-482-2-1024x513.jpg",
-   "titre": "Magnus Norman, ancien coach de Wawrinka, désormais avec Jannik Sinner : « Stan m’a dit : ‘Je pense que tu fais une grosse erreur’ »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/nadal-embarrasse-au-sujet-de-djokovic-a-vrai-dire-jai-rectifie-mes-propos-ce-que-je-ne-fais-jamais-et-je-lai-fait-parce-quil-sagit-dun-joueur-avec-l",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T18:19+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2019/09/Djokovic-Nadal-RG15-e1653064162461.jpg",
-   "titre": "Nadal embarrassé au sujet de Djokovic : « À vrai dire, j’ai rectifié mes propos, ce que je ne fais jamais, et je l’ai fait parce qu’il s’agit d’un joueur avec lequel j’ai partagé des moments incroyables et que je respect",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/nakashima-uts-gave-me-a-different-mindset-and-i-feel-very-close-to-the-top-guys-868375.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-14T18:05+00:00",
-   "image": null,
-   "vo": "Nakashima: “UTS gave me a different mindset, and I feel very close to the top guys”",
-   "titre": "Nakashima : « L'UTS m'a donné un état d'esprit différent, et je me sens très proche des meilleurs joueurs »",
-   "titre_fr": "Nakashima : « L'UTS m'a donné un état d'esprit différent, et je me sens très proche des meilleurs joueurs »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/casper-ruud-rejoint-par-un-recent-4e-mondial-chez-rafael-nadal",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T17:30+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/Capture-decran-2026-12-14-a-17.47.51-1024x553.png",
-   "titre": "Casper Ruud rejoint par un récent 4e mondial chez Rafael Nadal",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Arthur-cazaux-vainqueur-du-challenger-de-copenhague-apres-quasi-9-mois-d-absence-je-me-sens-plus-fort-qu-avant-l-operation/1750945#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-14T17:08+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-cazaux-ici-au-masters-1000-de-paris-en-2025-reprend-la-competition-apres-de-longs-mois-de-convalescence-p-lahalle-l-equipe/1500000002676775/0:0,2000:1333-828-552-75/8ebad.jpg",
-   "titre": "Arthur Cazaux, vainqueur du Challenger de Copenhague après quasi 9 mois d'absence : « Je me sens plus fort qu'avant l'opération »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/wawrinka-si-javais-un-probleme-personnel-et-que-je-devais-choisir-entre-appeler-federer-nadal-et-djokovic-jhesiterais-entre-ces-deux-la",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T16:41+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Suisse-Wawrinka-452-2-1024x534.jpg",
-   "titre": "Wawrinka : « Si j’avais un problème personnel et que je devais choisir entre appeler Federer, Nadal et Djokovic, j’hésiterais entre ces deux-là »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-on-me-crachait-dessus-on-me-bousculait-on-me-donnait-des-coups-de-poing-a-la-sortie-de-lecole-la-nuit-je-ne-dormais-pas-et-je-vomissais",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T16:23+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/11/PHOTO-2022-11-04-18-09-43-1024x628.jpg",
-   "titre": "Patrick Mouratoglou : « On me crachait dessus, on me bousculait, on me donnait des coups de poing à la sortie de l’école. La nuit, je ne dormais pas et je vomissais »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-magnifique-declaration-darthur-rinderknech-a-lucas-pouille-son-ancien-coach-de-retour-sur-le-circuit-aujourdhui-nos-chemins-se-separent-mais-lamitie-reste",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T14:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/07/Pouille-coach-wim-2025-1024x513.jpeg",
-   "titre": "La magnifique déclaration d’Arthur Rinderknech à Lucas Pouille, son ancien coach de retour sur le circuit : « Aujourd’hui, nos chemins se séparent, mais l’amitié reste »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/federer-nadal-djokovic-jannik-sinner-devoile-ses-deux-idoles-de-jeunesse",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T13:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Sinner-conf-presse-1024x579.jpeg",
-   "titre": "Federer, Nadal, Djokovic… Jannik Sinner dévoile ses deux idoles de jeunesse",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/entre-alcaraz-et-sinner-auger-aliassime-a-clairement-fait-son-choix-a-mes-yeux-cest-celui-qui-est-capable-de-jouer-au-plus-haut-niveau-nimporte-quel-jour-jai-toujours-ete-impressio",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T13:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/09/Sinner-Alcaraz-1024x555.jpeg",
-   "titre": "Entre Alcaraz et Sinner, Auger-Aliassime a clairement fait son choix : « À mes yeux, c’est celui qui est capable de jouer au plus haut niveau n’importe quel jour. J’ai toujours été impressionné par ce qu’il faisait »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/tennis-moise-kouame-recoit-une-invitation-pour-l-open-d-australie_AD-202612140499.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-14T13:09+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/SmW9H1QZuIB4Kz7V8WpdThQ-Zy4=/0x106:2048x1258/800x0/images/Moise-Kouame-lors-de-sa-victoire-face-a-Pierluigi-Basile-au-Masters-NextGen-le-9-decembre-2026-2398726.jpg",
-   "titre": "Tennis: Moïse Kouame reçoit une invitation pour l'Open d'Australie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/magnifique-cadeau-de-noel-pour-moise-kouame-grand-espoir-du-tennis-francais",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T12:35+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Kouame-sourire-1024x513.jpeg",
-   "titre": "Magnifique cadeau de Noël pour Moïse Kouame, grand espoir du tennis français !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lenorme-bond-au-classement-darthur-cazaux-titre-apres-neuf-mois-dabsence",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T12:25+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Arthur-Cazaux-1024x555.jpeg",
-   "titre": "L’énorme bond au classement d’Arthur Cazaux, titré après neuf mois d’absence",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/guy-forget-toni-nadal-ma-dit-ce-quil-repetait-toujours-a-rafa-tu-es-le-meilleur-joueur-du-monde-mais-quand-tu-poses-la-raquette-tu-ne-vaux-pas-mieux-que-lemploye-ou-le-monsieur-a-cote",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T11:59+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Guy-Forget-Paris-1024x585.jpeg",
-   "titre": "Guy Forget : « Toni Nadal m’a dit ce qu’il répétait toujours à Rafa : ‘tu es le meilleur joueur du monde, mais quand tu poses la raquette, tu ne vaux pas mieux que l’employé ou le monsieur à côté’ »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/arthur-rinderknech-qui-risque-une-grosse-suspension-je-sais-que-ma-totale-bonne-foi-et-mon-innocence-seront-prouvees-et-que-je-continuerai-a-faire-ce-que-jaime-le-plus",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T11:19+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Arthur-Rinderknech-tete-basse-1024x555.jpeg",
-   "titre": "Arthur Rinderknech, qui risque une grosse suspension : « Je sais que ma totale bonne foi et mon innocence seront prouvées et que je continuerai à faire ce que j’aime le plus »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/actu/tennis-elbow-genou-ou-epaule-comment-preserver-ses-articulations-quand-on-enchaine-les-matchs",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T11:10+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/ollivves-tennis-3417780_1920.jpg",
-   "titre": "Tennis elbow, genou ou épaule : comment préserver ses articulations quand on enchaîne les matchs ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-cette-ville-occupe-une-place-particuliere-dans-mon-coeur-par-rapport-a-ce-que-jy-ai-accompli",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T10:56+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Sinner-1024x559.jpeg",
-   "titre": "Jannik Sinner : « Cette ville occupe une place particulière dans mon coeur par rapport à ce que j’y ai accompli »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/todd-woodbridge-met-en-garde-carlos-alcaraz-si-novak-djokovic-a-un-peu-de-chance-et-que-celle-ci-se-traduit-par-moins-de-temps-passe-sur-le-court-alors-qui-sait",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T10:27+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Alcaraz-Djokovic-trophees-1024x538.jpg",
-   "titre": "Todd Woodbridge met en garde Carlos Alcaraz : « Si Novak Djokovic a un peu de chance et que celle-ci se traduit par moins de temps passé sur le court, alors qui sait… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.franceinfo.fr/sports/tennis/l-edition-2026-de-roland-garros-a-permis-d-injecter-411-millions-d-euros-dans-l-economie-francilienne_8328522.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
-   "source": "franceinfo",
-   "langue": "fr",
-   "date": "2026-12-14T10:07+00:00",
-   "image": "https://www.franceinfo.fr/pictures/1Ubgwi7r8f0MQwLCxbWAnrJuUJo/0x195:4300x2614/432x243/filters:format(jpg)/2026/12/14/6b1fbe3969eeb903614923.jpg",
-   "titre": "L'édition 2026 de Roland-Garros a permis d'injecter 411 millions d'euros dans l'économie francilienne",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/martin-landaluce-apres-son-sacre-au-masters-next-gen-ce-qui-compte-le-moins-ce-sont-les-victoires",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T09:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Martin-Landaluce-1024x555.jpeg",
-   "titre": "Martin Landaluce, après son sacre au Masters Next Gen : « Ce qui compte le moins, ce sont les victoires »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-nouveau-coach-dugo-humbert-ancien-top-5-et-finaliste-en-grand-chelem-lobjectif-ultime-sera-daller-loin-dans-les-tournois-majeurs",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-14T09:29+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Humbert-entree-1024x534.jpeg",
-   "titre": "Le nouveau coach d’Ugo Humbert, ancien Top 5 et finaliste en Grand Chelem : « L’objectif ultime sera d’aller loin dans les tournois majeurs »",
    "blessure": false
   }
  ]
