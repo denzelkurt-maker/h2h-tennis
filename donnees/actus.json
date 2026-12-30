@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T21:35+00:00",
+ "maj": "2026-12-30T03:01+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,7 +15,7 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 58855",
+  "L'Équipe": "erreur : not well-formed (invalid token): line 3, column 61323",
   "Tennis Majors": "ok, 20 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 18 articles",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 16 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/australian-open-news/december-30-1977-the-day-john-lloyd-ended-a-40-year-british-mens-drought-314082.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-30T12:16+00:00",
+   "image": null,
+   "vo": "December 30, 1977: The day John Lloyd became the first British-born man to reach a Grand Slam final since 1938",
+   "titre": "30 décembre 1977 : le jour où John Lloyd est devenu le premier homme né en Grande-Bretagne à atteindre une finale de tournoi du Grand Chelem depuis 1938",
+   "titre_fr": "30 décembre 1977 : le jour où John Lloyd est devenu le premier homme né en Grande-Bretagne à atteindre une finale de tournoi du Grand Chelem depuis 1938",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/30-decembre-1977-jour-lloyd-devenu-dernier-britannique-avant-murray-atteindre-finale-grand-chelem-314056.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-30T09:36+00:00",
+   "image": null,
+   "titre": "30 décembre 1977 : le jour où Lloyd est devenu le dernier Britannique, avant Murray, à atteindre une finale de Grand Chelem",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/la-grande-classe-de-novak-djokovic-envers-un-ramasseur-de-balle-blesse",
    "source": "We Love Tennis",
@@ -3740,24 +3760,6 @@
    "date": "2026-12-13T17:43+00:00",
    "image": null,
    "titre": "Nakashima plus fort que Humbert en finale d’UTS Göteborg, le jour de son sacre de champion UTS 2026",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/john-isner-tape-du-poing-sur-la-table-tout-le-monde-a-un-probleme-avec-sinner-alcaraz-et-zverev-ce-nest-pas-une-question-qui-concerne-uniquement-les-joueurs-uniquement",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-13T17:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Isner-face-RG-2021-e1680354560116-1024x499.jpeg",
-   "titre": "John Isner tape du poing sur la table : « Tout le monde a un problème avec Sinner, Alcaraz et Zverev, ce n’est pas une question qui concerne uniquement les joueurs uniquement »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Arthur-cazaux-remporte-un-challenger-pour-son-retour-apres-son-operation-du-coude-droit/1750688#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-13T17:02+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Arthur Cazaux remporte un Challenger pour son retour après son opération du coude droit",
    "blessure": false
   }
  ]
