@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T01:25+00:00",
+ "maj": "2026-12-31T09:52+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -23,11 +23,20 @@
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
-  "ESPN": "ok, 18 articles",
+  "ESPN": "erreur : no element found: line 1, column 0",
   "Tennis Majors (EN)": "ok, 19 articles",
   "Ubitennis": "ok, 15 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/31-decembre-1977-le-jour-ou-vitas-gerulaitis-a-remporte-son-unique-grand-chelem-a-lopen-daustralie-314164.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-31T10:34+00:00",
+   "image": null,
+   "titre": "31 décembre 1977 : le jour où Vitas Gerulaitis a remporté son unique Grand Chelem à l’Open d’Australie",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/australian-open-news/december-31-1977-gerulaitis-wins-first-and-only-grand-slam-314186.html",
    "source": "Tennis Majors (EN)",
@@ -35,7 +44,86 @@
    "date": "2026-12-31T10:31+00:00",
    "image": null,
    "vo": "December 31, 1977: The day Vitas Gerulaitis won his first and only Grand Slam",
-   "titre": "December 31, 1977: The day Vitas Gerulaitis won his first and only Grand Slam",
+   "titre": "31 décembre 1977 : le jour où Vitas Gerulaitis a remporté son premier et unique tournoi du Grand Chelem",
+   "blessure": false,
+   "titre_fr": "31 décembre 1977 : le jour où Vitas Gerulaitis a remporté son premier et unique tournoi du Grand Chelem"
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-coup-en-or-de-lorenzo-musetti-fait-reagir-il-peut-filer-une-commission-a-alex-de-minaur",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T09:35+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-victoire-1024x512.jpeg",
+   "titre": "Le coup en or de Lorenzo Musetti fait réagir : « Il peut filer une commission à Alex de Minaur »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-message-de-jannik-sinner-apres-quasiment-six-mois-dabsence-meme-si-la-deuxieme-partie-de-lannee-ne-sest-pas-tout-a-fait-deroulee-comme-je-lavais-espere-je-me-sens-tout-de",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T09:05+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Jannik-Sinner-1024x555.jpeg",
+   "titre": "Le message de Jannik Sinner après quasiment six mois d’absence : « Même si la deuxième partie de l’année ne s’est pas tout à fait déroulée comme je l’avais espéré, je me sens tout de même incroyablement chanceux et recon",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alcaraz-a-un-ancien-joueur-apres-sa-victoire-contre-zverev-je-devais-faire-un-petit-revers-a-une-main-car-je-savais-que-tu-etais-dans-les-tribunes",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T08:02+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Coupe-Davis-1024x555.jpeg",
+   "titre": "Alcaraz à un ancien joueur après sa victoire contre Zverev : « Je devais faire un petit revers à une main car je savais que tu étais dans les tribunes »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/wta-tour-news/it-breaks-my-heart-eva-lys-to-miss-the-australian-open-ending-a-run-of-18-straight-grand-slams-868642.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-31T07:47+00:00",
+   "image": null,
+   "vo": "“It breaks my heart”: Eva Lys to miss the Australian Open, ending a run of 18 straight Grand Slams",
+   "titre": "« Cela me brise le cœur » : Eva Lys manquera l’Open d’Australie, mettant fin à une série de 18 tournois du Grand Chelem consécutifs",
+   "titre_fr": "« Cela me brise le cœur » : Eva Lys manquera l’Open d’Australie, mettant fin à une série de 18 tournois du Grand Chelem consécutifs",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-apres-etre-passe-a-cote-des-45-millions-de-dollars-on-aurait-dit-une-finale-de-grand-chelem-je-suis-tres-fatigue",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T07:31+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
+   "titre": "Novak Djokovic, après être passé à côté des 4,5 millions de dollars : « On aurait dit une finale de Grand Chelem. Je suis très fatigué »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/musetti-apres-avoir-battu-djokovic-et-touche-le-jackpot-je-suis-parti-de-chez-moi-juste-avant-noel-en-disant-a-ma-copine-et-mes-parents-je-vais-decrocher-les-six-millions-de-dollars",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T07:01+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Musetti-cri-Lyon-1024x536.jpg",
+   "titre": "Musetti, après avoir battu Djokovic et touché le jackpot : « Je suis parti de chez moi juste avant Noël en disant à ma copine et mes parents : ‘Je vais décrocher les six millions de dollars’ »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/tsitsipas-united-cup-2027-shoulder-return-868631.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-31T05:44+00:00",
+   "image": null,
+   "vo": "“I can compete and play”: Tsitsipas set for United Cup return after shoulder injury",
+   "titre": "« Je peux concourir et jouer » : Tsitsipas prêt à faire son retour à l'United Cup après sa blessure à l'épaule",
+   "titre_fr": "« Je peux concourir et jouer » : Tsitsipas prêt à faire son retour à l'United Cup après sa blessure à l'épaule",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/wta-tour-news/noskova-united-cup-2027-wimbledon-title-standard-868628.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-31T05:37+00:00",
+   "image": null,
+   "vo": "“It’s still me”: Noskova won’t let her Wimbledon title set the standard for 2027",
+   "titre": "« C'est toujours moi » : Noskova ne laissera pas son titre de Wimbledon définir ses performances pour 2027",
+   "titre_fr": "« C'est toujours moi » : Noskova ne laissera pas son titre de Wimbledon définir ses performances pour 2027",
    "blessure": false
   },
   {
@@ -72,8 +160,9 @@
    "date": "2026-12-30T22:05+00:00",
    "image": null,
    "vo": "“I left home saying: I’m gonna get the six million”: Musetti, the underdog who gave up Christmas to win the Six Kings Slam",
-   "titre": "“I left home saying: I’m gonna get the six million”: Musetti, the underdog who gave up Christmas to win the Six Kings Slam",
-   "blessure": false
+   "titre": "« Je suis parti de chez moi en me disant : “Je vais remporter les six millions” » : Musetti, l’outsider qui a renoncé à Noël pour remporter le Six Kings Slam",
+   "blessure": false,
+   "titre_fr": "« Je suis parti de chez moi en me disant : “Je vais remporter les six millions” » : Musetti, l’outsider qui a renoncé à Noël pour remporter le Six Kings Slam"
   },
   {
    "lien": "https://www.tennismajors.com/fr/six-kings-slam/son-retour-sera-certainement-un-grand-defi-djokovic-inquiet-pour-le-genou-de-sinner-appelle-a-une-revision-du-calendrier-811856.html",
@@ -100,8 +189,9 @@
    "date": "2026-12-30T21:28+00:00",
    "image": null,
    "vo": "$6 million on a tie-break: Musetti overcomes his double faults to beat Djokovic in the Six Kings Slam final",
-   "titre": "$6 million on a tie-break: Musetti overcomes his double faults to beat Djokovic in the Six Kings Slam final",
-   "blessure": false
+   "titre": "6 millions de dollars en jeu-décisif : Musetti surmonte ses doubles fautes pour battre Djokovic en finale du Six Kings Slam",
+   "blessure": false,
+   "titre_fr": "6 millions de dollars en jeu-décisif : Musetti surmonte ses doubles fautes pour battre Djokovic en finale du Six Kings Slam"
   },
   {
    "lien": "https://www.lequipe.fr/Tennis/Actualites/Lorenzo-musetti-resiste-au-retour-de-novak-djokovic-en-finale-du-six-kings-slam-et-rafle-la-mise-de-6-millions-de-dollars/1753937#at_medium=RSS_feeds",
@@ -269,8 +359,9 @@
    "date": "2026-12-30T12:24+00:00",
    "image": null,
    "vo": "Wildest bets of 2026: The long shots that hit and the favorites that didn't",
-   "titre": "Wildest bets of 2026: The long shots that hit and the favorites that didn't",
-   "blessure": false
+   "titre": "Les paris les plus fous de 2026 : les outsiders qui ont gagné et les favoris qui ont perdu",
+   "blessure": false,
+   "titre_fr": "Les paris les plus fous de 2026 : les outsiders qui ont gagné et les favoris qui ont perdu"
   },
   {
    "lien": "https://www.tennismajors.com/australian-open-news/december-30-1977-the-day-john-lloyd-ended-a-40-year-british-mens-drought-314082.html",
@@ -371,6 +462,17 @@
    "date": "2026-12-30T07:14+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2022/04/Paire-MC-2022-e1707493745852-1024x490.jpeg",
    "titre": "Absent depuis un an, Benoît Paire annonce la couleur pour la suite de sa carrière : « Je veux revenir jouer ce tournoi »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/it-was-one-of-my-dreams-fils-the-french-no-1-now-has-to-stay-there-868589.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-30T05:42+00:00",
+   "image": null,
+   "vo": "“It was one of my dreams”: Fils, the French No. 1, now has to stay there",
+   "titre": "« C’était l’un de mes rêves » : Fils, le numéro 1 français, doit maintenant y rester",
+   "titre_fr": "« C’était l’un de mes rêves » : Fils, le numéro 1 français, doit maintenant y rester",
    "blessure": false
   },
   {
@@ -3648,98 +3750,6 @@
    "date": "2026-12-17T07:16+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
    "titre": "Alex Corretja prévient Carlos Alcaraz : « Personne ne se souviendra s’il a été numéro un mondial pendant 180 ou 273 semaines, ce dont on se souviendra, c’est s’il a remporté 18 ou 26 tournois du Grand Chelem »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alexander-zverev-senior-pere-et-coach-de-sascha-elu-meilleur-entraineur-de-lannee-on-se-rend-compte-que-tout-le-travail-que-lon-a-fourni-a-ete-reconnu-par-le-public-et-par-ses-collegues-et",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T17:50+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-coupe-trophee-numero-1-pere-coach-1024x500.jpeg",
-   "titre": "Alexander Zverev Senior, père et coach de Sascha, élu meilleur entraîneur de l’année : « On se rend compte que tout le travail que l’on a fourni a été reconnu par le public et par ses collègues, et c’est très gratifiant ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lucas-pouille-sur-le-niveau-du-tennis-actuel-avant-en-plus-de-federer-nadal-djokovic-et-murray-il-y-avait-zverev-wawrinka-del-potro-cilic-berdych-tsonga-monfils-ferrer-il-y-avait-une-d",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T17:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Federer-Nadal-Djokovic-Murray-hommage-RG-2025-1024x555.jpeg",
-   "titre": "Lucas Pouille sur le niveau du tennis actuel : « Avant, en plus de Federer, Nadal, Djokovic et Murray, il y avait Zverev, Wawrinka, Del Potro, Cilic, Berdych, Tsonga, Monfils, Ferrer. Il y avait une densité de monstres b",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lentraineur-de-lannee-devoile-et-cest-une-grande-premiere",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T16:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2019/12/AMBIANCE-529-1024x683.jpeg",
-   "titre": "L’entraîneur de l’année dévoilé, et c’est une grande première !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-triste-confession-de-jannik-sinner-il-est-malheureusement-decede-il-y-a-quelques-semaines",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T16:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
-   "titre": "La triste confession de Jannik Sinner : « Il est malheureusement décédé il y a quelques semaines »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/wilander-jai-appris-une-chose-a-propos-de-carlos-alcaraz-et-il-doit-remercier-roger-federer-rafael-nadal-et-novak-djokovic-pour-cela",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T14:38+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-public-1-1024x510.jpeg",
-   "titre": "Wilander : « J’ai appris une chose à propos de Carlos Alcaraz, et il doit remercier Roger Federer, Rafael Nadal et Novak Djokovic pour cela »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-16-1984-the-day-sweden-upset-the-mighty-usa-to-win-the-davis-cup-312562.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-16T14:28+00:00",
-   "image": null,
-   "vo": "December 16, 1984: The day Sweden upended John McEnroe and Jimmy Connors on the way to Davis Cup glory",
-   "titre": "16 décembre 1984 : le jour où la Suède a battu John McEnroe et Jimmy Connors sur la voie de la gloire en Coupe Davis",
-   "titre_fr": "16 décembre 1984 : le jour où la Suède a battu John McEnroe et Jimmy Connors sur la voie de la gloire en Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/andy-murray-sur-sa-collaboration-mitigee-avec-djokovic-je-mattendais-a-ce-que-ce-soit-extremement-difficile-car-novak-est-quelquun-dexigeant-dans-sa-facon-daborder-le",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T13:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Murray-box-1024x556.jpeg",
-   "titre": "Andy Murray sur sa collaboration mitigée avec Djokovic : « Je m’attendais à ce que ce soit extrêmement difficile car Novak est quelqu’un d’exigeant dans sa façon d’aborder le tennis »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-cri-du-coeur-de-fabio-fognini-pour-jannik-sinner-esperons-quil-se-retablisse-vite-car-il-nous-manque-ses-duels-avec-carlos-alcaraz-nous-manquent",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T13:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/01/Italie-atp-cup-berrettini-sinner-sonego-fognini-bolelli-1024x568.jpeg",
-   "titre": "La cri du coeur de Fabio Fognini pour Jannik Sinner : « Espérons qu’il se rétablisse vite, car il nous manque. Ses duels avec Carlos Alcaraz nous manquent »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-jeune-talent-du-circuit-deja-top-30-previent-indirectement-alcaraz-et-sinner-si-je-suis-en-forme-au-service-je-me-rapproche-deux",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T12:54+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Blockx-coup-droit-1024x531.jpeg",
-   "titre": "Un jeune talent du circuit, déjà top 30, prévient indirectement Alcaraz et Sinner : « Si je suis en forme au service, je me rapproche d’eux »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lavis-de-lucas-pouille-sur-alcaraz-et-sinner-fait-parler-djokovic-nest-plus-ce-quil-etait-en-2015-mais-meme-ce-nole-la-aurait-du-mal-face-a-lactuel",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T12:26+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
-   "titre": "L’avis de Lucas Pouille sur Alcaraz et Sinner fait parler : « Djokovic n’est plus ce qu’il était en 2015, mais même ce Nole-là aurait du mal face à l’actuel »",
    "blessure": false
   }
  ]
