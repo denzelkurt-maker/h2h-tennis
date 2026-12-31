@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T09:52+00:00",
+ "maj": "2026-12-31T23:55+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -16,18 +16,300 @@
  ],
  "flux": {
   "L'Équipe": "ok, 41 articles",
-  "Tennis Majors": "ok, 20 articles",
+  "Tennis Majors": "ok, 19 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 13 articles",
+  "We Love Tennis": "ok, 18 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
-  "RMC Sport": "ok, 22 articles",
+  "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 19 articles",
-  "Ubitennis": "ok, 15 articles"
+  "Tennis Majors (EN)": "ok, 18 articles",
+  "Ubitennis": "ok, 14 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/le-blog-de-la-redac/toute-la-redaction-de-we-love-tennis-vous-souhaite-une-tres-belle-annee-2027",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T23:01+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/01/Open-Australie-court-Central-Rod-Laver-Arena-ambiance-1024x639.jpeg",
+   "titre": "Toute la rédaction de We Love Tennis vous souhaite une très belle année 2027 !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lucas-pouille-fixe-la-date-de-son-grand-retour-jespere-vraiment-reprendre-en-fevrier",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T18:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/06/Pouille-RG-2023-1024x546.jpeg",
+   "titre": "Lucas Pouille fixe la date de son grand retour : « J’espère vraiment reprendre en février »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/zverev-battu-sechement-par-djokovic-et-alcaraz-sur-le-plan-tennistique-je-netais-pas-au-rendez-vous-cette-semaine",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T18:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alexander-Zverev-conf-1024x512.jpeg",
+   "titre": "Zverev, battu séchement par Djokovic et Alcaraz : « Sur le plan tennistique, je n’étais pas au rendez-vous cette semaine »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/paul-annacone-ancien-entraineur-de-federer-et-sampras-a-propos-de-fritz-je-nai-jamais-cotoye-quelquun-qui-aime-autant-la-competition",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T17:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2020/08/Annacone.jpg",
+   "titre": "Paul Annacone, ancien entraîneur de Federer et Sampras, à propos de Fritz : « Je n’ai jamais côtoyé quelqu’un qui aime autant la compétition »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lentraineur-darthur-fils-affiche-ses-ambitions-la-saison-derniere-nous-avons-joue-deux-grands-chelems-pour-un-total-de-50-points-il-y-en-a-8-000-a-aller-chercher-sur-une-annee",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T17:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Fils-service-1-1024x599.jpeg",
+   "titre": "L’entraîneur d’Arthur Fils affiche ses ambitions : « La saison dernière, nous avons joué deux Grands Chelems pour un total de 50 points. Il y en a 8 000 à aller chercher sur une année… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/mark-philippoussis-quand-vous-jouez-contre-sinner-ou-alcaraz-vous-ne-pouvez-pas-attendre-quils-fassent-une-faute-sur-un-point-important",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T16:47+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Sinner-Alcaraz-1024x555.jpeg",
+   "titre": "Mark Philippoussis : « Quand vous jouez contre Sinner ou Alcaraz, vous ne pouvez pas attendre qu’ils fassent une faute sur un point important »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Ces-joueurs-qu-on-n-attendait-pas-en-2026-arthur-fery-le-chasseur-d-etapes/1750602#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-31T16:40+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Ces joueurs qu'on n'attendait pas en 2026 : Arthur Féry, le chasseur d'étapes",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/shelton-improve-united-cup-2027-us-open-final-868623.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-31T16:30+00:00",
+   "image": null,
+   "vo": "“There’s a lot”: Shelton lists what he must improve after his US Open final",
+   "titre": "« Il y a beaucoup de choses » : Shelton énumère ce qu'il doit améliorer après sa finale de l'US Open",
+   "titre_fr": "« Il y a beaucoup de choses » : Shelton énumère ce qu'il doit améliorer après sa finale de l'US Open",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/an-incredible-player-mouratoglou-answers-those-who-doubt-tsitsipas-868650.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-31T16:20+00:00",
+   "image": null,
+   "vo": "“An incredible player”: Mouratoglou answers those who doubt Tsitsipas",
+   "titre": "« Un joueur incroyable » : Mouratoglou répond à ceux qui doutent de Tsitsipas",
+   "titre_fr": "« Un joueur incroyable » : Mouratoglou répond à ceux qui doutent de Tsitsipas",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/djokovic-laisse-planer-le-doute-sur-la-saison-2027-je-sais-ou-je-veux-jouer-au-cours-des-quatre-prochains-mois-mais-ensuite-nous-verrons",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T16:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
+   "titre": "Djokovic laisse planer le doute sur la saison 2027: « Je sais où je veux jouer au cours des quatre prochains mois, mais ensuite, nous verrons »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/225-straight-weeks-in-the-top-3-alcaraz-catches-edberg-with-nadal-next-in-line-868686.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-31T16:15+00:00",
+   "image": null,
+   "vo": "225 straight weeks in the top 3: Alcaraz catches Edberg, with Nadal next in line",
+   "titre": "225 semaines consécutives dans le top 3 : Alcaraz rattrape Edberg, Nadal étant le prochain sur la liste",
+   "titre_fr": "225 semaines consécutives dans le top 3 : Alcaraz rattrape Edberg, Nadal étant le prochain sur la liste",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/alcaraz-je-joue-bien-parce-que-je-souris-a-paris-contre-fritz-jetais-tres-nerveux-puis-jai-commence-a-sourire-et-jai-joue-un-grand-tennis",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T15:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-interview-sourire-1024x546.jpeg",
+   "titre": "Alcaraz : « Je joue bien parce que je souris. À Paris, contre Fritz, j’étais très nerveux, puis j’ai commencé à sourire et j’ai joué un grand tennis »",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/t-es-fini-et-toi-meme-tu-le-sais-benoit-paire-reve-encore-de-roland-garros-et-repond-a-ses-detracteurs_AV-202612310373.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-31T15:31+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/OPTmUosnmNuR3fuh1jHSt12CST4=/0x30:1200x705/800x0/images/Benoit-Paire-au-tournoi-de-Montpellier-le-31-janvier-2024-1970361.jpg",
+   "titre": "\"T'es fini et toi-même tu le sais\": Benoit Paire rêve encore de Roland-Garros et répond à ses détracteurs",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/benoit-paire_DN-202108310604.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-31T15:31+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Umro-bXlLZRvokiUHTCqHA5xXu4=/0x144:2048x1296/800x0/images/Supporters-Benoit-Paire-1074721.jpg",
+   "titre": "Benoit Paire",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/henri-leconte-tant-quon-ne-fera-pas-ca-en-france-et-jen-parlais-avec-le-manager-de-rafael-nadal-ce-sera-tres-complique-davoir-un-joueur-francais-qui-remporte-roland-ga",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T14:55+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/06/Henri-Leconte-RG-2023-1024x538.jpeg",
+   "titre": "Henri Leconte : « Tant qu’on ne fera pas ça en France, et j’en parlais avec le manager de Rafael Nadal, ce sera très compliqué d’avoir un joueur français qui remporte Roland-Garros »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.ubitennis.net/2026/12/alexander-zverev-the-player-who-tamed-defeat/",
+   "source": "Ubitennis",
+   "langue": "en",
+   "date": "2026-12-31T14:37+00:00",
+   "image": null,
+   "vo": "Alexander Zverev: The Player Who Tamed Defeat",
+   "titre": "Alexander Zverev : le joueur qui a apprivoisé la défaite",
+   "titre_fr": "Alexander Zverev : le joueur qui a apprivoisé la défaite",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/i-play-better-when-i-am-creative-alcaraz-feels-ready-for-the-australian-open-868649.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-31T13:54+00:00",
+   "image": null,
+   "vo": "“I play better when I am creative”: Alcaraz feels “ready” for the Australian Open",
+   "titre": "« Je joue mieux quand je suis créatif » : Alcaraz se sent « prêt » pour l'Open d'Australie",
+   "titre_fr": "« Je joue mieux quand je suis créatif » : Alcaraz se sent « prêt » pour l'Open d'Australie",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/tennis-wise-i-wasnt-there-zverev-lowers-expectations-for-brisbane-after-riyadh-868648.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-31T13:53+00:00",
+   "image": null,
+   "vo": "“Tennis-wise, I wasn’t there”: Zverev lowers expectations for Brisbane after Riyadh",
+   "titre": "« Sur le plan tennistique, je n'étais pas là » : Zverev réduit ses attentes pour Brisbane après Riyad",
+   "titre_fr": "« Sur le plan tennistique, je n'étais pas là » : Zverev réduit ses attentes pour Brisbane après Riyad",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/marcelo-arevalo-double-vainqueur-de-roland-garros-si-carlos-alcaraz-et-jannik-sinner-jouaient-ensemble-en-double-ils-pourraient-devenir-la-meilleure-paire-du-monde-mais-sans-abandonner-le-simple",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T13:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Sinner-2.jpeg",
+   "titre": "Marcelo Arevalo, double vainqueur de Roland-Garros : « Si Carlos Alcaraz et Jannik Sinner jouaient ensemble en double, ils pourraient devenir la meilleure paire du monde mais sans abandonner le simple, je pense que ce se",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-cadeau-tres-special-pour-musetti-en-plus-des-6-millions-de-dollars-je-navais-jamais-porte-un-objet-comme-celui-ci-dans-ma-vie",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T13:15+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Musetti-1024x625.jpg",
+   "titre": "Le cadeau très spécial pour Musetti en plus des 6 millions de dollars : « Je n’avais jamais porté un objet comme celui-ci dans ma vie »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.franceinfo.fr/sports/tennis/qui-pour-etre-la-nouvelle-reine-du-circuit-alexander-zverev-numero-un-en-sursis-la-saison-2027-de-tennis-en-quatre-questions_8351093.html#xtor=RSS-3-%5Bsports%2Ftennis%5D",
+   "source": "franceinfo",
+   "langue": "fr",
+   "date": "2026-12-31T12:45+00:00",
+   "image": "https://www.franceinfo.fr/pictures/Ty7NM-P87siMUW5vk1IDBm3iwA8/28x46:1963x1135/432x243/filters:format(jpg)/2026/12/31/6b3636acc2233418233514.png",
+   "titre": "Qui pour être la nouvelle reine du circuit ? Alexander Zverev numéro un en sursis ? La saison 2027 de tennis en quatre questions",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/marion-bartoli-sur-le-choix-fort-de-novak-djokovic-avant-2027-cette-nouvelle-recrue-dans-son-equipe-est-pour-moi-la-plus-interessante-il-est-tellement-doue-pour-tout-analyser",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T12:41+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Bartoli-1024x511.jpeg",
+   "titre": "Marion Bartoli sur le choix fort de Novak Djokovic avant 2027 : « Cette nouvelle recrue dans son équipe est pour moi la plus intéressante. Il est tellement doué pour tout analyser »",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/une-aubaine-financiere-grace-a-sa-victoire-au-six-kings-slam-lorenzo-musetti-a-presque-quadruple-ses-gains-en-2026_AV-202612310327.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-31T12:34+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/-a7XsT8PCQ7YnGght5ta7JApQOU=/0x176:2048x1328/800x0/images/Lorenzo-Musetti-grand-vainqueur-du-Six-King-Slams-le-30-decembre-2026-2409141.jpg",
+   "titre": "Une aubaine financière: grâce à sa victoire au Six Kings Slam, Lorenzo Musetti a presque quadruplé ses gains en 2026",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-coach-de-stefanos-tsitsipas-repond-aux-critiques-en-general-ceux-qui-doutent-le-plus-sont-les-plus-grands-fans-car-ils-craignent-que-leurs-espoirs-ne-se-realisent-pas-mais",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T12:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Mouratoglou-1024x620.jpeg",
+   "titre": "Patrick Mouratoglou, coach de Stefanos Tsitsipas, répond aux critiques : « En général, ceux qui doutent le plus sont les plus grands fans, car ils craignent que leurs espoirs ne se réalisent pas. Mais je pense qu’il est ",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/novak-djokovic-apres-sa-defaite-en-finale-contre-lorenzo-musetti-peu-importe-contre-qui-je-joue-quand-je-joue-et-ou-je-joue-jessaie-vraiment-de-tout-donner-sur-le-court-et-cest-ce-que-jai",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T11:42+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Novak-Djokovic-RG-1024x555.jpeg",
+   "titre": "Novak Djokovic, après sa défaite en finale contre Lorenzo Musetti : « Peu importe contre qui je joue, quand je joue et où je joue, j’essaie vraiment de tout donner sur le court et c’est ce que j’ai fait, en tout cas je l",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Ces-joueurs-qu-on-n-attendait-pas-en-2026-marco-trungelliti-le-plus-age-depuis-50-ans-a-integrer-le-top-100-vingt-ans-pour-y-arriver-quel-cretin/1752310#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-31T11:17+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/marco-trungelliti-a-roland-garros-en-mai-2026-f-faugere-l-equipe/1500000002693212/0:267,997:932-828-552-75/5f8e1.jpg",
+   "titre": "Ces joueurs qu'on n'attendait pas en 2026 - Marco Trungelliti, le plus âgé à intégrer le top 100 depuis cinquante ans : « Vingt ans pour y arriver, quel crétin ! »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/fabrice-santoro-apres-la-victoire-en-finale-de-lorenzo-musetti-contre-novak-djokovic-il-aurait-du-remporter-ce-match-en-deux-sets-mais-a-ete-tres-fort-mentalement-dans-la-troisieme-manche",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T11:10+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/06/Santoro-355-1024x520.jpg",
+   "titre": "Fabrice Santoro, après la victoire en finale de Lorenzo Musetti contre Novak Djokovic : « Il aurait dû remporter ce match en deux sets mais a été très fort mentalement dans la troisième manche »",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-31T10:48+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
+   "titre": "Gaël Monfils",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/l-homme-que-j-ai-decouvert-me-plait-bien-divorce-retraite-gael-monfils-fait-le-bilan-de-son-annee-riche-en-experiences_AV-202612310279.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2026-12-31T10:48+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/hhTaqh3AGuDhS6qQ9MgURGYy9Bk=/0x177:1744x1158/800x0/images/Gael-Monfils-fait-ses-adieux-au-public-francais-au-Rolex-Paris-Masters-le-3-novembre-2026-2409091.jpg",
+   "titre": "\"L’homme que j’ai découvert me plaît bien\": divorce, retraite... Gaël Monfils fait le bilan de son année \"riche en expériences\"",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/que-personne-ne-sy-trompe-sans-jannik-sinner-cest-lui-le-grand-favori-de-lopen-daustralie-sil-est-en-forme-et-a-100-de-ses-capacites-personne-ne-peut-le-battre-affirme-jose-moron",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T10:39+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/02/Alcaraz-Djokovic-trophees-1024x538.jpg",
+   "titre": "« Que personne ne s’y trompe, sans Jannik Sinner, c’est lui le grand favori de l’Open d’Australie. S’il est en forme et à 100% de ses capacités, personne ne peut le battre », affirme José Moron",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/fr/open-australie-actualite/31-decembre-1977-le-jour-ou-vitas-gerulaitis-a-remporte-son-unique-grand-chelem-a-lopen-daustralie-314164.html",
    "source": "Tennis Majors",
@@ -47,6 +329,15 @@
    "titre": "31 décembre 1977 : le jour où Vitas Gerulaitis a remporté son premier et unique tournoi du Grand Chelem",
    "blessure": false,
    "titre_fr": "31 décembre 1977 : le jour où Vitas Gerulaitis a remporté son premier et unique tournoi du Grand Chelem"
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/lorenzo-musetti-tombeur-de-djokovic-cest-incroyable-de-voir-comment-novak-a-reagi-alors-que-jai-probablement-joue-lun-des-meilleurs-tennis-de-ma-vie-lors-des-deux-premi",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2026-12-31T10:09+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-Musetti-filet-1024x509.jpeg",
+   "titre": "Lorenzo Musetti, tombeur de Djokovic : « C’est incroyable de voir comment Novak a réagi alors que j’ai probablement joué l’un des meilleurs tennis de ma vie lors des deux premiers sets »",
+   "blessure": false
   },
   {
    "lien": "https://www.welovetennis.fr/atp/le-coup-en-or-de-lorenzo-musetti-fait-reagir-il-peut-filer-une-commission-a-alex-de-minaur",
@@ -133,15 +424,6 @@
    "date": "2026-12-30T23:23+00:00",
    "image": "https://medias.lequipe.fr/img-photo-jpg/lucas-pouille-s-entraine-en-vue-d-un-retour-a-la-competition-p-lahalle-l-equipe/1500000002693367/63:50,1892:1270-828-552-75/9f05d.jpg",
    "titre": "Deux ans après son dernier match, Lucas Pouille espère revenir à la compétition en février",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Ces-joueurs-qu-on-n-attendait-pas-en-2026-marco-trungelliti-le-plus-age-depuis-50-ans-a-integrer-le-top-100-vingt-ans-pour-y-arriver-quel-cretin/1752310#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-30T23:14+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/marco-trungelliti-a-roland-garros-en-mai-2026-f-faugere-l-equipe/1500000002693212/0:267,997:932-828-552-75/5f8e1.jpg",
-   "titre": "Ces joueurs qu'on n'attendait pas en 2026 - Marco Trungelliti, le plus âgé à intégrer le top 100 depuis cinquante ans : « Vingt ans pour y arriver, quel crétin ! »",
    "blessure": false
   },
   {
@@ -2304,15 +2586,6 @@
    "blessure": false
   },
   {
-   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-22T11:06+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
-   "titre": "Gaël Monfils",
-   "blessure": false
-  },
-  {
    "lien": "https://www.welovetennis.fr/atp/alcaraz-vous-pouvez-etre-un-immense-fan-de-nadal-ou-de-djokovic-mais-je-pense-que-tout-le-monde-a-ete-ebloui-par-la-facon-de-jouer-de-federer",
    "source": "We Love Tennis",
    "langue": "fr",
@@ -3485,271 +3758,6 @@
    "date": "2026-12-18T07:16+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-public-1-1024x510.jpeg",
    "titre": "Carlos Alcaraz dévoile son secret : « Je déteste tellement perdre que, lorsque je commence à traverser un moment difficile, que je commence à être mené, je trouve les ressources pour revenir dans le match ou renverser la",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/De-la-168e-a-la-10e-place-sans-surprise-rafael-jodar-est-elu-percee-de-l-annee-par-l-atp/1751643#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-17T19:04+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/rafael-jodar-lors-des-finales-atp-f-faugere-l-equipe/1500000002678566/77:53,1854:1237-828-552-75/693be.jpg",
-   "titre": "De la 168e à la 10e place : sans surprise, Rafael Jodar est élu « percée de l'année » par l'ATP",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-lhomme-le-plus-important-de-sa-carriere-je-crois-quil-ny-a-pas-eu-un-seul-jour-ou-je-nai-pas-eu-envie-de-mentrainer-avec-lui",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T18:59+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/STAN_WAWRINKA-8-1024x581.jpg",
-   "titre": "Stan Wawrinka sur l’homme le plus important de sa carrière : « Je crois qu’il n’y a pas eu un seul jour où je n’ai pas eu envie de m’entraîner avec lui »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/andrey-rublev-sur-la-nouvelle-realite-du-circuit-le-tennis-a-beaucoup-change-ces-cinq-dernieres-annees-la-technique-na-plus-dimportance",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T18:25+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/08/Rublev-1024x549.jpeg",
-   "titre": "Andrey Rublev sur la nouvelle réalité du circuit : « Le tennis a beaucoup changé ces cinq dernières années. La technique n’a plus d’importance »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Jean-pierre-dartevelle-ancien-vice-president-de-la-fft-rejuge-en-janvier-pour-viols/1751625#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-17T18:07+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/jean-pierre-dartevelle-va-etre-rejuge-en-appel-p-lahalle-l-equipe/1500000002678535/54:62,1936:1317-828-552-75/c5eb1.jpg",
-   "titre": "Jean-Pierre Dartevelle, ancien vice-président de la FFT, rejugé en janvier pour viols",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-revelation-de-la-saison-devoilee-et-cest-tout-sauf-une-surprise",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T17:18+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Jodar-wim-1024x532.jpeg",
-   "titre": "La révélation de la saison dévoilée, et c’est tout sauf une surprise",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-reaction-de-sinner-apres-avoir-encore-battu-alcaraz-et-djokovic-cest-une-recompense-speciale-peut-etre-lune-des-plus-speciales",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T16:51+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-public-wim-1024x550.jpeg",
-   "titre": "La réaction de Sinner après avoir encore battu Alcaraz et Djokovic : « C’est une récompense spéciale, peut-être l’une des plus spéciales »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-devance-encore-carlos-alcaraz-pour-un-prix-tres-special",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T16:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-public-1024x538.jpeg",
-   "titre": "Jannik Sinner devance encore Carlos Alcaraz pour un prix très spécial",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-devance-encore-carlos-alcaraz-pour-un-prix-tres-particulier",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T16:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-public-1024x538.jpeg",
-   "titre": "Jannik Sinner devance encore Carlos Alcaraz pour un prix très particulier",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lucas-pouille-sans-pitie-avec-le-niveau-du-circuit-a-part-un-joueur-le-tennis-est-tres-stereotype-ca-frappe-fort-du-fond-et-il-ny-a-pas-beaucoup-dautres-choses",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T15:56+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Pouille-35-1024x571.jpg",
-   "titre": "Lucas Pouille sans pitié avec le niveau du circuit : « À part un joueur, le tennis est très stéréotypé. Ça frappe fort du fond et il n’y a pas beaucoup d’autres choses »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/kei-nishikori-ce-match-contre-rafael-nadal-merite-une-note-de-12-sur-10-pour-moi-cest-le-meilleur-match-de-ma-carriere",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T15:16+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/04/Nishikori-Barcelone-2021-e1785498713184-1024x543.jpeg",
-   "titre": "Kei Nishikori : « Ce match contre Rafael Nadal mérite une note de 12 sur 10 pour moi, c’est le meilleur match de ma carrière »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-defi-loufoque-du-francais-sadio-doumbia-26e-en-double-il-y-avait-djokovic-a-cote-de-moi-zverev-ne-faisait-que-de-me-dire-vas-y-embrasse-le-et-jai-mouille",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T14:45+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/09/Capture-decran-2025-09-03-a-15.59.54.png",
-   "titre": "Le défi loufoque du Français Sadio Doumbia (26e en double) : « Il y avait Djokovic à côté de moi, Zverev ne faisait que de me dire, ‘vas‑y, embrasse-le’, et j’ai mouillé »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-17-1984-a-first-ever-davis-cup-defeat-for-john-mcenroe-and-peter-fleming-521647.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-17T14:15+00:00",
-   "image": null,
-   "vo": "December 17, 1984: The day McEnroe and Fleming were defeated for the first time in the Davis Cup",
-   "titre": "17 décembre 1984 : le jour où McEnroe et Fleming ont été battus pour la première fois en Coupe Davis",
-   "titre_fr": "17 décembre 1984 : le jour où McEnroe et Fleming ont été battus pour la première fois en Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/corretja-fait-deja-peur-a-tout-le-monde-a-propos-dalcaraz-si-carlos-reste-en-bonne-forme-physique-il-a-toutes-les-chances-detre-splendide-en-2027-et-je-vais-meme-aller-plus-loin",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T14:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-sourire--1024x505.jpeg",
-   "titre": "Corretja fait déjà peur à tout le monde à propos d’Alcaraz : « Si Carlos reste en bonne forme physique, il a toutes les chances d’être splendide en 2027. Et je vais même aller plus loin… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/mats-wilander-emballe-par-une-nouvelle-association-sur-le-circuit-avoir-un-tel-entraineur-dans-son-box-ca-va-etre-absolument-formidable",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T13:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Wilander-1024x580.jpeg",
-   "titre": "Mats Wilander emballé par une nouvelle association sur le circuit : « Avoir un tel entraîneur dans son box, ça va être absolument formidable »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/stefanos-tsitsipas-sur-novak-djokovic-il-te-donne-lopportunite-dattaquer-et-de-faire-des-choses-mais-plus-le-match-avance-et-sintensifie-plus-on-a-limpression-que-le-court-devient-petit",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T13:14+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/06/Djokovic-Tsitsipas-trophee-coupe-RG-2021-e1659183611621-1024x545.jpeg",
-   "titre": "Stefanos Tsitsipas sur Novak Djokovic : « Il te donne l’opportunité d’attaquer et de faire des choses, mais plus le match avance et s’intensifie, plus on a l’impression que le court devient petit, parce qu’il repousse le",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/uts-news/humbert-puts-the-top-10-back-on-the-table-with-rusedski-as-his-new-ally-868402.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-17T13:05+00:00",
-   "image": null,
-   "vo": "Humbert puts the top 10 back on the table, with Rusedski as his new ally",
-   "titre": "Humbert revient dans le top 10, avec Rusedski comme nouvel allié",
-   "titre_fr": "Humbert revient dans le top 10, avec Rusedski comme nouvel allié",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/daniil-medvedev-va-tres-loin-novak-djokovic-possede-un-tel-etat-desprit-que-je-suis-convaincu-que-sil-se-regardait-dans-un-miroir-avant-un-match-en-se-disant-quil-est-robert-d",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T12:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Daniil-Medvedev-conf-presse--1024x574.jpeg",
-   "titre": "Daniil Medvedev va très loin : « Novak Djokovic possède un tel état d’esprit que je suis convaincu que, s’il se regardait dans un miroir avant un match en se disant qu’il est Robert De Niro, puis entrait sur le court ave",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/retraite-depuis-un-an-et-demi-richard-gasquet-fait-des-ravages-dans-un-autre-sport-que-le-tennis",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T12:27+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Gasquet-e1753276611928-1024x567.jpg",
-   "titre": "Retraité depuis un an et demi, Richard Gasquet fait des ravages dans un autre sport que le tennis !",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-meme-quand-la-pression-est-forte-dans-les-moments-clefs-dun-match-il-ne-faut-jamais-oublier-ceci",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T11:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-poing-1024x511.jpeg",
-   "titre": "Jannik Sinner : « Même quand la pression est forte dans les moments clefs d’un match, il ne faut jamais oublier ceci »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-les-gens-sont-choques-quand-je-dis-que-que-carlos-alcaraz-et-jannik-sinner-frappent-plus-fort-que-roger-federer-rafael-nadal-et-novak-djokovic-mais-les-chiffres-sont-extremem",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T11:24+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Mouratoglou-675-1024x527.jpg",
-   "titre": "Patrick Mouratoglou : « Les gens sont choqués quand je dis que Carlos Alcaraz et Jannik Sinner frappent plus fort que Roger Federer, Rafael Nadal et Novak Djokovic, mais les chiffres sont extrêmement clairs »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/17-decembre-1980-jour-ou-becker-ecrase-wilander-finale-coupe-davis-312823.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-17T11:00+00:00",
-   "image": null,
-   "titre": "17 décembre 1989 : Le jour où Becker a écrasé Wilander en finale de la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Video/Les-moments-forts-de-2026-tennis-l-exploit-de-djokovic-face-a-sinner-en-demi-finales-de-l-open-d-australie/20247804#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-17T10:30+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "L'exploit de Djokovic face à Sinner en demi-finales de l'Open d'Australie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/certains-predisaient-que-sans-juan-carlos-ferrero-carlos-alcaraz-allait-se-planter-et-ne-remporterait-rien-mais-sil-ne-setait-pas-blesse-la-saison-aurait-pu-etre-historique-affirme-jose-m",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T10:26+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-Ferrero-1024x553.jpeg",
-   "titre": "« Certains prédisaient que, sans Juan Carlos Ferrero, Carlos Alcaraz allait se planter et ne remporterait rien. Mais s’il ne s’était pas blessé, la saison aurait pu être historique », affirme José Moron",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/moise-kouame-novak-djokovic-carlos-alcaraz-et-jannik-sinner-ne-sont-pas-parfaits-et-moi-apres-roland-garros-jai-vraiment-voulu-etre-lhomme-parfait-mais-jai-compris-que-cest-impossible",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T09:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Kouame-conf-presse-RG-1024x539.jpeg",
-   "titre": "Moïse Kouame : « Novak Djokovic, Carlos Alcaraz et Jannik Sinner ne sont pas parfaits. Et moi après Roland-Garros, j’ai vraiment voulu être l’homme parfait mais j’ai compris que c’est impossible »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-gros-aveu-dun-pilier-du-top-20-cest-la-premiere-fois-que-je-ressens-ca-jai-traverse-cette-saison-une-periode-pendant-laquelle-jetais-un-peu-perdu",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T09:29+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Australie-De-Minaur-1379-1024x531.jpg",
-   "titre": "Le gros aveu d’un pilier du Top 20 : « C’est la première fois que je ressens ça. J’ai traversé cette saison une période pendant laquelle j’étais un peu perdu »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/mats-wilander-sur-jannik-sinner-absent-depuis-cinq-mois-je-pense-quil-se-rend-compte-de-quelque-chose-sil-veut-battre-carlos-alcaraz",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T08:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Sinner-2.jpeg",
-   "titre": "Mats Wilander sur Jannik Sinner, absent depuis cinq mois : « Je pense qu’il se rend compte de quelque chose s’il veut battre Carlos Alcaraz… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/andy-murray-quand-jai-entraine-novak-djokovic-ce-netait-pas-lui-qui-me-disait-de-moccuper-de-ses-raquettes-ou-dautres-choses-de-ce-genre-je-voulais-le-faire-parce-qu",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T08:08+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Murray-concentre-1024x531.jpeg",
-   "titre": "Andy Murray : « Quand j’ai entraîné Novak Djokovic, ce n’était pas lui qui me disait de m’occuper de ses raquettes ou d’autres choses de ce genre. Je voulais le faire parce que ça me permettait d’avoir le contrôle »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/stefanos-tsitsipas-sur-la-difference-entre-nadal-et-federer-rafa-cest-presque-une-mort-par-asphyxie-il-te-prend-a-la-gorge-et-tetouffe-lentement-alors-que-roger-cest-une-mort-instantanee",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T07:42+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Stefanos-Tsitsipas-1024x555.jpeg",
-   "titre": "Stefanos Tsitsipas sur la différence entre Nadal et Federer : « Rafa, c’est presque une mort par asphyxie, il te prend à la gorge et t’étouffe lentement, alors que Roger, c’est une mort instantanée, un peu comme un tireu",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alex-corretja-previent-carlos-alcaraz-personne-ne-se-souviendra-sil-a-ete-numero-un-mondial-pendant-180-ou-273-semaines-ce-dont-on-se-souviendra-cest-sil-a-remporte-18-ou-26",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-17T07:16+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-enttree-1024x567.jpeg",
-   "titre": "Alex Corretja prévient Carlos Alcaraz : « Personne ne se souviendra s’il a été numéro un mondial pendant 180 ou 273 semaines, ce dont on se souviendra, c’est s’il a remporté 18 ou 26 tournois du Grand Chelem »",
    "blessure": false
   }
  ]
