@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T19:55+00:00",
+ "maj": "2026-12-31T01:25+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -23,11 +23,104 @@
   "RMC Sport": "ok, 22 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
-  "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 18 articles",
+  "ESPN": "ok, 18 articles",
+  "Tennis Majors (EN)": "ok, 19 articles",
   "Ubitennis": "ok, 15 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/australian-open-news/december-31-1977-gerulaitis-wins-first-and-only-grand-slam-314186.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-31T10:31+00:00",
+   "image": null,
+   "vo": "December 31, 1977: The day Vitas Gerulaitis won his first and only Grand Slam",
+   "titre": "December 31, 1977: The day Vitas Gerulaitis won his first and only Grand Slam",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Deux-ans-apres-son-dernier-match-lucas-pouille-espere-revenir-a-la-competition-en-fevrier/1753962#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-30T23:23+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/lucas-pouille-s-entraine-en-vue-d-un-retour-a-la-competition-p-lahalle-l-equipe/1500000002693367/63:50,1892:1270-828-552-75/9f05d.jpg",
+   "titre": "Deux ans après son dernier match, Lucas Pouille espère revenir à la compétition en février",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Ces-joueurs-qu-on-n-attendait-pas-en-2026-marco-trungelliti-le-plus-age-depuis-50-ans-a-integrer-le-top-100-vingt-ans-pour-y-arriver-quel-cretin/1752310#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-30T23:14+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/marco-trungelliti-a-roland-garros-en-mai-2026-f-faugere-l-equipe/1500000002693212/0:267,997:932-828-552-75/5f8e1.jpg",
+   "titre": "Ces joueurs qu'on n'attendait pas en 2026 - Marco Trungelliti, le plus âgé à intégrer le top 100 depuis cinquante ans : « Vingt ans pour y arriver, quel crétin ! »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/six-kings-slam/en-partant-de-chez-moi-jai-dit-je-vais-aller-chercher-les-6-millions-musetti-loutsider-qui-a-renonce-a-noel-pour-remporter-le-six-kings-slam-811885.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-30T22:22+00:00",
+   "image": null,
+   "titre": "« En partant de chez moi, j’ai dit: ‘je vais aller chercher les 6 millions’ » : Musetti, l’outsider qui a renoncé à Noël pour remporter le Six Kings Slam",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/i-left-home-saying-im-gonna-get-the-six-million-musetti-the-underdog-who-gave-up-christmas-to-win-the-six-kings-slam-868614.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-30T22:05+00:00",
+   "image": null,
+   "vo": "“I left home saying: I’m gonna get the six million”: Musetti, the underdog who gave up Christmas to win the Six Kings Slam",
+   "titre": "“I left home saying: I’m gonna get the six million”: Musetti, the underdog who gave up Christmas to win the Six Kings Slam",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/six-kings-slam/son-retour-sera-certainement-un-grand-defi-djokovic-inquiet-pour-le-genou-de-sinner-appelle-a-une-revision-du-calendrier-811856.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-30T21:43+00:00",
+   "image": null,
+   "titre": "« Son retour sera certainement un grand défi » : Djokovic inquiet pour le genou de Sinner, appelle à une révision du calendrier",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/six-kings-slam/6-millions-de-dollars-sur-un-tie-break-musetti-surmonte-ses-doubles-fautes-et-bat-djokovic-en-finale-du-six-kings-slam-811875.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-30T21:40+00:00",
+   "image": null,
+   "titre": "6 millions de dollars sur un tie-break : Musetti surmonte ses doubles fautes et bat Djokovic en finale du Six Kings Slam",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/6-million-on-a-tie-break-musetti-overcomes-his-double-faults-to-beat-djokovic-in-the-six-kings-slam-final-868610.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2026-12-30T21:28+00:00",
+   "image": null,
+   "vo": "$6 million on a tie-break: Musetti overcomes his double faults to beat Djokovic in the Six Kings Slam final",
+   "titre": "$6 million on a tie-break: Musetti overcomes his double faults to beat Djokovic in the Six Kings Slam final",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Lorenzo-musetti-resiste-au-retour-de-novak-djokovic-en-finale-du-six-kings-slam-et-rafle-la-mise-de-6-millions-de-dollars/1753937#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2026-12-30T21:26+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Lorenzo Musetti résiste au retour de Novak Djokovic en finale du Six Kings Slam et rafle la mise de 6 millions de dollars",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/six-kings-slam/quatre-breaks-et-un-coup-de-genie-alcaraz-ecrase-zverev-et-prend-la-troisieme-place-du-six-kings-slam-811866.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2026-12-30T21:00+00:00",
+   "image": null,
+   "titre": "Quatre breaks et un coup de génie : Alcaraz écrase Zverev et prend la troisième place du Six Kings Slam",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-ecrase-alexander-zverev-et-envoie-un-serieux-message-au-reste-du-circuit-je-suis-un-meilleur-joueur-quavant-ma-blessure",
    "source": "We Love Tennis",
@@ -64,15 +157,6 @@
    "date": "2026-12-30T17:52+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-sourire--1024x505.jpeg",
    "titre": "Alcaraz se prend pour Federer et fait joujou avec Zverev",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Ces-joueurs-qu-on-n-attendait-pas-en-2026-marco-trungelliti-le-plus-age-depuis-50-ans-a-integrer-le-top-100-vingt-ans-pour-y-arriver-quel-cretin/1752310#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-30T16:49+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/marco-trungelliti-a-roland-garros-en-mai-2026-f-faugere-l-equipe/1500000002693212/0:267,997:932-828-552-75/def9a.jpg",
-   "titre": "Ces joueurs qu'on n'attendait pas en 2026 - Marco Trungelliti, le plus âgé à intégrer le top 100 depuis cinquante ans : « Vingt ans pour y arriver, quel crétin ! »",
    "blessure": false
   },
   {
@@ -176,6 +260,16 @@
    "date": "2026-12-30T12:24+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-service-RG-1024x555.jpeg",
    "titre": "Jannik Sinner : « Ce que je me dis dans les moments cruciaux d’un match, quand la pression est très forte ? Je me rappelle que j’ai travaillé très dur et je me sens donc très sûr de moi »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.espn.com/espn/betting/story/_/id/50903752/wildest-bets-2026-longshots-favorites-parlays",
+   "source": "ESPN",
+   "langue": "en",
+   "date": "2026-12-30T12:24+00:00",
+   "image": null,
+   "vo": "Wildest bets of 2026: The long shots that hit and the favorites that didn't",
+   "titre": "Wildest bets of 2026: The long shots that hit and the favorites that didn't",
    "blessure": false
   },
   {
@@ -3646,102 +3740,6 @@
    "date": "2026-12-16T12:26+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Djokovic-1024x551.jpeg",
    "titre": "L’avis de Lucas Pouille sur Alcaraz et Sinner fait parler : « Djokovic n’est plus ce qu’il était en 2015, mais même ce Nole-là aurait du mal face à l’actuel »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50797679/ex-croatian-tennis-ceo-banned-18-years-corrupt-wild-cards",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-12-16T12:06+00:00",
-   "image": null,
-   "vo": "Former Croatian tennis CEO banned 18 years for giving corrupt wild cards",
-   "titre": "L'ancien PDG de la Fédération croate de tennis est banni pendant 18 ans pour avoir accordé des wild cards de manière frauduleuse",
-   "blessure": false,
-   "titre_fr": "L'ancien PDG de la Fédération croate de tennis est banni pendant 18 ans pour avoir accordé des wild cards de manière frauduleuse"
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/un-joueur-du-top-100-aide-par-rafael-nadal-il-ma-indique-les-points-que-je-devais-ameliorer-et-les-domaines-dans-lesquels-il-voyait-une-marge-de-progression-pour-mon-jeu",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T11:59+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/05/Nadal-conf-RG-2025-1024x564.jpeg",
-   "titre": "Un joueur du top 100 aidé par Rafael Nadal : « Il m’a indiqué les points que je devais améliorer et les domaines dans lesquels il voyait une marge de progression pour mon jeu »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/andy-murray-le-premier-jour-ou-jai-commence-a-entrainer-novak-djokovic-nous-avons-fait-un-footing-ensemble-et-mon-mollet-gauche-sest-crispe-au-bout-de-cinq-minutes-jav",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T11:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Murray-regard--1024x512.jpeg",
-   "titre": "Andy Murray : « Le premier jour où j’ai commencé à entraîner Novak Djokovic, nous avons fait un footing ensemble et mon mollet gauche s’est crispé au bout de cinq minutes. J’avais honte de dire quoi que ce soit, donc j’a",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-francais-arthur-cazaux-apres-son-retour-victorieux-le-but-est-datteindre-ce-classement-lannee-prochaine",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T10:53+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/10/Arthur-Cazaux-1024x555.jpeg",
-   "titre": "Le Français Arthur Cazaux après son retour victorieux : « Le but est d’atteindre ce classement l’année prochaine »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rick-macci-avertit-carlos-alcaraz-il-pourrait-bien-se-retrouver-aux-cotes-de-novak-djokovic-mais-le-tennis-est-un-sport-plus-physique-et-plus-exigeant-que-jamais-il-est-donc-plus-difficile-de-res",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T10:25+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-1024x552.jpeg",
-   "titre": "Rick Macci avertit Carlos Alcaraz : « Il pourrait bien se retrouver aux côtés de Novak Djokovic mais le tennis est un sport plus physique et plus exigeant que jamais, il est donc plus difficile de rester en bonne santé e",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/tennis-actu/coupe-du-grand-chelem/16-decembre-1990-le-jour-ou-pete-sampras-a-encaisse-ce-qui-etait-alors-le-plus-grand-prize-money-de-tous-les-temps-521400.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-16T10:00+00:00",
-   "image": null,
-   "titre": "16 décembre 1990 : le jour où Pete Sampras a encaissé ce qui était alors le plus grand prize money de tous les temps",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/former-croatian-tennis-chief-jovanoski-handed-18-year-ban-for-match-fixing/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-16T09:43+00:00",
-   "image": null,
-   "vo": "Former Croatian Tennis Chief Jovanoski Handed 18-Year Ban For Match-Fixing",
-   "titre": "L'ancien dirigeant du tennis croate Jovanoski écope d'une suspension de 18 ans pour matchs truqués",
-   "titre_fr": "L'ancien dirigeant du tennis croate Jovanoski écope d'une suspension de 18 ans pour matchs truqués",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-superbe-hommage-dun-joueur-du-top-30-a-la-legende-stan-wawrinka-tenir-tete-pendant-tant-dannees-a-roger-federer-rafael-nadal-et-novak-djokovic",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-16T09:29+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Wawrinka-Lyon-1024x553.jpg",
-   "titre": "Le superbe hommage d’un joueur du top 30 à la « légende » Stan Wawrinka : « Tenir tête pendant tant d’années à Roger Federer, Rafael Nadal et Novak Djokovic… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/mats-wilander-makes-coaching-recommendations-for-rafael-jodar/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-16T08:58+00:00",
-   "image": null,
-   "vo": "Mats Wilander Makes Coaching Recommendations For Rafael Jodar",
-   "titre": "Mats Wilander donne des conseils d’entraînement à Rafael Jodar",
-   "titre_fr": "Mats Wilander donne des conseils d’entraînement à Rafael Jodar",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/atp-actualite/onze-questions-que-vous-vous-posez-sur-brandon-nakashima-federer-virginie-b-nak-443791.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-16T08:25+00:00",
-   "image": null,
-   "titre": "Champion UTS, Next Gen ATP Finals, finale de Masters 1000 : tout ce que vous avez toujours voulu savoir sur Brandon Nakashima (sans prendre le temps de chercher)",
    "blessure": false
   }
  ]
