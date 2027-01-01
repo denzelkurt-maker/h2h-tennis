@@ -1,13 +1,13 @@
 {
- "date": "2026-12-31T16:20:02.800Z",
+ "date": "2027-01-01T12:56:41.281Z",
  "version_appli": "0.11.0",
  "passages": {
   "public": {
-   "duree_chargement_s": 2.466,
+   "duree_chargement_s": 3.596,
    "chiffres": {
     "version_appli": "0.11.0",
-    "matchs": 359884,
-    "joueurs": 11987,
+    "matchs": 359906,
+    "joueurs": 11989,
     "tournois": 10589,
     "doublons": 0,
     "complements_dechiffres": false,
@@ -42,20 +42,20 @@
     },
     "depuis_juin": {
      "Challenger tableau": {
-      "matchs": 4256,
-      "score_complet": 2340,
+      "matchs": 4257,
+      "score_complet": 2341,
       "stats": 0,
       "score_complet_pct": 55
      },
      "Challenger qualifications": {
-      "matchs": 3404,
-      "score_complet": 2030,
+      "matchs": 3407,
+      "score_complet": 2033,
       "stats": 0,
-      "score_complet_pct": 59.6
+      "score_complet_pct": 59.7
      },
      "ITF": {
-      "matchs": 10942,
-      "score_complet": 6322,
+      "matchs": 10956,
+      "score_complet": 6334,
       "stats": 0,
       "score_complet_pct": 57.8
      },
@@ -75,11 +75,11 @@
    }
   },
   "complet": {
-   "duree_chargement_s": 2.205,
+   "duree_chargement_s": 3.065,
    "chiffres": {
     "version_appli": "0.11.0",
-    "matchs": 360511,
-    "joueurs": 12011,
+    "matchs": 360542,
+    "joueurs": 12012,
     "tournois": 10594,
     "doublons": 0,
     "complements_dechiffres": true,
@@ -120,14 +120,14 @@
       "score_complet_pct": 99.9
      },
      "Challenger qualifications": {
-      "matchs": 3498,
-      "score_complet": 3485,
+      "matchs": 3500,
+      "score_complet": 3486,
       "stats": 2970,
       "score_complet_pct": 99.6
      },
      "ITF": {
-      "matchs": 11272,
-      "score_complet": 11235,
+      "matchs": 11297,
+      "score_complet": 11261,
       "stats": 4234,
       "score_complet_pct": 99.7
      },
