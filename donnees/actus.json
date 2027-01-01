@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T07:40+00:00",
+ "maj": "2027-01-01T16:56+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,55 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "ok, 41 articles",
+  "L'Équipe": "ok, 42 articles",
   "Tennis Majors": "ok, 19 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 17 articles",
+  "We Love Tennis": "ok, 11 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 18 articles",
-  "Ubitennis": "ok, 14 articles"
+  "Tennis Majors (EN)": "ok, 15 articles",
+  "Ubitennis": "ok, 12 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/ivan-cinkus-entraineur-darthur-fils-quand-vous-regardez-novak-djokovic-carlos-alcaraz-jannik-sinner-cest-comme-cela-quun-joueur-grandit",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T16:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Fils-decu-1-1024x499.jpeg",
+   "titre": "Ivan Cinkus, entraîneur d’Arthur Fils : « Quand vous regardez Novak Djokovic, Carlos Alcaraz, Jannik Sinner, c’est comme cela qu’un joueur grandit »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/holger-rune-quitte-nike-pour-une-autre-marque-avec-un-contrat-colossal-a-la-cle",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T15:46+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Rune-sourire-MC-2025-1024x611.jpeg",
+   "titre": "Holger Rune quitte Nike pour une autre marque avec un contrat colossal à la clé",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Passer-un-nouveau-cap-sans-plier-sous-la-pression-le-defi-d-arthur-fils-pour-la-saison-2027/1753965#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-01T15:33+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-fils-aux-finales-atp-de-turin-en-novembre-f-faugere-l-equipe/1500000002693372/0:0,1998:1332-828-552-75/0fbfa.jpg",
+   "titre": "Passer un nouveau cap sans plier sous la pression, le défi d'Arthur Fils pour la saison 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/le-conseil-de-carlos-alcaraz-a-jannik-sinner-absent-depuis-six-mois-personnellement-cest-ce-qui-ma-le-plus-aide-quand-je-ne-pouvais-pas-jouer",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T15:22+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Alcaraz-Sinner-2.jpeg",
+   "titre": "Le conseil de Carlos Alcaraz à Jannik Sinner, absent depuis six mois : « Personnellement, c’est ce qui m’a le plus aidé quand je ne pouvais pas jouer »",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/fr/open-australie-actualite/1er-janvier-1973-le-jour-ou-margaret-court-a-etabli-un-record-en-remportant-lopen-daustralie-pour-la-11e-fois-525286.html",
    "source": "Tennis Majors",
@@ -38,12 +74,157 @@
    "blessure": false
   },
   {
+   "lien": "https://www.tennismajors.com/atp/tsitsipas-united-cup-2027-shoulder-return-868631.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-01T14:20+00:00",
+   "image": null,
+   "vo": "“I can compete and play”: Tsitsipas set for United Cup return after shoulder injury",
+   "titre": "« Je peux concourir et jouer » : Tsitsipas prêt à faire son retour à l'United Cup après sa blessure à l'épaule",
+   "titre_fr": "« Je peux concourir et jouer » : Tsitsipas prêt à faire son retour à l'United Cup après sa blessure à l'épaule",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/laveu-de-lorenzo-musetti-a-propos-de-novak-djokovic-il-y-avait-une-sorte-de-fantome-de-ce-qui-setait-passe-la-derniere-fois",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T13:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-Musetti-abandon-1024x486.jpeg",
+   "titre": "L’aveu de Lorenzo Musetti à propos de Novak Djokovic : « Il y avait une sorte de fantôme de ce qui s’était passé la dernière fois… »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/tommy-haas-pessimiste-pour-jannik-sinner-dapres-les-dernieres-informations-dont-je-dispose-il-ne-devrait-probablement-pas-faire-son-retour-avant-cette-date",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T12:42+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-29-at-17.02.19-1024x548.jpeg",
+   "titre": "Tommy Haas pessimiste pour Jannik Sinner : « D’après les dernières informations dont je dispose, il ne devrait probablement pas faire son retour avant cette date »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/for-me-it-all-started-in-australia-jodar-returns-as-a-top-10-player-868720.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-01T12:34+00:00",
+   "image": null,
+   "vo": "“For me it all started in Australia”: Jodar returns as a top-10 player",
+   "titre": "« Pour moi, tout a commencé en Australie » : Jodar revient parmi les 10 meilleurs joueurs",
+   "titre_fr": "« Pour moi, tout a commencé en Australie » : Jodar revient parmi les 10 meilleurs joueurs",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/greg-rusedski-sur-novak-djokovic-presque-tous-les-joueurs-a-qui-nous-avons-parle-ont-dit-la-meme-chose-et-qui-aurait-parie-lan-dernier-qualexander-zverev-finirait-numero-1-mondial-et-quil-r",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T12:10+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Djokovic-RG-2026-1024x543.jpeg",
+   "titre": "Greg Rusedski sur Novak Djokovic : « Presque tous les joueurs à qui nous avons parlé ont dit la même chose. Et qui aurait parié l’an dernier qu’Alexander Zverev finirait numéro 1 mondial et qu’il remporterait deux titres",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/united-cup/tsitsipas-affiche-de-grandes-ambitions-pour-cette-nouvelle-saison-je-suis-convaincu-de-pouvoir-evoluer-a-un-tres-haut-niveau-face-aux-meilleurs-joueurs-du-monde",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T11:37+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/03/Tsitsipas-victoire-raquette-1024x519.jpg",
+   "titre": "Tsitsipas affiche de grandes ambitions pour cette nouvelle saison : « Je suis convaincu de pouvoir évoluer à un très haut niveau face aux meilleurs joueurs du monde »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/macci-previent-ferrero-au-sujet-de-shelton-apprendre-un-nouveau-revers-est-un-processus-difficile",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T11:10+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Shelton-revers--1024x532.jpeg",
+   "titre": "Macci prévient Ferrero au sujet de Shelton : « Apprendre un nouveau revers est un processus difficile »",
+   "blessure": false
+  },
+  {
    "lien": "https://www.lequipe.fr/Tennis/Actualites/Les-10-evenements-marquants-de-2027-arthur-fils-est-tres-attendu-a-roland-garros/1754056#at_medium=RSS_feeds",
    "source": "L'Équipe",
    "langue": "fr",
-   "date": "2027-01-01T06:10+00:00",
+   "date": "2027-01-01T11:02+00:00",
    "image": "https://medias.lequipe.fr/img-photo-jpg/depuis-ses-debuts-a-roland-garros-en-2023-arthur-fils-n-y-a-remporte-que-deux-matches-j-b-autissier-l-equipe/1500000002693619/0:0,2000:1333-828-552-75/af420.jpg",
    "titre": "Les 10 événements marquants de 2027 : Arthur Fils est très attendu à Roland-Garros",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/1100-straight-weeks-in-the-top-100-only-federer-stands-between-djokovic-and-the-record-868702.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-01T10:46+00:00",
+   "image": null,
+   "vo": "1,100 straight weeks in the top 100: only Federer stands between Djokovic and the record",
+   "titre": "1 100 semaines consécutives dans le top 100 : seul Federer se tient entre Djokovic et le record",
+   "titre_fr": "1 100 semaines consécutives dans le top 100 : seul Federer se tient entre Djokovic et le record",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/brisbane-international-atp-250/brisbane-atp-draw-zverev-starts-with-vallejo-halys-faces-rinderknech-in-round-one-868723.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-01T10:16+00:00",
+   "image": null,
+   "vo": "Brisbane ATP draw: Zverev starts with Vallejo, Halys faces Rinderknech in round one",
+   "titre": "Tirage au sort de l'ATP de Brisbane : Zverev débute contre Vallejo, Halys affronte Rinderknech au premier tour",
+   "titre_fr": "Tirage au sort de l'ATP de Brisbane : Zverev débute contre Vallejo, Halys affronte Rinderknech au premier tour",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Alexander-zverev-lancera-sa-saison-a-brisbane-contre-le-paraguayen-daniel-vallejo/1754100#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-01T09:12+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/alexander-zverev-lors-des-dernieres-finales-atp-en-novembre-a-turin-f-faugere-l-equipe/1500000002693731/0:0,2000:1333-828-552-75/379f9.jpg",
+   "titre": "Alexander Zverev lancera sa saison à Brisbane contre le Paraguayen Daniel Vallejo",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/united-cup/shelton-recadre-un-journaliste-je-ne-sais-pas-mec-je-viens-de-faire-25-heures-de-voyage",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T09:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Ben-Shelton-1024x512.jpeg",
+   "titre": "Shelton recadre un journaliste : « Je ne sais pas mec, je viens de faire 25 heures de voyage »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Ces-joueurs-qu-on-n-attendait-pas-en-2026-arthur-fery-le-chasseur-d-etapes/1750602#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-01T08:59+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Ces joueurs qu'on n'attendait pas en 2026 : Arthur Féry, le chasseur d'étapes",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/its-not-looking-likely-haas-does-not-expect-sinner-at-indian-wells-in-march-868705.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-01T08:48+00:00",
+   "image": null,
+   "vo": "“It’s not looking likely”: Haas does not expect Sinner at Indian Wells in March",
+   "titre": "« Cela ne semble pas probable » : Haas ne s'attend pas à voir Sinner à Indian Wells en mars",
+   "titre_fr": "« Cela ne semble pas probable » : Haas ne s'attend pas à voir Sinner à Indian Wells en mars",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/federer-donne-rendez-vous-a-ses-fans-jai-hate-de-decouvrir-ce-que-2027-nous-reserve",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T08:45+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Federer-639-2-2-1024x601.jpg",
+   "titre": "Federer donne rendez-vous à ses fans : « J’ai hâte de découvrir ce que 2027 nous réserve »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/djokovic-nous-souhaite-la-bonne-annee-a-sa-maniere-et-ca-vaut-le-detour",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T08:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Djokovic-conf-1024x529.jpg",
+   "titre": "Djokovic nous souhaite la bonne année à sa manière… et ça vaut le détour !",
    "blessure": false
   },
   {
@@ -118,15 +299,6 @@
    "date": "2026-12-31T16:47+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Sinner-Alcaraz-1024x555.jpeg",
    "titre": "Mark Philippoussis : « Quand vous jouez contre Sinner ou Alcaraz, vous ne pouvez pas attendre qu’ils fassent une faute sur un point important »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Ces-joueurs-qu-on-n-attendait-pas-en-2026-arthur-fery-le-chasseur-d-etapes/1750602#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-31T16:40+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Ces joueurs qu'on n'attendait pas en 2026 : Arthur Féry, le chasseur d'étapes",
    "blessure": false
   },
   {
@@ -431,17 +603,6 @@
    "date": "2026-12-31T07:01+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Musetti-cri-Lyon-1024x536.jpg",
    "titre": "Musetti, après avoir battu Djokovic et touché le jackpot : « Je suis parti de chez moi juste avant Noël en disant à ma copine et mes parents : ‘Je vais décrocher les six millions de dollars’ »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/tsitsipas-united-cup-2027-shoulder-return-868631.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-31T05:44+00:00",
-   "image": null,
-   "vo": "“I can compete and play”: Tsitsipas set for United Cup return after shoulder injury",
-   "titre": "« Je peux concourir et jouer » : Tsitsipas prêt à faire son retour à l'United Cup après sa blessure à l'épaule",
-   "titre_fr": "« Je peux concourir et jouer » : Tsitsipas prêt à faire son retour à l'United Cup après sa blessure à l'épaule",
    "blessure": true
   },
   {
@@ -3603,161 +3764,6 @@
    "date": "2026-12-18T17:15+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Rublev-5402-1024x552.jpg",
    "titre": "Rublev : « Si on se base sur les chiffres, c’est l’une des pires saisons de ma carrière. Mais je suis plutôt fier de moi »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/une-jeune-pepite-du-circuit-previent-alcaraz-sinner-zverev-et-les-autres-je-veux-remporter-roland-garros-et-devenir-numero-1-mondial",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T16:57+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Alcaraz-Sinner-RG-2025-1024x494.jpeg",
-   "titre": "Une jeune pépite du circuit prévient Alcaraz, Sinner, Zverev et les autres : « Je veux remporter Roland-Garros et devenir numéro 1 mondial »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/daniil-medvedev-si-carlos-alcaraz-navait-pas-ete-blesse-alexander-zverev-serait-il-numero-un-aujourdhui-tres-probablement-pas-mais-dans-le-sport-il-ny-a-pas-de",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T16:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-Alcaraz--1024x512.jpeg",
-   "titre": "Daniil Medvedev : « Si Carlos Alcaraz n’avait pas été blessé, Alexander Zverev serait-il numéro un aujourd’hui ? Très probablement pas. Mais dans le sport, il n’y a pas de… »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Toujours-blesse-a-un-coude-matteo-berrettini-declare-forfait-pour-l-open-d-australie/1751860#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-18T16:10+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/matteo-berrettini-ne-disputera-pas-l-open-d-australie-en-janvier-prochain-a-reau-l-equipe/1500000002679121/0:0,1999:1333-828-552-75/eeb50.jpg",
-   "titre": "Toujours blessé à un coude, Matteo Berrettini déclare forfait pour l'Open d'Australie",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Carlos-alcaraz-jannik-sinner-rafael-jodar-l-atp-revele-a-qui-reviennent-ses-awards-pour-2026/1751851#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-18T15:51+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/avant-cette-annee-rafael-jodar-n-avait-jamais-joue-sur-le-circuit-principal-le-voila-10e-mondial-et-logiquement-elu-revelation-de-l-annee-f-faugere-l-equipe/1500000002679107/0:0,2000:1333-828-552-75/af96f.jpg",
-   "titre": "Carlos Alcaraz, Jannik Sinner, Rafael Jodar... : l'ATP révèle à qui reviennent ses awards pour 2026",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-reaction-dalcaraz-apres-avoir-devance-wawrinka-monfils-et-ruud-cest-un-trophee-incroyable-pour-moi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T15:46+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-sourire-presse-conf-1024x556.jpeg",
-   "titre": "La réaction d’Alcaraz après avoir devancé Wawrinka, Monfils et Ruud : « C’est un trophée incroyable pour moi »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/encore-un-trophee-pour-carlos-alcaraz",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T15:24+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Alcaraz-public-1024x455.jpeg",
-   "titre": "Encore un trophée pour Carlos Alcaraz",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/australian-open-awards-wildcards-for-2027-as-nick-kyrgios-missed-out/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-18T14:59+00:00",
-   "image": null,
-   "vo": "Australian Open Awards Wildcards For 2027 As Nick Kyrgios Missed Out",
-   "titre": "L'Open d'Australie attribue des wild-cards pour 2027, Nick Kyrgios n'en bénéficiant pas",
-   "titre_fr": "L'Open d'Australie attribue des wild-cards pour 2027, Nick Kyrgios n'en bénéficiant pas",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alex-corretja-hallucine-sur-le-nouveau-phenomene-du-circuit-je-nai-jamais-rien-vu-de-tel-je-narrive-pas-a-comprendre-comment-il-a-pu-faire-cela-en-une-seule-saison",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T14:30+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/06/Corretja-1024x682.jpeg",
-   "titre": "Alex Corretja hallucine sur le nouveau phénomène du circuit : « Je n’ai jamais rien vu de tel. Je n’arrive pas à comprendre comment il a pu faire cela en une seule saison »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/jannik-sinner-inquiete-les-experts-ce-qui-est-vraiment-difficile-pour-lui-cest-que-son-cas-est-different-de-celui-de-carlos-alcaraz-il-va-pratiquement-devoir-repartir-de-zero",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T13:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Sinner-wim-1024x543.jpeg",
-   "titre": "Jannik Sinner inquiète les experts : « Ce qui est vraiment difficile pour lui, c’est que son cas est différent de celui de Carlos Alcaraz. Il va pratiquement devoir repartir de zéro »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/mats-wilander-sur-celui-dont-tout-le-monde-parle-apres-alcaraz-sinner-et-zverev-il-dispose-de-nombreux-atouts-mais-sa-technique-nest-pas-geniale",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T12:43+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/09/Wilander-USO-2023-1-1024x599.jpeg",
-   "titre": "Mats Wilander sur celui dont tout le monde parle après Alcaraz, Sinner et Zverev : « Il dispose de nombreux atouts, mais sa technique n’est pas géniale »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/matteo-berrettini-maudit-comme-jamais-sexplique-apres-son-nouveau-forfait-cest-avec-regret-que-je-vous-annonce-que-je-ne-participerai-pas-a-lopen-daustralie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T12:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/Berrettini-maudit-1024x555.jpeg",
-   "titre": "Matteo Berrettini, maudit comme jamais, s’explique après son nouveau forfait : « C’est avec regret que je vous annonce que je ne participerai pas à l’Open d’Australie »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/premier-forfait-important-et-cruel-pour-lopen-daustralie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T11:12+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/01/Court-central-Open-Australie-2024-ambiance-1024x683.jpeg",
-   "titre": "Premier forfait important et cruel pour l’Open d’Australie",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/wta/rennae-stubbs-croit-au-retour-de-cette-ancienne-numero-une-mondiale-en-2027-pour-moi-parmi-toutes-les-joueuses-elle-est-certainement-celle-qui-va-le-plus-apprecier-cette-intersaison",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T10:54+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Stubbs-1024x719.jpg",
-   "titre": "Rennae Stubbs croit au retour de cette ancienne numéro une mondiale en 2027 : « Pour moi, parmi toutes les joueuses, elle est certainement celle qui va le plus apprécier cette intersaison »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/kyrgios-prive-de-wild-card-a-lopen-daustralie-honnetement-je-me-fiche-completement-de-ce-que-les-gens-attendent-de-moi-je-vous-garantis-que-je-resterai-dans-lhistoire",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T09:49+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/08/Kyrgios-USO-2022-1024x537.jpeg",
-   "titre": "Kyrgios privé de Wild-Card à l’Open d’Australie : « Honnêtement, je me fiche complètement de ce que les gens attendent de moi. Je vous garantis que je resterai dans l’histoire…»",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/les-temps-sont-durs-pour-daniil-medvedev-en-europe-je-voyage-toujours-en-classe-economique-ou-avec-easyjet",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T09:10+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Medvedev-conf-1024x584.jpeg",
-   "titre": "Les temps sont durs pour Daniil Medvedev : « En Europe, je voyage toujours en classe économique ou avec EasyJet »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/wta-actualite/18-decembre-1982-le-jour-ou-chris-evert-a-inflige-deux-roues-de-velo-a-tracy-austin-522063.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-18T09:00+00:00",
-   "image": null,
-   "titre": "18 décembre 1982 : le jour où Chris Evert a infligé deux roues de vélo à Tracy Austin",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Pas-d-invitation-a-l-open-d-australie-pour-nick-kyrgios/1751742#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-18T08:39+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/nick-kyrgios-a-fait-sa-derniere-apparition-a-l-open-d-australie-en-2025-p-lahalle-l-equipe/1500000002678806/432:105,1753:986-828-552-75/90bc6.jpg",
-   "titre": "Pas d'invitation à l'Open d'Australie pour Nick Kyrgios",
    "blessure": false
   }
  ]
