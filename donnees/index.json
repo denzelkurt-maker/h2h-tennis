@@ -1,11 +1,11 @@
 {
  "actus.json": {
-  "octets": 232821,
-  "empreinte": "32017f352fd2"
+  "octets": 232525,
+  "empreinte": "ecd236b615b2"
  },
  "cito-2026.json": {
-  "octets": 618810,
-  "empreinte": "7ab3259285f8"
+  "octets": 619338,
+  "empreinte": "d55f04c7da6c"
  },
  "classement.json": {
   "octets": 135098,
@@ -39,69 +39,25 @@
   "octets": 324378,
   "empreinte": "72e8b29148d1"
  },
- "double-2026-01.json": {
-  "octets": 40366,
-  "empreinte": "dcd78dff9014"
- },
- "double-2026-02.json": {
-  "octets": 30634,
-  "empreinte": "bd3aba0bc8a2"
- },
- "double-2026-03.json": {
-  "octets": 34352,
-  "empreinte": "11ac7acb9bfb"
- },
- "double-2026-04.json": {
-  "octets": 32536,
-  "empreinte": "d42c8b7056b7"
- },
- "double-2026-05.json": {
-  "octets": 29488,
-  "empreinte": "327b384f04a3"
- },
- "double-2026-06.json": {
-  "octets": 36552,
-  "empreinte": "c1557c69ebff"
- },
- "double-2026-07.json": {
-  "octets": 29008,
-  "empreinte": "9de90b3908d5"
- },
- "double-2026-08.json": {
-  "octets": 28142,
-  "empreinte": "34e3ebc6b1d1"
- },
- "double-2026-09.json": {
-  "octets": 30021,
-  "empreinte": "18a8f534d2f5"
- },
- "double-2026-10.json": {
-  "octets": 30278,
-  "empreinte": "3fd7b5b60bff"
- },
- "double-2026-11.json": {
-  "octets": 36465,
-  "empreinte": "d03986753b54"
- },
- "double-2026-12.json": {
-  "octets": 10285,
-  "empreinte": "6708d5c18bfb"
+ "double-2026.json": {
+  "octets": 371019,
+  "empreinte": "3f7df00b9698"
  },
  "joueurs-historique.json": {
   "octets": 621241,
   "empreinte": "7a514f692aa9"
  },
  "joueurs-recents.json": {
-  "octets": 50549,
-  "empreinte": "c3c7d5ab23ea"
+  "octets": 50647,
+  "empreinte": "63d1dc4efc98"
  },
  "photos.json": {
   "octets": 526524,
-  "empreinte": "9ff61522d10d"
+  "empreinte": "db67d031f81a"
  },
  "programme.json": {
-  "octets": 37435,
-  "empreinte": "9e149fdd3053"
+  "octets": 40570,
+  "empreinte": "d46e9ec155b9"
  },
  "simple-2011.json": {
   "octets": 492691,
@@ -163,53 +119,9 @@
   "octets": 1685363,
   "empreinte": "3dbd0e1bb192"
  },
- "simple-2026-01.json": {
-  "octets": 106443,
-  "empreinte": "b8b214f1baf3"
- },
- "simple-2026-02.json": {
-  "octets": 133313,
-  "empreinte": "b63d870ed0b7"
- },
- "simple-2026-03.json": {
-  "octets": 164979,
-  "empreinte": "60f6d70b5d5d"
- },
- "simple-2026-04.json": {
-  "octets": 132168,
-  "empreinte": "9fc0d20955c9"
- },
- "simple-2026-05.json": {
-  "octets": 159208,
-  "empreinte": "312b7f4e213e"
- },
- "simple-2026-06.json": {
-  "octets": 236344,
-  "empreinte": "74d2c4c61d93"
- },
- "simple-2026-07.json": {
-  "octets": 196494,
-  "empreinte": "2bc1b91625e8"
- },
- "simple-2026-08.json": {
-  "octets": 206365,
-  "empreinte": "c8dec9c30e36"
- },
- "simple-2026-09.json": {
-  "octets": 197782,
-  "empreinte": "2305fbd31422"
- },
- "simple-2026-10.json": {
-  "octets": 188634,
-  "empreinte": "e6eb088fbe65"
- },
- "simple-2026-11.json": {
-  "octets": 200877,
-  "empreinte": "01d97a62f813"
- },
- "simple-2026-12.json": {
-  "octets": 93368,
-  "empreinte": "f9641f289bd2"
+ "simple-2026.json": {
+  "octets": 2050322,
+  "empreinte": "3f08a6757b2f"
  },
  "stats-simple-2011.json": {
   "octets": 650600,
@@ -271,32 +183,12 @@
   "octets": 2160762,
   "empreinte": "db1d71245f99"
  },
- "stats-simple-2026-01.json": {
-  "octets": 138885,
-  "empreinte": "a7bcfa1677c0"
- },
- "stats-simple-2026-02.json": {
-  "octets": 173516,
-  "empreinte": "d0ba0c0509aa"
- },
- "stats-simple-2026-03.json": {
-  "octets": 214867,
-  "empreinte": "fb0f87bdfdfd"
- },
- "stats-simple-2026-04.json": {
-  "octets": 172006,
-  "empreinte": "b9905f1ca4d7"
- },
- "stats-simple-2026-05.json": {
-  "octets": 203796,
-  "empreinte": "400014294ad0"
- },
- "stats-simple-2026-06.json": {
-  "octets": 60949,
-  "empreinte": "94b53f4115dd"
+ "stats-simple-2026.json": {
+  "octets": 1046561,
+  "empreinte": "1f9461d8662d"
  },
  "tml-2026.json": {
-  "octets": 304754,
-  "empreinte": "793d41e5b3ee"
+  "octets": 304738,
+  "empreinte": "569c3146927b"
  }
 }
