@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T23:55+00:00",
+ "maj": "2027-01-01T07:40+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -18,7 +18,7 @@
   "L'Équipe": "ok, 41 articles",
   "Tennis Majors": "ok, 19 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 18 articles",
+  "We Love Tennis": "ok, 17 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 18 articles",
@@ -28,6 +28,44 @@
   "Ubitennis": "ok, 14 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/1er-janvier-1973-le-jour-ou-margaret-court-a-etabli-un-record-en-remportant-lopen-daustralie-pour-la-11e-fois-525286.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2027-01-01T14:22+00:00",
+   "image": null,
+   "titre": "1er janvier 1973 : le jour où Margaret Court a établi un record en remportant l’Open d’Australie pour la 11e fois",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Les-10-evenements-marquants-de-2027-arthur-fils-est-tres-attendu-a-roland-garros/1754056#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-01T06:10+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/depuis-ses-debuts-a-roland-garros-en-2023-arthur-fils-n-y-a-remporte-que-deux-matches-j-b-autissier-l-equipe/1500000002693619/0:0,2000:1333-828-552-75/af420.jpg",
+   "titre": "Les 10 événements marquants de 2027 : Arthur Fils est très attendu à Roland-Garros",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Formats-equipes-tetes-d-affiches-tout-savoir-avant-le-debut-de-la-united-cup/1753973#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-01T06:05+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Format, équipes, têtes d'affiche : tout savoir avant le début de la United Cup",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/wta-tour-news/january-1-1998-the-day-tennis-legend-helen-wills-passed-away-at-the-age-of-92-525187.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-01T05:30+00:00",
+   "image": null,
+   "vo": "January 1, 1998: The day tennis legend Helen Wills passed away at the age of 92",
+   "titre": "1er janvier 1998 : décès de la légende du tennis Helen Wills à l'âge de 92 ans",
+   "titre_fr": "1er janvier 1998 : décès de la légende du tennis Helen Wills à l'âge de 92 ans",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/le-blog-de-la-redac/toute-la-redaction-de-we-love-tennis-vous-souhaite-une-tres-belle-annee-2027",
    "source": "We Love Tennis",
@@ -3720,44 +3758,6 @@
    "date": "2026-12-18T08:39+00:00",
    "image": "https://medias.lequipe.fr/img-photo-jpg/nick-kyrgios-a-fait-sa-derniere-apparition-a-l-open-d-australie-en-2025-p-lahalle-l-equipe/1500000002678806/432:105,1753:986-828-552-75/90bc6.jpg",
    "titre": "Pas d'invitation à l'Open d'Australie pour Nick Kyrgios",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lincroyable-anecdote-de-toni-nadal-a-propos-de-rafa-je-lui-ai-demande-comment-il-avait-pu-ne-pas-se-rendre-compte-que-sa-raquette-etait-cassee-il-ma-repondu-jai-tel",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T08:19+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/05/Toni-Nadal-1024x555.jpeg",
-   "titre": "L’incroyable anecdote de Toni Nadal à propos de Rafa : « Je lui ai demandé comment il avait pu ne pas se rendre compte que sa raquette était cassée. Il m’a répondu : “J’ai tellement l’habitude de m’en prendre à moi-même ",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/wta-tour-news/december-18-1982-the-day-chris-evert-double-bagelled-tracy-austin-521900.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-18T08:00+00:00",
-   "image": null,
-   "vo": "December 18, 1982: The day Chris Evert double-bagelled Tracy Austin",
-   "titre": "18 décembre 1982 : le jour où Chris Evert a battu Tracy Austin 6-0, 6-0",
-   "blessure": false,
-   "titre_fr": "18 décembre 1982 : le jour où Chris Evert a battu Tracy Austin 6-0, 6-0"
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/dominic-thiem-a-failli-ne-pas-remporter-lus-open-2020-au-debut-je-narrivais-pas-a-gerer-la-situation-javais-envie-de-rentrer-chez-moi-cetait-tout-simplement-un-choc",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T07:47+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/01/Zverev-Thiem-trofeo-01-e1670436085175-1024x535.jpg",
-   "titre": "Dominic Thiem a failli ne pas remporter l’US Open 2020 : « Au début, je n’arrivais pas à gérer la situation, j’avais envie de rentrer chez moi. C’était tout simplement un choc de jouer dans cet incroyable stade vide »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/carlos-alcaraz-devoile-son-secret-je-deteste-tellement-perdre-que-lorsque-je-commence-a-traverser-un-moment-difficile-que-je-commence-a-etre-mene-je-trouve-les-ressources-pour-revenir-dans-le-m",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T07:16+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-public-1-1024x510.jpeg",
-   "titre": "Carlos Alcaraz dévoile son secret : « Je déteste tellement perdre que, lorsque je commence à traverser un moment difficile, que je commence à être mené, je trouve les ressources pour revenir dans le match ou renverser la",
    "blessure": false
   }
  ]
