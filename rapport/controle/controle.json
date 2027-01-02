@@ -1,12 +1,12 @@
 {
- "date": "2027-01-01T16:37:28.488Z",
+ "date": "2027-01-02T11:36:42.571Z",
  "version_appli": "0.11.0",
  "passages": {
   "public": {
-   "duree_chargement_s": 3.754,
+   "duree_chargement_s": 2.961,
    "chiffres": {
     "version_appli": "0.11.0",
-    "matchs": 359906,
+    "matchs": 359908,
     "joueurs": 11989,
     "tournois": 10589,
     "doublons": 0,
@@ -54,7 +54,7 @@
       "score_complet_pct": 59.7
      },
      "ITF": {
-      "matchs": 10956,
+      "matchs": 10958,
       "score_complet": 6334,
       "stats": 0,
       "score_complet_pct": 57.8
@@ -75,12 +75,12 @@
    }
   },
   "complet": {
-   "duree_chargement_s": 3.089,
+   "duree_chargement_s": 2.54,
    "chiffres": {
     "version_appli": "0.11.0",
-    "matchs": 360542,
+    "matchs": 360554,
     "joueurs": 12012,
-    "tournois": 10594,
+    "tournois": 10595,
     "doublons": 0,
     "complements_dechiffres": true,
     "classement": {
@@ -132,9 +132,9 @@
       "score_complet_pct": 99.7
      },
      "ATP qualifications": {
-      "matchs": 777,
-      "score_complet": 775,
-      "stats": 754,
+      "matchs": 789,
+      "score_complet": 787,
+      "stats": 766,
       "score_complet_pct": 99.7
      },
      "ATP tableau": {
