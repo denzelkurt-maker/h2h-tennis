@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-01T16:56+00:00",
+ "maj": "2027-01-02T00:12+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,146 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "ok, 42 articles",
-  "Tennis Majors": "ok, 19 articles",
+  "L'Équipe": "ok, 41 articles",
+  "Tennis Majors": "ok, 18 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 11 articles",
+  "We Love Tennis": "ok, 12 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 15 articles",
+  "Tennis Majors (EN)": "ok, 13 articles",
   "Ubitennis": "ok, 12 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Passer-un-nouveau-cap-sans-plier-sous-la-pression-le-defi-d-arthur-fils-pour-la-saison-2027/1753965#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-01T22:48+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-fils-aux-finales-atp-de-turin-en-novembre-f-faugere-l-equipe/1500000002693372/0:0,3892:2595-828-552-75/42c3d.jpg",
+   "titre": "Passer un nouveau cap sans plier sous la pression, le défi d'Arthur Fils pour la saison 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/i-have-the-game-to-beat-him-auger-aliassime-seeks-a-first-win-over-cobolli-868719.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-01T21:55+00:00",
+   "image": null,
+   "vo": "“I have the game to beat him”: Auger-Aliassime seeks a first win over Cobolli",
+   "titre": "« J'ai le jeu pour le battre » : Auger-Aliassime vise une première victoire contre Cobolli",
+   "titre_fr": "« J'ai le jeu pour le battre » : Auger-Aliassime vise une première victoire contre Cobolli",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Pierre-hugues-herbert-va-continuer-de-jouer-en-simple-et-en-double-en-2027-et-sera-associe-a-quentin-halys/1754229#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-01T21:45+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/quentin-halys-et-pierre-hugues-herbert-ont-remporte-le-rolex-paris-masters-2026-p-lahalle-l-equipe/1500000002693956/0:0,2000:1333-828-552-75/3c849.jpg",
+   "titre": "Pierre-Hugues Herbert va continuer de jouer en simple et en double en 2027 et sera associé à Quentin Halys",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Formats-equipes-tetes-d-affiches-tout-savoir-avant-le-debut-de-la-united-cup/1753973#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-01T21:33+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Format, équipes, têtes d'affiche : tout savoir avant le début de la United Cup",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/even-more-energy-than-me-maestrelli-24-on-his-training-week-with-djokovic-39-868746.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-01T20:58+00:00",
+   "image": null,
+   "vo": "“Even more energy than me”: Maestrelli, 24, on his training week with Djokovic, 39",
+   "titre": "« Encore plus d'énergie que moi » : Maestrelli, 24 ans, sur sa semaine d'entraînement avec Djokovic, 39 ans",
+   "titre_fr": "« Encore plus d'énergie que moi » : Maestrelli, 24 ans, sur sa semaine d'entraînement avec Djokovic, 39 ans",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/at-around-70-80-percent-of-his-potential-for-fils-the-top-5-is-the-next-step-868745.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-01T20:32+00:00",
+   "image": null,
+   "vo": "“At around 70, 80 percent of his potential”: for Fils, the top 5 is the next step",
+   "titre": "« À environ 70, 80 % de son potentiel » : pour Fils, le top 5 est la prochaine étape",
+   "titre_fr": "« À environ 70, 80 % de son potentiel » : pour Fils, le top 5 est la prochaine étape",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/constantly-bombarded-with-tournaments-tsitsipas-takes-his-turn-in-the-calendar-debate-868744.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-01T19:52+00:00",
+   "image": null,
+   "vo": "“Constantly bombarded with tournaments”: Tsitsipas takes his turn in the calendar debate",
+   "titre": "« Constamment bombardé de tournois » : Tsitsipas prend part au débat sur le calendrier",
+   "titre_fr": "« Constamment bombardé de tournois » : Tsitsipas prend part au débat sur le calendrier",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/wta-tour-news/ill-go-out-there-to-win-giorgi-sets-her-comeback-for-monastir-in-january-867677.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-01T18:47+00:00",
+   "image": null,
+   "vo": "“I’ll go out there to win”: Giorgi sets her comeback for Monastir in January",
+   "titre": "« Je vais y aller pour gagner » : Giorgi prévoit son retour à Monastir en janvier",
+   "titre_fr": "« Je vais y aller pour gagner » : Giorgi prévoit son retour à Monastir en janvier",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Ces-joueurs-qu-on-n-attendait-pas-en-2026-arthur-fery-le-chasseur-d-etapes/1750602#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-01T18:03+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Ces joueurs qu'on n'attendait pas en 2026 : Arthur Féry, le chasseur d'étapes",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/zverev-sechement-battu-par-djokovic-et-alcaraz-je-mentraine-beaucoup-plus-physiquement-que-les-autres-joueurs-pendant-lintersaison",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T17:48+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alexander-Zverev-1024x555.jpeg",
+   "titre": "Zverev, sèchement battu par Djokovic et Alcaraz : « Je m’entraîne beaucoup plus physiquement que les autres joueurs pendant l’intersaison »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/richard-gasquet-sur-arthur-fils-il-a-plus-de-leviers-que-moi-a-lepoque-ou-il-y-avait-deja-nadal-et-federer-puis-djokovic-qui-arrivait",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T17:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Gasquet-e1753276611928-1024x567.jpg",
+   "titre": "Richard Gasquet sur Arthur Fils : « Il a plus de leviers que moi à l’époque, où il y avait déjà Nadal et Federer, puis Djokovic qui arrivait »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/la-reaction-de-rune-apres-avoir-quitte-nike-pour-signer-un-enorme-contrat-la-plupart-des-gens-sont-la-pour-toi-quand-tu-reussis-et-que-tout-va-bien-mais-cest-quand-tu-traverses-une-perio",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-01T16:57+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/03/Rune-IW-victoire-2025-1024x550.jpeg",
+   "titre": "La réaction de Rune après avoir quitté Nike pour signer un énorme contrat : « La plupart des gens sont là pour toi quand tu réussis et que tout va bien, mais c’est quand tu traverses une période difficile que tu vois qui",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/La-croatie-et-la-suisse-s-imposent-lors-de-la-premiere-journee-de-la-united-cup/1754153#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-01T16:45+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "La Croatie et la Suisse s'imposent lors de la première journée de la United Cup",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/ivan-cinkus-entraineur-darthur-fils-quand-vous-regardez-novak-djokovic-carlos-alcaraz-jannik-sinner-cest-comme-cela-quun-joueur-grandit",
    "source": "We Love Tennis",
@@ -38,21 +165,23 @@
    "blessure": false
   },
   {
+   "lien": "https://www.tennismajors.com/atp/united-cup-atp/cramps-all-over-my-body-hurkacz-loses-to-no-147-kym-as-poland-falls-to-switzerland-868751.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-01T15:51+00:00",
+   "image": null,
+   "vo": "“Cramps all over my body”: Hurkacz loses to No. 147 Kym as Poland falls to Switzerland",
+   "titre": "« Des crampes partout dans mon corps » : Hurkacz s'incline face au 147e joueur mondial, Kym, et la Pologne perd contre la Suisse",
+   "titre_fr": "« Des crampes partout dans mon corps » : Hurkacz s'incline face au 147e joueur mondial, Kym, et la Pologne perd contre la Suisse",
+   "blessure": false
+  },
+  {
    "lien": "https://www.welovetennis.fr/atp/holger-rune-quitte-nike-pour-une-autre-marque-avec-un-contrat-colossal-a-la-cle",
    "source": "We Love Tennis",
    "langue": "fr",
    "date": "2027-01-01T15:46+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/04/Rune-sourire-MC-2025-1024x611.jpeg",
    "titre": "Holger Rune quitte Nike pour une autre marque avec un contrat colossal à la clé",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Passer-un-nouveau-cap-sans-plier-sous-la-pression-le-defi-d-arthur-fils-pour-la-saison-2027/1753965#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2027-01-01T15:33+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-fils-aux-finales-atp-de-turin-en-novembre-f-faugere-l-equipe/1500000002693372/0:0,1998:1332-828-552-75/0fbfa.jpg",
-   "titre": "Passer un nouveau cap sans plier sous la pression, le défi d'Arthur Fils pour la saison 2027",
    "blessure": false
   },
   {
@@ -190,15 +319,6 @@
    "blessure": false
   },
   {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Ces-joueurs-qu-on-n-attendait-pas-en-2026-arthur-fery-le-chasseur-d-etapes/1750602#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2027-01-01T08:59+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Ces joueurs qu'on n'attendait pas en 2026 : Arthur Féry, le chasseur d'étapes",
-   "blessure": false
-  },
-  {
    "lien": "https://www.tennismajors.com/atp/its-not-looking-likely-haas-does-not-expect-sinner-at-indian-wells-in-march-868705.html",
    "source": "Tennis Majors (EN)",
    "langue": "en",
@@ -225,15 +345,6 @@
    "date": "2027-01-01T08:11+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Djokovic-conf-1024x529.jpg",
    "titre": "Djokovic nous souhaite la bonne année à sa manière… et ça vaut le détour !",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Formats-equipes-tetes-d-affiches-tout-savoir-avant-le-debut-de-la-united-cup/1753973#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2027-01-01T06:05+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Format, équipes, têtes d'affiche : tout savoir avant le début de la United Cup",
    "blessure": false
   },
   {
@@ -3663,107 +3774,6 @@
    "date": "2026-12-19T09:59+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Wilander-1024x580.jpeg",
    "titre": "Wilander : « Quand on devient numéro un mondial à 29 ans, comme Zverev, c’est relativement tard. Je ne pense pas qu’il puisse faire tout ce qu’il faut pour la défendre. Je ne pense pas qu’il restera numéro un »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/aujourdhui-sinner-ne-repart-evidemment-pas-de-zero-mais-presque-il-a-perdu-pres-dun-an-presque-une-saison-sil-ne-revient-pas-au-niveau-davant-tout-le-monde",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T09:31+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-victoire-wim-1024x536.jpeg",
-   "titre": "« Aujourd’hui, Sinner ne repart évidemment pas de zéro, mais presque. Il a perdu près d’un an, presque une saison. S’il ne revient pas au niveau d’avant, tout le monde en fera les frais. Au début, il aura du mal à reveni",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/zverev-sans-detour-sur-alcaraz-et-sinner-ils-montrent-des-choses-que-lon-navait-jamais-vues-dans-le-tennis-de-haut-niveau-carlos-est-lun-des-joueurs-les-plus-spectaculaires-de",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T09:00+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-conf-presse-1-1024x530.jpeg",
-   "titre": "Zverev sans détour sur Alcaraz et Sinner : « Ils montrent des choses que l’on n’avait jamais vues dans le tennis de haut niveau. Carlos est l’un des joueurs les plus spectaculaires de tous les temps, Jannik est pratiquem",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/fr/coupe-davis-actualite/wilander-coupe-davis-atp-19-decembre-1987-le-jour-ou-la-suede-remporte-sa-troisieme-coupe-davis-contre-linde-313061.html",
-   "source": "Tennis Majors",
-   "langue": "fr",
-   "date": "2026-12-19T08:36+00:00",
-   "image": null,
-   "titre": "19 décembre 1987 : Le jour où la Suède a arrêté l’improbable aventure de l’Inde en finale de la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/wawrinka-designe-son-meilleur-match-en-carriere-cetait-le-plus-complet-et-le-plus-haut-niveau-que-jaie-jamais-atteint",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T08:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/wawrinka.rvisual-4-1024x534.jpg",
-   "titre": "Wawrinka désigne son meilleur match en carrière : « C’était le plus complet et le plus haut niveau que j’aie jamais atteint »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lucas-pouille-sur-sa-longue-convalescence-ce-qui-me-genait-vraiment-cest-que-je-jouais-en-faisant-des-infiltrations-tous-les-jours-vers-le-15-20-aout-jai-toujours-tres-mal-au-poignet-donc",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T08:00+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/07/Pouille-wim-2024-1024x541.jpeg",
-   "titre": "Lucas Pouille sur sa longue convalescence : « Ce qui me gênait vraiment, c’est que je jouais en faisant des infiltrations tous les jours. Vers le 15, 20 août, j’ai toujours très mal au poignet donc je me dis : « là c’est",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/la-folle-proposition-de-medvedev-qui-va-faire-parler-jai-developpe-une-autre-idee-il-faudrait-peut-etre-un-classement-pour-les-atp-finals-ne-prenant-en-compte-que-les-tournois-du-grand-c",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T07:30+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Daniil-Medvedev-conf-presse--1024x574.jpeg",
-   "titre": "La folle proposition de Medvedev qui va faire parler : « J’ai développé une autre idée il faudrait peut-être un classement pour les ATP Finals, ne prenant en compte que les tournois du Grand Chelem et les Masters 1000 »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.ubitennis.net/2026/12/matteo-berrettini-withdraws-from-australian-open-2027/",
-   "source": "Ubitennis",
-   "langue": "en",
-   "date": "2026-12-18T18:53+00:00",
-   "image": null,
-   "vo": "Matteo Berrettini Withdraws From Australian Open 2027",
-   "titre": "Matteo Berrettini se retire de l’Open d’Australie 2027",
-   "titre_fr": "Matteo Berrettini se retire de l’Open d’Australie 2027",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/on-nous-pose-toujours-les-memes-questions-a-propos-de-djokovic-et-presque-chaque-annee-novak-arrive-et-nous-reduit-tous-au-silence-explique-un-ancien-2e-mondial",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T18:30+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Djokovic-public-OA-2025-1-1024x536.jpeg",
-   "titre": "« On nous pose toujours les mêmes questions à propos de Djokovic. Et presque chaque année, Novak arrive et nous réduit tous au silence », explique un ancien 2e mondial",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/open-australie/rarement-une-invitation-sur-un-tournoi-du-grand-chelem-naura-ete-aussi-meritee-ce-joueur-a-passe-sa-saison-a-jouer-et-il-a-termine-avec-un-palmares-hallucinant-de-111-victoires-en-147-matchs-disp",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T17:57+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Rod-Laver-Arena-court-central-ambiance-public-Open-Australie-2025-coucher-soleil-1024x561.jpeg",
-   "titre": "« Rarement une invitation sur un tournoi du Grand Chelem n’aura été aussi méritée. Ce joueur a passé sa saison à jouer et il a terminé avec un palmarès hallucinant de 111 victoires en 147 matchs disputés »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Video/Atp-pouille-j-avais-toujours-l-espoir-de-pouvoir-rejouer/20247952#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-18T17:19+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Pouille : « J'avais toujours l'espoir de pouvoir rejouer »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rublev-si-on-se-base-sur-les-chiffres-cest-lune-des-pires-saisons-de-ma-carriere-mais-je-suis-plutot-fier-de-moi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-18T17:15+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Rublev-5402-1024x552.jpg",
-   "titre": "Rublev : « Si on se base sur les chiffres, c’est l’une des pires saisons de ma carrière. Mais je suis plutôt fier de moi »",
    "blessure": false
   }
  ]
