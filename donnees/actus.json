@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-02T07:09+00:00",
+ "maj": "2027-01-02T15:52+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -16,18 +16,83 @@
  ],
  "flux": {
   "L'Équipe": "ok, 41 articles",
-  "Tennis Majors": "ok, 19 articles",
+  "Tennis Majors": "ok, 17 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 12 articles",
+  "We Love Tennis": "ok, 11 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
   "RMC Sport": "ok, 25 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 13 articles",
-  "Ubitennis": "ok, 12 articles"
+  "Tennis Majors (EN)": "ok, 14 articles",
+  "Ubitennis": "ok, 11 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.welovetennis.fr/atp/greg-rusedski-previent-tout-le-monde-sur-djokovic-il-y-a-tellement-de-questions-en-suspens-mais-si-novak-est-en-bonne-sante-et-quil-joue-le-tennis-dont-il-est-capable-il-represente-une",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T15:40+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-1294-2-1024x532.jpg",
+   "titre": "Greg Rusedski prévient tout le monde sur Djokovic : « Il y a tellement de questions en suspens. Mais si Novak est en bonne santé et qu’il joue le tennis dont il est capable, il représente une menace »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/kei-nishikori-sur-un-ancien-membre-du-top-5-cetait-le-meilleur-des-joueurs-orthodoxes-il-netait-pas-aussi-bon-que-djokovic-mais-il-avait-un-schema-de-jeu-bien-defini-et-gagnait-quand-m",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T15:12+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2021/05/Nishikori-Madrid-e1690623916290-1024x548.jpeg",
+   "titre": "Kei Nishikori sur un ancien membre du top 5 : « C’était le meilleur des joueurs orthodoxes. Il n’était pas aussi bon que Djokovic mais il avait un schéma de jeu bien défini et gagnait quand même grâce à son courage »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-ancien-numero-1-mondial-et-double-vainqueur-en-grand-chelem-nouveau-coach-dalex-de-minaur",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T13:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/De-Minaur--1024x486.jpeg",
+   "titre": "Un ancien numéro 1 mondial et double vainqueur en Grand Chelem nouveau coach d’Alex De Minaur",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/mouratoglou-a-lepoque-ou-federer-et-nadal-dominaient-le-circuit-jai-discute-avec-la-plupart-des-joueurs-du-top-10-pour-qui-remporter-un-grand-chelem-etait-impossible-et-un-jeun",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T13:20+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/09/Federer-Nadal-Djokovic-Murray-Laver-Cup-1024x539.jpeg",
+   "titre": "Mouratoglou : « À l’époque où Federer et Nadal dominaient le circuit, j’ai discuté avec la plupart des joueurs du top 10 pour qui remporter un Grand Chelem était impossible. Et un jeune homme de 19 ans est arrivé et a dé",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/inquietude-pour-fils-a-deux-semaines-de-lopen-daustralie-arthur-netait-pas-tres-bien-cette-semaine-et-il-etait-cuit-au-bout-de-20-minutes-a-lentrainement-il-narrivait-pas-a-recuperer-ap",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T12:50+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Arthur-Fils-Turin-1024x555.jpeg",
+   "titre": "Inquiétude pour Fils à deux semaines de l’Open d’Australie ? « Arthur n’était pas très bien cette semaine et il était cuit au bout de 20 minutes à l’entraînement. Il n’arrivait pas à récupérer après les échanges »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/hong-kong-open-atp-250/hong-kong-atp-draw-bublik-and-musetti-can-only-meet-again-in-the-final-868815.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-02T12:23+00:00",
+   "image": null,
+   "vo": "Hong Kong ATP draw: Bublik and Musetti can only meet again in the final",
+   "titre": "Tirage au sort de l'ATP de Hong Kong : Bublik et Musetti ne peuvent se retrouver qu'en finale",
+   "titre_fr": "Tirage au sort de l'ATP de Hong Kong : Bublik et Musetti ne peuvent se retrouver qu'en finale",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/tommy-robredo-je-suis-surpris-de-voir-quapres-une-generation-de-monstres-comme-federer-nadal-et-djokovic-dont-on-pensait-quil-etait-impossible-de-faire-mieux-deux-nouveaux-joueurs-arriven",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T12:13+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/04/Tommy-Robredo-1024x534.png",
+   "titre": "Tommy Robredo : « Je suis surpris de voir qu’après une génération de monstres comme Federer, Nadal et Djokovic – dont on pensait qu’il était impossible de faire mieux – deux nouveaux joueurs arrivent, tout aussi bons, vo",
+   "blessure": false
+  },
   {
    "lien": "https://www.tennismajors.com/australian-open-news/january-2-1980-the-day-guillermo-vilas-won-his-fourth-and-last-grand-slam-title-314316.html",
    "source": "Tennis Majors (EN)",
@@ -38,6 +103,153 @@
    "titre": "2 janvier 1980 : le jour où Guillermo Vilas a remporté son quatrième et dernier titre du Grand Chelem",
    "titre_fr": "2 janvier 1980 : le jour où Guillermo Vilas a remporté son quatrième et dernier titre du Grand Chelem",
    "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/atp-actualite/atp-holger-rune-10-questions-sur-le-danois-munich-aneke-rune-clara-tauson-589330.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2027-01-02T11:46+00:00",
+   "image": null,
+   "titre": "Tendon d’Achille, Cobolli, Aneke : tout ce que vous avez toujours voulu savoir sur Holger Rune (sans prendre le temps de chercher) – mis à jour après son retour gagnant à la United Cup",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/10-questions-holger-rune-getting-to-know-danish-604290.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-02T11:46+00:00",
+   "image": null,
+   "vo": "Achilles, Cobolli, Aneke: Everything you always wanted to know about Holger Rune (but never had time to find out) – updated after his winning start at the 2027 United Cup",
+   "titre": "Achilles, Cobolli, Aneke : Tout ce que vous avez toujours voulu savoir sur Holger Rune (mais que vous n'avez jamais eu le temps de découvrir) – mis à jour après son premier succès à l'United Cup 2027",
+   "titre_fr": "Achilles, Cobolli, Aneke : Tout ce que vous avez toujours voulu savoir sur Holger Rune (mais que vous n'avez jamais eu le temps de découvrir) – mis à jour après son premier succès à l'United Cup 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/at-around-70-80-percent-of-his-potential-for-fils-the-top-5-is-the-next-step-868745.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-02T11:33+00:00",
+   "image": null,
+   "vo": "“At around 70, 80 percent of his potential”: for Fils, the top 5 is the next step",
+   "titre": "« À environ 70, 80 % de son potentiel » : pour Fils, le top 5 est la prochaine étape",
+   "titre_fr": "« À environ 70, 80 % de son potentiel » : pour Fils, le top 5 est la prochaine étape",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/benoit-paire-met-les-choses-au-clair-cest-un-truc-de-fou-je-lis-des-articles-sur-ma-situation-financiere-ne-vous-inquietez-pas-pour-moi-mes-gains-sont-bien-au-chaud",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T11:19+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/03/Benoit-Paire-Miami-1024x555.jpeg",
+   "titre": "Benoît Paire met les choses au clair : « C’est un truc de fou ! Je lis des articles sur ma situation financière. Ne vous inquiétez pas pour moi, mes gains sont bien au chaud »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/brisbane-international-atp-250/a-great-addition-to-the-team-de-minaur-brings-lleyton-hewitt-on-board-for-2027-868803.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-02T10:41+00:00",
+   "image": null,
+   "vo": "“A great addition to the team”: De Minaur brings Lleyton Hewitt on board for 2027",
+   "titre": "« Un excellent ajout à l'équipe » : De Minaur intègre Lleyton Hewitt à son équipe pour 2027",
+   "titre_fr": "« Un excellent ajout à l'équipe » : De Minaur intègre Lleyton Hewitt à son équipe pour 2027",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/tennis-anti-doping-what-changes-for-players-on-friday-868593.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-02T10:37+00:00",
+   "image": null,
+   "vo": "Tennis anti-doping: what changes for players on Friday",
+   "titre": "Lutte antidopage dans le tennis : ce qui change pour les joueurs à partir de vendredi",
+   "titre_fr": "Lutte antidopage dans le tennis : ce qui change pour les joueurs à partir de vendredi",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/rune-qui-vient-de-soffrir-un-top-10-je-pense-quil-faut-croire-que-lon-peut-devenir-le-meilleur-joueur-du-monde-alors-cest-ce-que-je-vais-faire",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T10:11+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Rune-mou-OA-2025-1024x544.jpeg",
+   "titre": "Rune, qui vient de s’offrir un top 10 : « Je pense qu’il faut croire que l’on peut devenir le meilleur joueur du monde. Alors, c’est ce que je vais faire »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Vainqueur-de-cobolli-en-united-cup-holger-rune-soigne-son-debut-d-annee/1754246#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-02T09:39+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/holger-rune-ici-en-2025-a-renoue-avec-le-succes-ce-samedi-matin-brett-hemmings-red-bull-content/1500000002694061/0:0,2000:1333-828-552-75/67d88.jpg",
+   "titre": "Vainqueur de Cobolli en United Cup, Holger Rune soigne son début d'année",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/un-journaliste-espagnol-detruit-totalement-zverev-le-monde-du-tennis-se-rejouirait-sil-ne-terminait-pas-lannee-2027-dans-le-top-5",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T09:10+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-numero-1-trophee-coupe-1024x515.jpeg",
+   "titre": "Un journaliste espagnol détruit totalement Zverev : « Le monde du tennis se réjouirait s’il ne terminait pas l’année 2027 dans le top 5 »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/united-cup-atp/cooked-after-20-minutes-why-fils-did-not-play-fery-at-the-united-cup-868805.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-02T08:55+00:00",
+   "image": null,
+   "vo": "“Cooked after 20 minutes”: why Fils did not play Fery at the United Cup",
+   "titre": "« Cuit après 20 minutes » : pourquoi Fils n'a pas joué contre Fery à l'United Cup",
+   "titre_fr": "« Cuit après 20 minutes » : pourquoi Fils n'a pas joué contre Fery à l'United Cup",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Pour-passer-un-cap-en-grand-chelem-alex-de-minaur-fait-appel-a-lleyton-hewitt/1754244#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-02T08:17+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Pour passer un cap en Grand Chelem, Alex De Minaur fait appel à Lleyton Hewitt",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Laurent-raymond-capitaine-de-la-united-cup-justifie-le-forfait-d-arthur-fils-il-n-avait-pas-termine-un-entrainement/1754243#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-02T08:09+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Laurent Raymond, capitaine de la United Cup justifie le forfait d'Arthur Fils : « Il n'avait pas terminé un entraînement »",
+   "blessure": true
+  },
+  {
+   "lien": "https://www.tennismajors.com/atp/united-cup-atp/united-cup-2027-rune-beats-cobolli-denmark-italy-868799.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-02T08:07+00:00",
+   "image": null,
+   "vo": "No. 322 Rune stuns Cobolli for first top-10 win since beating Alcaraz in Barcelona 2025",
+   "titre": "Le numéro 322 Rune surprend Cobolli et remporte sa première victoire contre un joueur du top 10 depuis sa victoire contre Alcaraz à Barcelone en 2025",
+   "titre_fr": "Le numéro 322 Rune surprend Cobolli et remporte sa première victoire contre un joueur du top 10 depuis sa victoire contre Alcaraz à Barcelone en 2025",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/united-cup/privee-darthur-fils-la-france-prend-une-veritable-claque-dentree-a-la-united-cup",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T07:44+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Parry-RG-2026-1-1024x550.jpeg",
+   "titre": "Privée d’Arthur Fils, la France prend une véritable claque d’entrée à la United Cup !",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Arthur-fils-forfait-l-equipe-de-france-largement-battue-par-la-grande-bretagne-en-united-cup/1754239#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-02T07:32+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Arthur Fils forfait, l'équipe de France largement battue par la Grande-Bretagne en United Cup",
+   "blessure": true
   },
   {
    "lien": "https://www.tennismajors.com/fr/open-australie-actualite/2-janvier-1980-jour-guillermo-vilas-remporte-dernier-titre-grand-chelem-314303.html",
@@ -53,7 +265,7 @@
    "source": "L'Équipe",
    "langue": "fr",
    "date": "2027-01-01T22:48+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-fils-aux-finales-atp-de-turin-en-novembre-f-faugere-l-equipe/1500000002693372/0:0,3892:2595-828-552-75/42c3d.jpg",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-fils-aux-finales-atp-de-turin-en-novembre-f-faugere-l-equipe/1500000002694031/0:0,1998:1332-828-552-75/4855d.jpg",
    "titre": "Passer un nouveau cap sans plier sous la pression, le défi d'Arthur Fils pour la saison 2027",
    "blessure": false
   },
@@ -95,17 +307,6 @@
    "vo": "“Even more energy than me”: Maestrelli, 24, on his training week with Djokovic, 39",
    "titre": "« Encore plus d'énergie que moi » : Maestrelli, 24 ans, sur sa semaine d'entraînement avec Djokovic, 39 ans",
    "titre_fr": "« Encore plus d'énergie que moi » : Maestrelli, 24 ans, sur sa semaine d'entraînement avec Djokovic, 39 ans",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/at-around-70-80-percent-of-his-potential-for-fils-the-top-5-is-the-next-step-868745.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2027-01-01T20:32+00:00",
-   "image": null,
-   "vo": "“At around 70, 80 percent of his potential”: for Fils, the top 5 is the next step",
-   "titre": "« À environ 70, 80 % de son potentiel » : pour Fils, le top 5 est la prochaine étape",
-   "titre_fr": "« À environ 70, 80 % de son potentiel » : pour Fils, le top 5 est la prochaine étape",
    "blessure": false
   },
   {
@@ -3579,203 +3780,6 @@
    "date": "2026-12-20T07:25+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Warwinka-Djokovic-Roland-Garros-2015-trophee-1024x536.jpg",
    "titre": "Le magnifique hommage de Djokovic pour Wawrinka : « Avec son statut, celui d’un triple vainqueur en Grand Chelem, il aurait très bien pu ne pas le faire. Cela témoigne de son humilité et de sa passion pour le tennis »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/berrettini-withdraws-from-the-2027-australian-open-the-elbow-injury-is-still-not-100-868430.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-19T23:52+00:00",
-   "image": null,
-   "vo": "Berrettini withdraws from the 2027 Australian Open: “The elbow injury is still not 100%”",
-   "titre": "Berrettini se retire de l’Open d’Australie 2027 : « La blessure au coude n’est toujours pas complètement guérie »",
-   "titre_fr": "Berrettini se retire de l’Open d’Australie 2027 : « La blessure au coude n’est toujours pas complètement guérie »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.espn.com/tennis/story/_/id/50831531/roger-federer-stan-wawrinka-team-one-last-doubles-win",
-   "source": "ESPN",
-   "langue": "en",
-   "date": "2026-12-19T23:29+00:00",
-   "image": null,
-   "vo": "Federer reunites with retiring Wawrinka for winning send-off in Geneva",
-   "titre": "Federer retrouve Wawrinka, qui prend sa retraite, pour lui offrir un départ gagnant à Genève",
-   "blessure": true,
-   "titre_fr": "Federer retrouve Wawrinka, qui prend sa retraite, pour lui offrir un départ gagnant à Genève"
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Actualites/Un-match-contre-gael-monfils-un-double-avec-roger-federer-stan-wawrinka-a-fete-ses-adieux-au-tennis-avec-un-gros-casting/1752203#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-19T23:24+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/stan-wawrinka-a-definitivement-mis-un-terme-a-sa-carriere-a-la-suite-d-une-soiree-d-adieux-ce-samedi-soir-f-faugere-l-equipe/1500000002679980/0:0,2000:1333-828-552-75/c0f05.jpg",
-   "titre": "Un match contre Gaël Monfils, un double avec Roger Federer : Stan Wawrinka a fêté ses adieux au tennis avec un gros casting",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/atp/pres-de-3-millions-d-euros-alexander-zverev-victime-d-une-vaste-escroquerie-impliquant-un-ancien-pilote-de-formule-1_AV-202612190346.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-19T19:19+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/LavG8PjsOXtlh0RjUDOJJsJVnQ4=/0x39:1792x1047/800x0/images/Alexander-Zverev-lors-de-la-finale-du-Masters-le-22-novembre-2026-2404861.jpg",
-   "titre": "Près de 3 millions d'euros: Alexander Zverev victime d'une vaste escroquerie impliquant un ancien pilote de Formule 1?",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/alexander-zverev_DN-202108310603.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-19T19:19+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/Ro1b_ee7A8WZ2xsKr02jgkzHzCk=/0x40:768x472/800x0/images/Alexander-Zverev-oppose-a-Daniil-Medvedev-au-Masters-de-fin-de-saison-a-Turin-le-16-novembre-2021-1167815.jpg",
-   "titre": "Alexander Zverev",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rafael-nadal-sur-carlos-alcaraz-si-lon-regarde-les-plus-grands-noms-de-lhistoire-des-tournois-du-grand-chelem-rares-sont-ceux-qui-en-ont-remporte-7-il-est-deja-une-legende",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T18:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2022/05/Nadal-Alcaraz-mad-2022-1024x465.jpeg",
-   "titre": "Rafael Nadal sur Carlos Alcaraz : « Si l’on regarde les plus grands noms de l’histoire des tournois du Grand Chelem, rares sont ceux qui en ont remporté 7. Il est déjà une légende »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/alex-corretja-si-alexander-zverev-doit-affronter-carlos-alcaraz-jannik-sinner-ou-meme-novak-djokovic-en-finale-ou-en-demies-dun-grand-chelem-la-saison-prochaine-ses-chances-sont-bien-pl",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T17:42+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Zverev-RG-2025-1024x546.jpeg",
-   "titre": "Alex Corretja : « Si Alexander Zverev doit affronter Carlos Alcaraz, Jannik Sinner ou même Novak Djokovic en finale ou en demies d’un Grand Chelem la saison prochaine, ses chances sont bien plus grandes »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rennae-stubbs-tres-inquiete-pour-jannik-sinner-sa-situation-est-un-peu-differente-de-celle-de-carlos-alcaraz-qui-souffrait-dune-blessure-au-poignet",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T17:17+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-29-at-17.02.19-1024x548.jpeg",
-   "titre": "Rennae Stubbs très inquiète pour Jannik Sinner : « Sa situation est un peu différente de celle de Carlos Alcaraz, qui souffrait d’une blessure au poignet »",
-   "blessure": true
-  },
-  {
-   "lien": "https://www.lequipe.fr/collection/podcasts/serie/air-open/#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2026-12-19T17:08+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-   "titre": "Wawrinka, grand de son époque ou légende du tennis ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/nick-kyrgios-ce-qui-est-fou-chez-carlos-alcaraz-cest-quil-possede-en-quelque-sorte-ces-traits-de-caractere-de-chacun-des-trois-grands-roger-federer-rafael-nadal-et-novak-djoko",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T16:56+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Kyrgios-fatigue-banc-OA-2025-1024x517.jpeg",
-   "titre": "Nick Kyrgios : « Ce qui est fou chez Carlos Alcaraz, c’est qu’il possède en quelque sorte ces traits de caractère de chacun des trois grands, Roger Federer, Rafael Nadal et Novak Djokovic »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/comment-alexander-zverev-aurait-perdu-quasiment-3-millions-deuros-a-cause-dun-ancien-pilote-de-formule-1",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T16:26+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alexander-Zverev-1024x555.jpeg",
-   "titre": "Comment Alexander Zverev aurait perdu quasiment 3 millions d’euros à cause d’un ancien pilote de Formule 1",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/rune-en-remet-une-couche-et-previent-alcaraz-sinner-et-zverev-nous-avons-discute-avec-mon-equipe-et-nous-sommes-daccord-pour-dire-quil-est-temps-de-remporter-un-titre-du-grand-chelem-l",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T15:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Rune-victoire-OA-2025-1024x515.jpeg",
-   "titre": "Rune en remet une couche et prévient Alcaraz, Sinner et Zverev : « Nous avons discuté avec mon équipe et nous sommes d’accord pour dire qu’il est temps de remporter un titre du Grand Chelem l’année prochaine »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-le-principal-probleme-du-tennis-a-toujours-ete-le-meme",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T15:22+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Suisse-Wawrinka-452-2-1024x534.jpg",
-   "titre": "Stan Wawrinka : « Le principal problème du tennis a toujours été le même »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/david-ferrer-nouveau-coach-dun-triple-finaliste-en-grand-chelem-le-fait-que-rafa-nadal-le-connaisse-ma-aide-je-lui-en-ai-parle-et-franchement-ca-a-ete-une-vraie-chance",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T14:44+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/11/Ferrer-capitaine-Espagne-1024x560.jpeg",
-   "titre": "David Ferrer, nouveau coach d’un triple finaliste en Grand Chelem : « Le fait que Rafa Nadal le connaisse m’a aidé. Je lui en ai parlé et franchement, ça a été une vraie chance »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-nouveau-phenomene-du-circuit-apres-avoir-recu-un-trophee-bien-merite-cela-signifie-beaucoup-pour-moi",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T14:27+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Jodar-victoire-1024x515.jpeg",
-   "titre": "Le nouveau phénomène du circuit, après avoir reçu un trophée bien mérité : « Cela signifie beaucoup pour moi »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-joueur-ultime-selon-lucas-pouille-avec-un-grand-absent-parmi-roger-federer-rafael-nadal-et-novak-djokovic",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T13:32+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Pouille-35-1024x571.jpg",
-   "titre": "Le joueur ultime selon Lucas Pouille avec un grand absent parmi Roger Federer, Rafael Nadal et Novak Djokovic",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/atp/kyrgios-misses-out-as-dellavedova-schoolkate-inglis-and-micic-get-australian-open-2027-wildcards-868420.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-19T13:01+00:00",
-   "image": null,
-   "vo": "Kyrgios misses out as Dellavedova, Schoolkate, Inglis and Micic get Australian Open 2027 wildcards",
-   "titre": "Kyrgios passe à côté alors que Dellavedova, Schoolkate, Inglis et Micic obtiennent des wild-cards pour l'Open d'Australie 2027",
-   "titre_fr": "Kyrgios passe à côté alors que Dellavedova, Schoolkate, Inglis et Micic obtiennent des wild-cards pour l'Open d'Australie 2027",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/patrick-mouratoglou-sur-le-point-commun-entre-jannik-sinner-et-roger-federer-aucun-des-deux-na-fait-ce-choix-et-ils-sont-pourtant-devenus-les-meilleurs-au-monde",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T12:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2024/04/Mouratoglou-123-1024x535.jpg",
-   "titre": "Patrick Mouratoglou sur le point commun entre Jannik Sinner et Roger Federer : « Aucun des deux n’a fait ce choix et ils sont pourtant devenus les meilleurs au monde »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/gill-gross-analyste-tennis-sur-la-plus-grande-faiblesse-de-jannik-sinner-depuis-combien-dannees-est-ce-que-je-le-repete",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T11:59+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Sinner-RG-2026-1-1024x536.jpeg",
-   "titre": "Gill Gross, analyste tennis, sur la plus « grande faiblesse » de Jannik Sinner : « Depuis combien d’années est-ce que je le répète ? »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.tennismajors.com/others-news/davis-cup-news/december-19-1987-india-the-upstart-is-thwarted-by-sweden-in-unlikely-davis-cup-final-313121.html",
-   "source": "Tennis Majors (EN)",
-   "langue": "en",
-   "date": "2026-12-19T11:36+00:00",
-   "image": null,
-   "vo": "December 19, 1987: Sweden triumph over upstarts India in unlikely Davis Cup final",
-   "titre": "19 décembre 1987 : la Suède triomphe des outsiders indiens lors d'une finale inattendue de la Coupe Davis",
-   "titre_fr": "19 décembre 1987 : la Suède triomphe des outsiders indiens lors d'une finale inattendue de la Coupe Davis",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/les-choix-forts-de-carlos-alcaraz-avant-de-defendre-son-titre-a-lopen-daustralie",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T11:28+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Carlos-Alcaraz-26-1024x555.jpeg",
-   "titre": "Les choix forts de Carlos Alcaraz avant de défendre son titre à l’Open d’Australie",
    "blessure": false
   }
  ]
