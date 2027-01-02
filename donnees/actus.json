@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-02T00:12+00:00",
+ "maj": "2027-01-02T07:09+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -16,7 +16,7 @@
  ],
  "flux": {
   "L'Équipe": "ok, 41 articles",
-  "Tennis Majors": "ok, 18 articles",
+  "Tennis Majors": "ok, 19 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
   "We Love Tennis": "ok, 12 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
@@ -28,6 +28,26 @@
   "Ubitennis": "ok, 12 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.tennismajors.com/australian-open-news/january-2-1980-the-day-guillermo-vilas-won-his-fourth-and-last-grand-slam-title-314316.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-02T12:10+00:00",
+   "image": null,
+   "vo": "January 2, 1980: The day Guillermo Vilas won his fourth and final Grand Slam title",
+   "titre": "2 janvier 1980 : le jour où Guillermo Vilas a remporté son quatrième et dernier titre du Grand Chelem",
+   "titre_fr": "2 janvier 1980 : le jour où Guillermo Vilas a remporté son quatrième et dernier titre du Grand Chelem",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/fr/open-australie-actualite/2-janvier-1980-jour-guillermo-vilas-remporte-dernier-titre-grand-chelem-314303.html",
+   "source": "Tennis Majors",
+   "langue": "fr",
+   "date": "2027-01-02T07:00+00:00",
+   "image": null,
+   "titre": "2 janvier 1980 : le jour où Guillermo Vilas a remporté son dernier titre du Grand Chelem",
+   "blessure": false
+  },
   {
    "lien": "https://www.lequipe.fr/Tennis/Article/Passer-un-nouveau-cap-sans-plier-sous-la-pression-le-defi-d-arthur-fils-pour-la-saison-2027/1753965#at_medium=RSS_feeds",
    "source": "L'Équipe",
@@ -3756,24 +3776,6 @@
    "date": "2026-12-19T11:28+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/09/Carlos-Alcaraz-26-1024x555.jpeg",
    "titre": "Les choix forts de Carlos Alcaraz avant de défendre son titre à l’Open d’Australie",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/sam-querrey-ex-11e-mondial-je-ne-pretends-pas-que-ce-joueur-attire-plus-de-spectateurs-que-les-autres-mais-selon-les-regions-il-suscite-parfois-meme-davantage-dinteret-que-sinner-et-a",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T10:55+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Sinner-Alcaraz-1024x555.jpeg",
-   "titre": "Sam Querrey (ex-11e mondial) : « Je ne prétends pas que ce joueur attire plus de spectateurs que les autres, mais selon les régions, il suscite parfois même davantage d’intérêt que Sinner et Alcaraz »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/wilander-quand-on-devient-numero-un-mondial-a-29-ans-comme-zverev-cest-relativement-tard-je-ne-pense-pas-quil-puisse-faire-tout-ce-quil-faut-pour-la-defendre-je",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-19T09:59+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/06/Wilander-1024x580.jpeg",
-   "titre": "Wilander : « Quand on devient numéro un mondial à 29 ans, comme Zverev, c’est relativement tard. Je ne pense pas qu’il puisse faire tout ce qu’il faut pour la défendre. Je ne pense pas qu’il restera numéro un »",
    "blessure": false
   }
  ]
