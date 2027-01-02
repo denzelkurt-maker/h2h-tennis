@@ -1,5 +1,5 @@
 {
- "maj": "2027-01-02T15:52+00:00",
+ "maj": "2027-01-02T21:11+00:00",
  "note": "titres, liens et images des flux RSS publics (images affichées depuis le site source) ; titres anglais traduits par MyMemory ; texte des articles non repris",
  "sources": [
   "L'Équipe",
@@ -15,19 +15,84 @@
   "Ubitennis"
  ],
  "flux": {
-  "L'Équipe": "ok, 41 articles",
+  "L'Équipe": "ok, 42 articles",
   "Tennis Majors": "ok, 17 articles",
   "Eurosport": "erreur : téléchargement impossible : https://www.eurosport.fr/rss.xml (HTTP Error 404: Not Found)",
-  "We Love Tennis": "ok, 11 articles",
+  "We Love Tennis": "ok, 12 articles",
   "Tennis Actu": "erreur : téléchargement impossible : https://www.tennisactu.net/rss.xml (HTTP Error 302: The HTTP server retu",
-  "RMC Sport": "ok, 25 articles",
+  "RMC Sport": "ok, 24 articles",
   "franceinfo": "ok, 18 articles",
   "20 Minutes": "ok, 14 articles",
   "ESPN": "erreur : no element found: line 1, column 0",
-  "Tennis Majors (EN)": "ok, 14 articles",
+  "Tennis Majors (EN)": "ok, 13 articles",
   "Ubitennis": "ok, 11 articles"
  },
  "articles": [
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Les-tournois-d-abu-dhabi-de-doha-et-de-dubai-menaces-le-tennis-dans-l-incertitude-apres-la-reprise-du-conflit-au-moyen-orient/1754358#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-02T18:41+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+   "titre": "Les tournois d'Abu Dhabi, de Doha et de Dubaï menacés : le tennis dans l'incertitude après la reprise du conflit au Moyen-Orient",
+   "blessure": false
+  },
+  {
+   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
+   "source": "RMC Sport",
+   "langue": "fr",
+   "date": "2027-01-02T18:21+00:00",
+   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
+   "titre": "Gaël Monfils",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Actualites/Jannik-sinner-repousse-son-depart-pour-le-qatar-ou-il-devait-poursuivre-sa-reeducation/1754350#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-02T18:13+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/jannik-sinner-ne-devrait-pas-revenir-sur-les-courts-avant-le-printemps-pierre-lahalle-l-equipe/1500000002694363/0:0,2000:1333-828-552-75/b288d.jpg",
+   "titre": "Jannik Sinner repousse son départ pour le Qatar, où il devait poursuivre sa rééducation",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jim-courier-nen-revient-pas-pour-moi-cest-tout-simplement-phenomenal-que-carlos-alcaraz-soit-capable-dun-tel-changement",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T17:18+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Alcaraz-service--1024x551.jpeg",
+   "titre": "Jim Courier n’en revient pas : « Pour moi, c’est tout simplement phénoménal que Carlos Alcaraz soit capable d’un tel changement »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.tennismajors.com/others-news/united-cup/shelton-beats-shevchenko-united-cup-2027-usa-kazakhstan-868830.html",
+   "source": "Tennis Majors (EN)",
+   "langue": "en",
+   "date": "2027-01-02T17:02+00:00",
+   "image": null,
+   "vo": "United Cup: Shelton wins 12 of the last 13 points to beat Shevchenko",
+   "titre": "United Cup : Shelton remporte 12 des 13 derniers points pour battre Shevchenko",
+   "titre_fr": "United Cup : Shelton remporte 12 des 13 derniers points pour battre Shevchenko",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/jai-vu-djokovic-jouer-contre-zverev-il-etait-incroyable-cetait-le-meilleur-match-quil-a-joue-en-2026-avec-celui-contre-jannik-sinner-en-fait-je-pense-quil-a-de-bonnes-chan",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T16:51+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-sourire-1024x498.jpeg",
+   "titre": "« J’ai vu Djokovic jouer contre Zverev. Il était incroyable. C’était le meilleur match qu’il a joué en 2026, avec celui contre Jannik Sinner. En fait, je pense qu’il a de bonnes chances d’atteindre les 25 titres du Grand",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/simone-tartarini-coach-de-lorenzo-musetti-ces-derniers-mois-il-sest-mis-a-travailler-comme-jamais-auparavant-dun-point-de-vue-technique-et-tactique-lorenzo-a-muri",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T16:17+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Musetti-revers-1-1024x501.jpeg",
+   "titre": "Simone Tartarini, coach de Lorenzo Musetti : « Ces derniers mois, il s’est mis à travailler comme jamais auparavant. D’un point de vue technique et tactique, Lorenzo a mûri »",
+   "blessure": false
+  },
   {
    "lien": "https://www.welovetennis.fr/atp/greg-rusedski-previent-tout-le-monde-sur-djokovic-il-y-a-tellement-de-questions-en-suspens-mais-si-novak-est-en-bonne-sante-et-quil-joue-le-tennis-dont-il-est-capable-il-represente-une",
    "source": "We Love Tennis",
@@ -35,6 +100,15 @@
    "date": "2027-01-02T15:40+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/01/Djokovic-1294-2-1024x532.jpg",
    "titre": "Greg Rusedski prévient tout le monde sur Djokovic : « Il y a tellement de questions en suspens. Mais si Novak est en bonne santé et qu’il joue le tennis dont il est capable, il représente une menace »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.lequipe.fr/Tennis/Article/Passer-un-nouveau-cap-sans-plier-sous-la-pression-le-defi-d-arthur-fils-pour-la-saison-2027/1753965#at_medium=RSS_feeds",
+   "source": "L'Équipe",
+   "langue": "fr",
+   "date": "2027-01-02T15:40+00:00",
+   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-fils-aux-finales-atp-de-turin-en-novembre-f-faugere-l-equipe/1500000002694031/0:0,1998:1332-828-552-75/4855d.jpg",
+   "titre": "Passer un nouveau cap sans plier sous la pression, le défi d'Arthur Fils pour la saison 2027",
    "blessure": false
   },
   {
@@ -142,6 +216,15 @@
    "date": "2027-01-02T11:19+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2023/03/Benoit-Paire-Miami-1024x555.jpeg",
    "titre": "Benoît Paire met les choses au clair : « C’est un truc de fou ! Je lis des articles sur ma situation financière. Ne vous inquiétez pas pour moi, mes gains sont bien au chaud »",
+   "blessure": false
+  },
+  {
+   "lien": "https://www.welovetennis.fr/atp/benoit-paire-met-les-choses-au-clair-je-lis-des-articles-sur-ma-situation-financiere-ne-vous-inquietez-pas-pour-moi-mes-gains-sont-bien-au-chaud",
+   "source": "We Love Tennis",
+   "langue": "fr",
+   "date": "2027-01-02T11:19+00:00",
+   "image": "https://www.welovetennis.fr/wp-content/uploads/2023/03/Benoit-Paire-Miami-1024x555.jpeg",
+   "titre": "Benoît Paire met les choses au clair : « Je lis des articles sur ma situation financière. Ne vous inquiétez pas pour moi, mes gains sont bien au chaud »",
    "blessure": false
   },
   {
@@ -258,15 +341,6 @@
    "date": "2027-01-02T07:00+00:00",
    "image": null,
    "titre": "2 janvier 1980 : le jour où Guillermo Vilas a remporté son dernier titre du Grand Chelem",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.lequipe.fr/Tennis/Article/Passer-un-nouveau-cap-sans-plier-sous-la-pression-le-defi-d-arthur-fils-pour-la-saison-2027/1753965#at_medium=RSS_feeds",
-   "source": "L'Équipe",
-   "langue": "fr",
-   "date": "2027-01-01T22:48+00:00",
-   "image": "https://medias.lequipe.fr/img-photo-jpg/arthur-fils-aux-finales-atp-de-turin-en-novembre-f-faugere-l-equipe/1500000002694031/0:0,1998:1332-828-552-75/4855d.jpg",
-   "titre": "Passer un nouveau cap sans plier sous la pression, le défi d'Arthur Fils pour la saison 2027",
    "blessure": false
   },
   {
@@ -823,15 +897,6 @@
    "date": "2026-12-31T11:10+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2023/06/Santoro-355-1024x520.jpg",
    "titre": "Fabrice Santoro, après la victoire en finale de Lorenzo Musetti contre Novak Djokovic : « Il aurait dû remporter ce match en deux sets mais a été très fort mentalement dans la troisième manche »",
-   "blessure": false
-  },
-  {
-   "lien": "https://rmcsport.bfmtv.com/tennis/gael-monfils_DN-201411280299.html",
-   "source": "RMC Sport",
-   "langue": "fr",
-   "date": "2026-12-31T10:48+00:00",
-   "image": "https://io-fsly-bfmtv.cdn.nextradiotv.com/oxR5oj7xdmx5EmO0SX4YlcRyOBI=/3x251:4787x2942/800x0/images/-872263.jpg",
-   "titre": "Gaël Monfils",
    "blessure": false
   },
   {
@@ -3717,69 +3782,6 @@
    "date": "2026-12-20T10:58+00:00",
    "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Musetti-1024x610.jpeg",
    "titre": "Musetti en remet une couche sur sa relation avec Berrettini : « Nous sommes des professionnels. L’intérêt de l’équipe a primé sur tout le reste »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/lexhibition-de-wawrinka-fait-jaser-inviter-federer-a-la-ceremonie-dadieu-de-wawrinka-cest-une-idee-formidable-quant-a-la-couleur-choisie-pour-le-court-il-faudrait-denoncer-celui-qui-a-eu",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-20T10:23+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/12/exhibition-Wawrinka.png",
-   "titre": "L’exhibition de Wawrinka fait jaser : « Inviter Federer à la cérémonie d’adieu de Wawrinka, c’est une idée formidable. Quant à la couleur choisie pour le court, il faudrait dénoncer celui qui a eu cette idée »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/kyrgios-dun-point-de-vue-esthetique-cest-le-meilleur-joueur-le-plus-talentueux-et-le-plus-gracieux-de-tous-les-temps",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-20T09:53+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2025/01/Kyrgios-fatigue-banc-OA-2025-1024x517.jpeg",
-   "titre": "Kyrgios : « D’un point de vue esthétique, c’est le meilleur joueur, le plus talentueux et le plus gracieux de tous les temps »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/stan-wawrinka-sur-son-exhibition-si-javais-envie-de-faire-ca-cetait-aussi-pour-pouvoir-ramener-mes-potes-mes-amis-sur-le-terrain-et-forcement-la-premiere-personne-ca-a-ete-federer",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-20T09:21+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/10/Wawrinka-Lyon-1024x553.jpg",
-   "titre": "Stan Wawrinka sur son exhibition : « Si j’avais envie de faire ça, c’était aussi pour pouvoir ramener mes potes, mes amis sur le terrain. Et forcément, la première personne, ça a été Federer »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/pres-dun-mois-apres-son-operation-de-bonnes-nouvelles-pour-sinner",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-20T08:58+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/07/Sinner-profil-wim-1024x575.jpeg",
-   "titre": "Près d’un mois après son opération, de bonnes nouvelles pour Sinner ?",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/zverev-au-debut-de-nos-carrieres-federer-nadal-et-djokovic-dominaient-totalement-puis-entre-2021-et-2022-il-y-a-eu-une-periode-ou-nous-aurions-pu-prendre-le-relais-mais",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-20T08:26+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/11/Zverev-1-1024x544.jpeg",
-   "titre": "Zverev : « Au début de nos carrières, Federer, Nadal et Djokovic dominaient totalement. Puis, entre 2021 et 2022, il y a eu une période où nous aurions pu prendre le relais, mais… »",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/simone-tartarini-coach-de-musetti-tres-amer-au-sujet-de-la-saison-de-son-poulain-a-lopen-daustralie-il-menait-deux-sets-a-zero-contre-djokovic-lorenzo-a-lui-meme-evoque-cette-depressio",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-20T07:56+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/04/Musetti-1-1024x550.jpeg",
-   "titre": "Simone Tartarini, coach de Musetti, très amer au sujet de la saison de son poulain : « À l’Open d’Australie, il menait deux sets à zéro contre Djokovic. Lorenzo a lui-même évoqué cette dépression. Il était vraiment à deu",
-   "blessure": false
-  },
-  {
-   "lien": "https://www.welovetennis.fr/atp/le-magnifique-hommage-de-djokovic-pour-wawrinka-avec-son-statut-celui-dun-triple-vainqueur-en-grand-chelem-il-aurait-tres-bien-pu-ne-pas-le-faire-cela-temoigne-de-son-humilite-et-de-sa-passio",
-   "source": "We Love Tennis",
-   "langue": "fr",
-   "date": "2026-12-20T07:25+00:00",
-   "image": "https://www.welovetennis.fr/wp-content/uploads/2026/05/Warwinka-Djokovic-Roland-Garros-2015-trophee-1024x536.jpg",
-   "titre": "Le magnifique hommage de Djokovic pour Wawrinka : « Avec son statut, celui d’un triple vainqueur en Grand Chelem, il aurait très bien pu ne pas le faire. Cela témoigne de son humilité et de sa passion pour le tennis »",
    "blessure": false
   }
  ]
